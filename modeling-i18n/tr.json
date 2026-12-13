@@ -88,7 +88,76 @@
     "Общие принципы, не юридическая консультация. Источники о мошенничестве могут описывать правила отдельных стран.": "Genel ilkeler, hukuki danışmanlık değildir. Dolandırıcılığı önleme kaynakları belirli ülkelerin kurallarını açıklayabilir.",
     "FTC (США): признаки мошенничества в модельной индустрии": "FTC (ABD): modellik sektöründe dolandırıcılık belirtileri",
     "WIPO: общие сведения об авторском праве": "WIPO: telif haklarına genel bakış",
-    "Ontario (Канада): пример местного регулирования агентств": "Ontario (Kanada): yerel ajans düzenlemesi örneği"
+    "Ontario (Канада): пример местного регулирования агентств": "Ontario (Kanada): yerel ajans düzenlemesi örneği",
+    "Модуль 11 · Работа на показах": "Modül 11 · Moda gösterilerinde çalışma",
+    "Цель: освоить организацию модного показа, взаимодействие с командой, технические репетиции, смену образов и безопасные действия на подиуме и за кулисами.": "Amaç: defile organizasyonunu, ekip çalışmasını, teknik provaları, kıyafet değişimlerini ve podyumda ve kuliste güvenli davranışları öğrenmek.",
+    "Примерка": "Kıyafet provası",
+    "Репетиция": "Prova",
+    "Маршрут": "Güzergâh",
+    "Выход": "Podyuma çıkış",
+    "Сигнал": "İşaret",
+    "Финал": "Final",
+    "Возврат вещей": "Eşyaların iadesi",
+    "Модуль 12 · Итоговая практика": "Modül 12 · Final uygulamalı eğitim",
+    "Цель: объединить навыки всех модулей в безопасные практические проекты, выполнить самооценку и подготовиться к итоговому экзамену.": "Amaç: tüm modüllerdeki becerileri güvenli uygulama projelerinde birleştirmek, öz değerlendirme yapmak ve final sınavına hazırlanmak.",
+    "План": "Plan",
+    "Критерии": "Ölçütler",
+    "Практика": "Uygulama",
+    "Безопасность": "Güvenlik",
+    "Результат": "Sonuç",
+    "Повторение": "Tekrar",
+    "Экзамен": "Sınav",
+    "Итоговый экзамен и сертификат": "Final sınavı ve sertifika",
+    "50 вопросов по всем 12 модулям. Для допуска завершите 120 уроков. Проходной результат — 45 из 50 (90%). Время не ограничено. Порядок вопросов и вариантов перемешивается при каждой попытке. После неудачной попытки можно повторить экзамен.": "12 modülün tamamından 50 soru. Sınava katılmak için 120 dersi tamamlayın. Geçme notu 50 üzerinden 45 (%90). Süre sınırı yoktur. Her denemede sorular ve seçenekler karıştırılır. Başarısız denemeden sonra sınavı tekrarlayabilirsiniz.",
+    "Это проверка теоретических знаний в браузере, а не государственная квалификация или очная практическая аттестация. Результат сохраняется локально; он не является защищённой записью об аттестации.": "Bu, tarayıcıda yapılan teorik bilgi sınavıdır; devletçe tanınan bir yeterlilik veya yüz yüze beceri değerlendirmesi değildir. Sonuç yerel olarak saklanır ve güvenli bir belgelendirme kaydı değildir.",
+    "Начать экзамен": "Sınavı başlat",
+    "🔒 Получить сертификат": "🔒 Sertifika al",
+    "Генератор именного сертификата будет добавлен следующим этапом.": "Kişiye özel sertifika oluşturucu yerelleştirmeden sonra eklenecektir.",
+    "← Назад": "← Geri",
+    "Далее →": "İleri →",
+    "Завершить экзамен": "Sınavı bitir",
+    "Отменить попытку": "Denemeyi iptal et",
+    "Схема выхода: старт, проход, остановка и поворот, выход": "Podyum güzergâhı: başlangıç, yürüyüş, duruş ve dönüş, çıkış",
+    "Схема трёх направлений съёмки: прямо, три четверти и профиль": "Üç çekim açısı: önden, üç çeyrek ve profil",
+    "Схема подбора образа: задача, посадка, комплект, проверка": "Kombin seçimi: amaç, bedene uygunluk, kombin ve kontrol",
+    "Примеры близких, контрастных и монохромных палитр": "Benzer, kontrastlı ve monokrom palet örnekleri",
+    "Условная карта лица: световые, цветовые и теневые акценты; расположение адаптируется к образу": "Örnek yüz şeması: aydınlık, renk ve gölgeler; yerleşim görünüme bağlıdır",
+    "Три этапа подготовки модели: дома, на площадке, после работы": "Hazırlığın üç aşaması: evde, çekim alanında ve işten sonra",
+    "Рабочий процесс съёмки: бриф, подготовка, съёмка, завершение": "Çekim süreci: brif, hazırlık, çekim ve tamamlama",
+    "Путь к кастингу: портфолио, проверка агентства, заявка и кастинг": "Seçmeye giden yol: portföy, ajans doğrulaması, başvuru ve seçme",
+    "Профессиональное общение: выслушать, уточнить, согласовать, выполнить": "Profesyonel iletişim: dinle, netleştir, anlaş ve uygula",
+    "Проверка договора: стороны, работа, оплата, права": "Sözleşme incelemesi: taraflar, iş, ödeme ve haklar",
+    "Этапы показа: примерка, репетиция, выход и завершение": "Gösteri aşamaları: kıyafet provası, prova, podyuma çıkış ve tamamlama",
+    "Итоговая практика: план, выполнение, проверка, повторение": "Final uygulaması: planla, uygula, değerlendir ve tekrarla",
+    " / 120 уроков курса · ": " / 120 ders · ",
+    " пройдено": " tamamlandı",
+    "В разработке · 10 уроков": "Geliştirme aşamasında · 10 ders",
+    "Изучить модуль": "Modülü öğren",
+    " · ✓ Пройдено": " · ✓ Tamamlandı",
+    " Я выполнил(а) практическое задание или разобрал(а) безопасный сценарий.": " Uygulamalı görevi tamamladım veya güvenli bir senaryoyu inceledim.",
+    "Урок пройден": "Ders tamamlandı",
+    "Проверить и завершить урок": "Kontrol et ve dersi tamamla",
+    "Выберите ответ.": "Bir yanıt seçin.",
+    "Ответ неверный. Перечитайте материал и попробуйте ещё раз.": "Yanlış. Materyali tekrar okuyun ve yeniden deneyin.",
+    "Подтвердите выполнение практического задания.": "Uygulamalı görevi tamamladığınızı doğrulayın.",
+    "Верно! Урок завершён.": "Doğru! Ders tamamlandı.",
+    "Повторить экзамен": "Sınavı tekrarla",
+    "До допуска осталось ": "Sınava katılmak için kalan ders: ",
+    " уроков.": ".",
+    "Экзамен сдан: ": "Sınav başarıyla tamamlandı: ",
+    "Допуск открыт. Можно начинать экзамен.": "Sınava katılabilirsiniz. Sınavı başlatabilirsiniz.",
+    "Вопрос ": "Soru ",
+    " из 50 · отвечено ": " / 50 · yanıtlanan: ",
+    "Выберите ответ, чтобы продолжить.": "Devam etmek için bir yanıt seçin.",
+    "Отменить текущую попытку? Ответы этой попытки не сохранятся.": "Geçerli denemeyi iptal etmek istiyor musunuz? Bu denemenin yanıtları kaydedilmeyecektir.",
+    "Ответьте на все 50 вопросов.": "50 sorunun tamamını yanıtlayın.",
+    "Экзамен сдан!": "Sınavı geçtiniz!",
+    "Экзамен не сдан": "Sınavı geçemediniz",
+    "Результат: ": "Sonuç: ",
+    "% · ошибок: ": "% · hata: ",
+    "Успешный результат сохранён в текущем браузере, если доступно локальное хранилище. Сертификат станет доступен после добавления генератора.": "Yerel depolama kullanılabiliyorsa başarılı sonucunuz bu tarayıcıda kaydedildi. Sertifika oluşturucu eklendikten sonra sertifika kullanılabilir olacaktır.",
+    "Для сдачи необходимо не менее 45 верных ответов. Повторите указанные темы и попробуйте снова.": "Geçmek için en az 45 doğru yanıt gerekir. Belirtilen konuları tekrar edin ve yeniden deneyin.",
+    "Темы для повторения": "Tekrar edilecek konular"
   },
   "modules": [
     "Podyum ve defile yürüyüşü",
@@ -1320,6 +1389,250 @@
         "Temel koşulları, riskleri ve geçerli kuralları kontrol edip eksikleri netleştirmek",
         "İlk projeyi almak için her şeyi kabul etmek",
         "Yalnızca vaat edilen tutarı dikkate almak"
+      ],
+      0
+    ]
+  ],
+  "showLessons": [
+    [
+      "Defile formatları ve modelin sorumlulukları",
+      "Bir koleksiyon geleneksel podyum gösterisi, sabit duran modellerle sunum, koreografili gösteri veya dijital yayın biçiminde sunulabilir. Moda haftasında bir ekip birden fazla gösteride çalışabilir; ancak her mekânın kendi programı ve kuralları vardır. Modelin görevi kararlaştırılan görünümü sunmak, sahnelemeye uymak, kıyafetleri korumak ve güvenli çalışma koşullarını sürdürmektir. Formatı, izleyici kitlesini, çıkış sayısını, süreyi ve sahneleme sorumlusunu doğrulayın. Önceki defilenin kurallarını yeni gösteriye otomatik olarak uygulamayın.",
+      "Hayalî koleksiyon için üç format geliştirin: geleneksel podyum, sabit sunum ve video sunumu. Her birinde modelin rolünü, hareket sınırlamalarını ve gerekli provaları açıklayın.",
+      "Belirli bir defilede modelin görevlerini ne belirler?",
+      [
+        "Etkinliğin kararlaştırılan formatı, brifi ve sahnelemesi",
+        "Yalnızca tasarımcının şöhreti",
+        "Bütün moda haftaları için tek senaryo"
+      ],
+      0
+    ],
+    [
+      "Defile organizasyonu: program ve sorumlular",
+      "İşe başlamadan önce varış saatini, akreditasyonu, kıyafet provasını, makyajı, provayı, çıkış sırasını ve yaklaşık bitiş saatini doğrulayın. Gösteri yönetmeni sahnelemeyi belirler; model koordinatörü çıkış sırasını yönetir; stilistler ve giydirme görevlileri görünümleri düzenler; teknik ekip ışık, ses ve mekân yapılarını yönetir. Görev unvanları değişebilir. Çıkışa kimin izin verdiğini ve tehlike, gecikme veya kıyafet sorununu kime bildireceğinizi öğrenin. Güvenliğiniz için acil müdahale gerekmedikçe anlaşmadan çalışma alanını terk etmeyin.",
+      "Hayalî gösteri için varış, kıyafet provası, hazırlık, teknik prova, mola, gösteri ve bitişi içeren program oluşturun. Her aşamanın sorumlusunu belirleyin ve değişiklikler için zaman ayırın.",
+      "Bir sonraki çıkışa hazır olunduğunu kim doğrulamalıdır?",
+      [
+        "Etkinlikteki herhangi bir konuk",
+        "Belirlenen koordinatör veya çıkışlardan sorumlu kişi",
+        "Müzik hakkındaki kendi varsayımına göre model"
+      ],
+      1
+    ],
+    [
+      "Koleksiyon provası ve tasarımcıyla çalışma",
+      "Kıyafet provasında bedene uygunluk, uzunluk, bağlantılar, ayakkabı uyumu ve kıyafetin hareket sırasındaki davranışı kontrol edilir. Kombini talimata göre giyin; nefes, adım veya görüş kısıtlanırsa ya da ağrı varsa bildirin. İç katmanları ve kıyafet değiştirme mahremiyetini kararlaştırın. Numuneyi kendiniz değiştirmeyin: ayarlama, iğneleme ve onarım yetkili uzman tarafından yapılır. Görünüm numarasını ve kararlaştırılmış giyinme yöntemini kaydedin. Koleksiyon gösteriden önce gizli olabileceğinden prova fotoğraflarına izin verilip verilmediğini netleştirin.",
+      "Kendi kıyafetlerinizle bir kombini ayakta, normal adım atarken, dururken ve dönerken kontrol edin. Bedene uygunluk ve hareket hakkında beş gözlem kaydedin. Etek ucu, bağlantılar, ayakkabılar ve aksesuarlarla ilgili sorular hazırlayın.",
+      "Kıyafet güvenli hareketi kısıtlarsa ne yapmalısınız?",
+      [
+        "Kumaşı kendiniz kesmek",
+        "Sorunu çıkışa kadar gizlemek",
+        "Giydirme görevlisine bildirmek ve güvenli çözüm kararlaştırmak"
+      ],
+      2
+    ],
+    [
+      "Teknik prova ve podyum düzeni",
+      "Teknik prova sırasında güzergâhı, zemini, basamakları, eğimleri, dönüşleri, bekleme alanlarını ve kulis çıkışını inceleyin. Başlangıç işaretini, zemin işaretlerini, poz süresini ve modeller zıt yönlerde ilerlerken hareket kurallarını kararlaştırın. Işık değişikliklerinin engellerin görünürlüğünü nasıl etkilediğini kontrol edin; yalnızca müziğin ritmine güvenmeyin. İlk provayı dengeli ayakkabılarla yapın; numune kıyafeti ve gösteri ayakkabılarını koşulları kontrol ettikten sonra kullanın. Zemin kaygansa veya yapı güven vermiyorsa teknik sorumluya bildirin.",
+      "Düz zeminde güvenli güzergâh işaretleyin: başlangıç, iki kontrol noktası, dönüş ve çıkış. Önce yavaşça, ardından kararlaştırılan işaretle yürüyün. Mesafenin korunması gereken alanları belirleyin.",
+      "Gösteri ayakkabılarıyla prova yapmadan önce ne kontrol edilmelidir?",
+      [
+        "Zemin, güzergâh, ayakkabıların dengesi ve işaretler",
+        "Yalnızca müzik sesi",
+        "Yalnızca izleyici sayısı"
+      ],
+      0
+    ],
+    [
+      "Çıkış sırası ve koordinatörle çalışma",
+      "Her görünümün numarası, modelin adı, çıkış sırasındaki yeri ve özel hareket talimatları olabilir. Sıra bazen gösteriden hemen önce değişir; güncel listeyi ve koordinatörün talimatlarını izleyin. Önceki provanın müziğini duysanız bile doğrulama olmadan çıkmayın. İşareti kaçırırsanız gruba yetişmek için koşmayın: güvenli alanda kalın ve sonraki adımı netleştirin. Koordinatörle iletişim kesilirse önceden kararlaştırılan yedek yöntemi kullanın. Girişte yığılma oluşturmayın.",
+      "Görünüm numaraları ve işaretleriyle altı hayalî çıkıştan oluşan tablo hazırlayın. İki numarayı değiştirin ve doğrulama almadan güzergâha girmeksizin güncellenmiş talimatı almayı çalışın.",
+      "Çıkış işaretini kaçırırsanız ne yapmalısınız?",
+      [
+        "Hemen podyuma koşmak",
+        "Tehlike oluşturmadan koordinatörle sonraki adımları netleştirmek",
+        "Dar alanda diğer modelleri geçmek"
+      ],
+      1
+    ],
+    [
+      "Kulis: kıyafetlerin saklanması, mahremiyet ve disiplin",
+      "Kulis alanı çoğunlukla sınırlıdır ve birçok profesyonel aynı anda çalışır. Eşyaları ayrılmış yerlerde tutun; geçitleri kapatmayın, başkalarının kıyafetlerini taşımayın ve ekipmana dokunmayın. Belirlenmiş özel kıyafet değiştirme alanını kullanın; giydirme görevlilerinin erişimi ve yardımı modelle kararlaştırılmalıdır. Kıyafet değiştiren kişileri veya gizli görünümleri izinsiz fotoğraflamayın. Konuk ve basın erişim kurallarını netleştirin. Alanı düzenli tutun ancak tehlikeli nesnelerin teknik temizliğini kendiniz yapmayın; sorumlu kişiye bildirin.",
+      "Hayalî kulis planı çizin: kıyafet askıları, temiz alan, özel değiştirme alanı, bekleme alanı, podyum girişi ve çıkışı. Açık kalması gereken alanları ve fotoğraf çekmenin yasak olduğu yerleri işaretleyin.",
+      "Kıyafet değiştirme alanında neye saygı gösterilmelidir?",
+      [
+        "Her konuğun sınırsız çekim yapmasına",
+        "Eşyaların tahliye yollarında saklanmasına",
+        "Mahremiyete, onaya ve erişim kurallarına"
+      ],
+      2
+    ],
+    [
+      "Hızlı kıyafet değişimi ve kombinin eksiksizlik kontrolü",
+      "Hızlı değişim güvensiz acelecilik değil, hazırlık gerektirir. Sonraki kombini kararlaştırılan sırada düzenleyin; görünüm numarasını, ayakkabıları, aksesuarları ve bağlantıları kontrol edin. Giydirme görevlisinin ne tür yardım sağlayacağını netleştirin ve izin verilen fiziksel teması önceden kararlaştırın. Kumaşa zarar vermeden, dengeyi kaybetmeden veya iğne ve bağlantılarla yaralanmadan kıyafeti çıkarıp giyin. Çıkıştan önce sorumlu kişi eksiksizliği kontrol eder. Değişim bitmemişse veya kıyafet güvenli değilse güvensiz biçimde çıkmak yerine koordinatöre bildirin.",
+      "Sıradan kıyafetlerle iki kombin hazırlayıp üç sakin değişim yapın. Hız rekoru hedeflemeden altı maddelik kontrol listesi kullanın. Gereksiz adımları ani hareketlerle değil, daha iyi organizasyonla azaltın.",
+      "Değişim süresini kısaltmanın en iyi yolu nedir?",
+      [
+        "Kombinleri ve eylem sırasını önceden düzenlemek",
+        "Bağlanmamış ayakkabılarla koşmak",
+        "Bağlantı kontrolünü atlamak"
+      ],
+      0
+    ],
+    [
+      "Grup çıkışları, final ve podyum etkileşimi",
+      "Grup çıkışları kararlaştırılan aralıkları, konumları ve genel tempoyu gerektirir. Öndeki modele eteğine basacak veya dönüşünü engelleyecek kadar yaklaşmayın. Kesişen güzergâhlarda belirlenen yönü izleyin. Final grup yürüyüşü, diziliş, tasarımcının selamı veya sabit sunum içerebilir; formatı sahneleme belirler. Brif olmadan fiziksel teması doğaçlamayın veya ana kıyafeti kapatmayın. Başka katılımcı yavaşlarsa güvenli mesafeyi koruyun ve ekip talimatlarını izleyin.",
+      "Gönüllü partnerlerle veya zemindeki işaretlerle üç katılımcının sıralı çıkışlarını, güvenli aralıkları ve final dizilişini çalışın. Güzergâhların beklenmedik şekilde kesişmediğini kontrol edin.",
+      "Öndeki model yavaşlarsa ne yapmalısınız?",
+      [
+        "Güzergâhı dikkate almadan geçmek",
+        "Mesafeyi korumak ve tempoyu kararlaştırılan kurallara göre ayarlamak",
+        "Daha hızlı yürümesi için itmek"
+      ],
+      1
+    ],
+    [
+      "Gösteri sırasında beklenmedik durumlar",
+      "Ayakkabı, bağlantı, müzik, ışık veya engellerle ilgili sorunlar güvenlik değerlendirmesi gerektirir. Teknik duraklamada önceden kararlaştırılan işareti izleyin; hareket etmek güvenli değilse durup personele başvurun. Düşerseniz otomatik olarak kalkmayın: durumunuzu değerlendirin ve yardım isteyin; ciddi yaralanma belirtisi varsa çıkışa devam etmeyin. Yangın, yapısal çökme veya başka acil tehlikede güvenlik personelinin talimatlarını ve belirlenmiş tahliye yöntemini izleyin. Eşyalar için tehlikeli alana dönmeyin. Gerçek mekânda acil durum canlandırmayın.",
+      "Kâğıt üzerinde dört senaryoyu inceleyin: kırık bağlantı, ışık arızası, kaçırılan müzik işareti ve düşüp şiddetli ağrı bildiren model. Her biri için ilk güvenli eylemi, sorumlu kişiyi ve işe dönme koşulunu belirleyin.",
+      "Beklenmedik tehlikede öncelik nedir?",
+      [
+        "Ne pahasına olursa olsun defileyi sürdürmek",
+        "Etkileyici pozu korumak",
+        "İnsanların güvenliği ve zamanında yardım istemek"
+      ],
+      2
+    ],
+    [
+      "Defilenin tamamlanması ve son prova",
+      "Son çıkıştan sonra işin bitip bitmediğini koordinatörle doğrulayın. Kıyafetleri, ayakkabıları ve aksesuarları kararlaştırılan sırada çıkarıp iade edin; fark ettiğiniz hasarı gizlemek yerine bildirin. Kişisel eşyaları kontrol edin, kararlaştırılan çalışma süresini belgeleyin, ödeme düzenini ve görüntü yayımlama izinlerini netleştirin. Ekibe teşekkür edin ve zamanlama, güzergâh, kıyafet sunumu ve değişimler hakkında somut gözlemler kaydedin. Profesyonel sonuç brifin yerine getirilmesi ve güvenlikle belirlenir; ağrıya dayanma veya gösterinin popülerliğiyle değil.",
+      "İki görünümlü uygulama provası düzenleyin: kayıt, kıyafet provası, güzergâh, işaret, iki çıkış, kıyafet değişimi, final ve eşyaların iadesi. Her aşamayı hazırlık, doğruluk ve güvenlik ölçütleriyle 1–5 arasında değerlendirin. İki somut iyileştirme belirleyin.",
+      "Son çıkıştan sonra ne yapmalısınız?",
+      [
+        "İşin tamamlandığını doğrulamak, eşyaları iade etmek ve organizasyon koşullarını netleştirmek",
+        "Başkalarının aksesuarlarıyla anlaşmadan ayrılmak",
+        "Gizli görüntüleri izinsiz yayımlamak"
+      ],
+      0
+    ]
+  ],
+  "finalLessons": [
+    [
+      "Bireysel mesleki beceri haritası",
+      "Final uygulaması öğrenilen becerileri çalışma görevleri dizisinde birleştirir. Podyum yürüyüşü, poz verme, stil, görünüm hazırlığı, iletişim, brife uygun çalışma, portföy ve güvenliği kapsayan yetkinlik haritası oluşturun. Her alan için işaret üzerinde dengeli duruş, kıyafet görünürlüğü veya koşulların doğru doğrulanması gibi gözlemlenebilir ölçüt belirleyin. Sonucu 'bağımsız tamamlandı', 'daha fazla uygulama gerekiyor' veya 'değerlendirilmedi' olarak kaydedin. Öz değerlendirme nitelikli eğitmenin değerlendirmesinin yerini tutmaz ve boy, kilo veya görünüm karşılaştırmalarına dayanmamalıdır.",
+      "Sekiz yetkinlikten oluşan tablo oluşturun. Her biri için bir egzersiz, performans ölçütü ve mevcut güven düzeyi ekleyin. Final sınavından önce geliştireceğiniz iki yetkinliği seçin.",
+      "Podyum yürüyüşünü değerlendirmek için hangi ölçüt uygundur?",
+      [
+        "Dengeli yürüyüş ve işaret üzerinde kontrollü duruş",
+        "Vücudun keyfî bir ideale uygunluğu",
+        "Sosyal medya takipçi sayısı"
+      ],
+      0
+    ],
+    [
+      "Uygulama projesi: tam podyum çıkışı",
+      "Düz, kaymaz zemin, rahat ayakkabılar, açık güzergâh ve başlangıç, poz ve çıkış işaretleri hazırlayın. Örnek müzik işareti, tempo ve duruş süresini kararlaştırın. Doğal nefes, dengeli basış ve kontrollü dönüşle tam yürüyüş yapın. Uygunsa kaydı inceleyip güzergâhı planla karşılaştırın. Tekrarlanabilirliği, kıyafet sunumunu ve güvenliği değerlendirin. Zorluğu artırmak için kasıtlı düşmeler çalışmayın veya dengesiz ayakkabılar kullanmayın. Ağrı veya baş dönmesi olursa durun.",
+      "Aynı güvenli güzergâhta üç yürüyüş yapın. Her seferinde başlangıç, tempo, mesafe, duruş, dönüş ve çıkışın doğru olup olmadığını kaydedin. Sonraki yürüyüşte yalnızca bir teknik unsuru değiştirin.",
+      "Tam podyum çıkışına hazır olunduğunu ne gösterir?",
+      [
+        "Koşullara bakılmaksızın azami hız",
+        "Güzergâhın tekrarlanabilirliği, görevin uygulanması ve denge",
+        "Ağrıya rağmen hareket etmeyi sürdürmek"
+      ],
+      1
+    ],
+    [
+      "Uygulama projesi: katalog portföyü",
+      "Bir kıyafet seçin ve gösterilecek ayrıntıları ve gerekli açıları belirten kısa brif yazın. Kamerayı sabit desteğe yerleştirin ve seri boyunca ışığı, mesafeyi ve arka planı tutarlı tutun. Göreve göre önden, üç çeyrek, profil veya arkadan kare ve bir kıyafet ayrıntısı hazırlayın. Önemli özellikleri ellerinizle kapatmayın. Görüntü seçerken netliği, kumaş görünürlüğünü, açı doğruluğunu ve görüntüyü bozan filtrelerin olmadığını kontrol edin. Kendi materyalinizi kullanın veya önceden izin alın.",
+      "Mevcut kıyafetlerle dört katalog fotoğrafı ve bir ayrıntı fotoğrafı çekin. Sonuçları brifle karşılaştıran tablo oluşturun; iki başarılı kareyi ve yeniden çekilecek bir kareyi belirleyin. Başkasının görüntüsünü izinsiz yayımlamayın.",
+      "Katalog serisinin kalitesi nasıl kontrol edilir?",
+      [
+        "Kıyafetin fiyatıyla",
+        "Düzenleme efekti sayısıyla",
+        "Kıyafet görünürlüğü, netlik ve brife uygunlukla"
+      ],
+      2
+    ],
+    [
+      "Uygulama projesi: üç görünümün stilini oluşturma",
+      "Üç farklı brif oluşturun: nötr seçme, iş sunumu ve etkileyici editoryal çekim. Kıyafetleri amaca, hareket özgürlüğüne, bedene uygunluğa, ışığa ve sıcaklığa göre seçin. Palet oluşturun, kumaş dokularını kontrol edin ve görevi engellemeyen aksesuarlar ekleyin. Yeni eşya almak gerekmez: mevcut kıyafetleri veya çizimleri kullanın. Kombinleri hareket ederken ve otururken kontrol edin; sıra dışı görünüm için bağlantıları ve ayakkabıları ayrıca değerlendirin. Seçimlerinizi mesleki ölçütlerle açıklayın.",
+      "Üç kombin veya üç ayrıntılı görünüm şeması hazırlayın. Her biri için amaç, ana kıyafet, palet, ayakkabı, aksesuar ve konfor kontrolünü belirtin. Farklı çözümlerin ilgili brifleri ne ölçüde karşıladığını karşılaştırın.",
+      "Son stil çalışmasında ne değerlendirilir?",
+      [
+        "Göreve uygunluk, ayrıntıların uyumu, bedene uygunluk ve güvenlik",
+        "Yalnızca markanın fiyatı",
+        "Tek moda trendine zorunlu uyum"
+      ],
+      0
+    ],
+    [
+      "Uygulama projesi: makyaj ve görünüm hazırlığı",
+      "Gündüz portresi veya hayalî sahne görünümü seçin; istenen sonucu, ışığı, paleti ve kapatıcılığı kararlaştırın. Cilt hazırlığı, araç hijyeni, ürün uygulama ve sabitleme, görünüm kontrolü ve makyajı temizleme sırasını planlayın. Kâğıt yüz şeması veya kendinizde alışık olduğunuz, iyi tolere edilen ürünleri kullanın. Çekimden hemen önce tahriş edici ürün denemeyin veya kişisel aplikatörleri paylaşmayın. Rahatsızlık olursa uygulamayı durdurun. Yüzün çekiciliğini değil, tekniği, temizliği ve göreve uygunluğu değerlendirin.",
+      "Gündüz ve podyum için iki görünüm şeması hazırlayın. Gerekli araçları, çalışma sırasını, renk vurgularını ve ışık altında kontrol yöntemlerini belirleyin. Malzemelerin temizlik ve saklama kurallarını kaydedin.",
+      "Uygulama makyajının sonucu nasıl değerlendirilmelidir?",
+      [
+        "Uygulanan ürün sayısıyla",
+        "Hijyen, teknik, konfor ve görünüme uygunlukla",
+        "Başka birinin görünümüne benzerlikle"
+      ],
+      1
+    ],
+    [
+      "Uygulama projesi: video çekimi ve brife uygun çalışma",
+      "Gündelik nesne için kısa reklam senaryosu oluşturun: başlangıç konumu, eylem, ürün sunumu ve duruş. Kadrajı, kamera konumunu, süreyi ve bakış yönünü netleştirin. Her çekimde eylem sırasını, kullanılan eli ve nesnenin konumunu koruyun; böylece görüntüler tutarlı biçimde kurgulanabilir. Tehlikeli hareketler veya ürün hakkında desteklenmeyen iddialar eklemeyin. Partner katılırsa etkileşimi ve çekimi önceden kararlaştırın. Kayıttan sonra ses, ritim ve eylem netliğini değerlendirin.",
+      "Basit bir eylemle 10–20 saniyelik üç güvenli video çekimi kaydedin. Başlangıç, bitiş, nesne konumu ve tempoyu karşılaştırın. En uygun çekimi seçip nedenini açıklayın.",
+      "Eylem sırası çekimler arasında neden korunmalıdır?",
+      [
+        "Bütün yaratıcı kararları ortadan kaldırmak için",
+        "Dosya sayısını artırmak için",
+        "Kurgu sırasında devamlılığı sağlamak için"
+      ],
+      2
+    ],
+    [
+      "Uygulama projesi: seçmeye hazırlanma ve katılma",
+      "Güncel digitals veya planlanan fotoğraf listesi, kısa tanıtım, müsaitlik ve gerekli mesleki bilgileri içeren, gereksiz kişisel verilerden arındırılmış örnek başvuru hazırlayın. Hayalî brifi inceleyin, varsayımsal organizatörü doğrulayın ve ücret, mekân, tarihler ve görüntü hakları konusunda sorular hazırlayın. Tanıtımı, sakin yürüyüşü ve iki basit talimatı prova edin. Görev kararlaştırılan sınırları aşarsa kibarca alternatif sunun veya reddedin. Sözleşme elde edilmesini değil, hazırlık kalitesini değerlendirin.",
+      "Hayalî iletişim bilgileriyle başvuru örneği oluşturun ve kısa uygulama self-tape'i kaydedin. Güvenilen katılımcıyla veya kamera karşısında tek başınıza deneme seçmesi yapın. Tanıtım netliğini, kayıt kalitesini ve brife uygunluğu değerlendirin.",
+      "Deneme seçmesinin mesleki sonucu nedir?",
+      [
+        "Hazırlanmış başvuru, açık iletişim ve güvenli görev uygulaması",
+        "Gerçek sözleşmenin garanti edilmesi",
+        "Organizatörün bütün taleplerinin kabulü"
+      ],
+      0
+    ],
+    [
+      "Senaryo egzersizleri: güvenlik, sınırlar ve sözleşmeler",
+      "Mesleki hazırlık, koşullar değiştiğinde karar verebilme becerisini içerir. Tanımadığınız müşteride önce kimliği ve iletişim bilgilerini doğrulayın; belirsiz sözleşmede imzalamadan önce açıklama isteyin; istenmeyen temasta etkileşimi durdurup yardım isteyin; yaralanma veya tehlikede güvenliği önceliklendirin. Materyalin telif hakkını kişisel görüntü kullanım izninden ayırın. Koşulları anlamadan fotoğrafların genişletilmiş kullanımını veya dijital kopyayı kabul etmeyin. Belirli hukuki sorular geçerli hukukun kontrolünü ve gerekirse uzmana danışmayı gerektirir.",
+      "Dört senaryoyu yazılı inceleyin: garantili iş için acil avans, görüntü kullanım süresi olmayan sözleşme, çekim sınırlarının ani değişikliği ve şiddetli ağrıyla düşme. Her biri için ilk güvenli eylemi, sorumlu kişiyi ve gereken açıklamayı belirleyin. Tehlikeli durumları fiziksel olarak canlandırmayın.",
+      "Sözleşme kişisel görüntü kullanım süresini tanımlamıyorsa ne yapmalısınız?",
+      [
+        "Sürenin varsayılan olarak sınırsız olduğunu düşünerek imzalamak",
+        "İmzalamadan önce süreyi netleştirip kararlaştırmak, gerekirse hukuki görüş almak",
+        "Sözleşme kopyasını silip vaatlere güvenmek"
+      ],
+      1
+    ],
+    [
+      "Kapsamlı profesyonel gün provası",
+      "Öğrendiklerinizi uygulama çalışma gününde birleştirin: brifi ve programı inceleyin, kıyafet seçin, setinizi hazırlayın, sınırları kararlaştırın, podyum çıkışını prova edin, katalog fotoğrafları veya video çekin ve projeyi uygun biçimde bitirin. Önceden hazırlık ve dinlenme zamanı ayırın. Başkaları katılırsa rolleri ve gönüllü katılımı kararlaştırın. Mekân güvenliğini, mahremiyeti ve çekim iznini kontrol edin. Sonrasında aksesuarları iade edin, alanı düzenleyin ve gözlemlenebilir eylemler hakkında yazılı geri bildirim hazırlayın.",
+      "Molalı, en fazla 90 dakikalık uygulama planlayın. Yapılabilir güvenli aşamaları gerçekleştirin veya yapılamayanları yazılı inceleyin. Hazırlığı, brif uygulamasını, iletişimi ve güvenliği değerlendirin; gerçekten yapılanları ve yalnızca incelenenleri kaydedin.",
+      "Uygulama ekipmanı mevcut değilse ne yapmalısınız?",
+      [
+        "Uygulamalı değerlendirmenin tamamen bittiğini iddia etmek",
+        "Tehlikeli alternatifle doğaçlama yapmak",
+        "Güvenli alternatif incelemek ve değerlendirilmeyen becerileri dürüstçe kaydetmek"
+      ],
+      2
+    ],
+    [
+      "Son öz değerlendirme ve sınava hazırlık",
+      "On iki modülün tamamını tekrar edin. Dengeli yürüyüşü, poz verme ilkelerini, kıyafet ve renk seçimini, kozmetik hijyenini, brife uygun çalışmayı, portföy oluşturmayı, mesleki görgü kurallarını, sözleşme koşullarını ve güvenli defile davranışını açıklayıp açıklayamadığınızı kontrol edin. Hata yaptığınız konulara dönün ve doğru yaklaşımı kendi sözcüklerinizle açıklayın. Final teorik sınavı bilgiyi ölçer; çevrimiçi kurstaki uygulama görevleri katılımcı tarafından kaydedilir. Kurs bitirme sertifikası devletçe tanınan yeterlilik, iş garantisi veya yüz yüze uygulamalı değerlendirme kanıtı değildir. Kursu bitirdikten sonra güvenli koşullarda becerilerinizi geliştirmeye devam edin.",
+      "Bu modülün ilk dersindeki beceri haritasına dönün ve değerlendirmelerinizi güncelleyin. Üç güçlü yön, tekrar edilecek üç konu ve gelecek ayın uygulama planını belirleyin. Final sınavını başlatmadan önce bütün derslerin gerçekten çalışıldığını kontrol edin.",
+      "Gereksinimler karşılandığında çevrimiçi akademinin sertifikası neyi doğrular?",
+      [
+        "Eğitim programının ve öngörülen bilgi değerlendirmesinin tamamlandığını",
+        "Garantili profesyonel sözleşmeyi",
+        "Devletçe tanınan yeterliliği ve her uygulamalı becerinin bağımsız değerlendirilmesini"
       ],
       0
     ]
