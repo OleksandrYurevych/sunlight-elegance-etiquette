@@ -1,0 +1,420 @@
+{
+  "version": 1,
+  "language": "de",
+  "ui": {
+    "Школа подготовки моделей · Подиум · Стиль · Профессиональный этикет": "Modelschule · Laufsteg · Stil · Berufsetikette",
+    "Для мужчин и женщин. Первый выпуск: русский язык. Остальные переводы будут добавлены по мере наполнения.": "Für Frauen und Männer. Übersetzungen werden schrittweise ergänzt.",
+    "Мой прогресс": "Mein Fortschritt",
+    "Прогресс сохраняется только в этом браузере. Практические задания отмечаются самостоятельно; это не очная оценка навыков.": "Der Fortschritt wird nur in diesem Browser gespeichert. Praktische Aufgaben werden selbst bestätigt; dies ist keine persönliche Kompetenzprüfung.",
+    "Браузер не разрешает сохранение прогресса: результаты будут доступны до закрытия страницы.": "Der Browser erlaubt keine Speicherung: Ergebnisse bleiben bis zum Schließen der Seite verfügbar.",
+    "Учебная программа": "Lehrplan",
+    "Модуль 1 · Подиум и дефиле": "Modul 1 · Laufsteg und Modenschau",
+    "Цель: освоить устойчивую походку, безопасные повороты, позирование и действия при непредвиденных ситуациях.": "Ziel: einen sicheren Gang, sichere Drehungen, Posen und den Umgang mit unerwarteten Situationen erlernen.",
+    "Старт": "Start",
+    "Проход": "Gang",
+    "Поза / поворот": "Pose / Drehung",
+    "Возвращение / выход": "Rückweg / Abgang",
+    "Модуль 2 · Фотопозирование и мимика": "Modul 2 · Fotoposen und Mimik",
+    "Цель: освоить работу с камерой, взглядом, выражением лица, светом и демонстрацией одежды.": "Ziel: den Umgang mit Kamera, Blick, Mimik, Licht und Kleidungspräsentation erlernen.",
+    "Анфас": "Frontal",
+    "Три четверти": "Dreiviertelansicht",
+    "Профиль": "Profil",
+    "Положение модели": "Position des Models",
+    "Модуль 3 · Стиль и гардероб": "Modul 3 · Stil und Garderobe",
+    "Цель: научиться подбирать одежду по назначению, посадке, дресс-коду и условиям съёмки, собирать совместимые комплекты без навязанных стандартов внешности.": "Ziel: Kleidung nach Zweck, Passform, Dresscode und Aufnahmebedingungen auswählen und passende Kombinationen ohne aufgezwungene Schönheitsnormen zusammenstellen.",
+    "Задача": "Aufgabe",
+    "Посадка": "Passform",
+    "Комплект": "Outfit",
+    "Проверка": "Kontrolle",
+    "Модуль 4 · Цвет, ткани и аксессуары": "Modul 4 · Farben, Stoffe und Accessoires",
+    "Цель: создавать согласованные палитры, выбирать материалы по свойствам и назначению, безопасно работать с украшениями и аксессуарами.": "Ziel: harmonische Farbpaletten erstellen, Materialien nach Eigenschaften und Zweck auswählen und Schmuck sowie Accessoires sicher verwenden.",
+    "Близкие": "Analog",
+    "Контраст": "Kontrast",
+    "Монохром": "Monochrom",
+    "Модуль 5 · Макияж": "Modul 5 · Make-up",
+    "Цель: освоить подготовку кожи, чистые инструменты, нанесение косметики и адаптацию образа к камере, подиуму и дневному освещению.": "Ziel: Hautvorbereitung, saubere Werkzeuge, Kosmetikanwendung und Anpassung des Looks an Kamera, Laufsteg und Tageslicht erlernen.",
+    "Световой акцент": "Lichtakzent",
+    "Румяна / цвет": "Rouge / Farbe",
+    "Условная тень": "Beispielschatten",
+    "Пример, не универсальное правило": "Beispiel, keine allgemeine Regel",
+    "Модуль 6 · Уход и гигиена": "Modul 6 · Pflege und Hygiene",
+    "Цель: освоить безопасную ежедневную подготовку, уход за собой и восстановление в условиях профессиональной работы модели.": "Ziel: sichere tägliche Vorbereitung, Körperpflege und Erholung bei der professionellen Modelarbeit erlernen.",
+    "Дома": "Zu Hause",
+    "Гигиена": "Hygiene",
+    "Личный набор": "Persönliches Set",
+    "На площадке": "Am Set",
+    "Согласование": "Abstimmung",
+    "Вода и отдых": "Wasser und Ruhe",
+    "После работы": "Nach der Arbeit",
+    "Снятие макияжа": "Abschminken",
+    "Восстановление": "Erholung",
+    "Модуль 7 · Работа на съёмках": "Modul 7 · Arbeit am Set",
+    "Цель: понимать задачи фотосъёмок и видео, работать по брифу, взаимодействовать с командой и безопасно выполнять профессиональные задания.": "Ziel: Foto- und Videoaufgaben verstehen, nach Briefing arbeiten, mit dem Team zusammenarbeiten und berufliche Aufgaben sicher ausführen.",
+    "Бриф": "Briefing",
+    "Цель / границы": "Ziel / Grenzen",
+    "Подготовка": "Vorbereitung",
+    "Образ / время": "Look / Zeit",
+    "Съёмка": "Aufnahmen",
+    "Кадр / дубль": "Bild / Take",
+    "Завершение": "Abschluss",
+    "Вещи / права": "Sachen / Rechte",
+    "Модуль 8 · Портфолио и кастинги": "Modul 8 · Portfolio und Castings",
+    "Цель: подготовить профессиональные материалы, пройти кастинг, проверить агентство и выстроить безопасную стратегию развития.": "Ziel: professionelle Unterlagen vorbereiten, Castings absolvieren, Agenturen prüfen und eine sichere Entwicklungsstrategie erstellen.",
+    "Портфолио": "Portfolio",
+    "Агентство": "Agentur",
+    "Заявка": "Bewerbung",
+    "Кастинг": "Casting",
+    "Обратная связь": "Feedback",
+    "Модуль 9 · Профессиональный этикет": "Modul 9 · Berufsetikette",
+    "Цель: освоить культуру речи, деловое общение, профессиональное поведение и уважительное взаимодействие с международной командой.": "Ziel: Gesprächskultur, geschäftliche Kommunikation, professionelles Verhalten und respektvolle internationale Zusammenarbeit erlernen.",
+    "Выслушать": "Zuhören",
+    "Задание": "Aufgabe",
+    "Уточнить": "Klären",
+    "Условия": "Bedingungen",
+    "Согласовать": "Abstimmen",
+    "Границы": "Grenzen",
+    "Выполнить": "Ausführen",
+    "И подтвердить": "Und bestätigen",
+    "Модуль 10 · Безопасность и договоры": "Modul 10 · Sicherheit und Verträge",
+    "Цель: понимать ключевые условия модельных контрактов, проверять заказчиков, защищать личные границы и осознанно согласовывать права на образ.": "Ziel: zentrale Vertragsbedingungen verstehen, Auftraggeber prüfen, persönliche Grenzen schützen und Bildnisrechte bewusst vereinbaren.",
+    "Стороны": "Parteien",
+    "Работа": "Arbeit",
+    "Границы / срок": "Umfang / Dauer",
+    "Оплата": "Vergütung",
+    "Расходы": "Kosten",
+    "Права": "Rechte",
+    "Лицензия": "Lizenz",
+    "Дополнительные материалы": "Weiterführende Materialien",
+    "Общие принципы, не юридическая консультация. Источники о мошенничестве могут описывать правила отдельных стран.": "Allgemeine Grundsätze, keine Rechtsberatung. Quellen zur Betrugsprävention können Regeln einzelner Länder beschreiben.",
+    "FTC (США): признаки мошенничества в модельной индустрии": "FTC (USA): Anzeichen für Betrug in der Modelbranche",
+    "WIPO: общие сведения об авторском праве": "WIPO: Überblick zum Urheberrecht",
+    "Ontario (Канада): пример местного регулирования агентств": "Ontario (Kanada): Beispiel lokaler Agenturregulierung",
+    "Модуль 11 · Работа на показах": "Modul 11 · Arbeit bei Modenschauen",
+    "Цель: освоить организацию модного показа, взаимодействие с командой, технические репетиции, смену образов и безопасные действия на подиуме и за кулисами.": "Ziel: Organisation, Teamarbeit, technische Proben, Outfitwechsel und sicheres Verhalten auf dem Laufsteg und hinter den Kulissen erlernen.",
+    "Примерка": "Anprobe",
+    "Репетиция": "Probe",
+    "Маршрут": "Route",
+    "Выход": "Auftritt",
+    "Сигнал": "Signal",
+    "Финал": "Finale",
+    "Возврат вещей": "Rückgabe",
+    "Модуль 12 · Итоговая практика": "Modul 12 · Abschlusspraxis",
+    "Цель: объединить навыки всех модулей в безопасные практические проекты, выполнить самооценку и подготовиться к итоговому экзамену.": "Ziel: Kenntnisse aller Module in sicheren Praxisprojekten verbinden, sich selbst einschätzen und die Abschlussprüfung vorbereiten.",
+    "План": "Plan",
+    "Критерии": "Kriterien",
+    "Практика": "Praxis",
+    "Безопасность": "Sicherheit",
+    "Результат": "Ergebnis",
+    "Повторение": "Wiederholung",
+    "Экзамен": "Prüfung",
+    "Итоговый экзамен и сертификат": "Abschlussprüfung und Zertifikat",
+    "50 вопросов по всем 12 модулям. Для допуска завершите 120 уроков. Проходной результат — 45 из 50 (90%). Время не ограничено. Порядок вопросов и вариантов перемешивается при каждой попытке. После неудачной попытки можно повторить экзамен.": "50 Fragen aus allen 12 Modulen. Für die Zulassung müssen 120 Lektionen abgeschlossen sein. Bestehensgrenze: 45 von 50 (90 %). Es gibt kein Zeitlimit. Fragen und Antwortoptionen werden bei jedem Versuch gemischt. Nach einem Fehlversuch kann die Prüfung wiederholt werden.",
+    "Это проверка теоретических знаний в браузере, а не государственная квалификация или очная практическая аттестация. Результат сохраняется локально; он не является защищённой записью об аттестации.": "Dies ist eine theoretische Wissensprüfung im Browser, keine staatliche Qualifikation oder persönliche praktische Prüfung. Das Ergebnis wird lokal gespeichert und ist kein geschützter Prüfungsnachweis.",
+    "Начать экзамен": "Prüfung starten",
+    "🔒 Получить сертификат": "🔒 Zertifikat erhalten",
+    "Генератор именного сертификата будет добавлен следующим этапом.": "Der Generator für personalisierte Zertifikate wird nach der Übersetzung ergänzt.",
+    "← Назад": "← Zurück",
+    "Далее →": "Weiter →",
+    "Завершить экзамен": "Prüfung beenden",
+    "Отменить попытку": "Versuch abbrechen",
+    "Схема выхода: старт, проход, остановка и поворот, выход": "Laufstegschema: Start, Gang, Stopp und Drehung, Abgang",
+    "Схема трёх направлений съёмки: прямо, три четверти и профиль": "Drei Aufnahmewinkel: frontal, Dreiviertelansicht und Profil",
+    "Схема подбора образа: задача, посадка, комплект, проверка": "Outfitauswahl: Aufgabe, Passform, Kombination, Kontrolle",
+    "Примеры близких, контрастных и монохромных палитр": "Beispiele analoger, kontrastierender und monochromer Paletten",
+    "Условная карта лица: световые, цветовые и теневые акценты; расположение адаптируется к образу": "Gesichtsschema: Licht-, Farb- und Schattenakzente; die Platzierung hängt vom Look ab",
+    "Три этапа подготовки модели: дома, на площадке, после работы": "Drei Vorbereitungsphasen: zu Hause, am Set und nach der Arbeit",
+    "Рабочий процесс съёмки: бриф, подготовка, съёмка, завершение": "Arbeitsablauf: Briefing, Vorbereitung, Aufnahmen und Abschluss",
+    "Путь к кастингу: портфолио, проверка агентства, заявка и кастинг": "Weg zum Casting: Portfolio, Agenturprüfung, Bewerbung und Casting",
+    "Профессиональное общение: выслушать, уточнить, согласовать, выполнить": "Professionelle Kommunikation: zuhören, klären, abstimmen, ausführen",
+    "Проверка договора: стороны, работа, оплата, права": "Vertragsprüfung: Parteien, Arbeit, Vergütung und Rechte",
+    "Этапы показа: примерка, репетиция, выход и завершение": "Phasen der Schau: Anprobe, Probe, Auftritt und Abschluss",
+    "Итоговая практика: план, выполнение, проверка, повторение": "Abschlusspraxis: planen, ausführen, prüfen, wiederholen",
+    " / 120 уроков курса · ": " / 120 Kurslektionen · ",
+    " пройдено": " abgeschlossen",
+    "В разработке · 10 уроков": "In Arbeit · 10 Lektionen",
+    "Изучить модуль": "Modul lernen",
+    " · ✓ Пройдено": " · ✓ Abgeschlossen",
+    " Я выполнил(а) практическое задание или разобрал(а) безопасный сценарий.": " Ich habe die praktische Aufgabe ausgeführt oder ein sicheres Szenario durchgesprochen.",
+    "Урок пройден": "Lektion abgeschlossen",
+    "Проверить и завершить урок": "Prüfen und Lektion abschließen",
+    "Выберите ответ.": "Wähle eine Antwort.",
+    "Ответ неверный. Перечитайте материал и попробуйте ещё раз.": "Falsche Antwort. Lies den Stoff erneut und versuche es noch einmal.",
+    "Подтвердите выполнение практического задания.": "Bestätige die Durchführung der Praxisaufgabe.",
+    "Верно! Урок завершён.": "Richtig! Lektion abgeschlossen.",
+    "Повторить экзамен": "Prüfung wiederholen",
+    "До допуска осталось ": "Bis zur Zulassung fehlen noch ",
+    " уроков.": " Lektionen.",
+    "Экзамен сдан: ": "Prüfung bestanden: ",
+    "Допуск открыт. Можно начинать экзамен.": "Die Zulassung ist erteilt. Du kannst die Prüfung beginnen.",
+    "Вопрос ": "Frage ",
+    " из 50 · отвечено ": " von 50 · beantwortet: ",
+    "Выберите ответ, чтобы продолжить.": "Wähle eine Antwort, um fortzufahren.",
+    "Отменить текущую попытку? Ответы этой попытки не сохранятся.": "Diesen Versuch abbrechen? Die Antworten werden nicht gespeichert.",
+    "Ответьте на все 50 вопросов.": "Beantworte alle 50 Fragen.",
+    "Экзамен сдан!": "Prüfung bestanden!",
+    "Экзамен не сдан": "Prüfung nicht bestanden",
+    "Результат: ": "Ergebnis: ",
+    "% · ошибок: ": "% · Fehler: ",
+    "Успешный результат сохранён в текущем браузере, если доступно локальное хранилище. Сертификат станет доступен после добавления генератора.": "Das erfolgreiche Ergebnis wurde in diesem Browser gespeichert, sofern der lokale Speicher verfügbar ist. Das Zertifikat wird nach Ergänzung des Generators verfügbar.",
+    "Для сдачи необходимо не менее 45 верных ответов. Повторите указанные темы и попробуйте снова.": "Zum Bestehen sind mindestens 45 richtige Antworten erforderlich. Wiederhole die angegebenen Themen und versuche es erneut.",
+    "Темы для повторения": "Themen zur Wiederholung"
+  },
+  "modules": [
+    "Laufsteg und Modenschau",
+    "Fotoposen und Mimik",
+    "Stil und Garderobe",
+    "Farben, Stoffe und Accessoires",
+    "Make-up",
+    "Pflege und Hygiene",
+    "Arbeit am Set",
+    "Portfolio und Castings",
+    "Berufsetikette",
+    "Sicherheit und Verträge",
+    "Arbeit bei Modenschauen",
+    "Abschlusspraxis"
+  ],
+  "lessons": [
+    [
+      "Körperhaltung und neutrale Grundposition",
+      "Stehe stabil, mit etwa hüftbreit aufgestellten Füßen und nicht durchgedrückten Knien. Richte dich sanft über den Scheitel auf, entspanne die Schultern und halte das Kinn parallel zum Boden. Vermeide ein übermäßiges Hohlkreuz oder unangenehmes Einziehen des Bauches. Die Haltung soll freies Atmen und Bewegen ermöglichen.",
+      "Halte vor einem Spiegel 20 Sekunden die neutrale Position, gehe fünf normale Schritte und kehre zurück. Wiederhole dies dreimal. Brich bei Schmerzen ab.",
+      "Was ist die Grundlage einer stabilen Haltung?",
+      [
+        "Entspannte Schultern und sicherer Stand",
+        "Ein übertriebenes Hohlkreuz",
+        "Vollständig durchgedrückte Knie"
+      ],
+      0
+    ],
+    [
+      "Grundlegender Laufsteggang",
+      "Beginne mit bequemen Schuhen auf ebenem, rutschfestem Boden. Blicke nach vorn, gehe mit natürlicher Schrittlänge und verlagere das Gewicht gleichmäßig. Die Füße dürfen sich der Mittellinie nähern, müssen sich aber nicht kreuzen: Stabilität ist wichtiger als der optische Effekt. Die Armbewegung richtet sich nach dem Briefing der Regie.",
+      "Markiere eine gerade Linie auf dem Boden. Gehe dreimal 5–6 Meter in angenehmem Tempo; filme dich von vorn und beurteile die Stabilität.",
+      "Was ist beim Erlernen des Gangs am wichtigsten?",
+      [
+        "Möglichst lange Schritte",
+        "Stabilität und gleichmäßige Gewichtsverlagerung",
+        "Immer die Füße kreuzen"
+      ],
+      1
+    ],
+    [
+      "Rhythmus und Tempo",
+      "Das Tempo einer Schau richtet sich nach Musik, Regie und Abstand zwischen den Beteiligten. Übe zuerst ohne Musik, dann zu einem gleichmäßigen Rhythmus. Beschleunige nicht, um andere einzuholen: Halte sicheren Abstand und passe das Tempo allmählich an.",
+      "Gehe dieselbe Strecke in zwei angenehmen Geschwindigkeiten. Notiere, bei welchem Tempo dein Gang am gleichmäßigsten bleibt.",
+      "Wie passt du das Tempo bei einer Schau an?",
+      [
+        "Abrupt beschleunigen",
+        "Nur auf die Füße schauen",
+        "Allmählich und mit sicherem Abstand"
+      ],
+      2
+    ],
+    [
+      "Arme, Schultern und Blick",
+      "Lass die Arme natürlich mitschwingen oder nimm die für den Look vorgegebene Haltung ein. Vermeide angespannte Handgelenke und geballte Fäuste, sofern das nicht zur künstlerischen Aufgabe gehört. Richte den Blick auf einen gewählten Punkt und achte im seitlichen Gesichtsfeld auf Hindernisse.",
+      "Filme zwei Durchgänge: mit natürlicher Armbewegung und mit locker herabhängenden Armen. Vergleiche die Spannung in den Schultern.",
+      "Wohin solltest du blicken?",
+      [
+        "Nach vorn und zugleich auf die Umgebung achten",
+        "Ständig auf den Boden",
+        "Nur zu den Zuschauern an der Seite"
+      ],
+      0
+    ],
+    [
+      "Anhalten und Schlusspose",
+      "Verkürze die Schritte vor der Markierung allmählich, verlagere das Gewicht auf eine stabile Basis und nimm die vereinbarte Pose ein. Drücke die Knie nicht durch und halte nicht den Atem an. Die Pose soll Kleidung zeigen, ohne schmerzhafte Überstreckung zu verlangen. Stimme ihre Dauer mit der Regie ab.",
+      "Markiere das Ziel. Gehe hin, halte zwei Sekunden an und löse die Pose. Wiederhole fünfmal in bequemen Schuhen.",
+      "Was bestimmt die Schlusspose?",
+      [
+        "Ein obligatorisches tiefes Hohlkreuz",
+        "Briefing, Kleidung und Stabilität",
+        "Ein möglichst langer Stopp"
+      ],
+      1
+    ],
+    [
+      "Drehungen und Richtungswechsel",
+      "Verlangsame vor dem Drehen, stelle die Füße stabil auf und gehe mit einem Schritt in die neue Richtung. Verdrehe das Knie nicht über einem feststehenden Fuß. Übe Drehungen auf Absätzen erst, wenn sie in flachen Schuhen sicher gelingen.",
+      "Führe je drei langsame Drehungen um 90 und 180 Grad in beide Richtungen aus. Sorge für ausreichend freien Platz.",
+      "Wie lernt man eine Drehung sicherer?",
+      [
+        "Mit Höchstgeschwindigkeit",
+        "Durch ruckartiges Verdrehen des Knies",
+        "Langsam, mit Schritten und kontrolliertem Stand"
+      ],
+      2
+    ],
+    [
+      "Schuhe und Absätze",
+      "Schuhe sollen passen, den Fuß sicher halten und intakte Sohlen haben. Beginne mit flachen oder niedrigen stabilen Schuhen. Höhere Absätze sind optional. Prüfe Boden und Hindernisse; stoppe bei Schmerzen oder Instabilität und wechsle das Schuhwerk.",
+      "Kontrolliere Sohlen und Verschlüsse und gehe einige Schritte nahe einer stabilen Stütze. Wechsle nicht zu anspruchsvolleren Schuhen, wenn du das Gleichgewicht verlierst.",
+      "Wann darfst du die Übung erschweren?",
+      [
+        "Wenn der Grundgang stabil und schmerzfrei ist",
+        "Auch wenn die Schuhe rutschen",
+        "Sofort mit den höchsten Absätzen"
+      ],
+      0
+    ],
+    [
+      "Sturz auf dem Laufsteg",
+      "Bei einem Sturz hat Sicherheit Vorrang vor der Fortsetzung der Schau. Stehe nicht reflexartig auf. Beurteile deinen Zustand; nach einem Kopfaufprall, bei starken Schmerzen, Schwindel, Verdacht auf eine Halsverletzung oder fehlender Belastbarkeit einer Gliedmaße solltest du nicht weitergehen und Hilfe rufen. Ohne Verletzungszeichen und bei stabilem Befinden kannst du ruhig aufstehen, gegebenenfalls mit Unterstützung des Personals, und dessen Anweisungen folgen. Übe keine absichtlichen Stürze.",
+      "Besprich ohne zu fallen ein Szenario: stoppen, Zustand beurteilen, Hilfe anfordern, zuständige Person informieren. Kläre, wo das Personal erreichbar ist.",
+      "Was ist nach einem Sturz zuerst zu tun?",
+      [
+        "Sofort aufspringen",
+        "Zustand beurteilen und gegebenenfalls Hilfe rufen",
+        "Schmerzen verbergen und die Schau beenden"
+      ],
+      1
+    ],
+    [
+      "Probleme mit Kleidung und Requisiten",
+      "Prüfe vor dem Auftritt Verschlüsse, Saumlänge und Bewegungsfreiheit. Wenn Kleidung hängen bleibt, ziehe nicht gewaltsam daran: halte an und löse sie vorsichtig oder bitte das Personal um Hilfe. Bei Sturzgefahr oder unbeabsichtigter Entblößung brich den Gang ab und folge dem vereinbarten Signal.",
+      "Übe mit gewöhnlicher sicherer Kleidung das Anhalten und Hilfezeichen. Besprich mit einer anderen Person, wie du bei einem kaputten Schuh den Laufsteg verlässt.",
+      "Was tun, wenn der Saum hängen bleibt?",
+      [
+        "Mit Kraft weitergehen",
+        "Das Hindernis ignorieren",
+        "Anhalten und das Hindernis sicher lösen oder Hilfe holen"
+      ],
+      2
+    ],
+    [
+      "Probe des vollständigen Auftritts",
+      "Stimme Route, Markierungen, Abstände, Tempo, Pose und Abgang hinter die Kulissen ab. Gehe zuerst ohne Zuschauer. Beurteile nach der Aufnahme Haltung, Rhythmus, Stabilität, Drehungen und Kleidungspräsentation. Bewerte nicht Gewicht oder Körpergröße, sondern erlernte Fähigkeiten.",
+      "Führe in bequemen Schuhen den ganzen Gang aus: Start, Gang, Stopp, Pose, Drehung und Abgang. Halte das Ergebnis fest und nenne zwei zu verbessernde Fähigkeiten.",
+      "Was wird bei der Abschlussprobe beurteilt?",
+      [
+        "Bewegungskontrolle, Sicherheit und Aufgabenerfüllung",
+        "Gewicht und Größe der Person",
+        "Nur die Geschwindigkeit"
+      ],
+      0
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Kamera, Winkel und Abstand",
+      "Der Aufnahmewinkel bestimmt, welche Flächen von Gesicht und Kleidung sichtbar sind; der Abstand beeinflusst die Perspektive. Bei sehr nahen Aufnahmen können Nase und nähere Körperteile größer wirken. Beginne für ein neutrales Porträt mit der Kamera etwa auf Augenhöhe und ausreichendem Abstand; wähle den Bildausschnitt danach. Setze hohe und tiefe Winkel bewusst nach Briefing ein, nicht als universelle Methode zur Veränderung des Aussehens.",
+      "Stelle dein Telefon auf eine stabile Unterlage. Mache drei Porträts mit gleichem Ausdruck: auf Augenhöhe, etwas höher und tiefer. Vergleiche zwei Kameraabstände ohne Bewertung des Aussehens. Notiere Perspektive und Sichtbarkeit der Kleidung.",
+      "Was verändert hauptsächlich die Gesichtsperspektive?",
+      [
+        "Der Abstand zwischen Kamera und Model",
+        "Die Hintergrundfarbe",
+        "Der Dateiname"
+      ],
+      0
+    ],
+    [
+      "Grundposen für Ganzkörperaufnahmen",
+      "Beginne mit stabilem Stand, lockeren Knien und freier Atmung. Verlagere einen Teil des Gewichts auf ein Bein, damit das andere einen kleinen Schritt oder eine natürliche Drehung ausführen kann. Die Rumpfposition hängt vom Kleidungsstück ab: frontal zeigt Symmetrie, die Dreivierteldrehung Volumen. Nimm für ein Foto keine schmerzhaften Positionen ein.",
+      "Mache drei Ganzkörperfotos: frontal, mit Dreivierteldrehung und mit kleinem Schritt nach vorn. Vergleiche Sichtbarkeit der Kleidungssilhouette und Gleichgewicht.",
+      "Wie wählt man eine Pose für einen Kleidungskatalog?",
+      [
+        "Immer möglichst stark ins Hohlkreuz gehen",
+        "Sichtbarkeit der Kleidung, Briefing und Stabilität berücksichtigen",
+        "Immer auf einem Bein stehen"
+      ],
+      1
+    ],
+    [
+      "Arme, Hände und Umgang mit Kleidung",
+      "Hände sollen die Komposition unterstützen: berühre Tasche, Revers oder Gürtel leicht oder lass sie natürlich seitlich ruhen. Vermeide Druck auf die Haut, übermäßige Fingerspannung und das Verdecken wichtiger Details. Stimme Handpositionen mit Fotografie und Styling ab; ziehe nicht ohne Erlaubnis an empfindlichen Stoffen.",
+      "Probiere in derselben Haltung drei Handpositionen: locker unten, leicht am Revers und eine Hand nahe der Tasche. Vergleiche die Sichtbarkeit von Accessoires, Händen und Kleidungsdetails.",
+      "Was prüft man beim Posieren mit den Händen?",
+      [
+        "Nur die Anzahl der Finger im Bild",
+        "Dass die Hände vollständig versteckt sind",
+        "Dass die Hände entspannt sind und wichtige Details nicht verdecken"
+      ],
+      2
+    ],
+    [
+      "Position von Kopf, Hals und Kinn",
+      "Halte den Hals bequem. Kleine Änderungen des Kopfwinkels beeinflussen Kinnlinie und Lichtverteilung. Blicke zunächst zur Kamera, dann drehe dich etwas zur Lichtquelle. Überstrecke den Hals nicht und neige den Kopf nicht lange zurück. Berücksichtige Kragen, Schmuck und Bildstimmung.",
+      "Mache fünf Porträts: geradeaus, leicht rechts, leicht links, Kinn etwas höher und tiefer. Vergleiche Licht und Kragensichtbarkeit; vermeide unangenehme Positionen.",
+      "Wie verändert man die Kopfposition sicher?",
+      [
+        "Mit kleinen, angenehmen Bewegungen ohne Spannung",
+        "Durch abruptes Zurückwerfen des Kopfes",
+        "Durch maximale Halsstreckung"
+      ],
+      0
+    ],
+    [
+      "Blick und Augenrichtung",
+      "Der Blick kann direkt ins Objektiv, auf einen Punkt außerhalb des Bildes oder auf einen Gegenstand gerichtet sein. Direkter Blick verbindet mit dem Publikum, seitlicher Blick kann eine Geschichte unterstützen. Stimme den Blickpunkt vor der Aufnahme ab; blicke nicht direkt in starke Lichtquellen und pausiere bei müden Augen.",
+      "Wähle drei Punkte: Objektiv, einen Gegenstand daneben und einen seitlichen Punkt. Mache drei Bilder bei gleicher Pose und verändertem Blick. Beschreibe die jeweilige Stimmung.",
+      "Wie wählt man die Blickrichtung?",
+      [
+        "Immer ins Objektiv schauen",
+        "Nach Bildaufgabe und Anweisung des Fotografen",
+        "Immer direkt in die Lampe blicken"
+      ],
+      1
+    ],
+    [
+      "Mimik und emotionale Ausdrucksformen",
+      "Ein neutraler Ausdruck beginnt mit entspannter Stirn und Kiefer. Nutze für ein Lächeln einen natürlichen emotionalen Impuls, ohne es bis zur Ermüdung zu halten. Editorialaufnahmen können Ruhe, Entschlossenheit, Freude oder Nachdenklichkeit verlangen. Wechsle allmählich zwischen Ausdrücken und übertreibe nur bei entsprechender künstlerischer Aufgabe.",
+      "Mache vier Porträts: neutral, leicht lächelnd, selbstbewusst und nachdenklich. Entspanne das Gesicht zwischen den Bildern. Wähle jeweils eine passende Bildunterschrift.",
+      "Wie wechselt man zwischen Gesichtsausdrücken?",
+      [
+        "Gesichtsmuskeln stark anspannen",
+        "Zwischen Bildern nie entspannen",
+        "Allmählich, mit Entspannung zwischen den Aufnahmen"
+      ],
+      2
+    ],
+    [
+      "Sitzposen und stützende Gegenstände",
+      "Stelle sicher, dass Stuhl, Bank oder Gegenstand stabil und zur Belastung vorgesehen sind. Setze dich kontrolliert, stütze die Füße ab und halte den Rücken bequem. Variiere Rumpfdrehung und Armposition und prüfe Falten sowie Sichtbarkeit der Kleidung. Lehne dich nicht gegen fragile Dekorationen und steige nicht ohne Erlaubnis auf Möbel.",
+      "Probiere auf einem stabilen Stuhl drei Varianten: gerade, leicht gedreht und mit Unterarm auf dem Oberschenkel. Prüfe den Einfluss von Bein- und Armposition auf die Kleidung.",
+      "Was ist vor der Verwendung einer Requisite zu tun?",
+      [
+        "Stabilität prüfen und Nutzung abstimmen",
+        "Für eine eindrucksvolle Pose darauf steigen",
+        "Jeden Gegenstand für sicher halten"
+      ],
+      0
+    ],
+    [
+      "Dynamisches Posieren",
+      "Ein dynamisches Bild entsteht durch einen kleinen Schritt, eine sanfte Drehung, Arm- oder Stoffbewegung. Stimme Aufnahmemoment und Bewegungsgrenzen ab. Beginne langsam; laufe nicht auf rutschigem Boden und springe nicht ohne Vorbereitung. Wiederholbare Bewegungen helfen, den richtigen Moment einzufangen.",
+      "Gehe in einem freien Bereich fünf langsame Schritte und stoppe stets am gleichen Punkt. Nimm ein kurzes Video oder eine Bildserie auf. Bestimme die Phase mit bester Kleidungspräsentation und kontrollierter Bewegung.",
+      "Was unterstützt wiederholbare dynamische Aufnahmen?",
+      [
+        "Unvorhersehbare abrupte Bewegungen",
+        "Abgestimmte Route und kontrolliertes Tempo",
+        "Bewegen ohne Rücksicht auf den Raum"
+      ],
+      1
+    ],
+    [
+      "Licht, Schatten und Kleidungspräsentation",
+      "Weiches diffuses Licht reduziert harte Schatten, gerichtetes Licht betont Form und Struktur. Die Ausrichtung des Körpers oder Gesichts zum Licht kann Kleidungsdetails sichtbar machen oder verdecken. Besprich den gewünschten Effekt mit dem Fotografen; verändere Geräte nicht selbst. Achte auf Kabel, Stative und heiße Geräte.",
+      "Mache bei diffusem Tageslicht am Fenster drei Fotos: zum Fenster, seitlich und schräg. Vergleiche Schatten und Stoffsichtbarkeit. Schaue nicht direkt in die Sonne.",
+      "Was bestimmt die Position des Models zum Licht?",
+      [
+        "Nur die Schuhfarbe",
+        "Immer mit dem Rücken zum Fenster stehen",
+        "Aufnahmebriefing, Schatten und Sichtbarkeit der Details"
+      ],
+      2
+    ],
+    [
+      "Testshooting und professionelles Feedback",
+      "Vereinbare vor der Aufnahme Zweck, Kleidung, zulässige Posen, Veröffentlichung und Interaktionsgrenzen. Verändere jeweils nur ein Posendetail, um Ergebnisse zu vergleichen. Bewerte danach Schärfe, Komposition, Briefingtreue, Kleidungspräsentation und natürliche Bewegung. Lehne Aufgaben ab, die vereinbarte Grenzen verletzen.",
+      "Erstelle sechs Bilder: Porträt, Dreiviertelansicht, Ganzkörper, sitzend, dynamisch und Kleidungsdetail. Wähle drei nach technischen Kriterien und notiere zwei konkrete Ziele für die nächste Übung. Veröffentliche keine fremden Bilder ohne Zustimmung.",
+      "Was ist konstruktives Feedback?",
+      [
+        "Konkrete Hinweise zu Pose, Licht und Briefing",
+        "Beleidigende Körperbewertungen",
+        "Die Forderung, vereinbarte Grenzen zu verletzen"
+      ],
+      0
+    ]
+  ]
+}
