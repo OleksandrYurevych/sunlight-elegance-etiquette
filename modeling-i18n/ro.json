@@ -1,0 +1,420 @@
+{
+  "version": 1,
+  "language": "ro",
+  "ui": {
+    "Школа подготовки моделей · Подиум · Стиль · Профессиональный этикет": "Școală de modeling · Podium · Stil · Etichetă profesională",
+    "Для мужчин и женщин. Первый выпуск: русский язык. Остальные переводы будут добавлены по мере наполнения.": "Pentru bărbați și femei. Traducerile sunt adăugate treptat.",
+    "Мой прогресс": "Progresul meu",
+    "Прогресс сохраняется только в этом браузере. Практические задания отмечаются самостоятельно; это не очная оценка навыков.": "Progresul este salvat doar în acest browser. Exercițiile practice sunt confirmate individual; aceasta nu este o evaluare în persoană.",
+    "Браузер не разрешает сохранение прогресса: результаты будут доступны до закрытия страницы.": "Browserul nu permite salvarea: rezultatele vor fi disponibile până la închiderea paginii.",
+    "Учебная программа": "Programul de studiu",
+    "Модуль 1 · Подиум и дефиле": "Modulul 1 · Podium și defilare",
+    "Цель: освоить устойчивую походку, безопасные повороты, позирование и действия при непредвиденных ситуациях.": "Obiectiv: însușirea mersului stabil, a întoarcerilor sigure, a pozării și a reacției la situații neprevăzute.",
+    "Старт": "Start",
+    "Проход": "Parcurgere",
+    "Поза / поворот": "Poză / întoarcere",
+    "Возвращение / выход": "Revenire / ieșire",
+    "Модуль 2 · Фотопозирование и мимика": "Modulul 2 · Pozare fotografică și mimică",
+    "Цель: освоить работу с камерой, взглядом, выражением лица, светом и демонстрацией одежды.": "Obiectiv: lucrul cu aparatul foto, privirea, expresia facială, lumina și prezentarea hainelor.",
+    "Анфас": "Din față",
+    "Три четверти": "Trei sferturi",
+    "Профиль": "Profil",
+    "Положение модели": "Poziția modelului",
+    "Модуль 3 · Стиль и гардероб": "Modulul 3 · Stil și garderobă",
+    "Цель: научиться подбирать одежду по назначению, посадке, дресс-коду и условиям съёмки, собирать совместимые комплекты без навязанных стандартов внешности.": "Obiectiv: alegerea hainelor după destinație, croială, cod vestimentar și condițiile ședinței, fără standarde estetice impuse.",
+    "Задача": "Scop",
+    "Посадка": "Potrivire",
+    "Комплект": "Ținută",
+    "Проверка": "Verificare",
+    "Модуль 4 · Цвет, ткани и аксессуары": "Modulul 4 · Culori, țesături și accesorii",
+    "Цель: создавать согласованные палитры, выбирать материалы по свойствам и назначению, безопасно работать с украшениями и аксессуарами.": "Obiectiv: crearea paletelor armonioase, alegerea materialelor după proprietăți și destinație și utilizarea sigură a bijuteriilor și accesoriilor.",
+    "Близкие": "Analoge",
+    "Контраст": "Contrast",
+    "Монохром": "Monocrom",
+    "Модуль 5 · Макияж": "Modulul 5 · Machiaj",
+    "Цель: освоить подготовку кожи, чистые инструменты, нанесение косметики и адаптацию образа к камере, подиуму и дневному освещению.": "Obiectiv: pregătirea pielii, utilizarea instrumentelor curate, aplicarea cosmeticelor și adaptarea machiajului la cameră, podium și lumina zilei.",
+    "Световой акцент": "Accent luminos",
+    "Румяна / цвет": "Fard / culoare",
+    "Условная тень": "Umbră orientativă",
+    "Пример, не универсальное правило": "Exemplu, nu regulă universală",
+    "Модуль 6 · Уход и гигиена": "Modulul 6 · Îngrijire și igienă",
+    "Цель: освоить безопасную ежедневную подготовку, уход за собой и восстановление в условиях профессиональной работы модели.": "Obiectiv: pregătirea zilnică sigură, îngrijirea personală și recuperarea în condițiile muncii profesionale.",
+    "Дома": "Acasă",
+    "Гигиена": "Igienă",
+    "Личный набор": "Trusă personală",
+    "На площадке": "Pe platou",
+    "Согласование": "Acord",
+    "Вода и отдых": "Apă și odihnă",
+    "После работы": "După lucru",
+    "Снятие макияжа": "Demachiere",
+    "Восстановление": "Recuperare",
+    "Модуль 7 · Работа на съёмках": "Modulul 7 · Lucrul la ședințe foto și video",
+    "Цель: понимать задачи фотосъёмок и видео, работать по брифу, взаимодействовать с командой и безопасно выполнять профессиональные задания.": "Obiectiv: înțelegerea sarcinilor foto și video, respectarea briefului, colaborarea cu echipa și lucrul în siguranță.",
+    "Бриф": "Brief",
+    "Цель / границы": "Scop / limite",
+    "Подготовка": "Pregătire",
+    "Образ / время": "Ținută / orar",
+    "Съёмка": "Filmări",
+    "Кадр / дубль": "Cadru / dublă",
+    "Завершение": "Finalizare",
+    "Вещи / права": "Obiecte / drepturi",
+    "Модуль 8 · Портфолио и кастинги": "Modulul 8 · Portofoliu și castinguri",
+    "Цель: подготовить профессиональные материалы, пройти кастинг, проверить агентство и выстроить безопасную стратегию развития.": "Obiectiv: pregătirea materialelor profesionale, participarea la castinguri, verificarea agențiilor și dezvoltarea unei strategii sigure.",
+    "Портфолио": "Portofoliu",
+    "Агентство": "Agenție",
+    "Заявка": "Candidatură",
+    "Кастинг": "Casting",
+    "Обратная связь": "Feedback",
+    "Модуль 9 · Профессиональный этикет": "Modulul 9 · Etichetă profesională",
+    "Цель: освоить культуру речи, деловое общение, профессиональное поведение и уважительное взаимодействие с международной командой.": "Obiectiv: comunicarea, relațiile de afaceri, conduita profesională și colaborarea respectuoasă cu echipe internaționale.",
+    "Выслушать": "Ascultă",
+    "Задание": "Sarcină",
+    "Уточнить": "Clarifică",
+    "Условия": "Condiții",
+    "Согласовать": "Stabilește",
+    "Границы": "Limite",
+    "Выполнить": "Execută",
+    "И подтвердить": "Și confirmă",
+    "Модуль 10 · Безопасность и договоры": "Modulul 10 · Siguranță și contracte",
+    "Цель: понимать ключевые условия модельных контрактов, проверять заказчиков, защищать личные границы и осознанно согласовывать права на образ.": "Obiectiv: înțelegerea clauzelor esențiale, verificarea clienților, protejarea limitelor personale și negocierea conștientă a drepturilor de imagine.",
+    "Стороны": "Părți",
+    "Работа": "Muncă",
+    "Границы / срок": "Limite / durată",
+    "Оплата": "Remunerație",
+    "Расходы": "Cheltuieli",
+    "Права": "Drepturi",
+    "Лицензия": "Licență",
+    "Дополнительные материалы": "Materiale suplimentare",
+    "Общие принципы, не юридическая консультация. Источники о мошенничестве могут описывать правила отдельных стран.": "Principii generale, nu consultanță juridică. Sursele despre fraude pot descrie regulile anumitor țări.",
+    "FTC (США): признаки мошенничества в модельной индустрии": "FTC (SUA): semne ale fraudelor în modeling",
+    "WIPO: общие сведения об авторском праве": "OMPI: introducere în dreptul de autor",
+    "Ontario (Канада): пример местного регулирования агентств": "Ontario (Canada): exemplu de reglementare locală a agențiilor",
+    "Модуль 11 · Работа на показах": "Modulul 11 · Lucrul la prezentări de modă",
+    "Цель: освоить организацию модного показа, взаимодействие с командой, технические репетиции, смену образов и безопасные действия на подиуме и за кулисами.": "Obiectiv: organizarea prezentărilor, colaborarea, repetițiile tehnice, schimbarea ținutelor și comportamentul sigur pe podium și în culise.",
+    "Примерка": "Probă de haine",
+    "Репетиция": "Repetiție",
+    "Маршрут": "Traseu",
+    "Выход": "Intrare",
+    "Сигнал": "Semnal",
+    "Финал": "Final",
+    "Возврат вещей": "Restituire",
+    "Модуль 12 · Итоговая практика": "Modulul 12 · Practică finală",
+    "Цель: объединить навыки всех модулей в безопасные практические проекты, выполнить самооценку и подготовиться к итоговому экзамену.": "Obiectiv: reunirea competențelor în proiecte practice sigure, autoevaluarea și pregătirea examenului final.",
+    "План": "Plan",
+    "Критерии": "Criterii",
+    "Практика": "Practică",
+    "Безопасность": "Siguranță",
+    "Результат": "Rezultat",
+    "Повторение": "Recapitulare",
+    "Экзамен": "Examen",
+    "Итоговый экзамен и сертификат": "Examen final și certificat",
+    "50 вопросов по всем 12 модулям. Для допуска завершите 120 уроков. Проходной результат — 45 из 50 (90%). Время не ограничено. Порядок вопросов и вариантов перемешивается при каждой попытке. После неудачной попытки можно повторить экзамен.": "50 de întrebări din cele 12 module. Finalizează cele 120 de lecții pentru acces. Prag de promovare: 45 din 50 (90%). Fără limită de timp. Întrebările și variantele sunt amestecate la fiecare încercare. Examenul poate fi repetat dacă nu este promovat.",
+    "Это проверка теоретических знаний в браузере, а не государственная квалификация или очная практическая аттестация. Результат сохраняется локально; он не является защищённой записью об аттестации.": "Aceasta este o verificare teoretică în browser, nu o calificare de stat sau o evaluare practică în persoană. Rezultatul este salvat local și nu constituie o evidență securizată de certificare.",
+    "Начать экзамен": "Începe examenul",
+    "🔒 Получить сертификат": "🔒 Obține certificatul",
+    "Генератор именного сертификата будет добавлен следующим этапом.": "Generatorul de certificate nominale va fi adăugat după traduceri.",
+    "← Назад": "← Înapoi",
+    "Далее →": "Înainte →",
+    "Завершить экзамен": "Finalizează examenul",
+    "Отменить попытку": "Anulează încercarea",
+    "Схема выхода: старт, проход, остановка и поворот, выход": "Schema podiumului: start, mers, oprire și întoarcere, ieșire",
+    "Схема трёх направлений съёмки: прямо, три четверти и профиль": "Trei unghiuri foto: față, trei sferturi și profil",
+    "Схема подбора образа: задача, посадка, комплект, проверка": "Alegerea ținutei: scop, potrivire, combinație, verificare",
+    "Примеры близких, контрастных и монохромных палитр": "Exemple de palete analoge, contrastante și monocrome",
+    "Условная карта лица: световые, цветовые и теневые акценты; расположение адаптируется к образу": "Hartă orientativă a feței: lumină, culoare și umbră adaptate ținutei",
+    "Три этапа подготовки модели: дома, на площадке, после работы": "Trei etape de pregătire: acasă, pe platou, după lucru",
+    "Рабочий процесс съёмки: бриф, подготовка, съёмка, завершение": "Fluxul ședinței: brief, pregătire, fotografiere, finalizare",
+    "Путь к кастингу: портфолио, проверка агентства, заявка и кастинг": "Drumul spre casting: portofoliu, verificarea agenției, candidatură, casting",
+    "Профессиональное общение: выслушать, уточнить, согласовать, выполнить": "Comunicare profesională: ascultă, clarifică, stabilește, execută",
+    "Проверка договора: стороны, работа, оплата, права": "Verificarea contractului: părți, muncă, plată și drepturi",
+    "Этапы показа: примерка, репетиция, выход и завершение": "Etapele prezentării: probă, repetiție, intrare și finalizare",
+    "Итоговая практика: план, выполнение, проверка, повторение": "Practica finală: planifică, execută, verifică, repetă",
+    " / 120 уроков курса · ": " / 120 lecții ale cursului · ",
+    " пройдено": " finalizate",
+    "В разработке · 10 уроков": "În pregătire · 10 lecții",
+    "Изучить модуль": "Studiază modulul",
+    " · ✓ Пройдено": " · ✓ Finalizată",
+    " Я выполнил(а) практическое задание или разобрал(а) безопасный сценарий.": " Am realizat sarcina practică sau am analizat un scenariu sigur.",
+    "Урок пройден": "Lecție finalizată",
+    "Проверить и завершить урок": "Verifică și finalizează lecția",
+    "Выберите ответ.": "Alege un răspuns.",
+    "Ответ неверный. Перечитайте материал и попробуйте ещё раз.": "Răspuns incorect. Recitește materialul și încearcă din nou.",
+    "Подтвердите выполнение практического задания.": "Confirmă efectuarea sarcinii practice.",
+    "Верно! Урок завершён.": "Corect! Lecția este finalizată.",
+    "Повторить экзамен": "Repetă examenul",
+    "До допуска осталось ": "Pentru acces mai rămân ",
+    " уроков.": " lecții.",
+    "Экзамен сдан: ": "Examen promovat: ",
+    "Допуск открыт. Можно начинать экзамен.": "Acces permis. Poți începe examenul.",
+    "Вопрос ": "Întrebarea ",
+    " из 50 · отвечено ": " din 50 · răspunsuri: ",
+    "Выберите ответ, чтобы продолжить.": "Alege un răspuns pentru a continua.",
+    "Отменить текущую попытку? Ответы этой попытки не сохранятся.": "Anulezi încercarea curentă? Răspunsurile nu vor fi salvate.",
+    "Ответьте на все 50 вопросов.": "Răspunde la toate cele 50 de întrebări.",
+    "Экзамен сдан!": "Examen promovat!",
+    "Экзамен не сдан": "Examen nepromovat",
+    "Результат: ": "Rezultat: ",
+    "% · ошибок: ": "% · greșeli: ",
+    "Успешный результат сохранён в текущем браузере, если доступно локальное хранилище. Сертификат станет доступен после добавления генератора.": "Rezultatul pozitiv este salvat în acest browser dacă stocarea locală este disponibilă. Certificatul va fi disponibil după adăugarea generatorului.",
+    "Для сдачи необходимо не менее 45 верных ответов. Повторите указанные темы и попробуйте снова.": "Pentru promovare sunt necesare cel puțin 45 de răspunsuri corecte. Recapitulează temele indicate și încearcă din nou.",
+    "Темы для повторения": "Teme pentru recapitulare"
+  },
+  "modules": [
+    "Podium și defilare",
+    "Pozare fotografică și mimică",
+    "Stil și garderobă",
+    "Culori, țesături și accesorii",
+    "Machiaj",
+    "Îngrijire și igienă",
+    "Lucrul la ședințe foto și video",
+    "Portofoliu și castinguri",
+    "Etichetă profesională",
+    "Siguranță și contracte",
+    "Lucrul la prezentări de modă",
+    "Practică finală"
+  ],
+  "lessons": [
+    [
+      "Postură și poziție neutră",
+      "Stai cu sprijin stabil, picioarele aproximativ la lățimea șoldurilor și genunchii neblocați. Alungește ușor postura prin creștet, relaxează umerii și ține bărbia paralelă cu podeaua. Nu arcui exagerat zona lombară și nu contracta abdomenul până la disconfort. Postura trebuie să permită respirația și mișcarea liberă.",
+      "În fața oglinzii menține poziția neutră 20 de secunde, fă cinci pași obișnuiți și revino. Repetă de trei ori. Oprește-te dacă simți durere.",
+      "Care este baza unei poziții stabile?",
+      [
+        "Umeri relaxați și sprijin stabil",
+        "Arcuire lombară exagerată",
+        "Genunchi complet blocați"
+      ],
+      0
+    ],
+    [
+      "Mersul de bază pe podium",
+      "Începe cu încălțăminte comodă pe o suprafață plană și antiderapantă. Privește înainte, pășește natural și transferă greutatea lin. Picioarele se pot apropia de linia centrală fără să se încrucișeze obligatoriu: stabilitatea este mai importantă decât efectul vizual. Mișcarea brațelor depinde de indicațiile regizorului.",
+      "Marchează o linie dreaptă. Parcurge 5–6 metri de trei ori la un ritm comod; filmează-te din față și evaluează stabilitatea.",
+      "Ce contează cel mai mult la învățarea mersului?",
+      [
+        "Pași cât mai lungi",
+        "Stabilitate și transfer lin al greutății",
+        "Încrucișarea obligatorie a picioarelor"
+      ],
+      1
+    ],
+    [
+      "Ritm și viteză",
+      "Ritmul prezentării depinde de muzică, regie și distanța dintre participanți. Exersează întâi fără muzică, apoi pe un ritm uniform. Nu accelera pentru a ajunge din urmă alt participant: păstrează distanța sigură și adaptează treptat viteza.",
+      "Parcurge aceeași distanță la două viteze comode. Notează care îți permite mersul cel mai uniform.",
+      "Cum adaptezi ritmul în timpul defilării?",
+      [
+        "Accelerezi brusc",
+        "Privești doar picioarele",
+        "Treptat, păstrând distanța sigură"
+      ],
+      2
+    ],
+    [
+      "Brațe, umeri și privire",
+      "Lasă brațele să se miște natural sau adoptă poziția cerută de ținută. Evită încheieturile încordate și pumnii strânși dacă nu sunt cerințe artistice. Privește un punct ales, păstrând atenția periferică la obstacole.",
+      "Filmează două treceri: cu mișcare naturală a brațelor și cu brațele relaxate lateral. Compară tensiunea umerilor.",
+      "Unde îndrepți privirea?",
+      [
+        "Înainte, atent la împrejurimi",
+        "Permanent spre podea",
+        "Doar spre spectatorii din lateral"
+      ],
+      0
+    ],
+    [
+      "Oprirea și poza finală",
+      "Scurtează treptat pasul înainte de marcaj, transferă greutatea pe un sprijin stabil și adoptă poza cerută. Nu bloca genunchii și nu ține respirația. Poza trebuie să prezinte haina fără arcuire dureroasă. Stabilește durata cu regizorul.",
+      "Marchează finalul. Mergi, oprește-te două secunde și ieși din poză. Repetă de cinci ori cu încălțăminte comodă.",
+      "Ce determină poza finală?",
+      [
+        "O arcuire profundă obligatorie",
+        "Brieful, haina și stabilitatea",
+        "O oprire cât mai lungă"
+      ],
+      1
+    ],
+    [
+      "Întoarceri și schimbări de direcție",
+      "Încetinește înainte de întoarcere, stabilește sprijinul și pășește în noua direcție. Nu răsuci genunchiul peste un picior fix. Învață întoarcerile pe tocuri doar după ce le execuți sigur în încălțăminte joasă.",
+      "Execută câte trei întoarceri lente de 90 și 180 de grade în fiecare direcție, cu spațiu liber suficient.",
+      "Cum înveți o întoarcere mai sigur?",
+      [
+        "La viteză maximă",
+        "Prin răsucirea bruscă a genunchiului",
+        "Lent, prin pași și controlul sprijinului"
+      ],
+      2
+    ],
+    [
+      "Încălțăminte și tocuri",
+      "Încălțămintea trebuie să se potrivească, să fixeze piciorul și să aibă tălpi intacte. Începe cu pantofi plați sau joși și stabili. Creșterea înălțimii tocului este opțională. Verifică suprafața și obstacolele; la durere sau instabilitate oprește-te și schimbă încălțămintea.",
+      "Inspectează tălpile și sistemele de fixare și fă câțiva pași lângă un sprijin stabil. Nu trece la pantofi mai dificili dacă pierzi echilibrul.",
+      "Când poți crește dificultatea?",
+      [
+        "Când mersul de bază este stabil și nedureros",
+        "Chiar dacă pantofii alunecă",
+        "Imediat, cu cele mai înalte tocuri"
+      ],
+      0
+    ],
+    [
+      "Căderea pe podium",
+      "Dacă ai căzut, siguranța are prioritate față de continuarea prezentării. Nu te ridica automat. Evaluează starea; după lovirea capului, durere puternică, amețeală, suspiciune de leziune cervicală sau imposibilitatea sprijinirii unui membru, nu continua și cere ajutor. Dacă nu există semne de leziune și te simți stabil, ridică-te calm, cu ajutorul personalului dacă este necesar, și urmează indicațiile. Nu exersa căderi intenționate.",
+      "Fără să cazi, repetă verbal: oprire, evaluare, cerere de ajutor și anunțarea responsabilului. Identifică locul personalului.",
+      "Ce faci mai întâi după o cădere?",
+      [
+        "Te ridici imediat",
+        "Evaluezi starea și ceri ajutor dacă este necesar",
+        "Ascunzi durerea și termini defilarea"
+      ],
+      1
+    ],
+    [
+      "Probleme cu hainele și recuzita",
+      "Înainte de intrare verifică închiderile, lungimea tivului și libertatea de mișcare. Dacă haina se agață, nu trage cu forță: oprește-te și elibereaz-o cu grijă sau cere ajutor. Dacă există risc de cădere sau expunere involuntară, întrerupe mersul și urmează semnalul stabilit.",
+      "În haine obișnuite și sigure, exersează oprirea și semnalarea nevoii de ajutor. Discută cu un partener cum ieși dacă se rupe un pantof.",
+      "Ce faci dacă tivul se agață?",
+      [
+        "Continui forțând",
+        "Ignori obstacolul",
+        "Te oprești și eliberezi obstacolul sigur sau ceri ajutor"
+      ],
+      2
+    ],
+    [
+      "Repetiția completă a defilării",
+      "Stabilește traseu, marcaje, intervale, ritm, poză și ieșirea în culise. Exersează mai întâi fără public. După filmare evaluează postura, ritmul, stabilitatea, întoarcerile și prezentarea hainei. Nu judeca corpul după greutate sau înălțime, ci competențele învățate.",
+      "Execută traseul complet în pantofi comozi: start, mers, oprire, poză, întoarcere și ieșire. Notează rezultatul și două competențe de îmbunătățit.",
+      "Ce se evaluează la repetiția finală?",
+      [
+        "Controlul mișcării, siguranța și respectarea briefului",
+        "Greutatea și înălțimea participantului",
+        "Doar viteza"
+      ],
+      0
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Aparatul foto, unghiul și distanța",
+      "Unghiul determină suprafețele vizibile ale feței și hainelor, iar distanța influențează perspectiva. La apropiere mare, nasul și părțile apropiate pot părea mai mari. Pentru portret neutru începe cu aparatul aproximativ la nivelul ochilor și la distanță suficientă; decupează ulterior. Folosește unghiuri înalte și joase în funcție de brief, nu ca metodă universală de modificare a aspectului.",
+      "Pune telefonul pe un suport stabil. Fă trei portrete cu aceeași expresie: la nivelul ochilor, puțin mai sus și mai jos. Compară două distanțe fără a judeca aspectul. Notează perspectiva și vizibilitatea hainei.",
+      "Ce modifică în principal perspectiva feței?",
+      [
+        "Distanța dintre cameră și model",
+        "Culoarea fundalului",
+        "Numele fișierului"
+      ],
+      0
+    ],
+    [
+      "Poze de bază în plan întreg",
+      "Începe cu sprijin stabil, genunchi relaxați și respirație liberă. Transferă o parte din greutate pe un picior, lăsându-l pe celălalt disponibil pentru un pas mic sau întoarcere naturală. Poziția trunchiului depinde de haină: din față arată simetria, la trei sferturi volumul. Nu adopta poziții dureroase pentru fotografie.",
+      "Fă trei fotografii în plan întreg: din față, cu trunchiul la trei sferturi și cu un pas mic înainte. Compară vizibilitatea siluetei hainei și echilibrul.",
+      "Cum alegi o poză pentru catalog?",
+      [
+        "Arcuiești întotdeauna corpul la maximum",
+        "Ții cont de vizibilitatea hainei, brief și stabilitate",
+        "Stai mereu pe un singur picior"
+      ],
+      1
+    ],
+    [
+      "Brațe, mâini și interacțiunea cu hainele",
+      "Mâinile trebuie să susțină compoziția: atinge ușor un buzunar, rever sau curea, ori lasă-le relaxate lateral. Evită comprimarea pielii, încordarea degetelor și acoperirea detaliilor. Stabilește poziția mâinilor cu fotograful și stilistul; nu trage de țesături delicate fără permisiune.",
+      "În aceeași poziție încearcă trei variante: mâini relaxate, atingerea reverului și o mână lângă buzunar. Compară vizibilitatea accesoriilor, mâinilor și detaliilor.",
+      "Ce verifici la pozarea mâinilor?",
+      [
+        "Doar numărul degetelor vizibile",
+        "Ca mâinile să fie complet ascunse",
+        "Ca mâinile să fie relaxate și să nu acopere detalii importante"
+      ],
+      2
+    ],
+    [
+      "Poziția capului, gâtului și bărbiei",
+      "Menține gâtul într-o poziție comodă. O mică schimbare de unghi modifică linia mandibulei și distribuția luminii. Privește întâi camera, apoi întoarce-te puțin spre sursa de lumină. Nu întinde excesiv gâtul și nu ține capul mult timp pe spate. Ține cont de guler, bijuterii și atmosfera cadrului.",
+      "Fă cinci portrete: frontal, puțin spre dreapta și stânga, bărbia mai sus și mai jos. Compară lumina și vizibilitatea gulerului; elimină pozițiile incomode.",
+      "Cum schimbi sigur poziția capului?",
+      [
+        "Prin mișcări mici, comode, fără tensiune",
+        "Prin aruncarea bruscă a capului pe spate",
+        "Prin întinderea maximă a gâtului"
+      ],
+      0
+    ],
+    [
+      "Privirea și direcția ochilor",
+      "Privirea poate fi spre obiectiv, un punct din afara cadrului sau un obiect cu care interacționezi. Contactul vizual creează legătură cu spectatorul, iar privirea laterală poate susține povestea. Stabilește punctul înainte de ședință; nu privi direct surse puternice și ia pauze dacă ochii obosesc.",
+      "Alege trei puncte: obiectivul, un obiect apropiat și unul lateral. Fă trei imagini cu aceeași poză, schimbând doar privirea. Descrie atmosfera fiecăreia.",
+      "Cum alegi direcția privirii?",
+      [
+        "Privești mereu în obiectiv",
+        "Conform briefului și indicațiilor fotografului",
+        "Privești mereu direct în lampă"
+      ],
+      1
+    ],
+    [
+      "Expresii faciale și emoții",
+      "Expresia neutră începe prin relaxarea maxilarului și frunții. Pentru zâmbet folosește un stimul emoțional natural fără a-l menține până la oboseală. O ședință editorială poate cere calm, hotărâre, bucurie sau reflecție. Schimbă treptat expresiile și evită exagerarea, dacă nu este cerută artistic.",
+      "Fă patru portrete: neutru, zâmbet discret, încrezător și meditativ. Relaxează fața între cadre. Alege o descriere pentru fiecare emoție.",
+      "Cum treci între expresii?",
+      [
+        "Încordând puternic mușchii feței",
+        "Fără relaxare între cadre",
+        "Treptat, relaxând fața între cadre"
+      ],
+      2
+    ],
+    [
+      "Poze așezate și obiecte de sprijin",
+      "Asigură-te că scaunul, banca sau obiectul este stabil și destinat susținerii greutății. Așază-te controlat, sprijină picioarele și menține spatele comod. Variază întoarcerea trunchiului și poziția brațelor, verificând cutele și vizibilitatea hainei. Nu te sprijini de decoruri fragile și nu urca pe mobilier fără permisiune.",
+      "Pe un scaun stabil încearcă trei variante: frontal, ușor întors și cu antebrațul pe coapsă. Verifică influența picioarelor și brațelor asupra vizibilității.",
+      "Ce faci înainte de utilizarea unui obiect de recuzită?",
+      [
+        "Verifici stabilitatea și stabilești utilizarea",
+        "Te urci pe el pentru o poză spectaculoasă",
+        "Presupui că orice obiect este sigur"
+      ],
+      0
+    ],
+    [
+      "Pozare dinamică",
+      "O imagine dinamică poate fi creată printr-un pas mic, întoarcere lină, mișcarea brațului sau țesăturii. Stabilește momentul capturii și limitele de mișcare. Începe lent; nu alerga pe suprafețe alunecoase și nu sări fără pregătire. Mișcarea repetabilă ajută fotograful să surprindă momentul.",
+      "Într-o zonă liberă fă cinci pași lenți, oprindu-te la același punct. Înregistrează un video scurt sau o serie de imagini. Identifică faza cu vizibilitate maximă și mișcare controlată.",
+      "Ce facilitează un cadru dinamic repetabil?",
+      [
+        "Mișcări bruște imprevizibile",
+        "Traseu stabilit și ritm controlat",
+        "Mișcare fără a ține cont de spațiu"
+      ],
+      1
+    ],
+    [
+      "Lumină, umbre și prezentarea hainelor",
+      "Lumina moale difuză reduce umbrele dure; lumina direcțională accentuează forma și textura. Întoarcerea corpului sau feței față de lumină poate arăta sau ascunde un detaliu. Discută efectul cu fotograful; nu regla singur echipamentul. Atenție la cabluri, stative și dispozitive fierbinți.",
+      "La lumină difuză lângă fereastră fă trei fotografii: spre fereastră, lateral și oblic. Compară umbrele și vizibilitatea țesăturii. Nu privi direct soarele.",
+      "Ce determină poziția față de lumină?",
+      [
+        "Doar culoarea pantofilor",
+        "Întotdeauna cu spatele la fereastră",
+        "Brieful, umbrele și vizibilitatea detaliilor"
+      ],
+      2
+    ],
+    [
+      "Ședință de probă și feedback profesional",
+      "Înainte de ședință stabilește scopul imaginilor, hainele, pozele permise, publicarea și limitele interacțiunii. Modifică un singur detaliu al pozei pentru a compara rezultatele. Evaluează claritatea, compoziția, respectarea briefului, vizibilitatea hainei și naturalețea mișcării. Refuză sarcinile care încalcă limitele convenite.",
+      "Pregătește șase imagini: portret, trei sferturi, plan întreg, așezat, dinamic și detaliu. Selectează trei pe criterii tehnice și notează două obiective. Nu publica imaginile altora fără consimțământ.",
+      "Ce este feedbackul constructiv?",
+      [
+        "Observații concrete despre poză, lumină și brief",
+        "Judecăți jignitoare despre corp",
+        "Cererea de a încălca limitele convenite"
+      ],
+      0
+    ]
+  ]
+}
