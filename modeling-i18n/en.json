@@ -1636,5 +1636,357 @@
       ],
       0
     ]
+  ],
+  "exam": [
+    [
+      1,
+      "Before entering, you notice that your shoe soles slip on the surface. What should you do?",
+      "Notify the coordinator and find a safe solution before entering",
+      "Increase your speed to reduce contact with the floor",
+      "Continue if the audience is already waiting"
+    ],
+    [
+      1,
+      "How can you safely perform a 180-degree turn?",
+      "Slow down and step into the new direction while controlling your footing",
+      "Twist your torso sharply on a stationary foot",
+      "Transfer all your weight onto your toes and twist your knee"
+    ],
+    [
+      1,
+      "During a runway show, the model ahead suddenly slows down. What should you do?",
+      "Adjust your pace smoothly and maintain spacing",
+      "Speed up and overtake them in a narrow section",
+      "Maintain your previous speed regardless of spacing"
+    ],
+    [
+      1,
+      "After falling on the runway, you experience severe pain and dizziness. What should you do?",
+      "Stop performing and call for help",
+      "Get up quickly and complete your entrance",
+      "Wait for the music to end before reporting the pain"
+    ],
+    [
+      2,
+      "In a portrait taken from too close, the nearer parts of the face appear larger. What should you change first?",
+      "Increase the camera distance, then adjust the framing",
+      "Use a darker background",
+      "Increase contrast during editing"
+    ],
+    [
+      2,
+      "A photographer is shooting a jacket for a catalogue. The model's hand covers the fastening. How can you correct the shot?",
+      "Change the hand position to keep the fastening visible",
+      "Press the hand more firmly against the fastening",
+      "Change only the facial expression"
+    ],
+    [
+      2,
+      "A series needs to convey three different moods. How should you work with facial expressions?",
+      "Change expressions smoothly and relax between shots",
+      "Maintain a tense expression throughout the shoot",
+      "Always keep the same gaze"
+    ],
+    [
+      2,
+      "A director suggests sitting on an unfamiliar decorative structure. What should you do first?",
+      "Check whether its use is permitted and whether it is stable",
+      "Sit carefully without checking",
+      "Ask the photographer to take the shot more quickly"
+    ],
+    [
+      3,
+      "A jacket is labelled with your usual size, but restricts your shoulders and arms. What should guide your choice?",
+      "Fit, freedom of movement and the brand's size chart",
+      "Keep that size because the number matters more than fit",
+      "Choose an even smaller size for a defined silhouette"
+    ],
+    [
+      3,
+      "What is a practical way to start building a capsule wardrobe?",
+      "Choose compatible items for real situations and test combinations",
+      "Buy only pieces from the latest collection",
+      "Choose many separate pieces that do not work together"
+    ],
+    [
+      3,
+      "An invitation specifies black tie, but the permitted clothing options are unclear. What should you do?",
+      "Clarify requirements with the organiser",
+      "Assume any black clothing is sufficient",
+      "Choose clothing according to a normal office dress code"
+    ],
+    [
+      3,
+      "For a catalogue shoot, the outfit must primarily showcase the client's garment. How should you choose it?",
+      "Consider the brief, fit and visibility of the main garment",
+      "Add as many bright accessories as possible",
+      "Choose only the most expensive items"
+    ],
+    [
+      4,
+      "How can you create a monochromatic outfit while maintaining visual variety?",
+      "Use one hue with variations in lightness and texture",
+      "Use three evenly spaced hues on the colour wheel",
+      "Combine only complementary colours"
+    ],
+    [
+      4,
+      "Where is the most reliable place to check a garment's fibre composition?",
+      "The garment's fibre composition label",
+      "The price and shop name",
+      "The level of fabric shine"
+    ],
+    [
+      4,
+      "A fine repeating pattern creates moiré in a test photograph. What should you do?",
+      "Agree on adjusted conditions with the photographer and check a new shot",
+      "Continue the shoot without checking the result",
+      "Wet the fabric to remove the effect"
+    ],
+    [
+      4,
+      "How should you choose jewellery for a dress advertisement when the dress is the main subject?",
+      "Choose jewellery according to the brief and make sure it does not obscure details",
+      "Choose the largest piece regardless of the task",
+      "Wear all available jewellery"
+    ],
+    [
+      5,
+      "How should you prepare your skin before an important shoot?",
+      "Use familiar gentle cleansing and suitable skincare",
+      "Test several new active products at once",
+      "Always perform an intensive peel"
+    ],
+    [
+      5,
+      "How can a makeup artist use shared mascara more safely?",
+      "Use a new disposable applicator without double-dipping a used one",
+      "Use one applicator for the whole team",
+      "Return a used applicator after wiping it with a tissue"
+    ],
+    [
+      5,
+      "Foundation visibly differs in colour from the neck. What should you do?",
+      "Check the shade in suitable light and blend or correct the transition",
+      "Apply a thicker layer of the same shade",
+      "Ignore the neck if only a portrait is being taken"
+    ],
+    [
+      5,
+      "How should the intensity of runway makeup be determined?",
+      "Consider lighting, the concept and a test shot",
+      "Always apply the heaviest possible layer",
+      "Use one arrangement for every face and show"
+    ],
+    [
+      6,
+      "Bright sun is expected during a long outdoor shoot. How should you prepare?",
+      "Plan for shade, protective clothing, SPF 30+ sunscreen and reapplication as directed",
+      "Apply sunscreen only once for the entire day",
+      "Avoid breaks in the shade"
+    ],
+    [
+      6,
+      "A stylist suggests hair colouring that was not in the brief. What should you do?",
+      "Discuss the procedure beforehand and freely decide whether to consent",
+      "Automatically agree because work has started",
+      "Postpone discussion until after colouring"
+    ],
+    [
+      6,
+      "How should you prepare for a long working day on your feet?",
+      "Plan regular meals, water, rest and comfortable footwear",
+      "Limit drinking to leave the set less often",
+      "Skip meals for the sake of appearance"
+    ],
+    [
+      6,
+      "On set, a colleague asks to use your personal comb. How can you maintain hygiene?",
+      "Do not share it without proper cleaning and offer a clean tool",
+      "Hand over the comb without cleaning",
+      "Clean it only after the entire team has used it"
+    ],
+    [
+      7,
+      "The call sheet specifies that the model arrives before photography starts. Why?",
+      "For scheduled preparation, fitting or makeup",
+      "Because arrival time always means the end of the shift",
+      "Because the model must begin shooting without instructions"
+    ],
+    [
+      7,
+      "A model picks up the product with different hands in two video takes. What is the issue?",
+      "Continuity may be disrupted during editing",
+      "The shot automatically becomes blurred",
+      "The lighting automatically changes"
+    ],
+    [
+      7,
+      "A partner does not consent to the proposed touch in a shot. What should you do?",
+      "Agree on a non-contact version of the staging",
+      "Perform the action because the director approved it",
+      "Start the take and discuss consent afterwards"
+    ],
+    [
+      7,
+      "Hazardous equipment is discovered on the route during a location shoot. What should you do?",
+      "Stop, notify the responsible person and agree on a safe route",
+      "Rearrange unfamiliar equipment yourself",
+      "Walk through the dangerous section more quickly"
+    ],
+    [
+      8,
+      "Which photographs are best for digitals?",
+      "Current natural images without appearance-altering filters",
+      "Heavily retouched images with effects",
+      "Only old editorial photographs"
+    ],
+    [
+      8,
+      "What information is appropriate on a public comp card?",
+      "Professional name, current material and an authorised professional contact",
+      "Home address and passport scan",
+      "Passwords for portfolio access"
+    ],
+    [
+      8,
+      "What should be checked before submitting a self-tape?",
+      "Compliance with instructions, framing, audio and file format",
+      "The maximum possible number of effects",
+      "Public availability of every take"
+    ],
+    [
+      8,
+      "An unknown agent promises a guaranteed contract after an immediate transfer of money. What should you do?",
+      "Do not pay under pressure and independently verify the organisation",
+      "Transfer money while the offer is available",
+      "Send a banking code for confirmation"
+    ],
+    [
+      9,
+      "You realise you will be late for a fitting. What is the professional response?",
+      "Notify the responsible person beforehand and give a realistic arrival time",
+      "Report it only after the fitting",
+      "Send a message without mentioning the possible delay"
+    ],
+    [
+      9,
+      "The photographer and designer give conflicting instructions. What is best?",
+      "Ask the responsible person to coordinate a single solution",
+      "Perform both incompatible tasks simultaneously",
+      "Stop communicating with the entire team on your own initiative"
+    ],
+    [
+      9,
+      "At an international presentation, you do not know someone's greeting preferences. How should you begin?",
+      "With a neutral, polite greeting",
+      "With mandatory physical contact",
+      "With a joke about the person's origin"
+    ],
+    [
+      9,
+      "Can you immediately publish a backstage photograph of a new collection?",
+      "Only after checking permissions and publication timing",
+      "Yes, if you took the photograph on your own phone",
+      "Yes, if you do not tag the designer"
+    ],
+    [
+      10,
+      "The fee is 500, commission is 20% of that amount, and non-reimbursable expenses are 30. How much remains before tax?",
+      "370",
+      "400",
+      "470"
+    ],
+    [
+      10,
+      "The contract does not specify the advertising image usage term. What should you do?",
+      "Clarify and agree on the term before signing",
+      "Assume the term is automatically one month",
+      "Assume the client cannot use the image at all"
+    ],
+    [
+      10,
+      "Does permission for an ordinary photoshoot include creating a digital replica?",
+      "Not automatically: the purposes and terms of that use must be clarified separately",
+      "Always, if the photograph is digital",
+      "Always, if the client has paid for the work"
+    ],
+    [
+      10,
+      "What must be considered when working with an underage model?",
+      "Local legal requirements, legal guardian involvement and enhanced safeguards",
+      "Only the photographer's consent",
+      "Only the modelling agency's consent"
+    ],
+    [
+      11,
+      "During a fitting, a long hem catches on the shoes. What should you do?",
+      "Tell the dresser and agree on a safe adjustment",
+      "Cut the sample yourself",
+      "Check the problem only during the public show"
+    ],
+    [
+      11,
+      "How can you organise a quick outfit change without unnecessary risk?",
+      "Lay out the outfits beforehand and check fastenings before entering",
+      "Replace preparation with maximum speed",
+      "Skip checking footwear and accessories"
+    ],
+    [
+      11,
+      "You missed the coordinator's entrance cue. What should you do?",
+      "Remain in a safe area and clarify the next steps",
+      "Run out and catch up with the group",
+      "Begin a new walk on your own initiative"
+    ],
+    [
+      11,
+      "Can you leave the venue immediately after your final entrance?",
+      "First confirm that work is finished and return the agreed items",
+      "Yes, even if you are still wearing the client's clothes",
+      "Yes, if you did not receive return instructions"
+    ],
+    [
+      12,
+      "How should a practice rehearsal of a full runway walk be assessed?",
+      "By stability, route repeatability and compliance with the brief",
+      "By the participant's body weight",
+      "By speed regardless of technique"
+    ],
+    [
+      12,
+      "A practice portfolio lacks a practical photograph. How should you record the outcome?",
+      "Honestly record that the skill has not been assessed and plan practice",
+      "Mark the skill as fully confirmed",
+      "Use someone else's photograph without permission"
+    ],
+    [
+      12,
+      "How can you check the quality of final styling?",
+      "By fit, coordination of details, comfort and compliance with the brief",
+      "By the number of items purchased",
+      "By resemblance to another model"
+    ],
+    [
+      12,
+      "What does this online academy's certificate confirm?",
+      "Completion of the educational course and its prescribed knowledge assessment",
+      "A state-recognised professional qualification",
+      "Guaranteed employment at a modelling agency"
+    ],
+    [
+      1,
+      "After stopping on the runway, you need to pose. How can you maintain stability?",
+      "Transfer your weight smoothly onto a stable base without locking your knees",
+      "Stop abruptly and hold your breath",
+      "Adopt a painful arch for visual effect"
+    ],
+    [
+      10,
+      "During a shoot, an action outside the agreed conditions is proposed. What should you do?",
+      "Stop, clarify the new conditions and freely decide whether to consent",
+      "Continue, treating earlier consent as universal",
+      "Agree to avoid discussion with the team"
+    ]
   ]
 }
