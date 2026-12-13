@@ -1,0 +1,288 @@
+{
+  "version": 1,
+  "language": "pt",
+  "ui": {
+    "Школа подготовки моделей · Подиум · Стиль · Профессиональный этикет": "Escola de formação de modelos · Passarela · Estilo · Etiqueta profissional",
+    "Для мужчин и женщин. Первый выпуск: русский язык. Остальные переводы будут добавлены по мере наполнения.": "Para homens e mulheres. As traduções são adicionadas por etapas.",
+    "Мой прогресс": "Meu progresso",
+    "Прогресс сохраняется только в этом браузере. Практические задания отмечаются самостоятельно; это не очная оценка навыков.": "O progresso é salvo apenas neste navegador. As tarefas práticas são registradas pelo próprio participante; não se trata de uma avaliação presencial de habilidades.",
+    "Браузер не разрешает сохранение прогресса: результаты будут доступны до закрытия страницы.": "O navegador não permite salvar o progresso: os resultados estarão disponíveis até o fechamento da página.",
+    "Учебная программа": "Programa de estudos",
+    "Модуль 1 · Подиум и дефиле": "Módulo 1 · Passarela e desfile",
+    "Цель: освоить устойчивую походку, безопасные повороты, позирование и действия при непредвиденных ситуациях.": "Objetivo: desenvolver uma caminhada estável, giros seguros, poses e respostas a situações inesperadas.",
+    "Старт": "Início",
+    "Проход": "Caminhada",
+    "Поза / поворот": "Pose / giro",
+    "Возвращение / выход": "Retorno / saída",
+    "Модуль 2 · Фотопозирование и мимика": "Módulo 2 · Poses fotográficas e expressões faciais",
+    "Цель: освоить работу с камерой, взглядом, выражением лица, светом и демонстрацией одежды.": "Objetivo: trabalhar com a câmera, o olhar, as expressões faciais, a iluminação e a apresentação das roupas.",
+    "Анфас": "De frente",
+    "Три четверти": "Três quartos",
+    "Профиль": "Perfil",
+    "Положение модели": "Posição do modelo",
+    "Модуль 3 · Стиль и гардероб": "Módulo 3 · Estilo e guarda-roupa",
+    "Цель: научиться подбирать одежду по назначению, посадке, дресс-коду и условиям съёмки, собирать совместимые комплекты без навязанных стандартов внешности.": "Objetivo: escolher roupas segundo a finalidade, o caimento, o código de vestimenta e as condições da sessão, e montar combinações compatíveis sem padrões de aparência impostos.",
+    "Задача": "Finalidade",
+    "Посадка": "Caimento",
+    "Комплект": "Conjunto",
+    "Проверка": "Verificação"
+  },
+  "modules": [
+    "Passarela e desfile",
+    "Poses fotográficas e expressões faciais",
+    "Estilo e guarda-roupa",
+    "Cores, tecidos e acessórios",
+    "Maquiagem",
+    "Cuidados pessoais e higiene",
+    "Trabalho em sessões de fotografia e filmagem",
+    "Portfólio e castings",
+    "Etiqueta profissional",
+    "Segurança e contratos",
+    "Trabalho em desfiles de moda",
+    "Formação prática final"
+  ],
+  "lessons": [
+    [
+      "Postura e posição neutra",
+      "Fique de pé com uma base estável, os pés aproximadamente à largura dos quadris e os joelhos sem travar. Alongue suavemente o corpo pelo topo da cabeça, relaxe os ombros e mantenha o queixo paralelo ao chão. Não arqueie a região lombar nem contraia o abdômen a ponto de sentir desconforto. A postura deve permitir respirar e mover-se livremente.",
+      "Diante de um espelho, mantenha a posição neutra por 20 segundos, dê cinco passos normais e retorne à posição. Repita três vezes. Pare se sentir dor.",
+      "Qual é a base de uma posição estável?",
+      [
+        "Ombros relaxados e apoio estável",
+        "Uma curvatura lombar exagerada",
+        "Joelhos completamente travados"
+      ],
+      0
+    ],
+    [
+      "Caminhada básica de passarela",
+      "Comece com calçados confortáveis em um piso plano e antiderrapante. Olhe para a frente, use um comprimento natural de passo e transfira o peso suavemente. Os pés podem se aproximar da linha central, mas não precisam cruzá-la: a estabilidade é mais importante que o efeito visual. O movimento dos braços depende das orientações do diretor.",
+      "Marque uma linha reta no chão. Percorra de 5 a 6 metros três vezes em ritmo confortável; filme-se de frente e avalie a estabilidade.",
+      "O que é mais importante ao aprender a caminhar na passarela?",
+      [
+        "O passo mais longo possível",
+        "Estabilidade e transferência suave do peso",
+        "Cruzar sempre os pés"
+      ],
+      1
+    ],
+    [
+      "Ritmo e velocidade",
+      "O ritmo do desfile é determinado pela música, pelo diretor e pela distância entre os participantes. Pratique primeiro sem música e depois com um ritmo regular. Não acelere para alcançar outro participante: mantenha uma distância segura e ajuste a velocidade gradualmente.",
+      "Percorra a mesma distância em duas velocidades confortáveis. Anote qual delas permite uma caminhada mais regular.",
+      "Como ajustar a velocidade durante um desfile?",
+      [
+        "Acelerar bruscamente",
+        "Olhar apenas para os pés",
+        "Gradualmente, mantendo distância segura"
+      ],
+      2
+    ],
+    [
+      "Braços, ombros e olhar",
+      "Deixe os braços se moverem naturalmente ou mantenha a posição exigida pelo visual. Evite pulsos tensos e punhos cerrados, a menos que façam parte da proposta artística. Olhe para um ponto escolhido, mantendo a percepção periférica dos obstáculos.",
+      "Grave duas caminhadas: uma com movimentos naturais dos braços e outra com os braços relaxados ao lado do corpo. Compare a tensão dos ombros.",
+      "Para onde dirigir o olhar?",
+      [
+        "Para a frente, mantendo a percepção do ambiente",
+        "Constantemente para o chão",
+        "Apenas para os espectadores ao lado"
+      ],
+      0
+    ],
+    [
+      "Parada e pose final",
+      "Encurte gradualmente os passos antes da marca, transfira o peso para uma base estável e faça a pose indicada. Não trave os joelhos nem prenda a respiração. A pose deve mostrar a roupa sem exigir uma curvatura dolorosa. Combine sua duração com o diretor.",
+      "Marque o ponto de chegada. Caminhe, pare por dois segundos e desfaça a pose. Repita cinco vezes com calçados confortáveis.",
+      "O que determina a pose final?",
+      [
+        "Uma curvatura profunda obrigatória",
+        "As orientações do desfile, a roupa e a estabilidade",
+        "A parada mais longa possível"
+      ],
+      1
+    ],
+    [
+      "Giros e mudanças de direção",
+      "Reduza a velocidade antes de girar, estabeleça um apoio estável e dê um passo na nova direção. Não torça o joelho sobre um pé imóvel. Aprenda a girar com salto apenas depois de conseguir fazê-lo com segurança em calçados baixos.",
+      "Faça três giros lentos de 90 e 180 graus em cada direção, reservando espaço livre suficiente.",
+      "Qual é a forma mais segura de aprender um giro?",
+      [
+        "Na velocidade máxima",
+        "Com uma torção brusca do joelho",
+        "Lentamente, dando passos e controlando o apoio"
+      ],
+      2
+    ],
+    [
+      "Calçados e saltos",
+      "Os calçados devem servir bem, prender o pé com segurança e ter solas intactas. Comece com calçados sem salto ou com salto baixo e estável. Aumentar a altura do salto é opcional. Verifique a superfície e os obstáculos; se sentir dor ou instabilidade, pare e troque de calçado.",
+      "Inspecione as solas e os fechos e dê alguns passos perto de um apoio estável. Não passe para calçados mais difíceis se perder o equilíbrio.",
+      "Quando se pode aumentar a dificuldade do exercício?",
+      [
+        "Quando a caminhada básica estiver estável e sem dor",
+        "Mesmo que os calçados escorreguem",
+        "Imediatamente, usando os saltos mais altos"
+      ],
+      0
+    ],
+    [
+      "Queda na passarela",
+      "Se cair, a segurança tem prioridade sobre a continuação do desfile. Não se levante automaticamente de um salto. Avalie seu estado; após impacto na cabeça, dor intensa, tontura, suspeita de lesão no pescoço ou incapacidade de apoiar o peso, não tente continuar e peça ajuda. Se não houver sinais de lesão e você se sentir estável, levante-se com calma, com auxílio da equipe se necessário, e siga suas orientações. Não pratique quedas intencionais.",
+      "Sem cair, ensaie verbalmente um cenário: parar, avaliar seu estado, pedir ajuda e avisar a pessoa responsável. Discuta onde se encontra a equipe do local.",
+      "O que fazer primeiro após uma queda?",
+      [
+        "Levantar-se imediatamente",
+        "Avaliar seu estado e pedir ajuda se necessário",
+        "Esconder a dor e terminar o desfile"
+      ],
+      1
+    ],
+    [
+      "Problemas com roupas e acessórios de cena",
+      "Antes de entrar, verifique os fechos, o comprimento da barra e a liberdade de movimento. Se a roupa ficar presa, não a puxe com força: pare e solte-a cuidadosamente ou peça ajuda à equipe. Se houver risco de queda ou exposição indesejada, interrompa a caminhada e siga o sinal combinado.",
+      "Com roupas comuns e seguras, pratique parar e sinalizar a necessidade de ajuda. Com um parceiro, discuta como sair da passarela se um calçado quebrar.",
+      "O que fazer se a barra ficar presa?",
+      [
+        "Continuar caminhando à força",
+        "Ignorar o obstáculo",
+        "Parar e remover o obstáculo com segurança ou pedir ajuda"
+      ],
+      2
+    ],
+    [
+      "Ensaio completo de passarela",
+      "Combine o percurso, as marcas, os intervalos, o ritmo, a pose e a saída para os bastidores. Percorra primeiro o trajeto sem espectadores. Após gravar, avalie postura, ritmo, estabilidade, giros e apresentação das roupas. Não avalie seu corpo pelo peso ou altura; avalie as habilidades aprendidas.",
+      "Complete a caminhada com calçados confortáveis: início, caminhada, parada, pose, giro e saída. Registre o resultado e identifique duas habilidades a melhorar.",
+      "O que é avaliado no ensaio final?",
+      [
+        "Controle dos movimentos, segurança e cumprimento das orientações",
+        "Peso e altura do participante",
+        "Apenas a velocidade da caminhada"
+      ],
+      0
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Câmera, ângulo e distância",
+      "O ângulo da câmera determina quais superfícies do rosto e da roupa ficam visíveis, enquanto a distância afeta a perspectiva. Ao fotografar muito de perto, o nariz e as partes mais próximas do corpo podem parecer maiores. Para um retrato neutro, comece com a câmera aproximadamente à altura dos olhos e a uma distância suficiente; recorte a imagem depois de escolher a distância. Use ângulos altos e baixos deliberadamente, conforme as orientações, e não como método universal de alterar a aparência.",
+      "Coloque o celular em um suporte estável. Faça três retratos com a mesma expressão: à altura dos olhos, um pouco acima e um pouco abaixo. Compare duas distâncias da câmera sem julgar a aparência como boa ou ruim. Anote as mudanças de perspectiva e de visibilidade das roupas.",
+      "O que altera principalmente a perspectiva facial?",
+      [
+        "A distância entre a câmera e o modelo",
+        "A cor do fundo",
+        "O nome do arquivo"
+      ],
+      0
+    ],
+    [
+      "Poses básicas de corpo inteiro",
+      "Comece com uma posição estável, joelhos relaxados e respiração livre. Transfira parte do peso para uma perna, deixando a outra disponível para um pequeno passo ou giro natural. A posição do tronco depende da roupa: de frente, mostra a simetria; um giro de três quartos revela o volume. Não adote posições dolorosas para uma fotografia.",
+      "Faça três fotografias de corpo inteiro: de frente, com o tronco girado em três quartos e com um pequeno passo à frente. Compare a visibilidade da silhueta da roupa e o equilíbrio.",
+      "Como escolher uma pose para um catálogo de roupas?",
+      [
+        "Arquear sempre o corpo ao máximo",
+        "Considerar a visibilidade da roupa, as orientações e a estabilidade",
+        "Ficar sempre sobre uma perna"
+      ],
+      1
+    ],
+    [
+      "Braços, mãos e interação com a roupa",
+      "As mãos devem favorecer a composição: tocar levemente um bolso, uma lapela ou um cinto, ou repousar naturalmente ao lado do corpo. Evite comprimir a pele, tensionar demais os dedos e cobrir detalhes importantes da roupa. Combine a posição das mãos com o fotógrafo e o estilista; não puxe tecidos delicados sem autorização.",
+      "Na mesma posição, experimente três formas de colocar as mãos: relaxadas para baixo, tocando levemente uma lapela e com uma mão perto de um bolso. Compare a visibilidade dos acessórios, das mãos e dos detalhes principais da roupa.",
+      "O que verificar ao posicionar as mãos?",
+      [
+        "Apenas o número de dedos no enquadramento",
+        "Que as mãos estejam sempre completamente escondidas",
+        "Que estejam relaxadas e não cubram detalhes essenciais"
+      ],
+      2
+    ],
+    [
+      "Posição da cabeça, pescoço e queixo",
+      "Mantenha o pescoço confortável. Uma pequena mudança no ângulo da cabeça afeta o contorno da mandíbula e a distribuição da luz. Primeiro olhe de frente para a câmera, depois vire levemente em direção à fonte de luz. Não estenda demais o pescoço nem incline a cabeça para trás por muito tempo. Considere a gola, as joias e o clima da imagem.",
+      "Faça cinco retratos: de frente, um pouco à direita, um pouco à esquerda, com o queixo ligeiramente elevado e ligeiramente abaixado. Compare a luz e a visibilidade da gola; exclua posições que causem desconforto.",
+      "Como mudar a posição da cabeça com segurança?",
+      [
+        "Com movimentos pequenos, confortáveis e sem tensão",
+        "Inclinando bruscamente a cabeça para trás",
+        "Estendendo o pescoço ao máximo"
+      ],
+      0
+    ],
+    [
+      "Olhar e direção dos olhos",
+      "O olhar pode ser dirigido à lente, a um ponto escolhido fora do quadro ou a um objeto com o qual você interage. O contato visual direto cria conexão com o espectador, enquanto olhar para o lado pode ajudar a contar uma história. Combine o ponto de atenção antes da sessão; não olhe diretamente para uma fonte de luz intensa e faça pausas se os olhos se cansarem.",
+      "Escolha três pontos: a lente, um objeto próximo a ela e um ponto lateral. Faça três imagens na mesma pose, mudando apenas o olhar. Descreva o clima de cada uma.",
+      "Como escolher a direção do olhar?",
+      [
+        "Olhar sempre para a lente",
+        "Conforme as orientações da imagem e a direção do fotógrafo",
+        "Olhar sempre diretamente para a lâmpada"
+      ],
+      1
+    ],
+    [
+      "Expressões faciais e visuais emocionais",
+      "Uma expressão neutra começa pelo relaxamento da mandíbula e da testa. Para sorrir, use um estímulo emocional natural sem sustentar o sorriso até a fadiga. A fotografia editorial pode exigir calma, determinação, alegria ou reflexão. Passe gradualmente de uma expressão a outra e evite exageros, salvo quando a proposta artística os exigir.",
+      "Faça quatro retratos: neutro, sorriso leve, confiante e pensativo. Relaxe o rosto entre os cliques. Escolha uma legenda que transmita cada estado de espírito.",
+      "Como passar de uma expressão a outra?",
+      [
+        "Contrair fortemente os músculos faciais",
+        "Nunca relaxar entre as fotos",
+        "Gradualmente, relaxando entre as tomadas"
+      ],
+      2
+    ],
+    [
+      "Poses sentadas e objetos de apoio",
+      "Certifique-se de que a cadeira, o banco ou outro objeto seja estável e destinado a suportar peso. Sente-se de forma controlada, apoie os pés e mantenha as costas confortáveis. Varie a rotação do tronco e a posição dos braços, verificando as dobras e a visibilidade da roupa. Não se apoie em cenários frágeis nem suba em móveis sem permissão.",
+      "Em uma cadeira estável, experimente três variantes: de frente, ligeiramente de lado e com um antebraço apoiado na coxa. Verifique como a posição das pernas e dos braços afeta a visibilidade da roupa.",
+      "O que fazer antes de usar um objeto de cena?",
+      [
+        "Verificar sua estabilidade e combinar o uso",
+        "Subir nele para fazer uma pose marcante",
+        "Presumir que todo objeto é seguro"
+      ],
+      0
+    ],
+    [
+      "Poses dinâmicas",
+      "Uma imagem dinâmica pode ser obtida com um pequeno passo, um giro suave, um movimento de braço ou do tecido. Combine o momento da captura e os limites do movimento. Comece lentamente; não corra em piso escorregadio nem salte sem preparação. Um movimento repetível ajuda o fotógrafo a capturar o momento certo.",
+      "Em uma área livre, dê cinco passos lentos, parando no mesmo ponto. Grave um vídeo curto ou uma sequência de imagens. Identifique a fase em que a roupa está mais visível e o movimento permanece controlado.",
+      "O que ajuda a criar uma imagem dinâmica repetível?",
+      [
+        "Movimentos bruscos e imprevisíveis",
+        "Um percurso combinado e um ritmo controlado",
+        "Mover-se sem considerar o espaço"
+      ],
+      1
+    ],
+    [
+      "Iluminação, sombras e apresentação da roupa",
+      "A luz suave e difusa reduz sombras duras, enquanto a luz direcional realça formas e texturas. Girar o corpo ou o rosto em relação à luz pode revelar ou esconder detalhes da roupa. Discuta o efeito desejado com o fotógrafo; não ajuste o equipamento por conta própria. Tenha atenção a cabos, suportes e equipamentos quentes.",
+      "Com luz natural difusa perto de uma janela, faça três fotografias: de frente para a janela, de lado e em ângulo. Compare as sombras e a visibilidade do tecido. Não olhe diretamente para o sol.",
+      "O que determina a posição do modelo em relação à luz?",
+      [
+        "Apenas a cor dos calçados",
+        "Uma regra fixa de sempre ficar de costas para a janela",
+        "As orientações da sessão, as sombras e a visibilidade dos detalhes"
+      ],
+      2
+    ],
+    [
+      "Sessão de teste e feedback profissional",
+      "Antes da sessão, combine a finalidade das imagens, as roupas, as poses aceitáveis, a publicação e os limites de interação. Mude um detalhe da pose de cada vez para comparar os resultados. Depois, avalie critérios técnicos: nitidez, composição, adequação às orientações, visibilidade da roupa e naturalidade dos movimentos. Recuse tarefas que violem os limites combinados.",
+      "Prepare uma minissérie de seis imagens: retrato, três quartos, corpo inteiro, sentada, dinâmica e detalhe da roupa. Escolha três segundo critérios técnicos e registre dois objetivos específicos para a próxima prática. Não publique imagens de outras pessoas sem consentimento.",
+      "O que caracteriza um feedback construtivo?",
+      [
+        "Comentários específicos sobre pose, iluminação e orientações",
+        "Julgamentos ofensivos sobre o corpo",
+        "Uma exigência para violar limites combinados"
+      ],
+      0
+    ]
+  ]
+}
