@@ -1,0 +1,384 @@
+{
+  "version": 1,
+  "language": "sv",
+  "modules": [
+    "Catwalk och modellgång",
+    "Fotoposering och ansiktsuttryck",
+    "Stil och garderob",
+    "Färg, tyger och accessoarer",
+    "Makeup",
+    "Personlig vård och hygien",
+    "Arbete vid fotograferingar",
+    "Portfolio och castings",
+    "Professionell etikett",
+    "Säkerhet och avtal",
+    "Arbete vid modevisningar",
+    "Avslutande praktisk träning"
+  ],
+  "lessons": [
+    [
+      "Kroppshållning och neutral ståställning",
+      "Stå stadigt med fötterna ungefär höftbrett isär och knäna lätt avspända. Sträck dig försiktigt uppåt genom hjässan, slappna av i axlarna och håll hakan parallell med golvet. Svanka inte överdrivet och dra inte in magen så mycket att det känns obehagligt. Hållningen ska göra det möjligt att andas och röra sig fritt.",
+      "Stå framför en spegel i neutral ställning i 20 sekunder, ta fem vanliga steg och återgå till ställningen. Upprepa tre gånger. Avbryt vid smärta.",
+      "Vad utgör grunden för en stabil ståställning?",
+      [
+        "Avslappnade axlar och stabilt stöd",
+        "Överdriven svank",
+        "Helt låsta knän"
+      ],
+      0
+    ],
+    [
+      "Grundläggande catwalkgång",
+      "Börja med bekväma skor på ett plant, halkfritt golv. Blicka framåt, ta naturligt långa steg och för över vikten mjukt. Fötterna kan närma sig mittlinjen men behöver inte korsas: stabiliteten är viktigare än den visuella effekten. Armrörelserna beror på regissörens instruktioner.",
+      "Markera en rak linje på golvet. Gå 5–6 meter längs linjen tre gånger i bekvämt tempo, filma dig framifrån och bedöm stabiliteten.",
+      "Vad är viktigast när man lär sig catwalkgång?",
+      [
+        "Så långa steg som möjligt",
+        "Stabilitet och mjuk viktöverföring",
+        "Att alltid korsa fötterna"
+      ],
+      1
+    ],
+    [
+      "Rytm och tempo",
+      "Visningens tempo bestäms av musiken, regissören och avståndet mellan deltagarna. Öva först utan musik och sedan till en jämn rytm. Öka inte farten för att hinna ikapp en annan deltagare: håll ett säkert avstånd och anpassa tempot gradvis.",
+      "Gå samma sträcka i två bekväma tempon. Notera vilket tempo som ger jämnast gång.",
+      "Hur bör tempot anpassas under en visning?",
+      [
+        "Öka farten plötsligt",
+        "Titta enbart på fötterna",
+        "Gradvis, med bibehållet säkerhetsavstånd"
+      ],
+      2
+    ],
+    [
+      "Armar, axlar och blick",
+      "Låt armarna röra sig naturligt eller håll dem i den position som looken kräver. Undvik spända handleder och knutna nävar om de inte ingår i den konstnärliga instruktionen. Rikta blicken mot en vald punkt och var samtidigt uppmärksam på hinder i periferin.",
+      "Spela in två gångsekvenser: en med naturliga armrörelser och en med armarna avslappnade längs sidorna. Jämför spänningen i axlarna.",
+      "Vart bör blicken riktas?",
+      [
+        "Framåt, med uppmärksamhet på omgivningen",
+        "Hela tiden mot golvet",
+        "Enbart mot åskådarna vid sidan"
+      ],
+      0
+    ],
+    [
+      "Stopp och slutpose",
+      "Förkorta stegen gradvis före markeringen, för över vikten till ett stabilt stöd och inta den angivna posen. Lås inte knäna och håll inte andan. Posen ska visa kläderna utan att kräva en smärtsam svank. Kom överens med regissören om hur länge den ska hållas.",
+      "Markera slutpunkten. Gå dit, stanna i två sekunder och lämna posen. Upprepa fem gånger i bekväma skor.",
+      "Vad avgör slutposen?",
+      [
+        "En obligatorisk djup svank",
+        "Visningens instruktioner, kläderna och stabiliteten",
+        "Ett så långt stopp som möjligt"
+      ],
+      1
+    ],
+    [
+      "Vändningar och riktningsbyten",
+      "Sakta ner före vändningen, säkerställ ett stabilt fotfäste och ta ett steg i den nya riktningen. Vrid inte knät över en stillastående fot. Öva vändningar i klackskor först när du kan utföra dem säkert i platta skor.",
+      "Gör tre långsamma vändningar på 90 och 180 grader åt vardera hållet med tillräckligt fritt utrymme.",
+      "Vilket är det säkrare sättet att lära sig en vändning?",
+      [
+        "I maximal hastighet",
+        "Med en kraftig vridning av knät",
+        "Långsamt, genom att ta steg och kontrollera stödet"
+      ],
+      2
+    ],
+    [
+      "Skor och klackar",
+      "Skorna ska passa, hålla foten stadigt och ha hela sulor. Börja med platta eller låga, stabila skor. Högre klackar är frivilliga. Kontrollera underlaget och eventuella hinder. Avbryt och byt skor om du upplever smärta eller instabilitet.",
+      "Kontrollera sulor och knäppningar och ta några steg nära ett stabilt stöd. Gå inte vidare till mer krävande skor om du tappar balansen.",
+      "När kan övningen göras svårare?",
+      [
+        "När grundgången är stabil och smärtfri",
+        "Även om skorna halkar",
+        "Omedelbart, med högsta möjliga klackar"
+      ],
+      0
+    ],
+    [
+      "Att falla på catwalken",
+      "Om du faller går säkerheten före fortsatt visning. Res dig inte automatiskt. Bedöm ditt tillstånd; efter ett slag mot huvudet, svår smärta, yrsel, misstänkt nackskada eller oförmåga att belasta kroppen ska du inte försöka fortsätta, utan kalla på hjälp. Om det inte finns tecken på skada och du känner dig stabil kan du resa dig lugnt, vid behov med personalens hjälp, och följa deras anvisningar. Öva inte avsiktliga fall.",
+      "Öva utan att falla ett muntligt scenario: stanna, bedöm ditt tillstånd, be om hjälp och informera ansvarig person. Diskutera var lokalens personal finns.",
+      "Vad ska du göra först efter ett fall?",
+      [
+        "Resa dig omedelbart",
+        "Bedöma ditt tillstånd och kalla på hjälp vid behov",
+        "Dölja smärtan och slutföra visningen"
+      ],
+      1
+    ],
+    [
+      "Problem med kläder och rekvisita",
+      "Kontrollera knäppningar, fållängd och rörelsefrihet före entrén. Om kläderna fastnar ska du inte dra hårt: stanna och lossa dem försiktigt eller be personalen om hjälp. Vid risk för fall eller oönskad exponering av kroppen ska du avbryta gången och följa den överenskomna signalen.",
+      "Öva i vanliga, säkra kläder på att stanna och signalera efter hjälp. Diskutera med en partner hur du lämnar catwalken om en sko går sönder.",
+      "Vad ska du göra om fållen fastnar?",
+      [
+        "Fortsätta gå med kraft",
+        "Ignorera hindret",
+        "Stanna och avlägsna hindret på ett säkert sätt eller be om hjälp"
+      ],
+      2
+    ],
+    [
+      "Fullständig catwalkrepetition",
+      "Kom överens om sträckan, markeringarna, avstånden, tempot, posen och utgången till backstage. Gå sträckan först utan åskådare. Bedöm efter inspelningen hållning, rytm, stabilitet, vändningar och presentationen av kläderna. Bedöm inte kroppen utifrån vikt eller längd, utan utvärdera de färdigheter du har lärt dig.",
+      "Genomför hela gången i bekväma skor: start, gång, stopp, pose, vändning och utgång. Dokumentera resultatet och välj två färdigheter att förbättra.",
+      "Vad bedöms i slutrepetitionen?",
+      [
+        "Rörelsekontroll, säkerhet och genomförande av uppdraget",
+        "Deltagarens vikt och längd",
+        "Enbart gånghastigheten"
+      ],
+      0
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Kamera, vinkel och avstånd",
+      "Kameravinkeln avgör vilka delar av ansiktet och kläderna som syns, medan avståndet påverkar perspektivet. Vid fotografering på mycket nära håll kan näsan och närmare kroppsdelar verka större. Börja för ett neutralt porträtt med kameran ungefär i ögonhöjd och på tillräckligt avstånd; beskär bilden efter att avståndet har valts. Använd höga och låga vinklar medvetet enligt uppdraget, inte som en universell metod att förändra utseendet.",
+      "Placera telefonen på ett stabilt stöd. Ta tre porträtt med samma ansiktsuttryck: i ögonhöjd, något högre och något lägre. Jämför två kameraavstånd utan att värdera utseendet som bra eller dåligt. Notera förändringar i perspektiv och klädernas synlighet.",
+      "Vad förändrar främst ansiktets perspektiv?",
+      [
+        "Avståndet mellan kamera och modell",
+        "Bakgrundens färg",
+        "Filnamnet"
+      ],
+      0
+    ],
+    [
+      "Grundläggande helkroppsposer",
+      "Börja med en stabil ställning, mjuka knän och fri andning. För över en del av vikten till ett ben så att det andra kan användas för ett litet steg eller en naturlig vändning. Bålens position beror på plagget: en frontal ställning visar symmetrin, medan en trekvartsvridning visar volymen. Inta inte smärtsamma ställningar för ett fotografi.",
+      "Ta tre helkroppsbilder: framifrån, med bålen vriden i trekvartsposition och med ett litet steg framåt. Jämför hur tydligt plaggens silhuett syns och hur stabil balansen är.",
+      "Hur väljer du en pose för en klädkatalog?",
+      [
+        "Svanka alltid så mycket som möjligt",
+        "Ta hänsyn till plaggens synlighet, instruktionerna och stabiliteten",
+        "Stå alltid på ett ben"
+      ],
+      1
+    ],
+    [
+      "Armar, händer och samspel med kläder",
+      "Händerna ska stödja kompositionen: vidrör lätt en ficka, ett kavajslag eller ett bälte, eller låt dem vila naturligt längs sidorna. Undvik att trycka ihop huden, spänna fingrarna överdrivet eller täcka viktiga plaggdetaljer. Kom överens om handplaceringen med fotografen och stylisten; dra inte i ömtåliga tyger utan tillåtelse.",
+      "Prova tre handpositioner i samma ställning: avslappnat nedåt, lätt mot ett kavajslag och med ena handen nära en ficka. Jämför synligheten av accessoarer, händer och viktiga plaggdetaljer.",
+      "Vad bör kontrolleras när du poserar med händerna?",
+      [
+        "Enbart antalet fingrar i bild",
+        "Att händerna alltid är helt dolda",
+        "Att händerna är avslappnade och inte täcker viktiga detaljer"
+      ],
+      2
+    ],
+    [
+      "Huvudets, nackens och hakans position",
+      "Håll nacken bekväm. En liten förändring av huvudvinkeln påverkar käklinjen och ljusets fördelning. Vänd dig först mot kameran och därefter något mot ljuskällan. Översträck inte nacken och luta inte huvudet bakåt under lång tid. Ta hänsyn till kragen, smyckena och bildens stämning.",
+      "Ta fem porträtt: rakt fram, något åt höger, något åt vänster, med hakan lite högre och lite lägre. Jämför ljus och kragens synlighet; uteslut positioner som orsakar obehag.",
+      "Hur förändrar du huvudets position säkert?",
+      [
+        "Med små, bekväma rörelser utan spänning",
+        "Genom att plötsligt luta huvudet bakåt",
+        "Genom att sträcka nacken så långt som möjligt"
+      ],
+      0
+    ],
+    [
+      "Blick och ögonens riktning",
+      "Blicken kan riktas direkt in i objektivet, mot en vald punkt utanför bilden eller mot ett föremål som du samspelar med. Direkt ögonkontakt skapar kontakt med betraktaren, medan en blick åt sidan kan bidra till berättelsen. Kom överens om blickpunkten före fotograferingen. Titta inte direkt in i en stark ljuskälla och ta pauser om ögonen blir trötta.",
+      "Välj tre punkter: objektivet, ett föremål nära det och en punkt åt sidan. Ta tre bilder med samma pose och ändra endast blicken. Beskriv stämningen i varje bild.",
+      "Hur bör blickens riktning väljas?",
+      [
+        "Alltid rakt in i objektivet",
+        "Enligt bildens instruktioner och fotografens vägledning",
+        "Alltid rakt in i lampan"
+      ],
+      1
+    ],
+    [
+      "Ansiktsuttryck och känslomässiga uttryck",
+      "Ett neutralt uttryck börjar med att käken och pannan slappnar av. Använd en naturlig känslomässig impuls för ett leende utan att hålla det tills du blir trött. Redaktionell modefotografering kan kräva lugn, beslutsamhet, glädje eller eftertänksamhet. Växla gradvis mellan uttrycken och undvik överdrifter om de inte krävs av det konstnärliga uppdraget.",
+      "Ta fyra porträtt: neutralt, lätt leende, självsäkert och eftertänksamt. Slappna av i ansiktet mellan bilderna. Välj en bildtext som förmedlar varje stämning.",
+      "Hur bör du växla mellan ansiktsuttryck?",
+      [
+        "Spänna ansiktsmusklerna kraftigt",
+        "Aldrig slappna av mellan bilderna",
+        "Gradvis, med avslappning mellan tagningarna"
+      ],
+      2
+    ],
+    [
+      "Sittande poser och stödjande föremål",
+      "Se till att stolen, bänken eller ett annat föremål är stabilt och avsett att bära vikt. Sätt dig kontrollerat, ge fötterna stöd och håll ryggen bekväm. Variera bålens vridning och armarnas position medan du kontrollerar veck och hur plagget syns. Luta dig inte mot ömtålig dekor och klättra inte upp på möbler utan tillåtelse.",
+      "Prova tre varianter på en stabil stol: rakt fram, lätt vriden och med ena underarmen vilande på låret. Kontrollera hur benens och armarnas positioner påverkar klädernas synlighet.",
+      "Vad bör du göra innan du använder rekvisita?",
+      [
+        "Kontrollera stabiliteten och komma överens om användningen",
+        "Ställa dig ovanpå den för en effektfull pose",
+        "Utgå från att varje föremål är säkert"
+      ],
+      0
+    ],
+    [
+      "Dynamisk posering",
+      "En dynamisk bild kan skapas med ett litet steg, en mjuk vändning, en armrörelse eller ett tyg i rörelse. Kom överens om fotograferingsögonblicket och rörelsens gränser. Börja långsamt; spring inte på hala golv och hoppa inte utan förberedelse. En upprepningsbar rörelse hjälper fotografen att fånga rätt ögonblick.",
+      "Ta fem långsamma steg på en fri yta och stanna vid samma punkt. Spela in en kort video eller bildserie. Identifiera den fas där plagget syns tydligast samtidigt som rörelsen är kontrollerad.",
+      "Vad bidrar till en upprepningsbar dynamisk bild?",
+      [
+        "Oförutsägbara, plötsliga rörelser",
+        "En överenskommen sträcka och kontrollerat tempo",
+        "Att röra sig utan hänsyn till utrymmet"
+      ],
+      1
+    ],
+    [
+      "Belysning, skuggor och presentation av kläder",
+      "Mjukt, diffust ljus minskar hårda skuggor, medan riktat ljus framhäver form och textur. Genom att vrida kroppen eller ansiktet i förhållande till ljuset kan du visa eller dölja en plaggdetalj. Diskutera önskad effekt med fotografen; justera inte utrustningen själv. Var uppmärksam på kablar, stativ och het utrustning.",
+      "Ta tre bilder i diffust dagsljus nära ett fönster: vänd mot fönstret, från sidan och i vinkel. Jämför skuggor och tygets synlighet. Titta inte direkt mot solen.",
+      "Vad avgör modellens position i förhållande till ljuset?",
+      [
+        "Enbart skornas färg",
+        "En fast regel om att alltid vara vänd bort från fönstret",
+        "Fotograferingsuppdraget, skuggorna och detaljernas synlighet"
+      ],
+      2
+    ],
+    [
+      "Testfotografering och professionell återkoppling",
+      "Kom före fotograferingen överens om bildernas syfte, kläder, godtagbara poser, publicering och gränser för samspel. Ändra en posedetalj i taget så att resultaten kan jämföras. Bedöm därefter tekniska kriterier: skärpa, komposition, överensstämmelse med uppdraget, klädernas synlighet och naturliga rörelser. Avböj uppgifter som strider mot överenskomna gränser.",
+      "Skapa en miniserie med sex bilder: porträtt, trekvart, helkropp, sittande, dynamisk och en plaggdetalj. Välj tre enligt tekniska kriterier och anteckna två konkreta mål för nästa övningstillfälle. Publicera inte andras bilder utan samtycke.",
+      "Vad räknas som konstruktiv återkoppling?",
+      [
+        "Konkreta kommentarer om pose, belysning och uppdrag",
+        "Kränkande omdömen om kroppen",
+        "Ett krav på att överträda överenskomna gränser"
+      ],
+      0
+    ]
+  ],
+  "styleLessons": [
+    [
+      "Personlig stil och klädselns syfte",
+      "Stil är ett system av val, inte ett krav på att följa trender. Börja med syftet: vardagskläder, casting, affärsmöte, modevisning eller fest. Ta hänsyn till klädkod, klimat, rörelse, personliga önskemål och budget. I modellarbete prioriteras det överenskomna kreativa konceptet, men det går inte före säkerhet eller personliga gränser.",
+      "Välj tre situationer: casting, kundmöte och kvällsevenemang. Lista för varje situation kraven på kläder, skor och komfort samt två passande klädkombinationer med plagg du redan äger.",
+      "Var börjar valet av klädsel?",
+      [
+        "Med att fastställa syftet och omständigheterna",
+        "Med att köpa det dyraste märket",
+        "Med att kopiera en godtycklig trendig look"
+      ],
+      0
+    ],
+    [
+      "Passform och mått",
+      "God passform innebär att plaggets snitt passar kroppen och den avsedda användningen. Ta mått med ett mjukt måttband utan att dra åt det och använd den aktuella tillverkarens storlekstabell. Kontrollera axelsömmar, rörelsefrihet kring bröst och höfter, linningens placering och ärmlängd. Storlekar motsvarar inte alltid varandra mellan märken; välj kläder utifrån passformen snarare än siffran på etiketten.",
+      "Mät ärmlängd, bröst, midja och höfter över tunna kläder eller använd måtten på ett välsittande plagg. Jämför med ett märkes storlekstabell. Kontrollera att du bekvämt kan sitta, lyfta armarna och gå.",
+      "Vad är viktigast när du väljer storlek?",
+      [
+        "Att alltid välja en mindre storlek",
+        "Passform, rörelsefrihet och tillverkarens storlekstabell",
+        "Att använda ett annat märkes storlek utan att prova"
+      ],
+      1
+    ],
+    [
+      "Silhuett och visuella proportioner",
+      "En silhuett är klädselns yttre kontur. Raka, figurnära, voluminösa och A-linjeformade snitt skapar olika intryck. Ytterplaggets längd, midjelinje, fickornas placering och kontrasterande gränser förändrar de upplevda proportionerna. Det finns ingen obligatorisk idealisk kroppstyp: välj den effekt som passar uppdraget utan att bedöma människors värde utifrån kroppsbyggnad.",
+      "Jämför två klädkombinationer med olika längd på ytterlagret och olika midjelinjer. Fotografera dem från samma avstånd. Beskriv hur konturen förändras utan att värdera kroppen.",
+      "Vad är en silhuett?",
+      [
+        "Namnet på en klädstorlek",
+        "Tygets pris",
+        "Klädselns yttre kontur"
+      ],
+      2
+    ],
+    [
+      "Basplagg och kapselgarderob",
+      "En kapselgarderob består av plagg som fungerar tillsammans och tillgodoser specifika behov. Börja med neutrala eller omtyckta färger som passar ihop, lämpliga under- och överdelar, ett extra lager och bekväma skor. Antalet plagg beror på livsstil, årstid och tvättmöjligheter. Du behöver inte köpa allt nytt: gå först igenom din befintliga garderob.",
+      "Välj två underdelar, tre överdelar och ett extra lager ur din garderob. Skapa minst fem kombinationer som faktiskt går att använda och notera vad som verkligen saknas.",
+      "Vad är syftet med en kapselgarderob?",
+      [
+        "Att skapa kombinerbara klädslar för de situationer du behöver",
+        "Att köpa identiska plagg från ett märke",
+        "Att utesluta alla starka färger"
+      ],
+      0
+    ],
+    [
+      "Casual och smart casual",
+      "Casual är avslappnad klädsel, medan smart casual kombinerar komfort med ett vårdat och genomtänkt utseende. Exempel är rena byxor eller lämpliga jeans, skjorta, stickade plagg, kavaj och skor som passar evenemanget. De specifika kraven beror på arrangören och kulturen; vid tvekan bör förväntningarna klargöras i förväg. Var uppmärksam på tygets, skornas och knäppningarnas skick.",
+      "Sätt ihop en casualklädsel och gör den till smart casual genom att byta ett eller två plagg. Förklara hur graden av formalitet förändrades och varför.",
+      "Vad kännetecknar smart casual?",
+      [
+        "Obligatorisk smoking",
+        "En kombination av avslappnad komfort och ett vårdat, lämpligt utseende",
+        "Fullständig avsaknad av regler"
+      ],
+      1
+    ],
+    [
+      "Affärsmässiga och formella klädkoder",
+      "Business formal kräver oftast en mer strukturerad och samordnad klädsel än business casual. Black tie och white tie anger olika grader av formell kvällsklädsel, inte enbart svarta eller vita kläder. Läs alltid inbjudan och klargör värdens krav. Ta hänsyn till kulturella normer och likvärdiga alternativ utan att påtvinga könsstereotyper.",
+      "Tänk dig tre fiktiva inbjudningar: business casual, business formal och black tie. Beskriv lämplig klädsel, skor och en fråga till arrangören som kan förebygga ett misstag.",
+      "Var bör kraven på formell klädsel kontrolleras?",
+      [
+        "Enbart på sociala medier",
+        "Genom färgen på evenemangets logotyp",
+        "I inbjudan och med arrangören"
+      ],
+      2
+    ],
+    [
+      "Lager på lager och säsongsanpassad klädsel",
+      "Lager hjälper till att anpassa kläder efter temperaturen och förändrar silhuetten. Ett baslager ger komfort, ett mellanlager kan hålla kvar värmen och ett ytterlager skyddar vid behov mot vind och nederbörd. Kontrollera att lagren inte begränsar rörelsefriheten eller skapar oönskade veck. Välj lämpliga lätta material i varmt väder och undvik överhettning för utseendets skull.",
+      "Sätt ihop kläder för en sval morgon och en varmare dag. Lägg till ett lager som kan tas av och kontrollera rörelsefriheten i varje variant.",
+      "Vad är huvudsyftet med säsongsanpassade klädlager?",
+      [
+        "Att anpassa sig till omständigheterna och behålla komforten",
+        "Att alltid bära tre tjocka lager",
+        "Att dölja varje kroppsform"
+      ],
+      0
+    ],
+    [
+      "Skor och samordning av klädsel",
+      "Skorna ska passa aktiviteten, underlaget, klädkoden och fotens form. Stabilitet och komfort är viktiga vid långvarigt stående eller gående; kom överens med stylisten om den visuella effekten vid fotografering. Kontrollera sulor, knäppningar och möjliga skav. Uthärda inte smärta för klädselns skull och ta med reservskor till långa visningar.",
+      "Välj skor för en promenadsträcka, ett affärsevenemang och en studiofotografering. Kontrollera stabilitet, samordning med kläderna och lämplighet för respektive situation.",
+      "Hur bör skor väljas för ett långt evenemang?",
+      [
+        "Enbart efter klackhöjd",
+        "Efter komfort, stabilitet och evenemangets krav",
+        "Efter någon annans skostorlek"
+      ],
+      1
+    ],
+    [
+      "Provning, förberedelse och klädvård",
+      "Prova hela klädseln med de avsedda skorna och lämpliga underplagg. Kontrollera passformen i rörelse, att plagget inte blir genomskinligt i aktuell belysning, sömmarnas skick, fläckar och knäppningar. Läs skötselråden före behandling; använd inte samma tvätt- eller stryktemperatur för alla tyger. Ändra andras kläder eller designers provplagg endast med ansvarig persons tillåtelse.",
+      "Förbered en klädsel för fotografering: granska sömmarna, testa rörelsefriheten, rengör skorna, läs skötselråden och gör en lista över reservmaterial.",
+      "Vad ska du göra innan du stryker ett obekant tyg?",
+      [
+        "Alltid använda den högsta temperaturen",
+        "Ignorera symbolerna på etiketten",
+        "Kontrollera skötselråden och lämplig inställning"
+      ],
+      2
+    ],
+    [
+      "Att skapa en komplett klädsel och utvärdera resultatet",
+      "Bygg upp klädseln från syfte till detaljer: avsedd användning, silhuett, passform, färg, skor, accessoarer och praktisk funktion. En uttrycksfull accent bidrar ofta till visuell tydlighet men är inte obligatorisk. Modellen ska framhäva kundens plagg, inte överskugga det med irrelevanta detaljer. Återkopplingen ska handla om hur klädseln motsvarar uppdraget, inte om personens utseende.",
+      "Skapa två klädslar: en neutral castinglook och en uttrycksfull redaktionell look. Förklara fem val för vardera och kontrollera passform, rörelsefrihet och lämplighet för uppdraget. Notera en förbättring.",
+      "Vilka kriterier används för att bedöma en färdig professionell klädsel?",
+      [
+        "Lämplighet för uppdraget, passform och samordning av detaljer",
+        "Enbart klädernas pris",
+        "Personens vikt"
+      ],
+      0
+    ]
+  ]
+}
