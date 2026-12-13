@@ -660,5 +660,249 @@
       ],
       0
     ]
+  ],
+  "makeupLessons": [
+    [
+      "Hautvorbereitung vor dem Make-up",
+      "Stimme vor Beginn den Look, Inhaltsstoffe, bekannte Kosmetikreaktionen und Grenzen des Models ab. Wasche die Hände, reinige die Haut sanft mit einem vertrauten Produkt, trage eine geeignete Feuchtigkeitspflege auf und lass sie einziehen. Primer ist optional und ersetzt keine Pflege. Experimentiere unmittelbar vor Aufnahmen nicht mit neuen aggressiven Produkten. Trage auf verletzter oder gereizter Haut keine dekorative Kosmetik ohne fachliche Empfehlung auf. Bei Brennen das Produkt absetzen.",
+      "Plane am eigenen Gesicht oder auf einem Facechart die Vorbereitung eines Tagesshootings. Prüfe Etiketten und Haltbarkeit; unterscheide notwendige und optionale Schritte.",
+      "Wie bereitet man die Haut vor?",
+      [
+        "Sanfte Reinigung, passende Feuchtigkeitspflege und saubere Hände",
+        "Obligatorisches intensives Peeling vor der Schau",
+        "Alle neuen Produkte gleichzeitig auftragen"
+      ],
+      0
+    ],
+    [
+      "Werkzeuge, Arbeitsplatz und Hygiene",
+      "Teile die Arbeitsfläche in einen sauberen Bereich und einen Bereich für benutzte Materialien. Reinige Pinsel und wiederverwendbare Werkzeuge zwischen Models nach Herstellerangaben und professionellen Hygieneregeln. Verwende für Mascara und Lippenprodukte Einmalapplikatoren, ohne benutzte Applikatoren erneut einzutauchen. Entnimm Cremeprodukte mit sauberem Spatel auf eine separate Palette. Teile keine persönlichen Augenprodukte und benutze keine Kosmetik mit verändertem Geruch oder Konsistenz. Arbeite mit Zustimmung des Models.",
+      "Bereite eine saubere Arbeitsfläche vor, bestimme den Ablageplatz benutzter Werkzeuge und ordne Pinsel nach Funktion. Zeige auf einer Übungspalette die hygienische Entnahme eines Cremeprodukts ohne erneuten Kontakt zum Behälter.",
+      "Wie verwendet man gemeinsame Mascara bei mehreren Models sicherer?",
+      [
+        "Eine Bürste für alle",
+        "Je ein neuer Einmalapplikator ohne erneutes Eintauchen",
+        "Benutzten Applikator abwischen und zurückstecken"
+      ],
+      1
+    ],
+    [
+      "Foundation und Farbtonwahl",
+      "Foundation gleicht den optischen Hautton aus, muss die natürliche Hautstruktur aber nicht vollständig verdecken. Wähle den Ton unter Berücksichtigung von Gesicht, Hals und sichtbarer Haut; prüfe den Übergang bei neutralem Licht. Unterton und Helligkeit sind verschiedene Eigenschaften. Trage kleine Mengen in dünnen Schichten von der Gesichtsmitte nach außen auf und verblende die Ränder. Die Deckkraft richtet sich nach Briefing und Vorlieben des Models. Vermeide einen sichtbaren Rand am Kiefer.",
+      "Vergleiche auf eigener Haut bei bekannt guter Verträglichkeit oder einem Facechart zwei ähnliche Töne. Trage dünne Proben auf und beurteile sie bei gleichem Licht. Übe das Verblenden auf dem Chart.",
+      "Wo prüft man den Foundation-Übergang?",
+      [
+        "Nur auf dem Flaschendeckel",
+        "Nur auf dem Handrücken",
+        "Am Übergang zwischen Gesicht und Hals bei geeignetem Licht"
+      ],
+      2
+    ],
+    [
+      "Concealer, Farbkorrektur und Fixierung",
+      "Verwende Concealer lokal, wenn zusätzliche Deckkraft gefragt ist. Farbkorrektoren nur sparsam an den nötigen Stellen verwenden; der Ton richtet sich nach Hautfarbtiefe und konkreter Farbabweichung. Bedecke nicht unnötig das ganze Gesicht dick. Trage Puder dünn auf Stellen auf, an denen Glanz reduziert oder Cremeprodukte fixiert werden sollen. Prüfe die Wirkung im Testbild: Zu viel Produkt kann Hautstruktur und Falten betonen.",
+      "Trage auf einem Facechart wenig Concealer lokal auf, verblende die Ränder und vergleiche eine dünne mit einer dicken Puderschicht. Beschreibe Unterschiede bei direktem und seitlichem Licht.",
+      "Wie verwendet man Concealer?",
+      [
+        "Lokal in benötigter Menge mit verblendeten Rändern",
+        "Obligatorisch dick auf dem ganzen Gesicht",
+        "Nur als Ersatz für alle Pflegeprodukte"
+      ],
+      0
+    ],
+    [
+      "Rouge, Contouring und Highlighter",
+      "Contouring erzeugt optische Tiefe durch Helligkeitsunterschiede, Highlighter betont durch Lichtreflexion, Rouge setzt einen Farbakzent. Platzierung hängt von Gesichtsform, Licht, Konzept und Vorlieben ab; es gibt kein allgemeingültiges Schema. Nimm wenig Produkt auf, verblende und kontrolliere das Gesicht frontal und seitlich. Schimmer kann auf dem Laufsteg oder bei Blitzlicht Reflexe verstärken; teste vorher.",
+      "Markiere auf einem Papier-Facechart drei Bereiche für Schatten, Farbe und Licht. Erstelle einen sanften Tageslook und einen ausdrucksstärkeren Bühnenlook. Erkläre die unterschiedliche Platzierung.",
+      "Was bestimmt die Contouring-Platzierung?",
+      [
+        "Ein verpflichtendes identisches Schema für alle",
+        "Künstlerisches Ziel, Gesichtszüge und Licht",
+        "Nur der Produktpreis"
+      ],
+      1
+    ],
+    [
+      "Augen-Make-up und Augenbrauen",
+      "Beginne mit vereinbarter Form und sauberen Werkzeugen. Für einen sanften Look eignen sich ein neutraler Lidton und ein dunklerer Ton außen mit fließendem Übergang. Forme Brauen in natürlicher Wuchsrichtung entsprechend dem Briefing. Verwende am Auge nur dafür bestimmte Produkte. Schminke keine gereizten Augen und benutze keine fremden persönlichen Produkte. Künstliche Wimpern sind optional; beachte Kleber- und Anwendungshinweise und stoppe bei unangenehmer Reaktion.",
+      "Zeichne auf einem Augen-Chart einen sanften Übergang zweier Töne und eine Brauenform nach Wuchsrichtung. Vergleiche eine neutrale und eine kontrastreichere Version für ein Tagesporträt.",
+      "Welche Produkte dürfen am Auge verwendet werden?",
+      [
+        "Beliebige Körperfarben",
+        "Beliebiger Bastelglitter",
+        "Dafür vorgesehene Produkte"
+      ],
+      2
+    ],
+    [
+      "Lippen-Make-up und Ausgewogenheit",
+      "Prüfe die Lippenfarbe im Zusammenhang mit der restlichen Palette. Bei Bedarf vertraute Lippenpflege auftragen und Überschuss abtupfen. Lipliner kann Kontur und Farbhalt unterstützen, wenn der Look es verlangt. Trage Lippenstift oder Gloss mit sauberem Werkzeug auf; bei mehreren Models Produkt separat entnehmen. Eine kräftige Farbe kann alleiniger Akzent sein; ausdrucksstarke Augen und Lippen sind bei passendem Konzept ebenfalls möglich.",
+      "Erstelle drei Lippen-Charts: neutral, kräftig matt und mäßig glänzend. Kombiniere jeweils ein beispielhaftes Augen-Make-up und ein passendes Aufnahmeszenario.",
+      "Wie wählt man die Intensität der Lippenfarbe?",
+      [
+        "Nach Konzept, Palette und Vorlieben des Models",
+        "Immer nach der Taschenfarbe",
+        "Immer nur farblose Produkte wählen"
+      ],
+      0
+    ],
+    [
+      "Tages-, Business- und natürliches Herren-Make-up",
+      "Tages- und Business-Make-up setzt oft auf wenige Produkte, natürliche Struktur und Kontrolle unerwünschten Glanzes. Für einen natürlichen Herrenlook vor der Kamera sind lokale Tonkorrektur, leichter Puder und gepflegte Brauen mit Zustimmung möglich. Diese Techniken eignen sich für alle Geschlechter; das Briefing bestimmt die Intensität. Bei Bart vermeide sichtbare Foundation-Rückstände an Haaren und prüfe den Halsübergang. Make-up ist keine Voraussetzung für gepflegtes Aussehen.",
+      "Erstelle zwei Look-Charts: Businessporträt bei Tageslicht und natürlicher Herrenkatalog. Wähle nötige Produkte, Korrekturbereiche und Kriterien für ein natürliches Ergebnis.",
+      "Was ist bei natürlichem Kamera-Make-up wichtig?",
+      [
+        "Obligatorische vollständige Hautabdeckung",
+        "Briefingtreue und nahtlose Übergänge",
+        "Möglichst kräftige Akzente für alle"
+      ],
+      1
+    ],
+    [
+      "Abend-, Laufsteg- und Kamera-Make-up",
+      "Abendlooks können stärkere Kontraste oder Akzente enthalten. Stimme Laufsteg-Make-up mit dem Designteam ab, berücksichtige Zuschauerabstand, Licht und Konzept. Nahaufnahmen erfordern sorgfältiges Verblenden; Bühnenlicht verändert Farben und Reflexe. Trage nicht automatisch mehr Make-up auf, sondern prüfe im Testbild unter tatsächlichen Bedingungen. Bereite persönliche Auffrischungsprodukte vor; schminke die Augen nicht in Eile oder Bewegung.",
+      "Erstelle drei Papier-Charts: Abend, Laufsteg und Nahaufnahme. Lege jeweils Hauptakzent, Deckkraft und Lichtkontrolle fest.",
+      "Wie bestimmt man die Intensität des Laufsteg-Make-ups?",
+      [
+        "Immer die doppelte Kosmetikmenge",
+        "Nur nach Tageslicht",
+        "Nach Konzept, Beleuchtung und Testaufnahmen"
+      ],
+      2
+    ],
+    [
+      "Abschluss, Abschminken und Praxis",
+      "Prüfe vor Aufnahmen den Look im vorgesehenen Licht, Foundationränder, Wimpernlinie, Lippen und Details. Frage nach Komfort. Korrigiere während der Schau nur nötige Stellen mit sauberen Werkzeugen. Entferne Kosmetik danach mit geeignetem Produkt nach Anleitung ohne Reiben empfindlicher Stellen; reinige Werkzeuge, entsorge Einmalmaterial und säubere den Arbeitsplatz. Bei ausgeprägter oder anhaltender Reaktion Produkt absetzen und gegebenenfalls medizinische Hilfe suchen. Beurteile Technik, Hygiene und Look statt Aussehen der Person.",
+      "Plane ein vollständiges Katalog- oder Laufsteg-Make-up: Briefing, saubere Werkzeuge, fünf Schritte, Lichtkontrolle, Auffrischung, Entfernung und Reinigung. Übe auf einem Chart oder mit vertrauten Produkten an dir. Notiere zwei Verbesserungen.",
+      "Was gehört zum professionellen Abschluss?",
+      [
+        "Lookkontrolle, Komfort, sicheres Abschminken und Hygiene",
+        "Nur ein Ergebnisfoto",
+        "Benutzte Werkzeuge für das nächste Model liegen lassen"
+      ],
+      0
+    ]
+  ],
+  "groomingLessons": [
+    [
+      "Tägliche Hygiene und berufliche Vorbereitung",
+      "Persönliche Hygiene unterstützt den Komfort von Model und Team bei engem Kontakt. Dusche regelmäßig, wechsle verschmutzte oder nach intensiver Aktivität getragene Wäsche und Kleidung, wasche Hände vor Gesichtspflege und nach dem Toilettengang. Wähle Deo nach Verträglichkeit und Vorgaben; starke Düfte können empfindliche Kollegen stören. Überdecke Schmutz nicht mit Parfüm. Informiere bei Symptomen ansteckender Erkrankungen den Veranstalter und vereinbare eine Verschiebung, statt Risiken zu verheimlichen.",
+      "Erstelle eine persönliche Checkliste: saubere Kleidung, Ersatzwäsche, Pflegeprodukte, Tücher und sauberer Kamm. Bestimme Aufgaben zu Hause und vor dem Aufbruch.",
+      "Was ist bei Teamarbeit besonders wichtig?",
+      [
+        "Sauberkeit, Komfort und Respekt",
+        "Möglichst starkes Parfüm",
+        "Persönliche Pflegeartikel gemeinsam nutzen"
+      ],
+      0
+    ],
+    [
+      "Grundlegende Gesichtspflege",
+      "Grundpflege umfasst sanfte Reinigung, Feuchtigkeit nach Bedarf und Sonnenschutz bei UV-Exposition. Wähle Produkte nach Verträglichkeit statt Werbung. Reibe die Haut nicht bis zur Rötung und führe vor wichtigen Aufnahmen nicht mehrere neue Wirkstoffe ein. Bei anhaltenden Reizungen, Ausschlägen oder schmerzhaften Hautveränderungen dermatologische Beratung einholen. Normale Hautstruktur, Poren und individuelle Merkmale sind keine beruflichen Mängel.",
+      "Notiere deine übliche Morgen- und Abendpflege. Prüfe Haltbarkeit und markiere unverträgliche Produkte. Plane einen einfachen Aufnahmetag ohne unbekannte Behandlungen.",
+      "Was tun bei anhaltender Kosmetikreizung?",
+      [
+        "Produkt häufiger anwenden",
+        "Verdächtiges Produkt absetzen und bei Bedarf ärztlich abklären",
+        "Mit dickem Make-up verdecken und fortfahren"
+      ],
+      1
+    ],
+    [
+      "Sonnenschutz und Außenaufnahmen",
+      "Berücksichtige draußen UV-Strahlung, Hitze, Kälte, Wind und Arbeitsdauer. Nutze Schatten, geeignete Kleidung und Breitband-Sonnenschutz mit LSF 30 oder höher auf unbedeckter Haut nach Anleitung. Bei längerer Exposition ist meist etwa alle zwei Stunden sowie nach starkem Schwitzen oder Schwimmen erneutes Auftragen nach Etikett nötig. Stimme Pausen und Schutz mit dem Styling ab. Strebe keinen Sonnenbrand oder Bräune für einen Look an.",
+      "Plane drei Stunden Außenaufnahmen: Schatten, Trinkwasser, Pausenkleidung und erneuten Sonnenschutz. Entwickle eine Alternative bei Extremwetter.",
+      "Wie organisiert man Schutz bei langen Aufnahmen in der Sonne?",
+      [
+        "Einmal morgens auftragen",
+        "Schatten für Bräune vermeiden",
+        "Sonnenschutz, Schatten, Kleidung und erneutes Auftragen kombinieren"
+      ],
+      2
+    ],
+    [
+      "Haar- und Kopfhautpflege",
+      "Die Waschhäufigkeit hängt von Kopfhaut, Haartyp, Aktivität und Produkten ab. Shampoo hauptsächlich auf die Kopfhaut, Conditioner nach Anleitung und Haarbedarf auftragen. Entwirre sanft mit möglichst geringer Zugbelastung und unter Berücksichtigung der Haarstruktur. Lockiges Haar kann andere Techniken benötigen als glattes. Teile Kämme nicht ohne Reinigung. Bei anhaltendem Juckreiz, Schmerzen oder Kopfhautschäden fachlichen Rat einholen.",
+      "Bereite ein persönliches Haarpflegeset vor. Vergleiche anhand der Produktanleitungen zwei Haartypen und plane den Erhalt natürlicher Struktur beim Shooting.",
+      "Wovon hängt die Waschhäufigkeit ab?",
+      [
+        "Von Kopfhaut, Haar und Lebensstil",
+        "Von einer universellen Regel für alle",
+        "Nur von der Haarlänge"
+      ],
+      0
+    ],
+    [
+      "Frisuren, Hitzeschutz und Zusammenarbeit mit Styling",
+      "Stimme Ergebnis, Haarzustand und erlaubte Verfahren ab. Wähle bei Föhn, Glätteisen und Lockenstab eine passende moderate Temperatur und befolge Geräte- und Hitzeschutzhinweise. Berühre die Haut nicht mit heißen Werkzeugen und nutze gewöhnliche Glätteisen nicht auf nassem Haar. Vermeide übermäßig straffe Frisuren und anhaltenden schmerzhaften Zug. Schnitt, Färbung und wesentliche Veränderungen erfordern vorherige freiwillige Zustimmung.",
+      "Entwirf zwei Frisuren auf Papier: neutral fürs Casting und ausdrucksstark für den Laufsteg. Notiere Werkzeuge, sichere Alternativen zu Hitze und zustimmungspflichtige Verfahren.",
+      "Was ist vor einer wesentlichen Frisuränderung erforderlich?",
+      [
+        "Nur die Anweisung eines beliebigen Mitarbeiters",
+        "Vorherige freiwillige Zustimmung des Models",
+        "Nichts, wenn das Shooting begonnen hat"
+      ],
+      1
+    ],
+    [
+      "Hand-, Nagel- und Fußpflege",
+      "Saubere Hände und gepflegte Nägel sind besonders bei Werbenahaufnahmen wichtig. Stimme Länge und Gestaltung ab; natürliche unlackierte Nägel sind ebenfalls möglich. Schneide Nagelhaut nicht tief ein und benutze keine unhygienischen Werkzeuge. Verdecke schmerzhafte oder auffällige Veränderungen nicht mit Lack anstelle einer fachlichen Abklärung. Prüfe für den Laufsteg Füße, Scheuerstellen und Schuhkomfort; bringe saubere Socken und Ersatzschuhe mit.",
+      "Kontrolliere Hände, Nägel und Schuhe. Bereite ein sicheres Pflegeset vor und entwirf zwei Nagellooks für Werbeaufgaben. Führe keine verletzenden Verfahren durch.",
+      "Was tun bei scheuernden Schuhen vor der Schau?",
+      [
+        "Schmerz bis zum Ende ignorieren",
+        "Noch engere Schuhe wählen",
+        "Zuständige Person informieren und Schuhe wechseln oder sicher anpassen"
+      ],
+      2
+    ],
+    [
+      "Mundhygiene und frischer Atem",
+      "Putze regelmäßig zweimal täglich mit fluoridhaltiger Zahnpasta und reinige Zahnzwischenräume geeignet. Nimm bei langen Arbeitstagen Wasser mit und behalte normale Mahlzeiten bei. Atemerfrischer ersetzen weder Hygiene noch zahnärztliche Behandlung. Verwende für ein dringendes Shooting keine aggressiven selbstgemachten Bleichmischungen. Bei anhaltendem Mundgeruch, Blutungen oder Schmerzen zum Zahnarzt. Der Zahnzustand rechtfertigt keine Demütigung.",
+      "Stelle ein kleines persönliches Set für lange Arbeitstage zusammen und notiere Morgen- und Abendhygiene. Plane einen geeigneten Ort zur Nutzung ohne Verunreinigung der Arbeitsfläche.",
+      "Was ist die Grundlage nachhaltiger Mundhygiene?",
+      [
+        "Regelmäßiges Putzen, Zwischenraumreinigung und nötige Zahnpflege",
+        "Nur Kaugummi",
+        "Tägliche aggressive Bleichverfahren"
+      ],
+      0
+    ],
+    [
+      "Düfte, Körperpflege und Grenzen",
+      "Wähle Körperpflege nach Verträglichkeit und Arbeitsbedingungen. Duft sollte dezent sein oder entfallen, wenn der Arbeitsort Duftfreiheit verlangt. Körperhaarentfernung ist persönlich; spezielle Lookanforderungen sind vorher ohne Zwang zu besprechen. Führe keine unbekannten potenziell verletzenden Behandlungen unmittelbar vor dem Shooting durch. Organisiere Umkleiden und Körperpflege unter Wahrung der Privatsphäre und Zustimmung. Unerwünschte Berührung kann gestoppt werden.",
+      "Betrachte ein kleines duftfreies Studio und eine Anprobe mit Bedarf an Privatsphäre. Formuliere respektvolle Sätze zur Abstimmung und Ablehnung unerwünschter Verfahren.",
+      "Wie vereinbart man Pflege, die persönliche Grenzen betrifft?",
+      [
+        "Zustimmung voraussetzen",
+        "Vorher besprechen und freiwillige Zustimmung einholen",
+        "Trotz Unbehagen auf Durchführung bestehen"
+      ],
+      1
+    ],
+    [
+      "Schlaf, Erholung und Ernährung am Arbeitstag",
+      "Ausreichender Schlaf, regelmäßige normale Mahlzeiten, Trinkwasser und Pausen unterstützen gute Arbeit. Lange Tage im Stehen verlangen Ruhegelegenheiten, bei Hitze auch Kühlung und Wasser. Nutze kein Hungern, Entwässern, Abführmittel, Diuretika oder extreme Gewichtsänderungen fürs Casting. Besprich Mahlzeiten und Pausen; bei deutlicher Schwäche, Schwindel oder anderen Warnzeichen Arbeit stoppen und Hilfe suchen. Gesundheit darf nicht der Optik geopfert werden.",
+      "Plane einen realistischen Aufnahmetag mit normalen Mahlzeiten, Wasser, Ruhezeiten und Anfahrt. Bestimme eine Kontaktperson bei Unwohlsein. Setze keine Abnehmziele in dieser Übung.",
+      "Wie bereitet man sich auf lange Arbeitstage vor?",
+      [
+        "Absichtlich weniger trinken",
+        "Alle Mahlzeiten auslassen",
+        "Schlaf, Mahlzeiten, Wasser und Pausen sicherstellen"
+      ],
+      2
+    ],
+    [
+      "Persönliches Modelset und Abschlussvorbereitung",
+      "Teile Vorbereitung in drei Phasen: am Vortag Briefing, Zeit, Bedingungen und benötigte Dinge bestätigen; morgens vertraute Pflege durchführen sowie Kleidung und Set prüfen; am Set Frisur, Make-up, Umkleide und Pausen abstimmen. Das Set kann sauberen Kamm, persönliche Hygieneprodukte, Wasser, Ersatzkleidung und Schuhe, Tücher und individuelle Materialien enthalten. Verwende keine Arzneimittel oder fremden Produkte ohne Bedarf und entsprechende Anweisungen. Nach der Arbeit abschminken, Materialien reinigen, Set auffüllen und ausruhen.",
+      "Erstelle eine Checkliste für Katalogshooting und Außenschau: Vorbereitung zu Hause, Tascheninhalt, Handlungen am Set und Pflege danach. Prüfe Privatsphäre, Sicherheit, Hygiene und Erholung.",
+      "Wie bewertet man die allgemeine Bereitschaft eines Models?",
+      [
+        "Nach Briefingtreue, Hygiene, Komfort und Sicherheit",
+        "Nur nach Aussehen und Gewicht",
+        "Nach der Anzahl teurer Kosmetikprodukte"
+      ],
+      0
+    ]
   ]
 }
