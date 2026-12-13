@@ -47,7 +47,24 @@
     "Вода и отдых": "Su ve dinlenme",
     "После работы": "İşten sonra",
     "Снятие макияжа": "Makyaj temizleme",
-    "Восстановление": "Toparlanma"
+    "Восстановление": "Toparlanma",
+    "Модуль 7 · Работа на съёмках": "Modül 7 · Çekimlerde çalışma",
+    "Цель: понимать задачи фотосъёмок и видео, работать по брифу, взаимодействовать с командой и безопасно выполнять профессиональные задания.": "Amaç: fotoğraf ve video çekimi görevlerini anlamak, brife uymak, ekiple çalışmak ve profesyonel görevleri güvenle yerine getirmek.",
+    "Бриф": "Brif",
+    "Цель / границы": "Amaç / sınırlar",
+    "Подготовка": "Hazırlık",
+    "Образ / время": "Görünüm / zamanlama",
+    "Съёмка": "Çekim",
+    "Кадр / дубль": "Kare / tekrar çekimi",
+    "Завершение": "Tamamlama",
+    "Вещи / права": "Eşyalar / haklar",
+    "Модуль 8 · Портфолио и кастинги": "Modül 8 · Portföy ve seçmeler",
+    "Цель: подготовить профессиональные материалы, пройти кастинг, проверить агентство и выстроить безопасную стратегию развития.": "Amaç: profesyonel materyaller hazırlamak, seçmelere katılmak, ajansları doğrulamak ve güvenli bir gelişim stratejisi oluşturmak.",
+    "Портфолио": "Portföy",
+    "Агентство": "Ajans",
+    "Заявка": "Başvuru",
+    "Кастинг": "Seçme",
+    "Обратная связь": "Geri bildirim"
   },
   "modules": [
     "Podyum ve defile yürüyüşü",
@@ -791,6 +808,250 @@
         "Kararlaştırılan talimatın karşılanması, hijyen, konfor ve güvenlikle",
         "Yalnızca görünüm ve kiloyla",
         "Sahip olunan pahalı kozmetiklerin sayısıyla"
+      ],
+      0
+    ]
+  ],
+  "productionLessons": [
+    [
+      "Çekim türleri ve modelin rolü",
+      "Katalog fotoğrafçılığı kıyafetleri ve bedene oturuşlarını gösterir; reklam marka vaadini aktarır, editoryal fotoğrafçılık görsel bir hikâye anlatır, güzellik fotoğrafçılığı ise yüze, makyaja veya ürüne odaklanır. Video ayrıca tekrarlanabilir hareketler ve zamanlama gerektirir. Bu amaçlar örtüşebilir. Başlamadan önce neyin tanıtıldığını, materyalin nerede kullanılacağını ve hangi karelerin beklendiğini belirleyin. Tek bir çarpıcı pozun her formata uygun olduğunu varsaymayın.",
+      "Gardırobunuzdan bir kıyafet seçin. Katalog, reklam kampanyası ve editoryal hikâye için üç farklı görüntü tasvir edin. Her biri için amacı, modelin konumunu ve kıyafetin görünürlüğünü belirleyin.",
+      "Poz seçerken temel rehber nedir?",
+      [
+        "Çekimin amacı ve kararlaştırılan brif",
+        "Modelin takipçi sayısı",
+        "Her proje için aynı poz"
+      ],
+      0
+    ],
+    [
+      "Brif, ilham panosu ve proje hazırlığı",
+      "Brif projenin amacını, hedef kitlesini, formatını, gereksinimlerini ve sınırlamalarını açıklar. İlham panosu (mood board), renk paleti, ışık, atmosfer ve kompozisyon örnekleriyle görsel yönü aktarır. Referanslar herhangi bir poz, kıyafet veya fiziksel temas için otomatik onay anlamına gelmez. Mekânı, varış saatini, sorumlu kişinin iletişim bilgilerini, kıyafetleri, prova düzenini, görüntü kullanımını ve çalışma sınırlarını doğrulayın. Gizli proje materyallerini izinsiz yayımlamayın.",
+      "Hayalî bir palto reklamı için brif yazın: hedef kitle, gereken üç kare, stil, mekân, zamanlama, kısıtlamalar ve müşteriye sorular. Renk paletini ve ışığı açıklayan küçük bir yazılı ilham panosu oluşturun.",
+      "Brifteki bir gereksinim belirsizse ne yapmalısınız?",
+      [
+        "Devam etmeden önce sorumlu kişiyle netleştirmek",
+        "Kendi başınıza herhangi bir sonucu vaat etmek",
+        "Referansı her türlü eylem için izin saymak"
+      ],
+      0
+    ],
+    [
+      "Prodüksiyon ekibi ve görev dağılımı",
+      "Fotoğrafçı görsel kararları ve görüntü çekimini, yönetmen video sahnelemesini, stilist kıyafet ve aksesuarları üstlenir; makyaj ve saç uzmanları kararlaştırılan görünümü hazırlar. Yapımcı veya koordinatör süreci düzenler, asistanlar ekipmana yardımcı olur. Küçük projelerde bir kişi birden fazla görev üstlenebilir. Model, yaratıcı talimatları kimin verdiğini ve güvenlikten kimin sorumlu olduğunu bilmelidir. Talimatlar çelişiyorsa teknik ekipmana kendiniz müdahale etmek yerine sakin biçimde ortak bir karar isteyin.",
+      "Beş kişilik bir reklam çekimi için ekip şeması çizin. Kıyafet sorunu, senaryo değişikliği, tehlikeli sahne aksesuarı ve zamanlama sorusu için kime başvuracağınızı belirleyin.",
+      "Talimatlar çeliştiğinde kime başvurmalısınız?",
+      [
+        "Rastgele bir izleyiciye",
+        "Çözüm üzerinde anlaşmak için sahneleme sorumlusuna veya koordinatöre",
+        "Hiç kimseye; bütün talimatları aynı anda uygulamak"
+      ],
+      1
+    ],
+    [
+      "Zamanlama, çekim planı ve set disiplini",
+      "Çekim planı (call sheet), programı, adresi, iletişim bilgilerini, katılımcıların hazır bulunma saatlerini ve organizasyon bilgilerini içeren çalışma belgesidir; içeriği projeye bağlıdır. Hazırlık gerektiği için modelin hazır bulunma saati çekim başlangıcından önce olabilir. Ulaşım için ek süre ayırın, gecikmeleri mümkün olduğunca erken bildirin ve kıyafet değiştirme ve eşya saklama yerlerini öğrenin. Kişisel iletişim bilgileri içeren belgeyi izinsiz paylaşmayın. Programa uymak, kararlaştırılan molalardan, sudan veya güvenli koşullardan vazgeçmek anlamına gelmez.",
+      "Gerçek kişisel veri içermeyen örnek çekim planı hazırlayın: varış, prova, makyaj, üç çekim bloğu, öğle yemeği, molalar ve bitiş. Ulaşım süresini hesaba katarak yola çıkma saatinizi hesaplayın.",
+      "Çekim planındaki hazır bulunma saati ne anlama gelir?",
+      [
+        "Her zaman çekimin bitiş saati",
+        "Modelin fotoğraf yayımlaması gereken saat",
+        "Projede belirtilen katılımcının varış veya hazır olma saati"
+      ],
+      2
+    ],
+    [
+      "Katalog fotoğrafçılığı ve kıyafet sunumu",
+      "Katalog fotoğrafçılığı kıyafetin doğru sunulmasını, tutarlı kompozisyonu ve ayrıntıların netliğini gerektirir. Müşteri istiyorsa standart konumları kararlaştırın: önden, arkadan, yandan ve üç çeyrek. Brifte gerekçe olmadıkça cepleri, bağlantıları veya baskıları ellerinizle kapatmayın. Kıyafet değiştirdikten sonra stilistin kontrolünü bekleyin. Serilerin karşılaştırılabilir olması için işaret üzerindeki konumunuzu koruyun. Kıyafet bedene iyi oturmuyor veya hareketi kısıtlıyorsa sorunu ne pahasına olursa olsun gizlemek yerine stiliste bildirin.",
+      "Bir ceket veya gömleğin aynı mesafe ve ışıkta dört karesini çekin. Kolların, yakanın, bağlantıların ve silüetin görünürlüğünü kontrol edin; elin bir ayrıntıyı kapattığı kareleri yeniden çekin.",
+      "Katalog serisinde özellikle önemli olan nedir?",
+      [
+        "Kıyafetin net sunumu ve tekrarlanabilir kareler",
+        "Her görüntüde mümkün olan en karmaşık poz",
+        "Bütün bağlantıların gizlenmesi"
+      ],
+      0
+    ],
+    [
+      "Reklam ve editoryal fotoğrafçılık: hikâye ve duygu",
+      "Reklam görünümü genellikle marka mesajını iletir; editoryal görünüm ise deneysel ve atmosferik olabilir. Önce görüntünün aktarması gereken duyguyu, eylemi veya durumu belirleyin. Bakışta, jestlerde ve beden konumunda küçük değişiklikler yapın; brifle veya sınırlarınızla çelişen referansları aynen kopyalamayın. Ürünle çalışırken, özellikle logo veya ambalaj görünür olmalıysa ürünün konumunu ve yönünü netleştirin. Onaylanmış senaryoda bulunmayan özellikleri ürüne atfetmeyin.",
+      "Hayalî bir çanta reklamının iki versiyonunu çekin: sakin iş görünümü ve dinamik şehir görünümü. Çantayı görünür tutarak jesti, bakışı ve çanta konumunu değiştirin. Her versiyonun mesajını açıklayın.",
+      "Reklam için duygusal görünüm nasıl seçilir?",
+      [
+        "Onaylanmış marka mesajına ve karenin amacına göre",
+        "Her zaman internette en popüler poza göre",
+        "Yalnızca stüdyo duvarının rengine göre"
+      ],
+      0
+    ],
+    [
+      "Video prodüksiyonu, işaretler ve devamlılık",
+      "Video, hareketlerin başlangıç ve bitişine, kameraya göre konuma, tempoya ve çekimler arası tekrarlanabilirliğe dikkat etmeyi gerektirir. Zemindeki işaret belirlenmiş konuma dönmenizi sağlar; devamlılık ise örneğin çantayı aynı elle alıp aynı yöne dönerek görüntülerin belirgin sıçramalar olmadan kurgulanmasını mümkün kılar. Başlama ve durma işaretlerini dinleyin. Kameraya bakmanız gerekip gerekmediğini netleştirin. Ekipmanın hareket güzergâhına girmeyin ve kabloların yerini değiştirmeyin.",
+      "Üç kısa çekim kaydedin: işarete yaklaşın, nesneyi aynı elle alın, dönün ve durun. Tempoyu ve hareket sırasını karşılaştırın. Eylemler belirgin biçimde farklıysa çekimi tekrarlayın.",
+      "Devamlılık neden gereklidir?",
+      [
+        "Modelin hiç hareket etmemesi için",
+        "Farklı çekimlerden görüntülerin tutarlı biçimde kurgulanabilmesi için",
+        "Kameranın yalnızca bir kez kayıt yapması için"
+      ],
+      1
+    ],
+    [
+      "Partnerlerle çalışma, grup kompozisyonu ve onay",
+      "Grup çekiminde aralıkları, bakış yönlerini, eylem sırasını ve her katılımcının konumunu kararlaştırın. Sahneleme gerektirmedikçe partneri veya tanıtılan ürünü kapatmayın. Dokunma, fiziksel destek, yakın pozlar ve kıyafet düzeltmeleri önceden bütün katılımcılarla görüşülmelidir; verilen onay geri çekilebilir. Birisi reddederse temassız alternatif sunun. Kaldırma hareketleri, akrobasi veya potansiyel olarak tehlikeli eylemleri doğaçlama yapmayın.",
+      "Onay veren bir partnerle veya şema üzerinde üç güvenli grup kompozisyonu tasarlayın: yan yana iki kişi, çapraz çizgide üç kişi ve fiziksel temas olmadan nesneyle etkileşim. Mesafeleri ve bakış yönlerini açıklayın.",
+      "Partner dokunmaya onay vermiyorsa ne yapılmalıdır?",
+      [
+        "Çekim başladıktan sonra ikna etmek",
+        "Yönetmenin onayını partnerin onayı saymak",
+        "Redde saygı gösterip alternatif düzen üzerinde anlaşmak"
+      ],
+      2
+    ],
+    [
+      "Mekân çekimleri, ekipman ve beklenmedik durumlar",
+      "Mekân çekiminden önce beklenen koşulları, ulaşımı, tuvalet, su ve sığınma alanı erişimini ve güvenlik sorumlusunu belirleyin. Uygun risk önlemleri olmadan çekim için trafik şeritlerinde, dengesiz dekorlarda, çatılarda veya kaygan yüzeylerde durmayın; tehlikeli sahneleme eğitimli uzman ve izin gerektirir, model ise reddedebilir. Korumasız kablolardan ve sıcak ekipmandan uzak durun. Hava veya sağlık durumunuz kötüleşirse ya da tehlike ortaya çıkarsa çalışmayı durdurup koordinatöre bildirin. Mekân kıyafet değiştirmek için mahremiyet sağlamalıdır.",
+      "Kuvvetli rüzgâr altında hayalî bir açık hava çekimi düşünün. Riskleri, güvenli alternatifleri, dinlenme alanlarını ve durdurma ölçütlerini listeleyin. Tehlikeli senaryoyu uygulamada canlandırmayın.",
+      "Çekim alanında tehlike fark ederseniz ne yapmalısınız?",
+      [
+        "Durmak, sorumlu kişiye bildirmek ve güvenli alternatif seçmek",
+        "Program uğruna devam etmek",
+        "Tanımadığınız ekipmanı kendiniz taşımak"
+      ],
+      0
+    ],
+    [
+      "Projenin tamamlanması, materyal seçimi ve profesyonel geri bildirim",
+      "Çekimden sonra kararlaştırılan bütün karelerin elde edildiğini doğrulayın, kıyafet ve sahne aksesuarlarını sorumlu kişiye iade edin, eşyalarınızı kontrol edin ve ödeme düzenini netleştirin. Materyalleri ne zaman ve hangi biçimde alabileceğinizi, portföyde kullanım iznini ve yayımlarken kime atıf yapılacağını kararlaştırın. Düzenlenmemiş veya gizli görüntüleri izinsiz yayımlamayın. Geri bildirim brifin uygulanması, hareketlerin tekrarlanabilirliği, iletişim ve güvenlikle ilgili olmalıdır. Geri bildirimi ve sonraki uygulama için belirli bir beceriyi kaydedin.",
+      "Bir kıyafet için küçük bir deneme çekimi düzenleyin: brif, program, dört fotoğraf ve kısa video çekimi. Ardından eşyaların iadesi, yayın hakları ve üç profesyonel öz değerlendirme ölçütü için kontrol listesi doldurun. Başkaları katılırsa önceden onay alın.",
+      "Portföyde görüntü yayımlamadan önce ne netleştirilmelidir?",
+      [
+        "Yalnızca beğeni sayısı",
+        "Materyalin izin verilen kullanımı ve kararlaştırılan yayın koşulları",
+        "Yalnızca dosya adı"
+      ],
+      1
+    ]
+  ],
+  "portfolioLessons": [
+    [
+      "Profesyonel portföy: amaç ve yapı",
+      "Portföy, modelin yapabildiği görevleri gösterir; yalnızca güzel fotoğraflar koleksiyonu değildir. Güncel bir portre, boydan görüntü, farklı ifadeler ve pozlar, kıyafet fotoğrafları ve yapmak istediğiniz iş türlerinden örnekler seçin. Yeni başlayanlar için küçük ve kaliteli bir seçki yeterlidir; kesin sayı ajans ve müşteri gereksinimlerine bağlıdır. Eski, tekrarlanan ve aşırı rötuşlanmış görüntüleri çıkarın. Yalnızca yayımlama izniniz olan materyalleri kullanın.",
+      "Kendi izinli fotoğraflarınızla veya gelecekteki karelerin listesiyle sekiz görüntülük portföy planlayın. Her görüntünün hangi beceriyi gösterdiğini yazın. Pahalı ekipman olmadan çekilebilecek iki eksik format belirleyin.",
+      "Portföy seçimini hangi ölçütler yönlendirmelidir?",
+      [
+        "Güncellik, kalite ve gösterilen beceri",
+        "Yalnızca fotoğraf sayısı",
+        "Yalnızca çekim maliyeti"
+      ],
+      0
+    ],
+    [
+      "Digitals: doğal model fotoğrafları",
+      "Modellikte polaroid olarak da adlandırılan digitals, ağır düzenleme veya ayrıntılı sahneleme olmadan güncel görünümü gösterir. Nötr arka plan önünde önden portre, profil, üç çeyrek ve boydan görüntü sıklıkla istenir. Yüz hatlarını veya oranları değiştiren filtreler olmadan, eşit ışıkta ve kararlaştırılan gereksinimlere uygun rahat kıyafetlerle çekim yapın. Kesin formatları alıcıyla doğrulayın. Mahrem fotoğraflar veya sınırlarınızı ihlal eden materyaller göndermeyin; reşit olmayanlar özel korumaya ve yasal vasinin katılımına ihtiyaç duyar.",
+      "Düz duvar önünde sıradan, iç göstermeyen kıyafetlerle dört güvenli digitals hazırlayın. Sabit kamera desteği ve tutarlı ışık kullanın. Netliği, güncelliği ve görünümü değiştiren filtrelerin bulunmadığını kontrol edin.",
+      "Digitals fotoğraflarının temel amacı nedir?",
+      [
+        "Ağır biçimde değiştirilmiş rötuşlu görüntü oluşturmak",
+        "Güncel görünümü ve temel açıları göstermek",
+        "Kıyafet fiyatlarını göstermek"
+      ],
+      1
+    ],
+    [
+      "Comp card ve kısa profesyonel profil",
+      "Comp card, genellikle ad, birkaç görüntü ve iş için gereken bilgileri içeren küçük model tanıtım kartıdır. Alana bağlı olarak boy, kıyafet ölçüleri, ayakkabı numarası, çalışma şehri ve profesyonel iletişim bilgileri bulunabilir. Kasten çarpıtmadan güncel bilgi verin. Ev adresinizi, kimlik belgesi numaranızı veya gereksiz kişisel bilgilerinizi yayımlamayın. Herkese açık kart için profesyonel iletişim bilgilerini veya doğrulanmış temsilcinin iletişim bilgilerini kullanın. Format gereksinimleri değişebilir.",
+      "Kâğıt üzerinde kart taslağı hazırlayın: ad veya profesyonel ad, dört görüntü için alan, hayalî ölçüler ve profesyonel iletişim bilgileri. Alıştırmada uydurma iletişim bilgileri kullanın. Müşterinin neye ihtiyaç duyduğunu ve neyin gizli kalması gerektiğini belirleyin.",
+      "Herkese açık comp card içinde ne bulunmamalıdır?",
+      [
+        "Profesyonel ad",
+        "İzinli profesyonel iletişim bilgileri",
+        "Ev adresi ve kimlik belgesi numarası"
+      ],
+      2
+    ],
+    [
+      "Model tanıtımı ve self-tape",
+      "Self-tape, seçme talimatlarına göre kendinizin kaydettiği videodur. Önce gereksinimleri okuyun: süre, kadraj, açılar, metin ve gönderim yöntemi. Sessiz alan, sabit kamera, yeterli ışık ve nötr arka plan hazırlayın. Aşırı efekt veya istenmeyen bilgiler olmadan kendinizi açıkça tanıtın. Yürüyüş veya eylem gerekiyorsa alanı boşaltın ve birkaç güvenli çekim kaydedin. Sesi, kadrajı ve dosya adını kontrol edin.",
+      "30–45 saniyelik uygulama videosu kaydedin: tanıtım, becerilerin kısa açıklaması ve kadraj uygunsa sakin bir boydan dönüş. Konuşma netliği ve kamera sabitliği açısından kaydı inceleyin. Gereksiz yere yayımlamayın.",
+      "Self-tape göndermeden önce ne kontrol edilmelidir?",
+      [
+        "Talimatlara uygunluk ve ses ile görüntü kalitesi",
+        "Görsel efekt sayısı",
+        "Kadrajda gizli belgelerin bulunması"
+      ],
+      0
+    ],
+    [
+      "Model ajanslarını bulma ve doğrulama",
+      "Ajansın uzmanlık alanını belirleyin: podyum, ticari reklam, katalog, oyunculuk veya diğer projeler. Resmî web sitesini, gerçek iletişim bilgilerini, şirket bilgilerini, temsil ettiği modelleri ve tamamlanmış projeleri inceleyin. Özellikle sosyal medyadan gelen davetleri resmî kanallar üzerinden doğrulayın. Yalnızca takipçi sayısına, şöhret vaatlerine veya başkalarının çalışmalarının fotoğraflarına güvenmeyin. İş birliği koşulları ve komisyonlar imzadan önce net olmalıdır; gereksinimler ve kurallar ülkeye göre değişir.",
+      "Üç hayalî ajans için doğrulama tablosu oluşturun: uzmanlık, resmî iletişim, doğrulanabilir projeler, sözleşme koşulları, ödeme şeffaflığı ve seçme güvenliği. Bağımsız doğrulama gerektiren bilgileri belirleyin.",
+      "Ajans davetini doğrulamanın en iyi yolu nedir?",
+      [
+        "Çekici logosu olan her hesaba güvenmek",
+        "Kimliği ve koşulları bağımsız resmî iletişim kanallarından doğrulamak",
+        "Tanımadığınız kişiye hemen belge göndermek"
+      ],
+      1
+    ],
+    [
+      "Seçme başvuruları ve profesyonel yazışmalar",
+      "Başvurmadan önce proje açıklamasını, tarihi, mekânı, gerekli becerileri, ödeme koşullarını ve görüntülerin planlanan kullanımını kontrol edin. Resmî kanaldan yalnızca istenen materyalleri gönderin, güncel portföyünüzü ekleyin ve kendinizi kısaca tanıtın. Sahip olmadığınız deneyimi iddia etmeyin. Koşullar belirsizse somut sorular sorun. Tanımadığınız alıcılara pasaport bilgisi, bankacılık kodu veya başka hassas bilgi vermeyin; sözleşme için gerçekten gereken veriler doğrulanmış güvenli kanaldan sağlanmalıdır.",
+      "Kıyafet kataloğu seçmesi için örnek başvuru yazın: konu, tanıtım, müsaitlik, izinli portföy bağlantısı ve koşullar hakkında iki soru. Kısa olduğunu ve gereksiz kişisel veri içermediğini kontrol edin.",
+      "Başvuruyu profesyonel yapan nedir?",
+      [
+        "Doğrulanmamış başarıların uzun listesi",
+        "Bütün kişisel belgeleri hemen göndermek",
+        "Gereksinimleri karşılamak, güncel materyal sunmak ve açık iletişim kurmak"
+      ],
+      2
+    ],
+    [
+      "Yüz yüze ve uzaktan seçmelere hazırlık",
+      "Saati, adresi veya toplantı bağlantısını, sorumlu kişinin adını ve kıyafet gereksinimlerini doğrulayın. Yüz yüze seçme için gerektiğinde kıyafetin bedene oturuşunun ve hareketin değerlendirilmesine izin veren rahat kombin seçin; yalnızca kararlaştırılan eşyaları götürün. Uzaktan seçme için interneti, sesi, ışığı ve yedek iletişim yöntemini kontrol edin. Güvenli güzergâh planlayın ve tanımadığınız mekânı güvendiğiniz bir kişiye bildirin. Reşit olmayanlar geçerli kurallara uygun ve yasal vasi eşliğinde katılır. Güvensiz görevi reddetmek kabul edilebilir.",
+      "İki kontrol listesi hazırlayın: yüz yüze seçme ve video görüşmesi. Organizatör doğrulaması, ulaşım veya teknik kurulum, kıyafet, yalnızca gerekli olduğu kanıtlanan belgeler, iletişim bilgileri ve gecikme durumunda yapılacakları ekleyin.",
+      "Yüz yüze seçmeden önce ne doğrulanmalıdır?",
+      [
+        "Organizatör, mekân, saat ve katılım koşulları",
+        "Yalnızca duvarların rengi",
+        "Yalnızca başvuran kişi sayısı"
+      ],
+      0
+    ],
+    [
+      "Kendini tanıtma ve seçme görevini yerine getirme",
+      "Ekibi selamlayın, kendinizi tanıtın ve brifi dikkatlice dinleyin. Beceri, müsaitlik ve deneyim sorularına somut yanıt verin; talimatlar belirsizse açıklama isteyin. Güvenliği etkileyen sınırlamaları gizlemeden veya tehlikeli hareketler yapmadan kararlaştırılan formatta yürüyüş, poz veya kısa eylem gösterin. Düzeltmeleri sakinlikle kabul edin. Seçme belirli bir projeye uygunluğu değerlendirir; reddedilmek görünümünüz veya mesleki potansiyeliniz hakkında evrensel bir yargı değildir.",
+      "Güvendiğiniz partnerle veya kamera karşısında beş dakikalık deneme seçmesi yapın: tanıtım, iki poz, yürüyüş ve müsaitlik hakkında yanıt. Konuşma netliği, görevi yerine getirme ve sakinlik konusunda geri bildirim isteyin veya kaydedin.",
+      "Seçme talimatı belirsizse ne yapmalısınız?",
+      [
+        "Her şeyin açık olduğunu varsaymak",
+        "Kibarca açıklama istemek, sonra kararlaştırılan görevi yapmak",
+        "Seçilmek için her türlü eylemi kabul etmek"
+      ],
+      1
+    ],
+    [
+      "Riskli teklifler, ödemeler ve kişisel güvenlik",
+      "Hemen ödeme karşılığında şöhret veya iş garantisine, okunmamış sözleşme imzalatma baskısına, yakınlardan gizleme taleplerine, mahrem materyal isteklerine ve doğrulanmamış özel mekân davetlerine dikkat edin. Fotoğraf veya eğitim gibi bireysel hizmetler ücretli olabilir; ancak maliyet, isteğe bağlı olup olmadığı, sağlayıcı ve koşullar şeffaf olmalıdır. Ücret tek başına meşruiyeti veya dolandırıcılığı kanıtlamaz. Sözleşmeleri ve bağımsız iletişim bilgilerini kontrol edin, baskı altında ödeme yapmayın ve doğrulama kodlarını paylaşmayın. Tehdit edilirseniz, ortamdan ayrılıp yardım isteyin. Reşit olmayanlara yönelik koruma önlemleri özellikle sıkıdır.",
+      "Üç hayalî mesajı inceleyin: acil havaleden sonra sözleşme vaadi, doğrulanabilir açık adresli davet ve gizli buluşma isteği. Uyarı işaretlerini belirleyin; doğrulanabilir ayrıntılar isteyen veya reddeden güvenli bir yanıt yazın.",
+      "Garantili iş karşılığında hemen havale istenirse ne yapmalısınız?",
+      [
+        "Fırsatı kaçırmamak için parayı göndermek",
+        "Bankacılık uygulaması şifrenizi göndermek",
+        "Baskı altında ödeme yapmamak; kuruluşu ve koşulları doğrulamak"
+      ],
+      2
+    ],
+    [
+      "Gelişim stratejisi, seçme sonuçları ve portföy güncellemeleri",
+      "Çalışma kaydı tutun: başvuru tarihi, proje, gereksinimler, yanıt, kararlaştırılan koşullar ve sonraki adım. Bilgileri güvenle saklayın ve hassas materyallerin gereksiz kopyalarını silin. Reddedildikten sonra uygun olduğunda kibarca belirli geri bildirim isteyebilirsiniz, ancak açıklama veya tekrar tekrar yanıt talep etmeyin. Önemli değişikliklerden sonra digitals ve iş bilgilerini güncelleyin; yeni fotoğrafları gösterilen becerileri genişlettiğinde ekleyin. Gelişimi aşırı bedensel değişikliklerle değil, düzenli uygulama, çeşitli görevler ve güvenli koşullarla planlayın.",
+      "Dört haftalık gelişim planı hazırlayın: fotoğrafları güncellemek, self-tape çalışmak, comp card hazırlamak ve doğrulanmış alıcılara birkaç hedefli başvuru göndermek. Kilo veya garanti edilen işle ilgisi olmayan ölçülebilir kalite ölçütleri belirleyin.",
+      "Yeni başlayan modelin gelişimi nasıl değerlendirilmelidir?",
+      [
+        "Beceri kalitesi, güncel materyaller ve gerçekçi planın tamamlanmasıyla",
+        "Her sözleşmeyi elde etmekle",
+        "Vücut ölçülerinin günlük değişimiyle"
       ],
       0
     ]
