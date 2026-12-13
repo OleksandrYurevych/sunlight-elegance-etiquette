@@ -88,7 +88,76 @@
     "Общие принципы, не юридическая консультация. Источники о мошенничестве могут описывать правила отдельных стран.": "Princípios gerais, não orientação jurídica. Recursos de prevenção de fraudes podem descrever regras de países específicos.",
     "FTC (США): признаки мошенничества в модельной индустрии": "FTC (EUA): sinais de fraude no setor de modelos",
     "WIPO: общие сведения об авторском праве": "OMPI: visão geral dos direitos autorais",
-    "Ontario (Канада): пример местного регулирования агентств": "Ontário (Canadá): exemplo de regulamentação local de agências"
+    "Ontario (Канада): пример местного регулирования агентств": "Ontário (Canadá): exemplo de regulamentação local de agências",
+    "Модуль 11 · Работа на показах": "Módulo 11 · Trabalho em desfiles de moda",
+    "Цель: освоить организацию модного показа, взаимодействие с командой, технические репетиции, смену образов и безопасные действия на подиуме и за кулисами.": "Objetivo: compreender a organização de desfiles, o trabalho em equipe, os ensaios técnicos, as trocas de roupa e a conduta segura na passarela e nos bastidores.",
+    "Примерка": "Prova de roupa",
+    "Репетиция": "Ensaio",
+    "Маршрут": "Percurso",
+    "Выход": "Entrada",
+    "Сигнал": "Sinal",
+    "Финал": "Finale",
+    "Возврат вещей": "Devolução dos itens",
+    "Модуль 12 · Итоговая практика": "Módulo 12 · Formação prática final",
+    "Цель: объединить навыки всех модулей в безопасные практические проекты, выполнить самооценку и подготовиться к итоговому экзамену.": "Objetivo: reunir as habilidades de todos os módulos em projetos práticos seguros, realizar uma autoavaliação e preparar-se para o exame final.",
+    "План": "Plano",
+    "Критерии": "Critérios",
+    "Практика": "Prática",
+    "Безопасность": "Segurança",
+    "Результат": "Resultado",
+    "Повторение": "Revisão",
+    "Экзамен": "Exame",
+    "Итоговый экзамен и сертификат": "Exame final e certificado",
+    "50 вопросов по всем 12 модулям. Для допуска завершите 120 уроков. Проходной результат — 45 из 50 (90%). Время не ограничено. Порядок вопросов и вариантов перемешивается при каждой попытке. После неудачной попытки можно повторить экзамен.": "50 perguntas sobre os 12 módulos. Conclua as 120 aulas para ter acesso. A nota mínima é 45 de 50 (90%). Não há limite de tempo. A ordem das perguntas e alternativas é embaralhada a cada tentativa. Você pode repetir o exame após uma tentativa malsucedida.",
+    "Это проверка теоретических знаний в браузере, а не государственная квалификация или очная практическая аттестация. Результат сохраняется локально; он не является защищённой записью об аттестации.": "Esta é uma avaliação teórica no navegador, não uma qualificação reconhecida pelo Estado nem uma avaliação presencial de habilidades. O resultado é salvo localmente e não constitui um registro seguro de certificação.",
+    "Начать экзамен": "Iniciar exame",
+    "🔒 Получить сертификат": "🔒 Obter certificado",
+    "Генератор именного сертификата будет добавлен следующим этапом.": "O gerador de certificados personalizados será adicionado após a localização.",
+    "← Назад": "← Voltar",
+    "Далее →": "Avançar →",
+    "Завершить экзамен": "Concluir exame",
+    "Отменить попытку": "Cancelar tentativa",
+    "Схема выхода: старт, проход, остановка и поворот, выход": "Percurso da passarela: início, caminhada, parada e giro, saída",
+    "Схема трёх направлений съёмки: прямо, три четверти и профиль": "Três ângulos de fotografia: frente, três quartos e perfil",
+    "Схема подбора образа: задача, посадка, комплект, проверка": "Escolha do conjunto: finalidade, caimento, combinação e verificação",
+    "Примеры близких, контрастных и монохромных палитр": "Exemplos de paletas análogas, contrastantes e monocromáticas",
+    "Условная карта лица: световые, цветовые и теневые акценты; расположение адаптируется к образу": "Esquema facial ilustrativo: luzes, cores e sombras; a posição depende do visual",
+    "Три этапа подготовки модели: дома, на площадке, после работы": "Três etapas da preparação: em casa, no set e após o trabalho",
+    "Рабочий процесс съёмки: бриф, подготовка, съёмка, завершение": "Fluxo da sessão: briefing, preparação, captação e encerramento",
+    "Путь к кастингу: портфолио, проверка агентства, заявка и кастинг": "Caminho para o casting: portfólio, verificação da agência, candidatura e casting",
+    "Профессиональное общение: выслушать, уточнить, согласовать, выполнить": "Comunicação profissional: escutar, esclarecer, combinar e executar",
+    "Проверка договора: стороны, работа, оплата, права": "Revisão contratual: partes, trabalho, pagamento e direitos",
+    "Этапы показа: примерка, репетиция, выход и завершение": "Etapas do desfile: prova, ensaio, entrada e encerramento",
+    "Итоговая практика: план, выполнение, проверка, повторение": "Prática final: planejar, executar, verificar e repetir",
+    " / 120 уроков курса · ": " / 120 aulas do curso · ",
+    " пройдено": " concluídas",
+    "В разработке · 10 уроков": "Em desenvolvimento · 10 aulas",
+    "Изучить модуль": "Estudar módulo",
+    " · ✓ Пройдено": " · ✓ Concluída",
+    " Я выполнил(а) практическое задание или разобрал(а) безопасный сценарий.": " Concluí a tarefa prática ou analisei um cenário seguro.",
+    "Урок пройден": "Aula concluída",
+    "Проверить и завершить урок": "Verificar e concluir a aula",
+    "Выберите ответ.": "Selecione uma resposta.",
+    "Ответ неверный. Перечитайте материал и попробуйте ещё раз.": "Resposta incorreta. Revise o material e tente novamente.",
+    "Подтвердите выполнение практического задания.": "Confirme a conclusão da tarefa prática.",
+    "Верно! Урок завершён.": "Correto! Aula concluída.",
+    "Повторить экзамен": "Repetir exame",
+    "До допуска осталось ": "Aulas restantes para ter acesso: ",
+    " уроков.": ".",
+    "Экзамен сдан: ": "Exame aprovado: ",
+    "Допуск открыт. Можно начинать экзамен.": "Você já pode iniciar o exame.",
+    "Вопрос ": "Pergunta ",
+    " из 50 · отвечено ": " de 50 · respondidas: ",
+    "Выберите ответ, чтобы продолжить.": "Selecione uma resposta para continuar.",
+    "Отменить текущую попытку? Ответы этой попытки не сохранятся.": "Cancelar esta tentativa? As respostas desta tentativa não serão salvas.",
+    "Ответьте на все 50 вопросов.": "Responda a todas as 50 perguntas.",
+    "Экзамен сдан!": "Exame aprovado!",
+    "Экзамен не сдан": "Exame não aprovado",
+    "Результат: ": "Resultado: ",
+    "% · ошибок: ": "% · erros: ",
+    "Успешный результат сохранён в текущем браузере, если доступно локальное хранилище. Сертификат станет доступен после добавления генератора.": "Seu resultado de aprovação foi salvo neste navegador, se o armazenamento local estiver disponível. O certificado ficará disponível após a adição do gerador.",
+    "Для сдачи необходимо не менее 45 верных ответов. Повторите указанные темы и попробуйте снова.": "São necessárias pelo menos 45 respostas corretas. Revise os temas indicados e tente novamente.",
+    "Темы для повторения": "Temas para revisão"
   },
   "modules": [
     "Passarela e desfile",
@@ -1320,6 +1389,250 @@
         "Verificar condições essenciais, riscos e regras aplicáveis e esclarecer lacunas",
         "Aceitar tudo para obter o primeiro projeto",
         "Considerar apenas o valor prometido"
+      ],
+      0
+    ]
+  ],
+  "showLessons": [
+    [
+      "Formatos de desfile e responsabilidades do modelo",
+      "Uma coleção pode ser apresentada em desfile tradicional, apresentação com modelos imóveis, espetáculo coreografado ou transmissão digital. Durante a semana de moda, uma equipe pode trabalhar em vários desfiles, mas cada local tem seus próprios horários e regras. O modelo deve apresentar o visual combinado, seguir a encenação, preservar as roupas e manter condições seguras de trabalho. Confirme formato, público, número de entradas, duração e responsável pela encenação. Não aplique automaticamente as regras de um desfile anterior a outro.",
+      "Desenvolva três formatos para uma coleção fictícia: passarela tradicional, apresentação estática e apresentação em vídeo. Descreva o papel do modelo, os limites de movimento e os ensaios necessários em cada formato.",
+      "O que determina as responsabilidades do modelo em um desfile?",
+      [
+        "Formato, briefing e encenação combinados",
+        "Apenas a fama do designer",
+        "Um roteiro único para todas as semanas de moda"
+      ],
+      0
+    ],
+    [
+      "Organização do desfile: horários e responsáveis",
+      "Antes do trabalho, confirme chegada, credenciamento, prova, maquiagem, ensaio, ordem de entradas e horário aproximado de término. O diretor define a encenação; o coordenador de modelos administra a ordem de entradas; estilistas e assistentes de vestuário cuidam dos visuais; a equipe técnica cuida da iluminação, som e estruturas. Os cargos podem variar. Identifique quem autoriza entradas e a quem comunicar perigos, atrasos ou problemas com roupas. Não deixe a área de trabalho sem acordo, exceto quando for necessário agir imediatamente para garantir sua segurança.",
+      "Crie um cronograma de desfile fictício com chegada, prova, preparação, ensaio técnico, pausa, desfile e encerramento. Identifique o responsável por cada etapa e reserve tempo para mudanças.",
+      "Quem deve confirmar a prontidão para a próxima entrada?",
+      [
+        "Qualquer convidado",
+        "O coordenador designado ou outro responsável pelas entradas",
+        "O modelo, com base em sua suposição sobre a música"
+      ],
+      1
+    ],
+    [
+      "Prova da coleção e trabalho com o designer",
+      "A prova verifica caimento, comprimento, fechos, compatibilidade dos calçados e comportamento da roupa em movimento. Vista o conjunto conforme as instruções e informe qualquer restrição à respiração, ao passo ou à visão, ou qualquer dor. Combine as camadas inferiores e a privacidade para trocar de roupa. Não altere uma peça de amostra por conta própria: ajustes, alfinetes e reparos cabem ao especialista autorizado. Registre o número do visual e a forma combinada de vestir. Esclareça se fotografias da prova são permitidas, pois a coleção pode ser confidencial antes do desfile.",
+      "Com suas próprias roupas, verifique um conjunto em pé, dando um passo normal, parando e girando. Registre cinco observações sobre caimento e movimento. Prepare perguntas ao assistente de vestuário sobre barra, fechos, calçados e acessórios.",
+      "O que fazer se a roupa restringir movimentos seguros?",
+      [
+        "Cortar o tecido por conta própria",
+        "Esconder o problema até a entrada",
+        "Avisar o assistente de vestuário e combinar uma solução segura"
+      ],
+      2
+    ],
+    [
+      "Ensaio técnico e percurso da passarela",
+      "Durante o ensaio técnico, examine o percurso, superfície, degraus, inclinações, giros, áreas de espera e saída para os bastidores. Combine sinal de início, marcas, duração da pose e regras de movimento quando modelos seguem em sentidos opostos. Verifique como mudanças de luz afetam a visibilidade dos obstáculos; não dependa apenas do ritmo musical. Faça o primeiro ensaio com calçados estáveis e use a peça de amostra e os calçados do desfile somente após verificar as condições. Se a superfície estiver escorregadia ou a estrutura parecer duvidosa, informe o responsável técnico.",
+      "Marque um percurso seguro em piso plano: início, dois pontos de controle, giro e saída. Percorra-o lentamente e depois com o sinal combinado. Identifique áreas onde é preciso manter distância.",
+      "O que verificar antes de ensaiar com os calçados do desfile?",
+      [
+        "Superfície, percurso, estabilidade dos calçados e sinais",
+        "Apenas o volume da música",
+        "Apenas o número de espectadores"
+      ],
+      0
+    ],
+    [
+      "Ordem de entradas e trabalho com o coordenador",
+      "Cada visual pode ter número, nome do modelo, posição na ordem de entradas e instruções especiais de movimento. A ordem às vezes muda imediatamente antes do desfile; siga a lista atual e as instruções do coordenador. Não entre antes da confirmação, mesmo se ouvir a música do ensaio anterior. Se perder um sinal, não corra para alcançar o grupo: permaneça em área segura e esclareça o próximo passo. Se perder contato com o coordenador, use o procedimento alternativo previamente combinado. Não provoque congestionamento na entrada.",
+      "Crie uma tabela de seis entradas fictícias com números de visuais e sinais. Troque dois números e pratique receber a instrução revisada sem entrar no percurso antes da confirmação.",
+      "O que fazer se perder o sinal de entrada?",
+      [
+        "Correr imediatamente para a passarela",
+        "Esclarecer os próximos passos com o coordenador sem criar perigo",
+        "Ultrapassar outros modelos em um trecho estreito"
+      ],
+      1
+    ],
+    [
+      "Bastidores: armazenamento de roupas, privacidade e disciplina",
+      "O espaço nos bastidores costuma ser limitado e vários profissionais trabalham ao mesmo tempo. Mantenha pertences nos locais designados, não bloqueie passagens, não mova conjuntos alheios nem toque em equipamentos. Use a área privada de troca; o acesso e a ajuda dos assistentes devem ser combinados com o modelo. Não fotografe pessoas se trocando nem visuais confidenciais sem autorização. Esclareça regras de acesso de convidados e imprensa. Mantenha o espaço organizado, mas não faça a remoção técnica de objetos perigosos por conta própria: avise o responsável.",
+      "Desenhe bastidores fictícios: araras, área limpa, espaço privado de troca, espera, acesso à passarela e saída. Marque áreas que devem permanecer livres e onde é proibido fotografar.",
+      "O que respeitar na área de troca de roupa?",
+      [
+        "Filmagem irrestrita por qualquer convidado",
+        "Armazenamento de pertences nas rotas de evacuação",
+        "Privacidade, consentimento e regras de acesso"
+      ],
+      2
+    ],
+    [
+      "Trocas rápidas e verificação da integridade do conjunto",
+      "Trocas rápidas exigem preparação, não pressa insegura. Organize o próximo conjunto na ordem combinada e confira número do visual, calçados, acessórios e fechos. Esclareça a assistência que será prestada e combine previamente o contato físico permitido. Retire e vista as peças sem danificar o tecido, perder o equilíbrio ou ferir-se com alfinetes e fechos. Antes da entrada, o responsável verifica a integridade. Se a troca não estiver concluída ou a roupa não estiver segura, avise o coordenador em vez de entrar em condição insegura.",
+      "Prepare dois conjuntos com roupas comuns e faça três trocas tranquilas. Use uma lista de seis itens sem buscar recorde de velocidade. Reduza etapas desnecessárias com organização, não movimentos bruscos.",
+      "Qual é a melhor forma de reduzir o tempo de troca?",
+      [
+        "Organizar previamente conjuntos e sequência de ações",
+        "Correr com calçados desamarrados",
+        "Pular a verificação dos fechos"
+      ],
+      0
+    ],
+    [
+      "Entradas em grupo, finale e interação na passarela",
+      "Entradas em grupo exigem intervalos, posições e ritmo geral combinados. Não se aproxime tanto do modelo anterior a ponto de pisar em sua barra ou restringir seu giro. Em trajetos que se cruzam, siga a direção designada. O finale pode incluir caminhada coletiva, formação, cumprimento do designer ou apresentação estática; o formato depende da encenação. Não improvise contato físico nem encubra a peça principal sem orientação. Se outro participante diminuir a velocidade, mantenha distância segura e siga as instruções da equipe.",
+      "Com parceiros voluntários ou posições marcadas no chão, pratique entradas sequenciais de três participantes, espaçamento seguro e formação final. Verifique se os percursos não se cruzam inesperadamente.",
+      "O que fazer se o modelo à frente reduzir a velocidade?",
+      [
+        "Ultrapassar sem considerar o percurso",
+        "Manter distância e ajustar o ritmo conforme as regras combinadas",
+        "Empurrá-lo para que ande mais rápido"
+      ],
+      1
+    ],
+    [
+      "Situações inesperadas durante o desfile",
+      "Problemas com calçados, fechos, música, iluminação ou obstáculos exigem avaliação de segurança. Durante uma pausa técnica, siga o sinal combinado; se for inseguro continuar, pare e procure um funcionário. Se cair, não se levante automaticamente: avalie seu estado e peça ajuda; não continue a entrada se houver sinais de lesão grave. Em caso de ameaça de incêndio, colapso estrutural ou outro perigo imediato, siga as instruções da equipe de segurança e o procedimento de evacuação estabelecido. Não volte à área perigosa para buscar pertences. Não simule emergências em locais reais.",
+      "Analise no papel quatro cenários: fecho quebrado, falha de iluminação, sinal musical perdido e modelo que caiu e relata dor intensa. Para cada um, identifique a primeira ação segura, o responsável e a condição para retomar o trabalho.",
+      "O que tem prioridade diante de um perigo inesperado?",
+      [
+        "Continuar o desfile a qualquer custo",
+        "Manter uma pose marcante",
+        "Segurança das pessoas e busca imediata de ajuda"
+      ],
+      2
+    ],
+    [
+      "Encerramento do desfile e ensaio final",
+      "Após a última entrada, confirme com o coordenador se o trabalho terminou. Retire e devolva roupas, calçados e acessórios na ordem combinada; comunique danos percebidos em vez de escondê-los. Confira pertences pessoais, documente o horário de trabalho acordado e esclareça pagamento e permissões de publicação. Agradeça à equipe e registre observações específicas sobre horários, percurso, apresentação das roupas e trocas. O resultado profissional depende do cumprimento do briefing e da segurança, não da tolerância à dor ou da popularidade do desfile.",
+      "Organize um ensaio com dois visuais: registro, prova, percurso, sinal combinado, duas entradas, troca de roupa, finale e devolução. Avalie cada etapa de 1 a 5 por preparação, precisão e segurança. Identifique duas melhorias específicas.",
+      "O que fazer após a última entrada?",
+      [
+        "Confirmar o término, devolver os itens e esclarecer questões organizacionais",
+        "Sair com acessórios alheios sem acordo",
+        "Publicar imagens confidenciais sem autorização"
+      ],
+      0
+    ]
+  ],
+  "finalLessons": [
+    [
+      "Mapa individual de competências profissionais",
+      "A prática final combina as habilidades aprendidas em uma sequência de tarefas de trabalho. Crie um mapa de competências que abranja caminhada de passarela, poses, estilização, preparação do visual, comunicação, trabalho conforme briefing, portfólio e segurança. Defina um critério observável para cada área, como parada estável sobre uma marca, visibilidade da roupa ou confirmação precisa das condições. Registre o resultado como 'concluído de forma independente', 'precisa de mais prática' ou 'não avaliado'. A autoavaliação não substitui a avaliação de um instrutor qualificado e não deve depender de comparações de altura, peso ou aparência.",
+      "Crie uma tabela de oito competências. Inclua um exercício, critério de desempenho e nível atual de confiança para cada uma. Escolha duas para praticar antes do exame final.",
+      "Qual critério é adequado para avaliar a caminhada de passarela?",
+      [
+        "Caminhada estável e parada controlada sobre a marca",
+        "Conformidade do corpo com um ideal arbitrário",
+        "Número de seguidores nas redes sociais"
+      ],
+      0
+    ],
+    [
+      "Projeto prático: entrada completa na passarela",
+      "Prepare superfície plana e antiderrapante, calçados confortáveis, percurso livre e marcas de início, pose e saída. Combine um sinal musical simulado, ritmo e duração da parada. Execute o percurso completo com respiração natural, apoio estável e giro controlado. Depois, se conveniente, reveja a gravação e compare o percurso com o plano. Avalie repetibilidade, apresentação da roupa e segurança. Não pratique quedas intencionais nem use calçados instáveis para aumentar a dificuldade. Pare se sentir dor ou tontura.",
+      "Faça três caminhadas pelo mesmo percurso seguro. Após cada uma, registre se início, ritmo, distância, parada, giro e saída estavam corretos. Altere apenas um elemento técnico na caminhada seguinte.",
+      "O que indica prontidão para uma entrada completa?",
+      [
+        "Velocidade máxima independentemente das condições",
+        "Repetibilidade do percurso, execução da tarefa e estabilidade",
+        "Capacidade de continuar apesar da dor"
+      ],
+      1
+    ],
+    [
+      "Projeto prático: portfólio de catálogo",
+      "Escolha uma roupa e escreva um briefing curto especificando detalhes a mostrar e ângulos necessários. Monte a câmera em suporte estável e mantenha luz, distância e fundo constantes em toda a série. Prepare uma imagem frontal, de três quartos, perfil ou costas conforme a tarefa, mais um detalhe da roupa. Não encubra características importantes com as mãos. Na seleção, confira nitidez, visibilidade do tecido, precisão dos ângulos e ausência de filtros que distorçam. Use material próprio ou obtenha permissão antecipadamente.",
+      "Faça quatro fotografias de catálogo e uma de detalhe com roupas disponíveis. Crie uma tabela comparando os resultados ao briefing; identifique duas imagens bem-sucedidas e uma a refazer. Não publique imagens alheias sem permissão.",
+      "Como verificar a qualidade de uma série de catálogo?",
+      [
+        "Pelo preço da roupa",
+        "Pela quantidade de efeitos de edição",
+        "Pela visibilidade da roupa, nitidez e adequação ao briefing"
+      ],
+      2
+    ],
+    [
+      "Projeto prático: estilização de três visuais",
+      "Crie três briefings diferentes: casting neutro, apresentação profissional e sessão editorial expressiva. Escolha roupas conforme finalidade, liberdade de movimento, caimento, iluminação e temperatura. Crie uma paleta, verifique texturas dos tecidos e acrescente acessórios que não interfiram na tarefa. Não é necessário comprar peças novas: use roupas disponíveis ou esboços. Verifique os conjuntos em movimento e sentado; para um visual incomum, avalie fechos e calçados separadamente. Explique suas escolhas com critérios profissionais.",
+      "Prepare três conjuntos ou três esquemas detalhados. Para cada um, especifique finalidade, peça principal, paleta, calçado, acessório e verificação de conforto. Compare como as soluções atendem a seus briefings.",
+      "O que se avalia na estilização final?",
+      [
+        "Adequação à tarefa, coordenação dos detalhes, caimento e segurança",
+        "Apenas o preço da marca",
+        "Adesão obrigatória a uma tendência"
+      ],
+      0
+    ],
+    [
+      "Projeto prático: maquiagem e preparação da aparência",
+      "Escolha um retrato diurno ou visual de palco fictício e combine resultado desejado, iluminação, paleta e cobertura. Planeje a sequência de preparação da pele, higiene das ferramentas, aplicação e fixação dos produtos, verificação do visual e remoção dos cosméticos. Use um esquema facial de papel ou produtos conhecidos e bem tolerados em si mesmo. Não teste produtos agressivos imediatamente antes da sessão nem compartilhe aplicadores pessoais. Interrompa a aplicação se houver desconforto. Avalie técnica, limpeza e adequação à tarefa, não a atratividade do rosto.",
+      "Prepare esquemas de dois visuais, diurno e passarela. Identifique ferramentas necessárias, sequência de trabalho, destaques de cor e formas de verificar sob iluminação. Registre regras de limpeza e armazenamento dos materiais.",
+      "Como avaliar o resultado da maquiagem de treino?",
+      [
+        "Pela quantidade de produtos aplicados",
+        "Pela higiene, técnica, conforto e adequação ao visual",
+        "Pela semelhança com a aparência de outra pessoa"
+      ],
+      1
+    ],
+    [
+      "Projeto prático: tomada de vídeo e trabalho conforme briefing",
+      "Crie um roteiro publicitário curto para um objeto cotidiano: posição inicial, ação, apresentação do produto e parada. Esclareça enquadramento, posição da câmera, duração e direção do olhar. Em cada tomada, preserve a sequência de ações, a mão usada e a posição do objeto para permitir montagem consistente. Não inclua movimentos perigosos nem alegações não comprovadas sobre o produto. Se houver parceiro, combine interação e filmagem previamente. Depois da gravação, avalie som, ritmo e clareza da ação.",
+      "Grave três tomadas seguras de 10 a 20 segundos com uma ação simples. Compare início, fim, posição do objeto e ritmo. Escolha a mais adequada e explique a escolha.",
+      "Por que manter a sequência de ações entre tomadas?",
+      [
+        "Para eliminar todas as decisões criativas",
+        "Para aumentar o número de arquivos",
+        "Para garantir continuidade durante a edição"
+      ],
+      2
+    ],
+    [
+      "Projeto prático: preparação e participação em casting",
+      "Prepare uma candidatura de treino com digitals atuais ou lista de fotografias planejadas, apresentação breve, disponibilidade e informações profissionais necessárias, sem dados pessoais excessivos. Estude o briefing fictício, verifique o suposto organizador e prepare perguntas sobre pagamento, local, datas e direitos de imagem. Ensaie sua apresentação, uma caminhada tranquila e duas instruções simples. Se a tarefa ultrapassar limites combinados, ofereça educadamente alternativa ou recuse. Avalie a qualidade da preparação, não a obtenção de contrato.",
+      "Crie um modelo de candidatura com contatos fictícios e grave um self-tape curto de treino. Realize um casting simulado com pessoa de confiança ou sozinho diante da câmera. Avalie clareza da apresentação, qualidade da gravação e adequação ao briefing.",
+      "Qual é o resultado profissional de um casting de treino?",
+      [
+        "Candidatura preparada, comunicação clara e execução segura",
+        "Recebimento garantido de contrato real",
+        "Aceitação de todas as exigências do organizador"
+      ],
+      0
+    ],
+    [
+      "Exercícios de cenário: segurança, limites e contratos",
+      "A preparação profissional inclui tomar decisões quando as condições mudam. Para cliente desconhecido, verifique primeiro identidade e contatos; diante de contrato pouco claro, solicite esclarecimentos antes de assinar; em caso de toque indesejado, interrompa a interação e procure ajuda; diante de lesão ou perigo, priorize a segurança. Distinga direitos autorais do material de autorização de uso de imagem. Não aceite uso ampliado de fotos ou réplica digital sem compreender as condições. Questões jurídicas específicas exigem verificar a legislação aplicável e, se necessário, consultar especialista.",
+      "Analise por escrito quatro cenários: adiantamento urgente por trabalho garantido, contrato sem prazo de uso de imagem, mudança repentina dos limites da sessão e queda com dor intensa. Para cada um, identifique primeira ação segura, responsável e esclarecimento necessário. Não recrie fisicamente situações perigosas.",
+      "O que fazer se o contrato não definir o prazo de uso de imagem?",
+      [
+        "Assinar presumindo prazo ilimitado",
+        "Esclarecer e combinar o prazo antes de assinar, obtendo orientação jurídica se necessário",
+        "Apagar sua cópia e confiar nas promessas"
+      ],
+      1
+    ],
+    [
+      "Ensaio integrado de um dia profissional",
+      "Combine o aprendizado em um dia de trabalho simulado: revise briefing e cronograma, escolha roupas, prepare o kit, combine limites, ensaie a entrada, faça fotografias de catálogo ou grave vídeo e encerre o projeto adequadamente. Reserve antecipadamente tempo para preparação e descanso. Se outros participarem, combine papéis e participação voluntária. Verifique segurança do local, privacidade e permissão de filmagem. Depois, devolva objetos de cena, organize o espaço e prepare feedback escrito sobre ações observáveis.",
+      "Planeje uma sessão de até 90 minutos com pausa. Execute as etapas seguras disponíveis ou analise por escrito as indisponíveis. Avalie preparação, execução do briefing, comunicação e segurança; registre o que realmente executou e o que apenas estudou.",
+      "O que fazer se não houver equipamento para a prática?",
+      [
+        "Alegar que a avaliação prática foi integralmente concluída",
+        "Improvisar com substituto perigoso",
+        "Examinar alternativa segura e registrar honestamente habilidades não avaliadas"
+      ],
+      2
+    ],
+    [
+      "Autoavaliação final e preparação para o exame",
+      "Revise o material dos doze módulos. Verifique se consegue explicar caminhada estável, princípios de poses, seleção de roupas e cores, higiene cosmética, trabalho conforme briefing, criação de portfólio, etiqueta profissional, condições contratuais e conduta segura em desfiles. Reveja temas em que errou e explique a abordagem correta com suas próprias palavras. O exame teórico final verifica conhecimentos, enquanto as tarefas práticas deste curso online são registradas pelo próprio participante. O certificado de conclusão não constitui qualificação reconhecida pelo Estado, garantia de emprego ou prova de avaliação prática presencial. Continue desenvolvendo habilidades em condições seguras após concluir o curso.",
+      "Volte ao mapa de competências da primeira aula deste módulo e atualize suas avaliações. Identifique três pontos fortes, três temas a revisar e um plano de prática para o próximo mês. Confira se todas as aulas foram realmente estudadas antes de iniciar o exame.",
+      "O que o certificado desta academia online confirma após o cumprimento dos requisitos?",
+      [
+        "Conclusão do programa educacional e da avaliação de conhecimentos prevista",
+        "Contrato profissional garantido",
+        "Qualificação reconhecida pelo Estado e avaliação independente de todas as habilidades práticas"
       ],
       0
     ]
