@@ -1636,5 +1636,357 @@
       ],
       0
     ]
+  ],
+  "exam": [
+    [
+      1,
+      "Înainte de intrare observi că tălpile alunecă pe suprafață. Ce faci?",
+      "Anunți coordonatorul și găsești o soluție sigură înainte de intrare",
+      "Accelerezi pentru a reduce contactul cu podeaua",
+      "Continui dacă publicul așteaptă"
+    ],
+    [
+      1,
+      "Cum execuți sigur o întoarcere de 180 de grade?",
+      "Încetinești și pășești în noua direcție controlând sprijinul",
+      "Răsucești brusc trunchiul pe picior fix",
+      "Transferi toată greutatea pe vârfuri și răsucești genunchiul"
+    ],
+    [
+      1,
+      "Modelul din față încetinește brusc. Ce faci?",
+      "Adaptezi lin ritmul și păstrezi distanța",
+      "Accelerezi și depășești pe sector îngust",
+      "Menții viteza indiferent de distanță"
+    ],
+    [
+      1,
+      "După cădere simți durere puternică și amețeală. Ce faci?",
+      "Întrerupi defilarea și ceri ajutor",
+      "Te ridici rapid și termini",
+      "Aștepți sfârșitul muzicii înainte de a semnala durerea"
+    ],
+    [
+      2,
+      "Într-un portret foarte apropiat părțile apropiate ale feței par mai mari. Ce schimbi întâi?",
+      "Mărești distanța camerei și apoi ajustezi încadrarea",
+      "Alegi fundal mai întunecat",
+      "Mărești contrastul la editare"
+    ],
+    [
+      2,
+      "O mână acoperă închiderea jachetei într-un catalog. Cum corectezi?",
+      "Schimbi poziția mâinii pentru a face închiderea vizibilă",
+      "Apeși mâna mai tare pe închidere",
+      "Schimbi doar expresia feței"
+    ],
+    [
+      2,
+      "O serie trebuie să transmită trei atmosfere. Cum lucrezi cu mimica?",
+      "Schimbi treptat expresiile și relaxezi fața între cadre",
+      "Menții fața încordată toată ședința",
+      "Păstrezi mereu aceeași privire"
+    ],
+    [
+      2,
+      "Regizorul propune să te așezi pe decor necunoscut. Ce faci întâi?",
+      "Verifici permisiunea de utilizare și stabilitatea",
+      "Te așezi atent fără verificare",
+      "Ceri fotografului să fotografieze mai repede"
+    ],
+    [
+      3,
+      "Un sacou de mărimea obișnuită limitează umerii și brațele. Ce criteriu urmezi?",
+      "Potrivirea, libertatea de mișcare și tabelul mărcii",
+      "Păstrezi mărimea deoarece numărul contează mai mult",
+      "Alegi mărime și mai mică"
+    ],
+    [
+      3,
+      "Cum începi o garderobă capsulă?",
+      "Alegi piese compatibile pentru situații reale și testezi combinațiile",
+      "Cumperi doar ultima colecție",
+      "Alegi multe piese incompatibile"
+    ],
+    [
+      3,
+      "Invitația indică black tie, dar ținutele permise sunt neclare. Ce faci?",
+      "Clarifici cerințele cu organizatorul",
+      "Presupui că orice haină neagră este suficientă",
+      "Alegi ținută obișnuită de birou"
+    ],
+    [
+      3,
+      "Ținuta de catalog trebuie să pună în valoare produsul clientului. Cum o alegi?",
+      "Consideri brieful, potrivirea și vizibilitatea piesei principale",
+      "Adaugi cât mai multe accesorii stridente",
+      "Alegi doar piesele cele mai scumpe"
+    ],
+    [
+      4,
+      "Cum creezi o ținută monocromă variată vizual?",
+      "Folosești o nuanță cu variații de luminozitate și textură",
+      "Folosești trei nuanțe echidistante",
+      "Combini doar culori complementare"
+    ],
+    [
+      4,
+      "Unde verifici cel mai sigur compoziția fibrelor?",
+      "Pe eticheta de compoziție",
+      "După preț și numele magazinului",
+      "După luciul țesăturii"
+    ],
+    [
+      4,
+      "Un motiv fin repetat creează efect moar într-un cadru de probă. Ce faci?",
+      "Stabilești cu fotograful modificări și verifici un cadru nou",
+      "Continui fără verificare",
+      "Uzi țesătura"
+    ],
+    [
+      4,
+      "Cum alegi bijuterii pentru reclama unei rochii care este subiectul principal?",
+      "Urmezi brieful și nu acoperi detaliile",
+      "Alegi cea mai mare bijuterie indiferent de sarcină",
+      "Porți toate bijuteriile disponibile"
+    ],
+    [
+      5,
+      "Cum pregătești pielea înainte de o ședință importantă?",
+      "Folosești curățare delicată familiară și îngrijire adecvată",
+      "Testezi simultan mai multe ingrediente active noi",
+      "Faci obligatoriu exfoliere intensivă"
+    ],
+    [
+      5,
+      "Cum folosești mascara comună mai sigur?",
+      "Utilizezi aplicator nou de unică folosință fără reintroducerea celui folosit",
+      "Utilizezi un aplicator pentru toată echipa",
+      "Reintroduci aplicatorul după ștergere"
+    ],
+    [
+      5,
+      "Fondul de ten contrastează vizibil cu gâtul. Ce faci?",
+      "Verifici nuanța la lumină adecvată și estompezi sau corectezi trecerea",
+      "Aplici un strat mai gros din aceeași nuanță",
+      "Ignori gâtul la portret"
+    ],
+    [
+      5,
+      "Cum stabilești intensitatea machiajului de podium?",
+      "Consideri iluminarea, conceptul și fotografia de probă",
+      "Aplici mereu stratul cel mai gros",
+      "Folosești aceeași schemă pentru toți"
+    ],
+    [
+      6,
+      "Se așteaptă soare puternic la o ședință lungă în exterior. Cum te pregătești?",
+      "Planifici umbră, haine protectoare, SPF 30+ și reaplicare conform instrucțiunilor",
+      "Aplici o singură dată pentru toată ziua",
+      "Eviți pauzele la umbră"
+    ],
+    [
+      6,
+      "Stilistul propune vopsirea părului neprevăzută în brief. Ce faci?",
+      "Discuți înainte și decizi voluntar dacă îți dai acordul",
+      "Accepți automat fiindcă munca a început",
+      "Discuți după vopsire"
+    ],
+    [
+      6,
+      "Cum te pregătești pentru o zi lungă în picioare?",
+      "Planifici mese normale, apă, odihnă și pantofi comozi",
+      "Limitezi consumul de apă",
+      "Sari peste mese pentru aspect"
+    ],
+    [
+      6,
+      "Un coleg cere pieptenele tău personal. Cum păstrezi igiena?",
+      "Nu îl împarți fără curățare adecvată și oferi instrument curat",
+      "Îl dai fără curățare",
+      "Îl cureți doar după utilizarea de către toată echipa"
+    ],
+    [
+      7,
+      "Call sheet prevede sosire înaintea fotografierii. De ce?",
+      "Pentru pregătirea, proba sau machiajul planificat",
+      "Pentru că sosirea înseamnă sfârșitul lucrului",
+      "Pentru că modelul trebuie să înceapă fără indicații"
+    ],
+    [
+      7,
+      "În două duble modelul ia produsul cu mâini diferite. Ce problemă apare?",
+      "Continuitatea la montaj poate fi afectată",
+      "Imaginea devine automat neclară",
+      "Lumina se schimbă automat"
+    ],
+    [
+      7,
+      "Partenerul refuză atingerea propusă în cadru. Ce faci?",
+      "Stabilești o punere în scenă fără contact",
+      "Execuți fiindcă regizorul a aprobat",
+      "Începi și discuți acordul după"
+    ],
+    [
+      7,
+      "Pe traseul ședinței în exterior apare echipament periculos. Ce faci?",
+      "Te oprești, anunți responsabilul și stabilești traseu sigur",
+      "Muți singur echipamentul necunoscut",
+      "Traversezi mai repede zona periculoasă"
+    ],
+    [
+      8,
+      "Ce fotografii sunt potrivite pentru digitals?",
+      "Imagini naturale actuale fără filtre care schimbă aspectul",
+      "Imagini puternic retușate",
+      "Doar fotografii editoriale vechi"
+    ],
+    [
+      8,
+      "Ce date sunt potrivite într-un comp card public?",
+      "Nume profesional, materiale actuale și contact autorizat",
+      "Adresă privată și copie a pașaportului",
+      "Parolele portofoliului"
+    ],
+    [
+      8,
+      "Ce verifici înainte de trimiterea unui self-tape?",
+      "Respectarea indicațiilor, încadrarea, sunetul și formatul",
+      "Numărul maxim de efecte",
+      "Disponibilitatea publică a tuturor dublelor"
+    ],
+    [
+      8,
+      "Un agent necunoscut garantează contract după transfer imediat. Ce faci?",
+      "Nu plătești sub presiune și verifici independent organizația",
+      "Transferi cât timp oferta este valabilă",
+      "Trimiți cod bancar pentru confirmare"
+    ],
+    [
+      9,
+      "Prevezi întârziere la proba hainelor. Cum acționezi profesional?",
+      "Anunți responsabilul din timp și dai o oră realistă",
+      "Anunți doar după probă",
+      "Trimiți mesaj fără a menționa întârzierea"
+    ],
+    [
+      9,
+      "Fotograful și designerul dau indicații contradictorii. Ce faci?",
+      "Ceri responsabilului să coordoneze o soluție comună",
+      "Execuți simultan sarcinile incompatibile",
+      "Întrerupi singur comunicarea cu echipa"
+    ],
+    [
+      9,
+      "La o prezentare internațională nu cunoști preferințele de salut. Cum începi?",
+      "Cu salut neutru și politicos",
+      "Cu contact fizic obligatoriu",
+      "Cu glumă despre origine"
+    ],
+    [
+      9,
+      "Poți publica imediat o fotografie din culisele noii colecții?",
+      "Doar după verificarea acordurilor și termenelor",
+      "Da, dacă ai fotografiat cu telefonul tău",
+      "Da, dacă nu menționezi designerul"
+    ],
+    [
+      10,
+      "Remunerație 500, comision 20% din sumă și cheltuieli nerambursate 30. Cât rămâne înainte de taxe?",
+      "370",
+      "400",
+      "470"
+    ],
+    [
+      10,
+      "Contractul nu specifică durata utilizării imaginii publicitare. Ce faci?",
+      "Clarifici și stabilești durata înainte de semnare",
+      "Presupui automat o lună",
+      "Presupui că imaginea nu va putea fi utilizată niciodată"
+    ],
+    [
+      10,
+      "Acordul pentru ședință obișnuită include o replică digitală?",
+      "Nu automat: scopurile și condițiile trebuie clarificate separat",
+      "Mereu dacă fotografia este digitală",
+      "Mereu dacă clientul a plătit"
+    ],
+    [
+      10,
+      "Ce trebuie considerat la munca unui model minor?",
+      "Normele locale, reprezentantul legal și protecția sporită",
+      "Doar acordul fotografului",
+      "Doar acordul agenției"
+    ],
+    [
+      11,
+      "La probă tivul lung se agață de pantofi. Ce faci?",
+      "Anunți personalul de vestiar și stabilești ajustare sigură",
+      "Tai singur mostra",
+      "Verifici problema abia în prezentarea publică"
+    ],
+    [
+      11,
+      "Cum organizezi o schimbare rapidă fără riscuri inutile?",
+      "Pregătești ținutele și verifici închiderile înainte de intrare",
+      "Înlocuiești pregătirea cu viteză maximă",
+      "Omiți verificarea pantofilor și accesoriilor"
+    ],
+    [
+      11,
+      "Ai ratat semnalul de intrare. Ce faci?",
+      "Rămâi în zona sigură și clarifici pașii următori",
+      "Alergi pentru a ajunge grupul",
+      "Începi o trecere din inițiativă proprie"
+    ],
+    [
+      11,
+      "Poți pleca imediat după ultima intrare?",
+      "Confirmi mai întâi finalul lucrului și restitui obiectele convenite",
+      "Da, chiar în hainele clientului",
+      "Da, dacă nu ai primit instrucțiuni de restituire"
+    ],
+    [
+      12,
+      "Cum evaluezi repetiția unui traseu complet?",
+      "După stabilitate, repetabilitate și respectarea briefului",
+      "După greutatea corporală",
+      "După viteză indiferent de tehnică"
+    ],
+    [
+      12,
+      "Lipsește o fotografie practică din portofoliul de exercițiu. Cum notezi rezultatul?",
+      "Indici onest că abilitatea nu este evaluată și planifici exercițiu",
+      "Marchezi competența drept complet confirmată",
+      "Folosești fotografia altcuiva fără acord"
+    ],
+    [
+      12,
+      "Cum verifici calitatea stilizării finale?",
+      "După potrivire, coordonare, confort și respectarea briefului",
+      "După numărul cumpărăturilor",
+      "După asemănarea cu alt model"
+    ],
+    [
+      12,
+      "Ce confirmă certificatul academiei online?",
+      "Finalizarea cursului și verificarea prevăzută a cunoștințelor",
+      "Calificare profesională de stat",
+      "Angajare garantată într-o agenție"
+    ],
+    [
+      1,
+      "După oprire pe podium trebuie să pozezi. Cum rămâi stabil?",
+      "Transferi lin greutatea pe sprijin stabil fără a bloca genunchii",
+      "Te oprești brusc și ții respirația",
+      "Adopți o arcuire dureroasă"
+    ],
+    [
+      10,
+      "În timpul ședinței se propune o acțiune în afara acordului. Ce faci?",
+      "Te oprești, clarifici noile condiții și decizi voluntar dacă accepți",
+      "Continui considerând acordul anterior universal",
+      "Accepți pentru a evita discuția"
+    ]
   ]
 }
