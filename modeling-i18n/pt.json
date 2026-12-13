@@ -47,7 +47,24 @@
     "Вода и отдых": "Água e descanso",
     "После работы": "Após o trabalho",
     "Снятие макияжа": "Remoção da maquiagem",
-    "Восстановление": "Recuperação"
+    "Восстановление": "Recuperação",
+    "Модуль 7 · Работа на съёмках": "Módulo 7 · Trabalho em sessões de fotografia e filmagem",
+    "Цель: понимать задачи фотосъёмок и видео, работать по брифу, взаимодействовать с командой и безопасно выполнять профессиональные задания.": "Objetivo: compreender as tarefas de fotografia e vídeo, seguir as orientações, trabalhar em equipe e executar tarefas profissionais com segurança.",
+    "Бриф": "Briefing",
+    "Цель / границы": "Objetivo / limites",
+    "Подготовка": "Preparação",
+    "Образ / время": "Visual / horário",
+    "Съёмка": "Sessão",
+    "Кадр / дубль": "Foto / tomada",
+    "Завершение": "Encerramento",
+    "Вещи / права": "Itens / direitos",
+    "Модуль 8 · Портфолио и кастинги": "Módulo 8 · Portfólio e castings",
+    "Цель: подготовить профессиональные материалы, пройти кастинг, проверить агентство и выстроить безопасную стратегию развития.": "Objetivo: preparar materiais profissionais, participar de castings, verificar agências e construir uma estratégia segura de desenvolvimento.",
+    "Портфолио": "Portfólio",
+    "Агентство": "Agência",
+    "Заявка": "Candidatura",
+    "Кастинг": "Casting",
+    "Обратная связь": "Feedback"
   },
   "modules": [
     "Passarela e desfile",
@@ -791,6 +808,250 @@
         "Pelo cumprimento das orientações combinadas, higiene, conforto e segurança",
         "Apenas pela aparência e pelo peso",
         "Pela quantidade de cosméticos caros que possui"
+      ],
+      0
+    ]
+  ],
+  "productionLessons": [
+    [
+      "Tipos de sessões e papel do modelo",
+      "A fotografia de catálogo mostra as roupas e seu caimento, a publicidade transmite a promessa da marca, a fotografia editorial conta uma história visual e a fotografia de beleza concentra-se no rosto, na maquiagem ou no produto. O vídeo também exige movimentos repetíveis e atenção ao tempo. Essas finalidades podem se sobrepor. Antes de começar, esclareça o que está sendo anunciado, onde o material será utilizado e quais imagens são esperadas. Não presuma que uma única pose marcante funcione em todos os formatos.",
+      "Escolha uma peça de seu guarda-roupa. Descreva três imagens distintas para um catálogo, uma campanha publicitária e uma história editorial. Defina a finalidade, a posição do modelo e a visibilidade da roupa em cada uma.",
+      "Qual é a principal orientação ao escolher uma pose?",
+      [
+        "O objetivo da sessão e o briefing combinado",
+        "O número de seguidores do modelo",
+        "A mesma pose para todos os projetos"
+      ],
+      0
+    ],
+    [
+      "Briefing, painel de referências e preparação do projeto",
+      "O briefing descreve a finalidade, o público, o formato, os requisitos e as limitações do projeto. O painel de referências (mood board) transmite a direção visual por exemplos de paleta, iluminação, atmosfera e composição. Referências não constituem consentimento automático para qualquer pose, roupa ou contato físico. Confirme o local, horário de chegada, contato responsável, guarda-roupa, condições de prova, uso das imagens e limites do trabalho. Não publique materiais confidenciais do projeto sem autorização.",
+      "Escreva um briefing para um anúncio fictício de casaco: público, três imagens necessárias, estilo, local, horários, restrições e perguntas ao cliente. Crie um pequeno painel de referências escrito, descrevendo a paleta e a iluminação.",
+      "O que fazer se um requisito do briefing for ambíguo?",
+      [
+        "Esclarecê-lo com a pessoa responsável antes de prosseguir",
+        "Prometer qualquer resultado por conta própria",
+        "Tratar uma referência como autorização para qualquer ação"
+      ],
+      0
+    ],
+    [
+      "Equipe de produção e divisão de funções",
+      "O fotógrafo cuida das decisões visuais e da captura das imagens; o diretor orienta a encenação do vídeo; o estilista cuida das roupas e acessórios; profissionais de maquiagem e cabelo preparam o visual combinado. Um produtor ou coordenador organiza o processo, e assistentes ajudam com os equipamentos. Em projetos pequenos, uma pessoa pode desempenhar várias funções. O modelo deve saber quem dá as orientações criativas e quem responde pela segurança. Se houver instruções conflitantes, solicite calmamente uma decisão coordenada em vez de intervir por conta própria nos equipamentos técnicos.",
+      "Desenhe um organograma para uma sessão publicitária com cinco pessoas. Identifique a quem recorrer em caso de problema com uma roupa, alteração de roteiro, objeto de cena perigoso e dúvida sobre horários.",
+      "A quem recorrer quando as instruções forem conflitantes?",
+      [
+        "A um espectador qualquer",
+        "Ao responsável pela encenação ou coordenador, para combinar uma solução",
+        "A ninguém; seguir todas as instruções simultaneamente"
+      ],
+      1
+    ],
+    [
+      "Horários, ordem do dia e disciplina no set",
+      "A ordem do dia (call sheet) é um documento de trabalho com cronograma, endereço, contatos, horários de apresentação dos participantes e informações organizacionais; seu conteúdo depende do projeto. O horário de apresentação do modelo pode anteceder o início da sessão porque há preparação. Reserve tempo extra para o deslocamento, avise sobre atrasos o mais cedo possível e descubra onde trocar de roupa e guardar pertences. Não compartilhe documentos com contatos pessoais sem autorização. Cumprir o cronograma não exige renunciar às pausas combinadas, à água ou às condições seguras.",
+      "Elabore uma ordem do dia de treino sem dados pessoais reais: chegada, prova de roupas, maquiagem, três blocos de captação, almoço, pausas e encerramento. Calcule o horário de saída considerando o deslocamento.",
+      "O que significa o horário de apresentação na ordem do dia?",
+      [
+        "Sempre o horário de término da sessão",
+        "O horário em que o modelo deve publicar uma fotografia",
+        "O horário de chegada ou de prontidão do participante especificado pelo projeto"
+      ],
+      2
+    ],
+    [
+      "Fotografia de catálogo e apresentação das roupas",
+      "A fotografia de catálogo exige apresentação fiel das roupas, composição consistente e detalhes claros. Combine posições padronizadas: frente, costas, perfil e três quartos, se exigidas pelo cliente. Não cubra bolsos, fechos ou estampas com as mãos sem motivo previsto no briefing. Após trocar de conjunto, aguarde a verificação do estilista. Mantenha a mesma posição sobre a marca para que as séries sejam comparáveis. Se uma roupa vestir mal ou restringir o movimento, informe o estilista em vez de tentar ocultar o problema a qualquer custo.",
+      "Faça quatro fotos de uma jaqueta ou camisa com distância e iluminação constantes. Confira a visibilidade das mangas, gola, fechos e silhueta; refaça qualquer foto em que a mão cubra um detalhe.",
+      "O que é especialmente importante em uma série de catálogo?",
+      [
+        "Apresentação clara das roupas e imagens repetíveis",
+        "A pose mais complexa possível em cada imagem",
+        "Ocultar todos os fechos"
+      ],
+      0
+    ],
+    [
+      "Fotografia publicitária e editorial: história e emoção",
+      "Um visual publicitário geralmente comunica a mensagem da marca, enquanto um visual editorial pode ser experimental e atmosférico. Primeiro estabeleça a emoção, ação ou situação que a imagem deve transmitir. Faça pequenas mudanças no olhar, nos gestos e na posição do corpo; não copie referências literalmente se entrarem em conflito com o briefing ou seus limites. Ao trabalhar com um produto, esclareça sua posição e orientação, especialmente se o logotipo ou a embalagem tiverem de ficar visíveis. Não atribua ao produto propriedades ausentes do roteiro aprovado.",
+      "Fotografe duas versões de um anúncio fictício de bolsa: um visual profissional tranquilo e um visual urbano dinâmico. Mude o gesto, o olhar e a posição da bolsa, mantendo-a visível. Explique a mensagem de cada versão.",
+      "Como escolher um visual emocional para publicidade?",
+      [
+        "Conforme a mensagem aprovada da marca e a finalidade da imagem",
+        "Sempre conforme a pose mais popular na internet",
+        "Apenas conforme a cor das paredes do estúdio"
+      ],
+      0
+    ],
+    [
+      "Produção de vídeo, marcas e continuidade",
+      "O vídeo exige atenção ao início e ao fim dos movimentos, à posição em relação à câmera, ao ritmo e à repetibilidade entre tomadas. Uma marca no chão ajuda a retornar à posição designada; a continuidade permite montar tomadas sem saltos perceptíveis, por exemplo, pegando uma bolsa com a mesma mão e girando na mesma direção. Escute os sinais de início e parada. Esclareça se deve olhar para a câmera. Não atravesse o trajeto dos equipamentos nem reposicione cabos.",
+      "Grave três tomadas curtas: aproxime-se da marca, pegue um objeto com a mesma mão, gire e pare. Compare o ritmo e a sequência dos movimentos. Repita a tomada se as ações diferirem significativamente.",
+      "Por que a continuidade é necessária?",
+      [
+        "Para que o modelo nunca se mova",
+        "Para que imagens de tomadas diferentes possam ser montadas de forma consistente",
+        "Para que a câmera grave apenas uma vez"
+      ],
+      1
+    ],
+    [
+      "Trabalho com parceiros, composição de grupo e consentimento",
+      "Para uma sessão em grupo, combine os espaçamentos, direções do olhar, sequência de ações e posição de cada participante. Não encubra um parceiro ou o produto anunciado sem uma exigência de encenação. Toques, apoio físico, poses próximas e ajustes de roupa devem ser discutidos previamente com todos os participantes; o consentimento pode ser retirado. Se alguém recusar, ofereça uma alternativa sem contato. Não improvise levantamentos de pessoas, acrobacias ou ações potencialmente perigosas.",
+      "Com um parceiro que consinta ou em um diagrama, projete três composições seguras: duas pessoas lado a lado, três figuras em diagonal e interação com um objeto sem contato físico. Descreva os espaçamentos e as direções do olhar.",
+      "O que fazer se um parceiro não consentir com o toque?",
+      [
+        "Persuadi-lo depois de iniciada a tomada",
+        "Tratar a aprovação do diretor como consentimento dele",
+        "Respeitar a recusa e combinar uma disposição alternativa"
+      ],
+      2
+    ],
+    [
+      "Sessões externas, equipamentos e situações inesperadas",
+      "Antes de uma sessão externa, esclareça as condições previstas, transporte, disponibilidade de banheiros, água e abrigo, e quem é responsável pela segurança. Não fique em faixas de trânsito, cenários instáveis, telhados ou superfícies escorregadias para uma foto sem controles adequados de risco; encenações perigosas exigem especialistas treinados e autorização, e o modelo pode recusar. Mantenha distância de cabos desprotegidos e equipamentos quentes. Se o clima ou seu estado piorar, ou surgir perigo, interrompa o trabalho e avise o coordenador. O local deve oferecer privacidade para trocar de roupa.",
+      "Considere uma sessão externa fictícia com vento forte. Liste riscos, alternativas seguras, locais de descanso e critérios de interrupção. Não reproduza situações perigosas na prática.",
+      "O que fazer ao descobrir um perigo no set?",
+      [
+        "Parar, avisar o responsável e escolher uma alternativa segura",
+        "Continuar em nome do cronograma",
+        "Mover por conta própria equipamentos desconhecidos"
+      ],
+      0
+    ],
+    [
+      "Encerramento do projeto, seleção de materiais e feedback profissional",
+      "Após a sessão, confirme que todas as imagens combinadas foram obtidas, devolva roupas e objetos de cena ao responsável, confira seus pertences e confirme as condições de pagamento. Combine quando e em que formato poderá receber os materiais, se o uso no portfólio é permitido e a quem atribuir os créditos na publicação. Não publique imagens sem edição ou confidenciais sem permissão. O feedback deve abordar a execução do briefing, repetibilidade dos movimentos, comunicação e segurança. Registre o feedback e uma habilidade específica para a próxima prática.",
+      "Organize uma minissessão de treino para uma roupa: briefing, cronograma, quatro fotografias e uma tomada curta de vídeo. Depois, complete uma lista de devolução dos itens, direitos de publicação e três critérios profissionais de autoavaliação. Obtenha consentimento prévio se outras pessoas participarem.",
+      "O que esclarecer antes de publicar imagens no portfólio?",
+      [
+        "Apenas a quantidade de curtidas",
+        "O uso permitido do material e as condições de publicação combinadas",
+        "Apenas o nome do arquivo"
+      ],
+      1
+    ]
+  ],
+  "portfolioLessons": [
+    [
+      "Portfólio profissional: finalidade e estrutura",
+      "Um portfólio demonstra as tarefas que o modelo consegue realizar, não sendo apenas uma coleção de fotografias atraentes. Escolha um retrato atual, uma imagem de corpo inteiro, várias expressões e poses, fotografias de roupas e exemplos dos tipos de trabalho que deseja realizar. Iniciantes precisam apenas de uma seleção pequena e de alta qualidade; a quantidade exata depende das exigências da agência e do cliente. Remova imagens desatualizadas, repetitivas e excessivamente retocadas. Use apenas materiais cuja publicação esteja autorizada.",
+      "Usando fotografias próprias autorizadas ou uma lista de futuras imagens, planeje um portfólio de oito fotografias. Anote a habilidade demonstrada por cada imagem. Identifique dois formatos ausentes que possam ser fotografados sem equipamentos caros.",
+      "Quais critérios devem orientar a seleção do portfólio?",
+      [
+        "Atualidade, qualidade e habilidade demonstrada",
+        "Apenas a quantidade de fotografias",
+        "Apenas o custo da sessão"
+      ],
+      0
+    ],
+    [
+      "Digitals: fotografias naturais de modelo",
+      "Digitals, também chamadas de polaroids na prática de modelagem, mostram a aparência atual sem edição pesada ou encenação elaborada. Frequentemente são solicitados retrato de frente, perfil, três quartos e corpo inteiro diante de fundo neutro. Fotografe sob luz uniforme, com roupas confortáveis que cumpram os requisitos combinados, sem filtros que alterem traços faciais ou proporções. Confirme os formatos exatos com o destinatário. Não envie fotografias íntimas nem materiais que violem seus limites; menores de idade precisam de proteção especial e participação do responsável legal.",
+      "Crie um conjunto seguro de quatro digitals usando roupas comuns e opacas diante de uma parede lisa. Use suporte estável para a câmera e iluminação consistente. Verifique nitidez, atualidade e ausência de filtros que alterem a aparência.",
+      "Qual é a principal finalidade das digitals?",
+      [
+        "Criar uma imagem retocada e muito alterada",
+        "Mostrar a aparência atual e os ângulos básicos",
+        "Demonstrar os preços das roupas"
+      ],
+      1
+    ],
+    [
+      "Comp card e perfil profissional breve",
+      "O comp card é um cartão compacto de apresentação do modelo, geralmente com nome, várias imagens e informações necessárias ao trabalho. Conforme a área, pode incluir altura, medidas para roupas, número do calçado, cidade de atuação e contato profissional. Forneça informações atuais sem distorção deliberada. Não publique endereço residencial, número de documento ou dados pessoais desnecessários. Em um cartão público, use contato profissional ou de representante verificado. Os requisitos de formato variam.",
+      "Esboce um cartão no papel: nome ou nome profissional, espaço para quatro imagens, medidas fictícias e contato profissional. Use informações de contato inventadas no exercício. Decida o que o cliente precisa saber e o que deve permanecer privado.",
+      "O que não deve constar em um comp card público?",
+      [
+        "Nome profissional",
+        "Contato profissional autorizado",
+        "Endereço residencial e número de documento de identidade"
+      ],
+      2
+    ],
+    [
+      "Apresentação do modelo e self-tapes",
+      "Self-tape é um vídeo gravado por você conforme as instruções do casting. Leia primeiro os requisitos: duração, enquadramento, ângulos, texto e método de envio. Prepare ambiente silencioso, câmera estável, iluminação adequada e fundo neutro. Apresente-se claramente, sem efeitos excessivos ou informações não solicitadas. Se for necessária uma caminhada ou ação, libere o espaço e grave várias tomadas seguras. Confira áudio, enquadramento e nome do arquivo.",
+      "Grave um vídeo de treino de 30 a 45 segundos: apresentação, descrição breve das habilidades e giro tranquilo de corpo inteiro, se o enquadramento permitir. Revise a gravação quanto à clareza da fala e estabilidade da câmera. Não a publique desnecessariamente.",
+      "O que verificar antes de enviar um self-tape?",
+      [
+        "Cumprimento das instruções e qualidade do áudio e da imagem",
+        "Quantidade de efeitos visuais",
+        "Presença de documentos confidenciais no enquadramento"
+      ],
+      0
+    ],
+    [
+      "Busca e verificação de agências de modelos",
+      "Identifique a especialização da agência: passarela, publicidade comercial, catálogo, atuação ou outros projetos. Examine o site oficial, contatos autênticos, dados da empresa, modelos representados e projetos concluídos. Verifique mensagens pelos canais oficiais, sobretudo convites recebidos nas redes sociais. Não confie apenas no número de seguidores, promessas de fama ou fotografias do trabalho de terceiros. As condições de cooperação e as comissões devem estar claras antes de assinar; exigências e regras variam conforme o país.",
+      "Elabore uma tabela de verificação de três agências fictícias: especialização, contato oficial, projetos verificáveis, termos contratuais, transparência de pagamento e segurança do casting. Identifique informações que necessitam de confirmação independente.",
+      "Qual é a melhor forma de verificar um convite de agência?",
+      [
+        "Confiar em qualquer conta com logotipo atraente",
+        "Verificar identidade e condições por contatos oficiais independentes",
+        "Enviar imediatamente documentos a uma pessoa desconhecida"
+      ],
+      1
+    ],
+    [
+      "Candidaturas a castings e correspondência profissional",
+      "Antes de se candidatar, confira a descrição do projeto, data, local, habilidades exigidas, condições de pagamento e uso previsto das imagens. Envie apenas os materiais solicitados por canal oficial, anexe seu portfólio atual e apresente-se brevemente. Não alegue experiência que não possui. Se as condições não estiverem claras, faça perguntas específicas. Não forneça dados de passaporte, códigos bancários ou outras informações sensíveis a destinatários desconhecidos; dados realmente necessários para um contrato devem ser fornecidos por canal seguro e verificado.",
+      "Escreva uma candidatura de treino para um casting de catálogo de roupas: assunto, apresentação, disponibilidade, link para portfólio autorizado e duas perguntas sobre as condições. Confira se é concisa e não contém dados pessoais desnecessários.",
+      "O que torna uma candidatura profissional?",
+      [
+        "Uma lista longa de realizações não verificadas",
+        "Enviar imediatamente todos os documentos pessoais",
+        "Cumprir requisitos, fornecer materiais atuais e comunicar-se claramente"
+      ],
+      2
+    ],
+    [
+      "Preparação para castings presenciais e remotos",
+      "Confirme o horário, endereço ou link da reunião, nome do responsável e requisitos de vestimenta. Para casting presencial, escolha um conjunto confortável que permita avaliar caimento e movimento, se necessário; leve apenas os itens combinados. Para casting remoto, confira acesso à internet, som, iluminação e um método alternativo de contato. Planeje um trajeto seguro e informe uma pessoa de confiança sobre um local desconhecido. Menores participam conforme as regras aplicáveis e acompanhados do responsável legal. É aceitável recusar uma tarefa insegura.",
+      "Faça duas listas de verificação: uma para casting presencial e outra para reunião por vídeo. Inclua verificação do organizador, deslocamento ou configuração técnica, roupas, documentos apenas quando comprovadamente necessários, contatos e o que fazer em caso de atraso.",
+      "O que deve ser confirmado antes de um casting presencial?",
+      [
+        "Organizador, local, horário e condições de participação",
+        "Apenas a cor das paredes",
+        "Apenas a quantidade de candidatos"
+      ],
+      0
+    ],
+    [
+      "Autoapresentação e execução de uma tarefa de casting",
+      "Cumprimente a equipe, apresente-se e escute atentamente o briefing. Responda de forma específica às perguntas sobre habilidades, disponibilidade e experiência; peça esclarecimentos se as instruções não estiverem claras. Demonstre caminhada, poses ou uma ação breve no formato combinado, sem acrobacias perigosas nem ocultar limitações relevantes à segurança. Aceite correções com calma. O casting avalia a adequação a determinado projeto; uma rejeição não é um julgamento universal de sua aparência ou potencial profissional.",
+      "Realize um casting de treino de cinco minutos com parceiro de confiança ou câmera: apresentação, duas poses, caminhada e resposta sobre disponibilidade. Solicite ou registre feedback sobre clareza da fala, execução e serenidade.",
+      "O que fazer se uma instrução de casting não estiver clara?",
+      [
+        "Fingir que tudo está claro",
+        "Pedir esclarecimento educadamente e executar a tarefa combinada",
+        "Aceitar qualquer ação para ser selecionado"
+      ],
+      1
+    ],
+    [
+      "Ofertas de risco, pagamentos e segurança pessoal",
+      "Tenha cautela com garantias de fama ou trabalho em troca de pagamento imediato, pressão para assinar contratos não lidos, exigências de segredo perante pessoas próximas, pedidos de material íntimo ou convites para locais privados não verificados. Serviços individuais, como fotografia ou formação, podem ser pagos, mas seu custo, caráter opcional, prestador e condições devem ser transparentes; uma taxa por si só não comprova legitimidade nem fraude. Verifique contratos e contatos independentes, não pague sob pressão e não compartilhe códigos de verificação. Se sofrer ameaças, saia e procure ajuda. As proteções para menores são especialmente rigorosas.",
+      "Examine três mensagens fictícias: promessa de contrato após transferência urgente, convite com endereço público verificável e pedido de encontro secreto. Identifique sinais de alerta e escreva uma resposta segura solicitando detalhes verificáveis ou recusando.",
+      "O que fazer se pedirem transferência imediata em troca de trabalho garantido?",
+      [
+        "Transferir dinheiro para não perder a oportunidade",
+        "Enviar a senha do aplicativo bancário",
+        "Não pagar sob pressão; verificar a organização e as condições"
+      ],
+      2
+    ],
+    [
+      "Estratégia de desenvolvimento, resultados de casting e atualização do portfólio",
+      "Mantenha um registro de trabalho: data da candidatura, projeto, requisitos, resposta, condições combinadas e próximo passo. Guarde informações com segurança e elimine cópias desnecessárias de materiais sensíveis. Após uma rejeição, pode pedir educadamente feedback específico quando apropriado, mas não exija explicações ou respostas repetidas. Atualize digitals e informações profissionais após mudanças significativas; acrescente novas fotografias quando ampliarem as habilidades demonstradas. Planeje o desenvolvimento por meio de prática regular, tarefas variadas e condições seguras, não por alterações corporais extremas.",
+      "Crie um plano de desenvolvimento de quatro semanas: atualizar fotografias, praticar um self-tape, preparar um comp card e enviar candidaturas direcionadas a destinatários verificados. Defina critérios mensuráveis de qualidade sem relação com peso ou emprego garantido.",
+      "Como avaliar o desenvolvimento de um modelo iniciante?",
+      [
+        "Pela qualidade das habilidades, materiais atuais e execução de um plano realista",
+        "Pela obtenção de todos os contratos",
+        "Pelas mudanças diárias nas medidas corporais"
       ],
       0
     ]
