@@ -660,5 +660,249 @@
       ],
       0
     ]
+  ],
+  "makeupLessons": [
+    [
+      "Preparazione della pelle prima del trucco",
+      "Prima di iniziare concorda il look, gli ingredienti, le reazioni note ai cosmetici e i limiti del modello. Lava le mani, detergi delicatamente con un prodotto abituale, applica un idratante adeguato e attendi che si assorba. Il primer è facoltativo e non sostituisce la cura della pelle. Non sperimentare nuovi trattamenti aggressivi subito prima delle riprese. Non truccare aree lese o irritate senza indicazioni professionali appropriate. In caso di bruciore interrompi l'uso.",
+      "Sul tuo viso o su una scheda viso pianifica la preparazione per un servizio diurno. Controlla etichette e scadenze; distingui passaggi necessari e facoltativi.",
+      "Come preparare la pelle?",
+      [
+        "Detersione delicata, idratazione adeguata e mani pulite",
+        "Peeling intensivo obbligatorio prima della sfilata",
+        "Applicare tutti i prodotti nuovi contemporaneamente"
+      ],
+      0
+    ],
+    [
+      "Strumenti, postazione e igiene",
+      "Dividi la postazione in zona pulita e zona degli strumenti usati. Pulisci pennelli e strumenti riutilizzabili tra modelli secondo istruzioni e norme igieniche professionali. Usa applicatori monouso per mascara e labbra senza reimmergere quelli usati nel contenitore comune. Preleva creme con una spatola pulita su una palette separata. Non condividere cosmetici personali per occhi né usare prodotti dall'odore o consistenza alterati. Lavora con il consenso del modello.",
+      "Prepara una superficie pulita, individua il posto per strumenti usati e ordina i pennelli. Mostra su una palette come prelevare una crema senza riportare l'applicatore usato nel contenitore.",
+      "Come usare il mascara comune in modo più sicuro?",
+      [
+        "Un solo scovolino per tutti",
+        "Un nuovo applicatore monouso senza reimmersione",
+        "Pulire l'applicatore usato con una salvietta e reinserirlo"
+      ],
+      1
+    ],
+    [
+      "Fondotinta e scelta della tonalità",
+      "Il fondotinta uniforma visivamente il colore della pelle, senza dover nascondere tutta la texture naturale. Scegli la tonalità considerando viso, collo e pelle esposta; controlla la transizione in luce neutra. Sottotono e luminosità sono distinti. Applica piccole quantità in strati sottili dal centro verso l'esterno, sfumando i bordi. La coprenza dipende dal brief e dalle preferenze del modello. Evita una linea visibile sulla mandibola.",
+      "Sulla tua pelle se tolleri già il prodotto, oppure su una scheda viso, confronta due tonalità simili. Applica campioni sottili alla stessa luce e sfuma il bordo.",
+      "Dove controllare la transizione del fondotinta?",
+      [
+        "Solo sul tappo",
+        "Solo sul dorso della mano",
+        "Tra viso e collo con illuminazione adeguata"
+      ],
+      2
+    ],
+    [
+      "Correttore, correzione cromatica e fissaggio",
+      "Il correttore si usa localmente quando serve maggiore coprenza. Usa correttori colorati con moderazione secondo la profondità del tono cutaneo e la variazione cromatica specifica. Non coprire inutilmente tutto il viso con uno strato spesso. Applica un velo di cipria dove occorre ridurre la lucidità o fissare le creme. Controlla con uno scatto di prova: il prodotto in eccesso può accentuare texture e pieghe.",
+      "Su una scheda viso applica poco correttore localmente, sfuma e confronta uno strato sottile e uno spesso di cipria. Descrivi le differenze con luce frontale e laterale.",
+      "Come usare il correttore?",
+      [
+        "Localmente, nella quantità necessaria, sfumando i bordi",
+        "Obbligatoriamente in strato spesso su tutto il viso",
+        "Solo per sostituire tutti i prodotti di cura"
+      ],
+      0
+    ],
+    [
+      "Fard, contouring e illuminante",
+      "Il contouring crea profondità visiva tramite differenze di luminosità, l'illuminante evidenzia con la riflessione e il fard aggiunge colore. La posizione dipende da lineamenti, luce, concetto e preferenze; non esiste uno schema valido per tutti. Preleva poco prodotto, sfuma e controlla di fronte e di lato. I prodotti brillanti possono intensificare i riflessi in passerella o con flash: provali prima.",
+      "Su una scheda cartacea segna tre zone: ombra, colore e luce. Crea un look diurno delicato e uno scenico più marcato. Spiega le differenze di posizione.",
+      "Che cosa determina il contouring?",
+      [
+        "Uno schema identico obbligatorio",
+        "Obiettivo artistico, lineamenti e illuminazione",
+        "Solo il prezzo del prodotto"
+      ],
+      1
+    ],
+    [
+      "Trucco occhi e sopracciglia",
+      "Inizia con forma concordata e strumenti puliti. Per un look delicato usa una tonalità neutra sulla palpebra e una più profonda all'esterno, sfumando il passaggio. Pettina le sopracciglia nel senso naturale della crescita secondo brief. Vicino agli occhi usa solo prodotti destinati a tale zona. Non truccare occhi irritati né usare cosmetici personali altrui. Le ciglia finte sono facoltative: segui istruzioni per colla e applicazione, interrompendo in caso di reazione spiacevole.",
+      "Su una scheda occhi disegna una sfumatura tra due tonalità e sopracciglia secondo la crescita. Confronta una variante neutra e una contrastante per un ritratto diurno.",
+      "Quali prodotti si usano vicino agli occhi?",
+      [
+        "Qualunque pittura per il corpo",
+        "Qualunque glitter da bricolage",
+        "Prodotti destinati a questa zona"
+      ],
+      2
+    ],
+    [
+      "Trucco labbra ed equilibrio del look",
+      "Valuta l'accordo del colore delle labbra con la palette. Se serve applica un idratante noto e tampona l'eccesso. La matita definisce il contorno e aiuta la durata del colore secondo il look. Applica rossetto o gloss con strumenti puliti; per più modelli preleva il prodotto su una palette separata. Un colore intenso può essere l'unico accento, ma occhi e labbra marcati possono convivere se coerenti con il concetto.",
+      "Crea tre varianti su una scheda labbra: neutra, opaca intensa e moderatamente lucida. Associa a ognuna un trucco occhi e uno scenario di ripresa.",
+      "Come scegliere l'intensità del colore delle labbra?",
+      [
+        "Secondo concetto, palette e preferenze del modello",
+        "Sempre dal colore della borsa",
+        "Sempre un prodotto incolore"
+      ],
+      0
+    ],
+    [
+      "Trucco diurno, business e maschile naturale",
+      "Il trucco diurno e professionale usa spesso pochi prodotti, conserva la texture naturale e controlla la lucidità. Per un look maschile neutro in camera si possono usare correzioni locali, cipria leggera e sopracciglia ordinate con consenso. Queste tecniche valgono per ogni genere: l'intensità dipende dal brief. Con la barba evita accumuli visibili di fondotinta sui peli e controlla la transizione al collo. Il trucco non è indispensabile per apparire curati.",
+      "Prepara due schede: ritratto business diurno e catalogo maschile naturale. Scegli prodotti minimi, aree di correzione e criteri di naturalezza.",
+      "Che cosa conta nel trucco naturale per la camera?",
+      [
+        "Coprenza completa obbligatoria",
+        "Rispetto del brief e transizioni invisibili",
+        "Accenti vivaci per tutti"
+      ],
+      1
+    ],
+    [
+      "Trucco serale, da passerella e fotografico",
+      "Il trucco serale può includere contrasti o accenti più intensi. Concorda il trucco da passerella con il designer considerando distanza del pubblico, luce e concetto. I primi piani richiedono sfumature accurate; la luce scenica cambia la resa dei colori e dei riflessi. Non aumentare automaticamente la coprenza: verifica uno scatto nelle condizioni reali. Prepara prodotti personali per ritocchi; non truccare gli occhi di fretta o in movimento.",
+      "Crea tre schede cartacee: sera, passerella e primo piano. Definisci per ognuna accento principale, coprenza e controllo con la luce adatta.",
+      "Come definire l'intensità del trucco da passerella?",
+      [
+        "Raddoppiare sempre la quantità di cosmetici",
+        "Considerare solo la luce diurna",
+        "Considerare concetto, illuminazione e scatti di prova"
+      ],
+      2
+    ],
+    [
+      "Finitura, rimozione del trucco e pratica finale",
+      "Prima delle riprese controlla il look nella luce prevista, bordi del fondotinta, linea delle ciglia, labbra e dettagli. Chiedi se il modello è a suo agio. Durante la sfilata ritocca solo le aree necessarie con strumenti puliti. Dopo, rimuovi il trucco con prodotto adatto secondo istruzioni senza strofinare zone sensibili; pulisci strumenti, getta consumabili e lascia pulita la postazione. In caso di reazione forte o persistente sospendi il prodotto e cerca assistenza medica se necessario. Valuta tecnica, igiene e coerenza, non l'aspetto personale.",
+      "Pianifica un trucco completo per catalogo o passerella: brief, strumenti puliti, cinque passaggi, controllo luce, ritocchi, rimozione e pulizia. Eseguilo su scheda o su di te con prodotti noti. Annota due miglioramenti.",
+      "Che cosa comprende una conclusione professionale?",
+      [
+        "Controllo del look, comfort, rimozione sicura e igiene",
+        "Solo una foto del risultato",
+        "Lasciare gli strumenti usati al modello successivo"
+      ],
+      0
+    ]
+  ],
+  "groomingLessons": [
+    [
+      "Igiene quotidiana e preparazione professionale",
+      "L'igiene personale favorisce il comfort del modello e del team nei contatti ravvicinati. Fai la doccia regolarmente, cambia biancheria e abiti sporchi o dopo attività intensa, lava le mani prima della cura del viso e dopo il bagno. Scegli deodorante secondo tolleranza e regole del set; profumi forti possono disturbare persone sensibili. Non mascherare lo sporco con profumo. In presenza di sintomi contagiosi avvisa l'organizzatore e concorda un rinvio senza nascondere rischi.",
+      "Prepara una lista personale: abiti puliti, biancheria di ricambio, prodotti personali, fazzoletti e pettine pulito. Distingui i preparativi a casa e prima di uscire.",
+      "Che cosa conta nella preparazione al lavoro di squadra?",
+      [
+        "Pulizia, comfort e rispetto",
+        "Profumo più forte possibile",
+        "Condividere strumenti personali"
+      ],
+      0
+    ],
+    [
+      "Cura di base del viso",
+      "La cura di base include detersione delicata, idratazione secondo necessità e protezione solare durante esposizione UV. Scegli prodotti per tolleranza, non solo pubblicità. Non strofinare fino ad arrossare né introdurre vari principi attivi nuovi prima di riprese importanti. Consulta un dermatologo per irritazioni persistenti, eruzioni o alterazioni dolorose. Texture naturale, pori e caratteristiche individuali non sono difetti professionali.",
+      "Annota routine mattutina e serale, scadenze e prodotti che causano disagio. Pianifica una routine semplice per il giorno delle riprese senza trattamenti sconosciuti.",
+      "Che fare in caso di irritazione persistente?",
+      [
+        "Usare più spesso il prodotto",
+        "Sospendere il prodotto sospetto e consultare un medico se necessario",
+        "Coprire con trucco spesso e continuare"
+      ],
+      1
+    ],
+    [
+      "Protezione solare e lavoro all'aperto",
+      "Considera UV, caldo, freddo, vento e durata. Usa ombra, abiti adeguati e protezione ad ampio spettro SPF 30 o superiore sulla pelle esposta secondo istruzioni. In esposizioni prolungate di solito si rinnova circa ogni due ore e dopo sudore intenso o bagno, secondo etichetta. Concorda pause e protezione con lo stylist. Non cercare scottature o abbronzatura per il look.",
+      "Pianifica tre ore all'aperto con ombra, acqua, abiti per pause e rinnovo della protezione. Prevedi un'alternativa in condizioni meteorologiche estreme.",
+      "Come proteggersi durante una lunga sessione al sole?",
+      [
+        "Applicare il prodotto una volta per tutto il giorno",
+        "Evitare l'ombra per abbronzarsi",
+        "Combinare protezione solare, ombra, abiti e rinnovo"
+      ],
+      2
+    ],
+    [
+      "Cura dei capelli e del cuoio capelluto",
+      "La frequenza dei lavaggi dipende da cuoio capelluto, tipo di capelli, attività e prodotti. Applica lo shampoo soprattutto al cuoio capelluto e il balsamo secondo istruzioni ed esigenze. Districa delicatamente limitando la trazione secondo la struttura dei capelli. I ricci possono richiedere tecniche diverse dai lisci. Non condividere pettini senza pulizia. In caso di prurito persistente, dolore o lesioni consulta uno specialista.",
+      "Prepara un kit personale. Confronta la cura di due tipi di capelli dalle istruzioni e pianifica come preservare la texture naturale durante il servizio.",
+      "Da che cosa dipende la frequenza del lavaggio?",
+      [
+        "Esigenze di cuoio capelluto, capelli e stile di vita",
+        "Una regola universale",
+        "Solo la lunghezza dei capelli"
+      ],
+      0
+    ],
+    [
+      "Acconciatura, protezione termica e collaborazione",
+      "Concorda risultato, stato dei capelli e trattamenti consentiti. Con phon, piastra o arricciacapelli scegli temperatura moderata adatta e segui istruzioni di dispositivi e termoprotettori. Non toccare la pelle con strumenti caldi né usare una piastra comune su capelli bagnati. Evita acconciature troppo strette e trazioni dolorose prolungate. Taglio, colorazione e cambiamenti importanti richiedono consenso preventivo volontario.",
+      "Disegna due acconciature: neutra per casting ed espressiva per sfilata. Elenca strumenti, alternative sicure al calore e procedure che richiedono consenso.",
+      "Che cosa serve prima di una modifica importante dell'acconciatura?",
+      [
+        "Solo l'ordine di un dipendente",
+        "Consenso preventivo e volontario del modello",
+        "Nulla se il servizio è iniziato"
+      ],
+      1
+    ],
+    [
+      "Cura di mani, unghie e piedi",
+      "Mani pulite e unghie curate sono importanti nei primi piani pubblicitari. Concorda lunghezza e stile secondo brief; unghie naturali sono ammesse. Non tagliare profondamente le cuticole né usare strumenti non igienici. Non coprire alterazioni dolorose o sospette con smalto al posto di un consulto. Per la passerella controlla sfregamenti e comfort delle scarpe, prepara calze pulite e scarpe di ricambio.",
+      "Ispeziona mani, unghie e calzature. Prepara un kit sicuro e due look per unghie secondo incarichi pubblicitari. Non eseguire procedure lesive.",
+      "Che cosa fare se le scarpe sfregano prima della sfilata?",
+      [
+        "Ignorare il dolore fino alla fine",
+        "Scegliere scarpe ancora più strette",
+        "Avvisare il responsabile e sostituire o adattare in sicurezza"
+      ],
+      2
+    ],
+    [
+      "Igiene orale e alito fresco",
+      "Lava i denti due volte al giorno con dentifricio al fluoro e pulisci gli spazi interdentali in modo adeguato. Durante giornate lunghe porta acqua e mantieni i normali pasti. I rinfrescanti dell'alito non sostituiscono igiene o cure dentali. Non usare miscele domestiche aggressive per sbiancare i denti prima di riprese urgenti. Per alito cattivo persistente, sanguinamento o dolore consulta il dentista. Lo stato dei denti non giustifica umiliazioni.",
+      "Prepara un piccolo kit e annota l'igiene del mattino e della sera. Pianifica un luogo per usare i tuoi strumenti senza sporcare il set.",
+      "Qual è la base di un'igiene orale duratura?",
+      [
+        "Spazzolamento regolare, pulizia interdentale e cure necessarie",
+        "Solo gomma da masticare",
+        "Sbiancamento aggressivo quotidiano"
+      ],
+      0
+    ],
+    [
+      "Profumi, cura del corpo e limiti personali",
+      "Scegli prodotti secondo tolleranza e condizioni di lavoro. Il profumo deve essere moderato o assente se richiesto dal luogo. Rimuovere i peli è una scelta personale; requisiti specifici vanno discussi prima senza coercizione. Evita trattamenti sconosciuti potenzialmente lesivi subito prima delle riprese. Organizza cambio abiti e applicazione di prodotti rispettando privacy e consenso. Ogni contatto indesiderato può essere interrotto.",
+      "Analizza un piccolo studio senza profumi e una prova che richiede privacy. Formula frasi rispettose per concordare condizioni e rifiutare procedure indesiderate.",
+      "Come concordare una cura che coinvolge limiti personali?",
+      [
+        "Presumere il consenso",
+        "Discuterne prima e ottenere consenso volontario",
+        "Pretendere la procedura nonostante il disagio"
+      ],
+      1
+    ],
+    [
+      "Sonno, recupero e alimentazione al lavoro",
+      "Sonno sufficiente, pasti regolari normali, acqua e pause favoriscono il lavoro. Giornate lunghe in piedi richiedono riposo e, con il caldo, accesso a raffrescamento e acqua. Non usare digiuno, disidratazione, lassativi, diuretici o cambiamenti estremi di peso per il casting. Concorda pasti e pause; in caso di debolezza marcata, vertigini o sintomi preoccupanti interrompi e chiedi aiuto. Non sacrificare la salute all'aspetto.",
+      "Pianifica una giornata realistica con pasti abituali, acqua, pause e percorso. Indica chi avvisare in caso di malessere. Non stabilire obiettivi di dimagrimento.",
+      "Come prepararsi per una giornata lunga?",
+      [
+        "Limitare deliberatamente le bevande",
+        "Saltare tutti i pasti",
+        "Garantire sonno, pasti, acqua e pause"
+      ],
+      2
+    ],
+    [
+      "Kit personale e preparazione finale",
+      "Dividi la preparazione in tre fasi: il giorno prima conferma brief, orario, condizioni e materiali; al mattino esegui la cura abituale e controlla abiti e kit; sul set concorda capelli, trucco, spogliatoio e pause. Il kit può contenere pettine pulito, prodotti igienici personali, acqua, ricambi, fazzoletti e strumenti individuali. Non usare farmaci o prodotti altrui senza necessità e indicazioni adeguate. Dopo il lavoro struccati, pulisci, rifornisci il kit e riposa.",
+      "Prepara liste per catalogo e sfilata all'aperto: preparazione a casa, contenuto della borsa, azioni sul set e cura successiva. Controlla privacy, sicurezza, igiene e recupero.",
+      "Come valutare la preparazione complessiva?",
+      [
+        "Rispetto del brief, igiene, comfort e sicurezza",
+        "Solo aspetto e peso",
+        "Numero di cosmetici costosi"
+      ],
+      0
+    ]
   ]
 }
