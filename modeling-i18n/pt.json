@@ -1636,5 +1636,357 @@
       ],
       0
     ]
+  ],
+  "exam": [
+    [
+      1,
+      "Antes de entrar, você percebe que as solas dos calçados escorregam na superfície. O que fazer?",
+      "Avisar o coordenador e encontrar solução segura antes da entrada",
+      "Aumentar a velocidade para reduzir o contato com o chão",
+      "Continuar se o público já estiver esperando"
+    ],
+    [
+      1,
+      "Como realizar um giro de 180 graus com segurança?",
+      "Diminuir a velocidade e dar um passo na nova direção, controlando o apoio",
+      "Girar bruscamente o tronco sobre um pé imóvel",
+      "Transferir todo o peso para os dedos dos pés e torcer o joelho"
+    ],
+    [
+      1,
+      "Durante um desfile, o modelo à frente reduz a velocidade repentinamente. O que fazer?",
+      "Ajustar o ritmo suavemente e manter distância",
+      "Acelerar e ultrapassá-lo em trecho estreito",
+      "Manter a velocidade anterior independentemente da distância"
+    ],
+    [
+      1,
+      "Após cair na passarela, você sente dor intensa e tontura. O que fazer?",
+      "Interromper a apresentação e pedir ajuda",
+      "Levantar rapidamente e concluir a entrada",
+      "Esperar a música terminar para comunicar a dor"
+    ],
+    [
+      2,
+      "Em um retrato feito de muito perto, as partes mais próximas do rosto parecem maiores. O que mudar primeiro?",
+      "Aumentar a distância da câmera e depois ajustar o enquadramento",
+      "Usar fundo mais escuro",
+      "Aumentar o contraste na edição"
+    ],
+    [
+      2,
+      "Um fotógrafo está fotografando uma jaqueta para catálogo. A mão do modelo cobre o fecho. Como corrigir?",
+      "Mudar a posição da mão para manter o fecho visível",
+      "Pressionar mais a mão contra o fecho",
+      "Mudar apenas a expressão facial"
+    ],
+    [
+      2,
+      "Uma série precisa transmitir três estados de espírito diferentes. Como trabalhar as expressões faciais?",
+      "Mudar as expressões suavemente e relaxar entre fotos",
+      "Manter expressão tensa durante toda a sessão",
+      "Manter sempre o mesmo olhar"
+    ],
+    [
+      2,
+      "O diretor sugere sentar em uma estrutura decorativa desconhecida. O que fazer primeiro?",
+      "Verificar se o uso é permitido e se a estrutura é estável",
+      "Sentar cuidadosamente sem verificar",
+      "Pedir ao fotógrafo que faça a foto mais rapidamente"
+    ],
+    [
+      3,
+      "Uma jaqueta tem seu tamanho habitual na etiqueta, mas restringe ombros e braços. O que deve orientar a escolha?",
+      "Caimento, liberdade de movimento e tabela de tamanhos da marca",
+      "Manter o tamanho porque o número importa mais que o caimento",
+      "Escolher tamanho ainda menor para definir a silhueta"
+    ],
+    [
+      3,
+      "Como começar a montar um guarda-roupa cápsula de forma prática?",
+      "Escolher peças compatíveis para situações reais e testar combinações",
+      "Comprar apenas peças da coleção mais recente",
+      "Escolher muitas peças isoladas que não combinam"
+    ],
+    [
+      3,
+      "Um convite especifica black tie, mas as opções de roupas permitidas não estão claras. O que fazer?",
+      "Esclarecer as exigências com o organizador",
+      "Presumir que qualquer roupa preta seja suficiente",
+      "Escolher roupa conforme código de escritório comum"
+    ],
+    [
+      3,
+      "Em uma sessão de catálogo, o conjunto deve destacar principalmente a roupa do cliente. Como escolhê-lo?",
+      "Considerar briefing, caimento e visibilidade da peça principal",
+      "Adicionar o máximo possível de acessórios chamativos",
+      "Escolher apenas as peças mais caras"
+    ],
+    [
+      4,
+      "Como criar um conjunto monocromático mantendo variedade visual?",
+      "Usar um matiz com variações de luminosidade e textura",
+      "Usar três matizes equidistantes no círculo cromático",
+      "Combinar apenas cores complementares"
+    ],
+    [
+      4,
+      "Qual é o lugar mais confiável para verificar a composição de fibras de uma roupa?",
+      "A etiqueta de composição das fibras",
+      "O preço e o nome da loja",
+      "O grau de brilho do tecido"
+    ],
+    [
+      4,
+      "Um padrão fino repetitivo produz moiré em uma foto de teste. O que fazer?",
+      "Combinar ajustes nas condições com o fotógrafo e verificar nova foto",
+      "Continuar a sessão sem conferir o resultado",
+      "Molhar o tecido para eliminar o efeito"
+    ],
+    [
+      4,
+      "Como escolher joias para publicidade de vestido quando ele é o tema principal?",
+      "Escolher conforme o briefing e assegurar que não ocultem detalhes",
+      "Escolher a maior peça independentemente da tarefa",
+      "Usar todas as joias disponíveis"
+    ],
+    [
+      5,
+      "Como preparar a pele antes de uma sessão importante?",
+      "Usar limpeza suave conhecida e cuidados adequados",
+      "Testar vários produtos ativos novos de uma vez",
+      "Realizar sempre um peeling intensivo"
+    ],
+    [
+      5,
+      "Como um maquiador pode usar máscara de cílios compartilhada com mais segurança?",
+      "Usar aplicador descartável novo sem mergulhar novamente o usado",
+      "Usar um aplicador para toda a equipe",
+      "Devolver aplicador usado após limpá-lo com lenço"
+    ],
+    [
+      5,
+      "A cor da base difere visivelmente do pescoço. O que fazer?",
+      "Verificar o tom em luz adequada e esfumar ou corrigir a transição",
+      "Aplicar camada mais grossa do mesmo tom",
+      "Ignorar o pescoço se for apenas retrato"
+    ],
+    [
+      5,
+      "Como determinar a intensidade da maquiagem de passarela?",
+      "Considerar iluminação, conceito e foto de teste",
+      "Aplicar sempre a camada mais pesada possível",
+      "Usar a mesma disposição para todos os rostos e desfiles"
+    ],
+    [
+      6,
+      "Espera-se sol forte durante uma longa sessão externa. Como se preparar?",
+      "Planejar sombra, roupas protetoras, protetor solar FPS 30+ e reaplicação conforme instruções",
+      "Aplicar protetor apenas uma vez para o dia inteiro",
+      "Evitar pausas na sombra"
+    ],
+    [
+      6,
+      "O estilista sugere coloração do cabelo não prevista no briefing. O que fazer?",
+      "Discutir o procedimento previamente e decidir livremente se consente",
+      "Concordar automaticamente porque o trabalho começou",
+      "Adiar a discussão até depois da coloração"
+    ],
+    [
+      6,
+      "Como se preparar para um longo dia de trabalho em pé?",
+      "Planejar refeições regulares, água, descanso e calçados confortáveis",
+      "Limitar líquidos para sair menos do set",
+      "Pular refeições em nome da aparência"
+    ],
+    [
+      6,
+      "No set, um colega pede seu pente pessoal. Como manter a higiene?",
+      "Não compartilhá-lo sem limpeza adequada e oferecer ferramenta limpa",
+      "Entregar o pente sem limpar",
+      "Limpar somente depois que toda a equipe o usar"
+    ],
+    [
+      7,
+      "A ordem do dia determina que o modelo chegue antes do início da fotografia. Por quê?",
+      "Para preparação, prova ou maquiagem programadas",
+      "Porque o horário de chegada sempre significa o fim do turno",
+      "Porque o modelo deve começar a fotografar sem instruções"
+    ],
+    [
+      7,
+      "Um modelo pega o produto com mãos diferentes em duas tomadas. Qual é o problema?",
+      "A continuidade pode ser prejudicada na edição",
+      "A imagem fica automaticamente desfocada",
+      "A iluminação muda automaticamente"
+    ],
+    [
+      7,
+      "Um parceiro não consente com o toque proposto em uma imagem. O que fazer?",
+      "Combinar uma versão da encenação sem contato",
+      "Executar a ação porque o diretor aprovou",
+      "Começar a tomada e discutir consentimento depois"
+    ],
+    [
+      7,
+      "Durante sessão externa, descobre-se equipamento perigoso no percurso. O que fazer?",
+      "Parar, avisar o responsável e combinar percurso seguro",
+      "Reorganizar equipamentos desconhecidos por conta própria",
+      "Atravessar mais depressa a seção perigosa"
+    ],
+    [
+      8,
+      "Quais fotografias são melhores para digitals?",
+      "Imagens naturais atuais sem filtros que alterem a aparência",
+      "Imagens muito retocadas com efeitos",
+      "Apenas fotografias editoriais antigas"
+    ],
+    [
+      8,
+      "Quais informações são apropriadas em um comp card público?",
+      "Nome profissional, materiais atuais e contato profissional autorizado",
+      "Endereço residencial e cópia digital do passaporte",
+      "Senhas de acesso ao portfólio"
+    ],
+    [
+      8,
+      "O que verificar antes de enviar um self-tape?",
+      "Cumprimento das instruções, enquadramento, áudio e formato do arquivo",
+      "Quantidade máxima de efeitos",
+      "Disponibilidade pública de todas as tomadas"
+    ],
+    [
+      8,
+      "Um agente desconhecido promete contrato garantido após transferência imediata. O que fazer?",
+      "Não pagar sob pressão e verificar a organização de forma independente",
+      "Transferir dinheiro enquanto a oferta estiver disponível",
+      "Enviar código bancário para confirmação"
+    ],
+    [
+      9,
+      "Você percebe que chegará atrasado à prova. Qual é a resposta profissional?",
+      "Avisar o responsável antecipadamente e informar horário realista de chegada",
+      "Avisar somente depois da prova",
+      "Enviar mensagem sem mencionar possível atraso"
+    ],
+    [
+      9,
+      "Fotógrafo e designer dão instruções conflitantes. O que é melhor?",
+      "Pedir ao responsável que coordene uma solução única",
+      "Realizar simultaneamente ambas as tarefas incompatíveis",
+      "Parar de se comunicar com toda a equipe por iniciativa própria"
+    ],
+    [
+      9,
+      "Em apresentação internacional, você desconhece as preferências de cumprimento de alguém. Como começar?",
+      "Com cumprimento neutro e educado",
+      "Com contato físico obrigatório",
+      "Com piada sobre a origem da pessoa"
+    ],
+    [
+      9,
+      "Pode publicar imediatamente uma fotografia dos bastidores de uma nova coleção?",
+      "Somente após verificar permissões e momento de publicação",
+      "Sim, se fotografou com seu próprio celular",
+      "Sim, se não marcar o designer"
+    ],
+    [
+      10,
+      "A remuneração é 500, a comissão é 20% desse valor e as despesas não reembolsáveis são 30. Quanto resta antes dos impostos?",
+      "370",
+      "400",
+      "470"
+    ],
+    [
+      10,
+      "O contrato não especifica prazo de uso da imagem publicitária. O que fazer?",
+      "Esclarecer e combinar o prazo antes de assinar",
+      "Presumir prazo automático de um mês",
+      "Presumir que o cliente não possa usar a imagem de modo algum"
+    ],
+    [
+      10,
+      "A autorização para sessão fotográfica comum inclui criar réplica digital?",
+      "Não automaticamente: finalidades e condições desse uso devem ser esclarecidas separadamente",
+      "Sempre, se a fotografia for digital",
+      "Sempre, se o cliente tiver pago pelo trabalho"
+    ],
+    [
+      10,
+      "O que considerar ao trabalhar com modelo menor de idade?",
+      "Exigências legais locais, participação do responsável legal e proteção reforçada",
+      "Apenas consentimento do fotógrafo",
+      "Apenas consentimento da agência"
+    ],
+    [
+      11,
+      "Durante a prova, uma barra longa prende nos calçados. O que fazer?",
+      "Avisar o assistente de vestuário e combinar ajuste seguro",
+      "Cortar a peça de amostra por conta própria",
+      "Verificar o problema somente durante o desfile público"
+    ],
+    [
+      11,
+      "Como organizar troca rápida de roupa sem riscos desnecessários?",
+      "Preparar os conjuntos antes e verificar fechos antes da entrada",
+      "Substituir preparação por velocidade máxima",
+      "Pular verificação de calçados e acessórios"
+    ],
+    [
+      11,
+      "Você perdeu o sinal de entrada do coordenador. O que fazer?",
+      "Permanecer em área segura e esclarecer os próximos passos",
+      "Correr para alcançar o grupo",
+      "Iniciar nova caminhada por conta própria"
+    ],
+    [
+      11,
+      "Pode deixar o local imediatamente após a última entrada?",
+      "Primeiro confirmar o fim do trabalho e devolver os itens combinados",
+      "Sim, mesmo ainda usando roupas do cliente",
+      "Sim, se não recebeu instruções de devolução"
+    ],
+    [
+      12,
+      "Como avaliar um ensaio de caminhada completa de passarela?",
+      "Pela estabilidade, repetibilidade do percurso e adequação ao briefing",
+      "Pelo peso corporal do participante",
+      "Pela velocidade independentemente da técnica"
+    ],
+    [
+      12,
+      "Falta uma fotografia prática no portfólio de treino. Como registrar o resultado?",
+      "Registrar honestamente que a habilidade não foi avaliada e planejar prática",
+      "Marcar a habilidade como totalmente confirmada",
+      "Usar fotografia alheia sem autorização"
+    ],
+    [
+      12,
+      "Como verificar a qualidade da estilização final?",
+      "Pelo caimento, coordenação de detalhes, conforto e adequação ao briefing",
+      "Pela quantidade de itens comprados",
+      "Pela semelhança com outro modelo"
+    ],
+    [
+      12,
+      "O que o certificado desta academia online confirma?",
+      "Conclusão do curso educacional e da avaliação de conhecimentos prevista",
+      "Qualificação profissional reconhecida pelo Estado",
+      "Emprego garantido em agência de modelos"
+    ],
+    [
+      1,
+      "Após parar na passarela, você precisa posar. Como manter a estabilidade?",
+      "Transferir o peso suavemente para base estável sem travar os joelhos",
+      "Parar bruscamente e prender a respiração",
+      "Adotar curvatura dolorosa para efeito visual"
+    ],
+    [
+      10,
+      "Durante a sessão, propõem ação fora das condições combinadas. O que fazer?",
+      "Parar, esclarecer as novas condições e decidir livremente se consente",
+      "Continuar, tratando consentimento anterior como universal",
+      "Concordar para evitar discussão com a equipe"
+    ]
   ]
 }
