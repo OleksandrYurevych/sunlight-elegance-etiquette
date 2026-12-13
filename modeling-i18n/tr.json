@@ -1,0 +1,288 @@
+{
+  "version": 1,
+  "language": "tr",
+  "ui": {
+    "Школа подготовки моделей · Подиум · Стиль · Профессиональный этикет": "Model yetiştirme okulu · Podyum · Stil · Profesyonel görgü kuralları",
+    "Для мужчин и женщин. Первый выпуск: русский язык. Остальные переводы будут добавлены по мере наполнения.": "Kadınlar ve erkekler için. Çeviriler aşamalı olarak eklenmektedir.",
+    "Мой прогресс": "İlerlemem",
+    "Прогресс сохраняется только в этом браузере. Практические задания отмечаются самостоятельно; это не очная оценка навыков.": "İlerleme yalnızca bu tarayıcıda kaydedilir. Uygulamalı görevler katılımcı tarafından işaretlenir; bu, yüz yüze beceri değerlendirmesi değildir.",
+    "Браузер не разрешает сохранение прогресса: результаты будут доступны до закрытия страницы.": "Tarayıcı ilerlemenin kaydedilmesine izin vermiyor: sonuçlar sayfa kapatılana kadar kullanılabilir.",
+    "Учебная программа": "Eğitim programı",
+    "Модуль 1 · Подиум и дефиле": "Modül 1 · Podyum ve defile yürüyüşü",
+    "Цель: освоить устойчивую походку, безопасные повороты, позирование и действия при непредвиденных ситуациях.": "Amaç: dengeli yürüyüş, güvenli dönüşler, poz verme ve beklenmedik durumlara müdahale becerilerini geliştirmek.",
+    "Старт": "Başlangıç",
+    "Проход": "Yürüyüş",
+    "Поза / поворот": "Poz / dönüş",
+    "Возвращение / выход": "Dönüş / çıkış",
+    "Модуль 2 · Фотопозирование и мимика": "Modül 2 · Fotoğraf pozları ve yüz ifadeleri",
+    "Цель: освоить работу с камерой, взглядом, выражением лица, светом и демонстрацией одежды.": "Amaç: kamera, bakış, yüz ifadeleri, ışık ve kıyafet sunumuyla çalışmayı öğrenmek.",
+    "Анфас": "Önden",
+    "Три четверти": "Üç çeyrek",
+    "Профиль": "Profil",
+    "Положение модели": "Modelin konumu",
+    "Модуль 3 · Стиль и гардероб": "Modül 3 · Stil ve gardırop",
+    "Цель: научиться подбирать одежду по назначению, посадке, дресс-коду и условиям съёмки, собирать совместимые комплекты без навязанных стандартов внешности.": "Amaç: kıyafetleri amaca, bedene uygunluğa, giyim kurallarına ve çekim koşullarına göre seçmek; dayatılan görünüm standartları olmadan uyumlu kombinler oluşturmak.",
+    "Задача": "Amaç",
+    "Посадка": "Bedene uygunluk",
+    "Комплект": "Kombin",
+    "Проверка": "Kontrol"
+  },
+  "modules": [
+    "Podyum ve defile yürüyüşü",
+    "Fotoğraf pozları ve yüz ifadeleri",
+    "Stil ve gardırop",
+    "Renk, kumaşlar ve aksesuarlar",
+    "Makyaj",
+    "Kişisel bakım ve hijyen",
+    "Çekimlerde çalışma",
+    "Portföy ve seçmeler",
+    "Profesyonel görgü kuralları",
+    "Güvenlik ve sözleşmeler",
+    "Moda gösterilerinde çalışma",
+    "Final uygulamalı eğitim"
+  ],
+  "lessons": [
+    [
+      "Duruş ve nötr pozisyon",
+      "Ayaklarınız yaklaşık kalça genişliğinde açık, dizleriniz kilitlenmemiş ve desteğiniz dengeli olacak şekilde ayakta durun. Başınızın tepe noktasından hafifçe uzayın, omuzlarınızı gevşetin ve çenenizi yere paralel tutun. Belinizi aşırı çukurlaştırmayın veya karnınızı rahatsızlık hissedecek kadar içeri çekmeyin. Duruşunuz rahatça nefes almanıza ve hareket etmenize olanak sağlamalıdır.",
+      "Ayna karşısında nötr pozisyonu 20 saniye koruyun, ardından normal beş adım atıp aynı pozisyona dönün. Üç kez tekrarlayın. Ağrı hissederseniz durun.",
+      "Dengeli duruşun temeli nedir?",
+      [
+        "Gevşek omuzlar ve dengeli destek",
+        "Belin aşırı çukurlaştırılması",
+        "Dizlerin tamamen kilitlenmesi"
+      ],
+      0
+    ],
+    [
+      "Temel podyum yürüyüşü",
+      "Düz ve kaymayan zeminde rahat ayakkabılarla başlayın. İleriye bakın, doğal adım uzunluğunu kullanın ve ağırlığınızı yumuşakça aktarın. Ayaklar orta çizgiye yaklaşabilir ancak çizgiyi geçmeleri gerekmez: denge, görsel etkiden daha önemlidir. Kol hareketleri yönetmenin verdiği talimata bağlıdır.",
+      "Zemine düz bir çizgi işaretleyin. Rahat bir tempoyla 5–6 metre boyunca üç kez yürüyün; kendinizi önden kaydedip dengenizi değerlendirin.",
+      "Yürüyüşü öğrenirken en önemli unsur nedir?",
+      [
+        "Mümkün olan en uzun adım",
+        "Denge ve ağırlığın yumuşak aktarılması",
+        "Ayakları her zaman çaprazlamak"
+      ],
+      1
+    ],
+    [
+      "Ritim ve tempo",
+      "Gösterinin temposunu müzik, yönetmen ve katılımcılar arasındaki mesafe belirler. Önce müziksiz, ardından düzenli bir ritimle çalışın. Başka bir katılımcıya yetişmek için hızlanmayın: güvenli mesafeyi koruyun ve temponuzu kademeli olarak ayarlayın.",
+      "Aynı mesafeyi iki farklı rahat hızda yürüyün. Hangi temponun daha tutarlı bir yürüyüş sağladığını not edin.",
+      "Gösteri sırasında tempo nasıl ayarlanmalıdır?",
+      [
+        "Aniden hızlanarak",
+        "Yalnızca ayaklara bakarak",
+        "Güvenli mesafeyi koruyarak kademeli biçimde"
+      ],
+      2
+    ],
+    [
+      "Kollar, omuzlar ve bakış",
+      "Kollarınızın doğal hareket etmesine izin verin veya görünümün gerektirdiği konumda tutun. Sanatsal talimatın parçası olmadıkça bileklerinizi germekten ve yumruklarınızı sıkmaktan kaçının. Çevredeki engelleri görüş alanınızın kenarlarıyla fark etmeye devam ederek seçtiğiniz bir noktaya bakın.",
+      "İki yürüyüş kaydedin: biri doğal kol hareketleriyle, diğeri kollarınız yanlarda rahatken. Omuz gerginliğini karşılaştırın.",
+      "Bakışınızı nereye yöneltmelisiniz?",
+      [
+        "Çevrenin farkında kalarak ileriye",
+        "Sürekli zemine",
+        "Yalnızca yandaki izleyicilere"
+      ],
+      0
+    ],
+    [
+      "Durma ve son poz",
+      "İşarete yaklaşırken adımlarınızı kademeli olarak kısaltın, ağırlığınızı dengeli bir desteğe aktarın ve belirlenen pozu alın. Dizlerinizi kilitlemeyin ve nefesinizi tutmayın. Poz, ağrılı bir kavis gerektirmeden kıyafeti göstermelidir. Pozun süresini yönetmenle kararlaştırın.",
+      "Bitiş noktasını işaretleyin. Yürüyün, iki saniye durun ve pozdan çıkın. Rahat ayakkabılarla beş kez tekrarlayın.",
+      "Son pozu ne belirler?",
+      [
+        "Zorunlu derin bel kavisi",
+        "Gösteri talimatı, kıyafet ve denge",
+        "Mümkün olan en uzun duruş"
+      ],
+      1
+    ],
+    [
+      "Dönüşler ve yön değiştirme",
+      "Dönmeden önce yavaşlayın, dengeli bir destek oluşturun ve yeni yöne adım atın. Sabit duran ayağınız üzerinde dizinizi burmayın. Topuklu ayakkabıyla dönüşleri ancak düz ayakkabıyla güvenle yapabildikten sonra öğrenin.",
+      "Yeterince boş alan bırakarak her iki yönde üçer yavaş 90 ve 180 derecelik dönüş yapın.",
+      "Dönüş öğrenmenin daha güvenli yolu nedir?",
+      [
+        "En yüksek hızda",
+        "Dizi keskin biçimde burarak",
+        "Yavaşça adım atıp desteği kontrol ederek"
+      ],
+      2
+    ],
+    [
+      "Ayakkabılar ve topuklar",
+      "Ayakkabılar ayağa uygun olmalı, ayağı güvenli biçimde kavramalı ve tabanları sağlam olmalıdır. Düz veya alçak, dengeli topuklu ayakkabılarla başlayın. Topuk yüksekliğini artırmak isteğe bağlıdır. Zemini ve engelleri kontrol edin; ağrı veya dengesizlik hissederseniz durun ve ayakkabıyı değiştirin.",
+      "Tabanları ve bağlantıları inceleyin, sabit bir desteğin yakınında birkaç adım atın. Dengenizi kaybediyorsanız daha zor ayakkabılara geçmeyin.",
+      "Egzersizin zorluğu ne zaman artırılabilir?",
+      [
+        "Temel yürüyüş dengeli ve ağrısız olduğunda",
+        "Ayakkabılar kaysa bile",
+        "Hemen, en yüksek topukları kullanarak"
+      ],
+      0
+    ],
+    [
+      "Podyumda düşme",
+      "Düşerseniz güvenlik gösterinin devamından önce gelir. Otomatik olarak ayağa fırlamayın. Durumunuzu değerlendirin; başa darbe, şiddetli ağrı, baş dönmesi, boyun yaralanması şüphesi veya ağırlık verememe durumunda devam etmeye çalışmayın ve yardım isteyin. Yaralanma belirtisi yoksa ve kendinizi dengeli hissediyorsanız sakin biçimde, gerekirse personelin yardımıyla kalkın ve talimatlarına uyun. Kasten düşme çalışması yapmayın.",
+      "Düşmeden sözlü bir senaryo uygulayın: durmak, durumunuzu değerlendirmek, yardım istemek ve sorumlu kişiye haber vermek. Mekân personelinin nerede bulunduğunu konuşun.",
+      "Düşmeden sonra ilk olarak ne yapılmalıdır?",
+      [
+        "Hemen ayağa fırlamak",
+        "Durumu değerlendirmek ve gerekirse yardım istemek",
+        "Ağrıyı gizleyip gösteriyi bitirmek"
+      ],
+      1
+    ],
+    [
+      "Kıyafet ve sahne aksesuarı sorunları",
+      "Podyuma çıkmadan önce bağlantıları, etek ucunun uzunluğunu ve hareket özgürlüğünü kontrol edin. Kıyafet takılırsa kuvvetle çekmeyin: durun ve dikkatlice kurtarın veya personelden yardım isteyin. Düşme ya da istenmeyen biçimde açılma riski varsa yürüyüşü durdurun ve önceden kararlaştırılan işarete uyun.",
+      "Sıradan ve güvenli kıyafetlerle durmayı ve yardım işareti vermeyi çalışın. Bir partnerle ayakkabı kırılırsa podyumdan nasıl ayrılacağınızı konuşun.",
+      "Etek ucu takılırsa ne yapılmalıdır?",
+      [
+        "Zorlayarak yürümeye devam etmek",
+        "Engeli görmezden gelmek",
+        "Durup engeli güvenle gidermek veya yardım istemek"
+      ],
+      2
+    ],
+    [
+      "Tam podyum provası",
+      "Güzergâhı, işaretleri, aralıkları, tempoyu, pozu ve kulise çıkışı kararlaştırın. Önce izleyici olmadan güzergâhı yürüyün. Kaydı izledikten sonra duruşu, ritmi, dengeyi, dönüşleri ve kıyafet sunumunu değerlendirin. Vücudunuzu kilo veya boy üzerinden değil, öğrendiğiniz beceriler üzerinden değerlendirin.",
+      "Rahat ayakkabılarla tam yürüyüşü gerçekleştirin: başlangıç, yürüyüş, durma, poz, dönüş ve çıkış. Sonucunuzu kaydedin ve geliştireceğiniz iki beceriyi belirleyin.",
+      "Son provada ne değerlendirilir?",
+      [
+        "Hareket kontrolü, güvenlik ve talimatın tamamlanması",
+        "Katılımcının kilosu ve boyu",
+        "Yalnızca yürüyüş hızı"
+      ],
+      0
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Kamera, açı ve mesafe",
+      "Kamera açısı yüzün ve kıyafetin hangi yüzeylerinin görünür olduğunu belirler; mesafe ise perspektifi etkiler. Çok yakından çekimde burun ve vücudun kameraya yakın bölümleri daha büyük görünebilir. Nötr bir portre için kamerayı yaklaşık göz hizasında ve yeterli mesafede tutarak başlayın; mesafeyi belirledikten sonra görüntüyü kırpın. Yüksek ve alçak açıları talimata göre bilinçli kullanın; görünümü değiştirmenin evrensel bir yöntemi olarak görmeyin.",
+      "Telefonunuzu sabit bir desteğe yerleştirin. Aynı ifadeyle göz hizasında, biraz yukarıdan ve biraz aşağıdan üç portre çekin. Görünümü iyi veya kötü olarak yargılamadan iki kamera mesafesini karşılaştırın. Perspektif ve kıyafet görünürlüğündeki değişimleri not edin.",
+      "Yüz perspektifini öncelikle ne değiştirir?",
+      [
+        "Kamera ile model arasındaki mesafe",
+        "Arka plan rengi",
+        "Dosya adı"
+      ],
+      0
+    ],
+    [
+      "Temel boydan pozlar",
+      "Dengeli bir duruş, rahat dizler ve serbest nefesle başlayın. Ağırlığınızın bir kısmını bir bacağa aktarın, diğerini küçük bir adım veya doğal dönüş için serbest bırakın. Gövdenin konumu kıyafete bağlıdır: önden duruş simetriyi, üç çeyrek dönüş ise hacmi gösterir. Fotoğraf için ağrılı pozisyonlar almayın.",
+      "Önden, gövde üç çeyrek dönük ve küçük bir ileri adımla üç boydan fotoğraf çekin. Kıyafet silüetinin görünürlüğünü ve dengeyi karşılaştırın.",
+      "Kıyafet kataloğu için poz nasıl seçilmelidir?",
+      [
+        "Her zaman mümkün olduğunca kavis vererek",
+        "Kıyafet görünürlüğünü, talimatı ve dengeyi dikkate alarak",
+        "Her zaman tek ayak üzerinde durarak"
+      ],
+      1
+    ],
+    [
+      "Kollar, eller ve kıyafetle etkileşim",
+      "Eller kompozisyonu desteklemelidir: cebe, yakaya veya kemere hafifçe dokunabilir ya da doğal biçimde yanlarda durabilir. Cildi sıkıştırmaktan, parmakları aşırı germekten ve kıyafetin önemli ayrıntılarını kapatmaktan kaçının. El konumunu fotoğrafçı ve stilistle kararlaştırın; hassas kumaşları izinsiz çekiştirmeyin.",
+      "Aynı duruşta üç el konumu deneyin: aşağıda gevşek, yakaya hafifçe dokunan ve bir el cebin yakınında. Aksesuarların, ellerin ve kıyafetin temel ayrıntılarının görünürlüğünü karşılaştırın.",
+      "Ellere poz verirken ne kontrol edilmelidir?",
+      [
+        "Yalnızca kadrajdaki parmak sayısı",
+        "Ellerin her zaman tamamen gizlenmesi",
+        "Ellerin rahat olması ve önemli ayrıntıları kapatmaması"
+      ],
+      2
+    ],
+    [
+      "Baş, boyun ve çene konumu",
+      "Boynunuzu rahat tutun. Baş açısındaki küçük bir değişiklik çene hattını ve ışığın dağılımını etkiler. Önce kameraya bakın, sonra ışık kaynağına doğru hafifçe dönün. Boynunuzu aşırı uzatmayın veya başınızı uzun süre geriye yatırmayın. Yakayı, takıları ve çekimin duygusunu dikkate alın.",
+      "Beş portre çekin: tam karşıya, hafif sağa, hafif sola, çene biraz yukarıda ve biraz aşağıda. Işığı ve yakanın görünürlüğünü karşılaştırın; rahatsızlık yaratan pozisyonları çıkarın.",
+      "Baş konumu güvenle nasıl değiştirilebilir?",
+      [
+        "Gerginlik yaratmadan küçük ve rahat hareketlerle",
+        "Başı aniden geriye yatırarak",
+        "Boynu mümkün olduğunca uzatarak"
+      ],
+      0
+    ],
+    [
+      "Bakış ve gözlerin yönü",
+      "Bakışınız doğrudan objektife, kadraj dışında seçilen bir noktaya veya etkileşimde olduğunuz bir nesneye yönelebilir. Doğrudan göz teması izleyiciyle bağlantı kurar; yana bakmak ise hikâye anlatımına yardımcı olabilir. Çekimden önce odak noktasını kararlaştırın; güçlü ışık kaynağına doğrudan bakmayın ve gözler yorulursa mola verin.",
+      "Üç nokta seçin: objektif, objektife yakın bir nesne ve yandaki bir nokta. Aynı pozda yalnızca bakışı değiştirerek üç fotoğraf çekin. Her birinin duygusunu açıklayın.",
+      "Bakış yönü nasıl seçilmelidir?",
+      [
+        "Her zaman objektife bakarak",
+        "Kareye ilişkin talimat ve fotoğrafçının yönlendirmesine göre",
+        "Her zaman doğrudan lambaya bakarak"
+      ],
+      1
+    ],
+    [
+      "Yüz ifadeleri ve duygusal görünümler",
+      "Nötr ifade çene ve alın kaslarının gevşetilmesiyle başlar. Gülümsemek için doğal bir duygusal uyarıcı kullanın; gülümsemeyi yorulana kadar sürdürmeyin. Editoryal fotoğrafçılık sakinlik, kararlılık, neşe veya düşüncelilik gerektirebilir. İfadeler arasında kademeli geçiş yapın ve sanatsal talimat gerektirmedikçe abartıdan kaçının.",
+      "Dört portre çekin: nötr, hafif gülümseyen, kendinden emin ve düşünceli. Kareler arasında yüzünüzü gevşetin. Her duyguyu aktaran bir açıklama seçin.",
+      "İfadeler arasında nasıl geçiş yapılmalıdır?",
+      [
+        "Yüz kaslarını kuvvetle gererek",
+        "Kareler arasında hiç gevşemeden",
+        "Kademeli olarak, çekimler arasında gevşeyerek"
+      ],
+      2
+    ],
+    [
+      "Oturma pozları ve destek nesneleri",
+      "Sandalye, bank veya diğer nesnenin sağlam ve ağırlık taşımak için tasarlanmış olduğundan emin olun. Kontrollü biçimde oturun, ayaklarınızı destekleyin ve sırtınızı rahat tutun. Kıyafet kıvrımlarını ve görünürlüğünü kontrol ederek gövde dönüşünü ve kol konumunu değiştirin. Kırılgan dekorlara yaslanmayın veya izinsiz mobilyaların üzerine çıkmayın.",
+      "Sağlam bir sandalyede üç seçenek deneyin: öne dönük, hafif yana dönük ve ön kol uyluğa dayalı. Bacak ve kol konumlarının kıyafet görünürlüğünü nasıl etkilediğini kontrol edin.",
+      "Sahne nesnesini kullanmadan önce ne yapılmalıdır?",
+      [
+        "Sağlamlığını kontrol edip kullanımını kararlaştırmak",
+        "Etkileyici bir poz için üzerine çıkmak",
+        "Her nesnenin güvenli olduğunu varsaymak"
+      ],
+      0
+    ],
+    [
+      "Dinamik poz verme",
+      "Dinamik bir görüntü küçük adım, yumuşak dönüş, kol hareketi veya kumaşın hareketiyle elde edilebilir. Çekim anını ve hareket sınırlarını kararlaştırın. Yavaş başlayın; kaygan zeminde koşmayın ve hazırlıksız sıçramayın. Tekrarlanabilir hareket fotoğrafçının doğru anı yakalamasına yardımcı olur.",
+      "Boş bir alanda beş yavaş adım atın ve aynı noktada durun. Kısa bir video veya fotoğraf dizisi kaydedin. Hareket kontrollü kalırken kıyafetin en görünür olduğu aşamayı belirleyin.",
+      "Tekrarlanabilir dinamik çekime ne yardımcı olur?",
+      [
+        "Öngörülemeyen ani hareketler",
+        "Kararlaştırılmış güzergâh ve kontrollü tempo",
+        "Alanı dikkate almadan hareket etmek"
+      ],
+      1
+    ],
+    [
+      "Işık, gölgeler ve kıyafet sunumu",
+      "Yumuşak, dağınık ışık sert gölgeleri azaltırken yönlü ışık biçim ve dokuyu vurgular. Gövdeyi veya yüzü ışığa göre çevirmek kıyafet ayrıntısını ortaya çıkarabilir ya da gizleyebilir. İstenen etkiyi fotoğrafçıyla görüşün; ekipmanı kendiniz ayarlamayın. Kablolara, ayaklıklara ve sıcak cihazlara dikkat edin.",
+      "Pencere yakınında dağınık gün ışığıyla üç fotoğraf çekin: pencereye dönük, yandan ve açılı. Gölgeleri ve kumaş görünürlüğünü karşılaştırın. Doğrudan güneşe bakmayın.",
+      "Modelin ışığa göre konumunu ne belirler?",
+      [
+        "Yalnızca ayakkabı rengi",
+        "Her zaman pencereye sırt dönmeyi gerektiren sabit kural",
+        "Çekim talimatı, gölgeler ve ayrıntıların görünürlüğü"
+      ],
+      2
+    ],
+    [
+      "Deneme çekimi ve profesyonel geri bildirim",
+      "Çekimden önce görüntülerin amacını, kıyafetleri, kabul edilebilir pozları, yayın koşullarını ve etkileşim sınırlarını kararlaştırın. Sonuçları karşılaştırmak için her seferinde pozun yalnızca bir ayrıntısını değiştirin. Sonrasında teknik ölçütleri değerlendirin: netlik, kompozisyon, talimata uygunluk, kıyafet görünürlüğü ve doğal hareket. Kararlaştırılmış sınırları ihlal eden görevleri reddedin.",
+      "Altı görüntülük küçük bir seri hazırlayın: portre, üç çeyrek, boydan, oturarak, dinamik ve kıyafet ayrıntısı. Teknik ölçütlere göre üçünü seçin ve sonraki çalışma için iki somut hedef kaydedin. Başkalarının görüntülerini izin almadan yayımlamayın.",
+      "Yapıcı geri bildirim nedir?",
+      [
+        "Poz, ışık ve talimat hakkında somut yorumlar",
+        "Vücut hakkında aşağılayıcı yargılar",
+        "Kararlaştırılmış sınırları ihlal etme talebi"
+      ],
+      0
+    ]
+  ]
+}
