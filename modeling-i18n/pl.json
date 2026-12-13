@@ -1636,5 +1636,357 @@
       ],
       0
     ]
+  ],
+  "exam": [
+    [
+      1,
+      "Przed wejściem zauważasz, że podeszwa ślizga się po nawierzchni. Co zrobić?",
+      "Powiadomić koordynatora i znaleźć bezpieczne rozwiązanie przed wejściem",
+      "Zwiększyć prędkość, aby krócej dotykać podłogi",
+      "Kontynuować, jeśli widzowie już czekają"
+    ],
+    [
+      1,
+      "Jak bezpiecznie wykonać obrót o 180°?",
+      "Zwolnić i wykonać krok w nowym kierunku, kontrolując podparcie",
+      "Gwałtownie obrócić tułów na nieruchomej stopie",
+      "Przenieść cały ciężar na palce i skręcić kolano"
+    ],
+    [
+      1,
+      "Podczas pokazu model przed tobą nagle zwalnia. Co zrobić?",
+      "Płynnie dostosować tempo i zachować odstęp",
+      "Przyspieszyć i wyprzedzić go na wąskim odcinku",
+      "Utrzymać dotychczasową prędkość niezależnie od odstępu"
+    ],
+    [
+      1,
+      "Po upadku na wybiegu odczuwasz silny ból i zawroty głowy. Co zrobić?",
+      "Przerwać pokaz i wezwać pomoc",
+      "Szybko wstać i zakończyć przejście",
+      "Poczekać na koniec muzyki i dopiero zgłosić ból"
+    ],
+    [
+      2,
+      "Na portrecie zrobionym z bardzo bliska bliższe części twarzy wydają się większe. Co zmienić najpierw?",
+      "Zwiększyć odległość aparatu, a następnie dostosować kadrowanie",
+      "Zmienić tło na ciemniejsze",
+      "Zwiększyć kontrast podczas obróbki"
+    ],
+    [
+      2,
+      "Fotograf robi zdjęcie marynarki do katalogu. Dłoń modela zasłania zapięcie. Jak poprawić kadr?",
+      "Zmienić położenie dłoni, zachowując widoczność zapięcia",
+      "Mocniej przycisnąć dłoń do zapięcia",
+      "Zmienić jedynie wyraz twarzy"
+    ],
+    [
+      2,
+      "Seria zdjęć ma przekazać trzy różne nastroje. Jak pracować z mimiką?",
+      "Płynnie zmieniać wyraz twarzy i rozluźniać się między kadrami",
+      "Utrzymywać napiętą mimikę przez całą sesję",
+      "Zawsze zachowywać to samo spojrzenie"
+    ],
+    [
+      2,
+      "Reżyser proponuje usiąść na nieznanej konstrukcji dekoracyjnej. Co zrobić najpierw?",
+      "Ustalić, czy można jej używać, i sprawdzić stabilność",
+      "Ostrożnie usiąść bez sprawdzania",
+      "Poprosić fotografa o szybsze wykonanie zdjęcia"
+    ],
+    [
+      3,
+      "Marynarka ma zwykle noszony rozmiar, ale ogranicza ruch ramion i rąk. Czym się kierować?",
+      "Dopasowaniem, swobodą ruchu i tabelą rozmiarów marki",
+      "Zachować rozmiar, ponieważ liczba jest ważniejsza od dopasowania",
+      "Wybrać jeszcze mniejszy rozmiar dla wyraźnej sylwetki"
+    ],
+    [
+      3,
+      "Jak praktycznie rozpocząć budowanie garderoby kapsułowej?",
+      "Wybrać pasujące do siebie rzeczy na rzeczywiste okazje i sprawdzić zestawy",
+      "Kupować tylko rzeczy z najnowszej kolekcji",
+      "Wybrać wiele pojedynczych rzeczy, których nie da się połączyć"
+    ],
+    [
+      3,
+      "Zaproszenie określa black tie, lecz dopuszczalne stroje są niejasne. Co zrobić?",
+      "Wyjaśnić wymagania z organizatorem",
+      "Uznać, że wystarczy dowolny czarny strój",
+      "Wybrać zwykły strój biurowy"
+    ],
+    [
+      3,
+      "Na sesji katalogowej stylizacja ma przede wszystkim pokazywać produkt klienta. Jak dobrać zestaw?",
+      "Uwzględnić brief, dopasowanie i widoczność głównej rzeczy",
+      "Dodać jak najwięcej jaskrawych akcesoriów",
+      "Wybierać wyłącznie najdroższe rzeczy"
+    ],
+    [
+      4,
+      "Jak stworzyć monochromatyczny zestaw, zachowując różnorodność wizualną?",
+      "Użyć jednej barwy z różnymi poziomami jasności i fakturami",
+      "Użyć trzech równomiernie rozmieszczonych barw z koła",
+      "Łączyć tylko kolory dopełniające"
+    ],
+    [
+      4,
+      "Gdzie najpewniej sprawdzić skład włókien ubrania?",
+      "Na metce ze składem wyrobu",
+      "Według ceny i nazwy sklepu",
+      "Według połysku tkaniny"
+    ],
+    [
+      4,
+      "Drobny powtarzalny wzór powoduje morę na zdjęciu próbnym. Co zrobić?",
+      "Uzgodnić zmianę warunków z fotografem i sprawdzić nowy kadr",
+      "Kontynuować sesję bez sprawdzania wyniku",
+      "Zamoczyć tkaninę, aby usunąć efekt"
+    ],
+    [
+      4,
+      "Jak dobrać biżuterię do reklamy sukienki, jeśli sukienka jest głównym obiektem?",
+      "Dobrać ozdobę według briefu i sprawdzić, czy nie zasłania detali",
+      "Wybrać największą ozdobę niezależnie od zadania",
+      "Obowiązkowo użyć wszystkich dostępnych ozdób"
+    ],
+    [
+      5,
+      "Jak przygotować skórę przed ważną sesją?",
+      "Zastosować znane delikatne oczyszczanie i odpowiednią pielęgnację",
+      "Jednocześnie przetestować kilka nowych produktów aktywnych",
+      "Obowiązkowo wykonać intensywny peeling"
+    ],
+    [
+      5,
+      "Jak wizażysta może bezpieczniej korzystać ze wspólnego tuszu do rzęs?",
+      "Używać nowego jednorazowego aplikatora bez ponownego zanurzania użytego",
+      "Używać jednego aplikatora dla całego zespołu",
+      "Wkładać użyty aplikator z powrotem po przetarciu chusteczką"
+    ],
+    [
+      5,
+      "Kolor podkładu wyraźnie różni się od koloru szyi. Co zrobić?",
+      "Sprawdzić odcień w odpowiednim świetle i rozetrzeć lub skorygować przejście",
+      "Nałożyć grubszą warstwę tego samego odcienia",
+      "Nie uwzględniać szyi, gdy robi się tylko portret"
+    ],
+    [
+      5,
+      "Jak określić intensywność makijażu wybiegowego?",
+      "Uwzględnić światło, koncepcję i zdjęcie próbne",
+      "Zawsze nakładać najgrubszą warstwę",
+      "Stosować jeden schemat do wszystkich twarzy i pokazów"
+    ],
+    [
+      6,
+      "Podczas długiej sesji plenerowej spodziewane jest silne słońce. Jak się przygotować?",
+      "Zaplanować cień, odzież ochronną, SPF 30+ i ponawianie aplikacji zgodnie z instrukcją",
+      "Ograniczyć się do jednej aplikacji na cały dzień",
+      "Wykluczyć przerwy w cieniu"
+    ],
+    [
+      6,
+      "Stylista proponuje farbowanie włosów, którego nie było w briefie. Co zrobić?",
+      "Omówić zabieg wcześniej i dobrowolnie zdecydować o zgodzie",
+      "Automatycznie się zgodzić, bo praca już się rozpoczęła",
+      "Odłożyć rozmowę do zakończenia farbowania"
+    ],
+    [
+      6,
+      "Jak przygotować się do długiego dnia pracy na nogach?",
+      "Zaplanować zwykłe posiłki, wodę, odpoczynek i wygodne obuwie",
+      "Ograniczyć picie, aby rzadziej opuszczać plan",
+      "Pominąć posiłki dla wyglądu"
+    ],
+    [
+      6,
+      "Na planie współpracownik prosi o twój osobisty grzebień. Jak zachować higienę?",
+      "Nie udostępniać go bez odpowiedniego czyszczenia i zaproponować czyste narzędzie",
+      "Przekazać grzebień bez czyszczenia",
+      "Wyczyścić go dopiero po użyciu przez cały zespół"
+    ],
+    [
+      7,
+      "Call sheet określa przybycie modela przed rozpoczęciem fotografowania. Dlaczego?",
+      "Ze względu na zaplanowane przygotowanie, przymiarkę lub makijaż",
+      "Ponieważ godzina przybycia zawsze oznacza koniec zmiany",
+      "Ponieważ model musi zacząć zdjęcia bez polecenia"
+    ],
+    [
+      7,
+      "W dwóch ujęciach model bierze produkt różnymi rękami. Na czym polega problem?",
+      "Może zostać zaburzona ciągłość akcji w montażu",
+      "Kadr automatycznie staje się nieostry",
+      "Światło automatycznie się zmienia"
+    ],
+    [
+      7,
+      "Partner nie zgadza się na zaproponowany dotyk w kadrze. Co zrobić?",
+      "Uzgodnić wariant inscenizacji bez kontaktu",
+      "Wykonać czynność, ponieważ reżyser ją zatwierdził",
+      "Rozpocząć ujęcie i omówić zgodę później"
+    ],
+    [
+      7,
+      "Na sesji plenerowej wykryto niebezpieczny sprzęt na trasie. Co zrobić?",
+      "Zatrzymać się, powiadomić osobę odpowiedzialną i uzgodnić bezpieczną trasę",
+      "Samodzielnie przestawić nieznany sprzęt",
+      "Szybciej przejść przez niebezpieczny odcinek"
+    ],
+    [
+      8,
+      "Jakie zdjęcia najlepiej wykorzystać w digitals?",
+      "Aktualne naturalne zdjęcia bez filtrów zmieniających wygląd",
+      "Mocno retuszowane zdjęcia z efektami",
+      "Wyłącznie stare zdjęcia editorialowe"
+    ],
+    [
+      8,
+      "Jakie dane są odpowiednie na publicznej comp card?",
+      "Imię zawodowe, aktualne materiały i dozwolony kontakt zawodowy",
+      "Adres domowy i skan paszportu",
+      "Hasła do portfolio"
+    ],
+    [
+      8,
+      "Co sprawdzić przed wysłaniem self-tape?",
+      "Zgodność z zadaniem, kadrowanie, dźwięk i format pliku",
+      "Maksymalną liczbę efektów",
+      "Publiczną dostępność wszystkich ujęć"
+    ],
+    [
+      8,
+      "Nieznany agent obiecuje gwarantowany kontrakt po natychmiastowym przelewie. Co zrobić?",
+      "Nie płacić pod presją i niezależnie sprawdzić organizację",
+      "Przelać pieniądze, póki oferta jest ważna",
+      "Wysłać kod bankowy do potwierdzenia"
+    ],
+    [
+      9,
+      "Wiesz, że spóźnisz się na przymiarkę. Jak zachować się profesjonalnie?",
+      "Wcześniej uprzedzić odpowiedzialną osobę i podać realistyczną godzinę przybycia",
+      "Powiadomić dopiero po przymiarce",
+      "Wysłać wiadomość bez wzmianki o możliwym opóźnieniu"
+    ],
+    [
+      9,
+      "Fotograf i projektant wydają sprzeczne polecenia. Co najlepiej zrobić?",
+      "Poprosić osobę odpowiedzialną o uzgodnienie wspólnego rozwiązania",
+      "Jednocześnie wykonywać oba niezgodne zadania",
+      "Samodzielnie przerwać komunikację z całym zespołem"
+    ],
+    [
+      9,
+      "Na międzynarodowej prezentacji nie znasz preferencji rozmówcy dotyczących powitania. Jak zacząć?",
+      "Od neutralnego, uprzejmego powitania",
+      "Od obowiązkowego kontaktu fizycznego",
+      "Od żartu o pochodzeniu rozmówcy"
+    ],
+    [
+      9,
+      "Czy można od razu opublikować zdjęcie zza kulis nowej kolekcji?",
+      "Dopiero po sprawdzeniu zgód i terminów publikacji",
+      "Tak, jeśli zdjęcie wykonano własnym telefonem",
+      "Tak, jeśli nie oznaczy się projektanta"
+    ],
+    [
+      10,
+      "Wynagrodzenie to 500, prowizja wynosi 20% kwoty, a koszty bez zwrotu to 30. Ile pozostanie przed podatkami?",
+      "370",
+      "400",
+      "470"
+    ],
+    [
+      10,
+      "Umowa nie określa okresu wykorzystania zdjęcia reklamowego. Co zrobić?",
+      "Wyjaśnić i uzgodnić okres przed podpisaniem",
+      "Uznać, że okres automatycznie wynosi miesiąc",
+      "Uznać, że klient w ogóle nie będzie mógł korzystać ze zdjęcia"
+    ],
+    [
+      10,
+      "Czy zgoda na zwykłą sesję obejmuje tworzenie cyfrowej repliki?",
+      "Nie automatycznie: cele i warunki takiego użycia trzeba wyjaśnić osobno",
+      "Zawsze, gdy zdjęcie jest cyfrowe",
+      "Zawsze, gdy klient zapłacił za pracę"
+    ],
+    [
+      10,
+      "Co trzeba uwzględnić w pracy niepełnoletniego modela?",
+      "Lokalne wymogi prawne, udział przedstawiciela ustawowego i wzmocnione zabezpieczenia",
+      "Wyłącznie zgodę fotografa",
+      "Wyłącznie zgodę agencji modelingowej"
+    ],
+    [
+      11,
+      "Podczas przymiarki długi dół ubrania zaczepia o buty. Co zrobić?",
+      "Powiadomić garderobianego i uzgodnić bezpieczną poprawkę",
+      "Samodzielnie obciąć próbkę",
+      "Sprawdzić problem dopiero na publicznym pokazie"
+    ],
+    [
+      11,
+      "Jak zorganizować szybką zmianę stylizacji bez zbędnego ryzyka?",
+      "Wcześniej rozłożyć zestawy i sprawdzić zapięcia przed wejściem",
+      "Zastąpić przygotowanie maksymalną prędkością",
+      "Pominąć kontrolę butów i dodatków"
+    ],
+    [
+      11,
+      "Pominięto sygnał koordynatora do wyjścia. Co zrobić?",
+      "Pozostać w bezpiecznej strefie i ustalić następne kroki",
+      "Wybiec i dogonić grupę",
+      "Rozpocząć nowe przejście z własnej inicjatywy"
+    ],
+    [
+      11,
+      "Czy po ostatnim wyjściu można od razu opuścić obiekt?",
+      "Najpierw potwierdzić zakończenie pracy i zwrócić uzgodnione rzeczy",
+      "Tak, nawet w ubraniu klienta",
+      "Tak, jeśli nie otrzymano polecenia zwrotu"
+    ],
+    [
+      12,
+      "Jak ocenić treningową próbę pełnego przejścia po wybiegu?",
+      "Według stabilności, powtarzalności trasy i wykonania briefu",
+      "Według masy ciała uczestnika",
+      "Według szybkości niezależnie od techniki"
+    ],
+    [
+      12,
+      "W portfolio treningowym brakuje zdjęcia praktycznego. Jak oznaczyć wynik?",
+      "Uczciwie zaznaczyć, że umiejętności nie oceniono, i zaplanować ćwiczenie",
+      "Oznaczyć umiejętność jako w pełni potwierdzoną",
+      "Użyć cudzego zdjęcia bez zgody"
+    ],
+    [
+      12,
+      "Jak sprawdzić jakość stylizacji końcowej?",
+      "Według dopasowania, spójności detali, komfortu i zgodności z briefem",
+      "Według liczby kupionych rzeczy",
+      "Według podobieństwa do innego modela"
+    ],
+    [
+      12,
+      "Co potwierdza certyfikat tej akademii online?",
+      "Ukończenie kursu edukacyjnego i przewidzianego sprawdzianu wiedzy",
+      "Państwową kwalifikację zawodową",
+      "Gwarantowane zatrudnienie w agencji modelingowej"
+    ],
+    [
+      1,
+      "Po zatrzymaniu na wybiegu trzeba przyjąć pozę. Jak zachować stabilność?",
+      "Płynnie przenieść ciężar na podparcie bez blokowania kolan",
+      "Gwałtownie zahamować i wstrzymać oddech",
+      "Przyjąć bolesne wygięcie dla efektu"
+    ],
+    [
+      10,
+      "Podczas sesji proponuje się działanie poza uzgodnionymi warunkami. Co zrobić?",
+      "Zatrzymać się, wyjaśnić nowe warunki i dobrowolnie zdecydować o zgodzie",
+      "Kontynuować, traktując wcześniejszą zgodę jako uniwersalną",
+      "Zgodzić się, aby uniknąć rozmowy z zespołem"
+    ]
   ]
 }
