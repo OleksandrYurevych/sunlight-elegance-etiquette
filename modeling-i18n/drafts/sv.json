@@ -990,5 +990,249 @@
       ],
       0
     ]
+  ],
+  "etiquetteLessons": [
+    [
+      "Professionell etikett och modellens roll",
+      "Professionell etikett innebär förutsägbart, respektfullt och ansvarsfullt beteende som hjälper teamet att utföra det överenskomna arbetet. Modellen representerar inte bara sig själv utan även kundens kreativa koncept inom avtalets ramar. Hälsa på kollegorna, ta reda på vem som ansvarar för arbetet, följ lokalens överenskomna regler och respektera allas arbete oavsett befattning. Artighet innebär inte villkorslös lydnad: modellen får avböja osäkra, förnedrande eller icke avtalade uppgifter. Det är bättre att erkänna ett misstag och föreslå en konkret rättelse än att dölja det.",
+      "Skriv fem regler för professionellt uppträdande under din första arbetsdag. Öva genom rollspel på att träffa samordnaren, klargöra en uppgift och lugnt rapportera ett eget misstag.",
+      "Vad är grunden för professionell etikett?",
+      [
+        "Ansvar, respekt och efterlevnad av överenskomna villkor",
+        "Villkorslös lydnad inför varje krav",
+        "Att visa sig överlägsen kollegorna"
+      ],
+      0
+    ],
+    [
+      "Kommunikation, hälsningar och presentationer",
+      "Tala tydligt, använd ett tonfall som passar situationen och respektera personens önskade tilltalsform. Presentera dig själv och vid behov din roll när du träffar någon. Avbryt inte andra och förlöjliga inte deras accent eller misstag. Undvik överdriven förtrolighet och oombedda kommentarer om utseendet. Handskakningar, kindpussar och andra fysiska hälsningar beror på kultur och personligt samtycke; en neutral muntlig hälsning är lämplig när önskemålen är okända. Be om upprepning eller översättning om kommunikationen sker på ett obekant språk.",
+      "Spela in tre presentationer: för en kund, för ett nytt produktionsteam och vid ett internationellt evenemang. Kontrollera tydlighet, längd och respektfullt tonfall.",
+      "Hur bör du hälsa på någon vars önskemål du inte känner till?",
+      [
+        "Genast krama personen",
+        "Börja med en neutral och artig hälsning",
+        "Kräva att personen följer dina egna seder"
+      ],
+      1
+    ],
+    [
+      "Affärskorrespondens och bekräftelse av överenskommelser",
+      "Skriv meddelanden med tydlig ämnesrad, kort bakgrund och konkret fråga. Bekräfta datum, tidszon vid distansarbete, adress, samordnarens kontaktuppgifter, avtalade uppgifter och tillgänglighet. Dokumentera betydande ändringar skriftligt via den överenskomna kanalen. Skicka inte upprepade meddelanden varje minut; använd anvisad kontaktväg vid brådskande ärenden. Lämna inte ut kollegors privata kontaktuppgifter eller konfidentiell projektinformation. Om du inte kan acceptera en inbjudan, tacka artigt nej utan att hitta på ursäkter.",
+      "Skriv tre korta meddelanden: bekräftelse av deltagande, förtydligande av ett oklart krav och rapportering av en försening. Ta med nödvändiga detaljer utan att röja privata uppgifter.",
+      "Hur bör betydande ändringar av villkoren dokumenteras?",
+      [
+        "Enbart genom rykten från kollegor",
+        "De bör inte dokumenteras alls",
+        "Skriftligt via den överenskomna arbetskanalen"
+      ],
+      2
+    ],
+    [
+      "Punktlighet och planering av arbetstid",
+      "Punktlighet innebär att vara redo vid avtalad tid, inte bara att ha kommit till byggnaden. Bekräfta när du ska vara på plats och hur mycket tid som avsatts för provning eller förberedelser. Avsätt extra restid och meddela förseningar tidigt. Åta dig inte två oförenliga projekt; ta hänsyn till resor, klädbyten och vila. Klargör nya villkor, arbetstidens längd och tillgång till pauser om schemat ändras. Respekt för teamets schema tar inte bort behovet av säker vila och måltider.",
+      "Skapa ett schema för två fiktiva projekt under samma dag med tid för resor och förberedelser. Identifiera en schemakonflikt och skriv ett lämpligt meddelande för att komma överens om ett reviderat schema.",
+      "Vad bör du göra om du räknar med att bli sen?",
+      [
+        "Informera ansvarig person så tidigt som möjligt och ge en realistisk tidsuppskattning",
+        "Inte svara förrän du kommit fram",
+        "Skylla på kollegorna utan att förklara omständigheterna"
+      ],
+      0
+    ],
+    [
+      "Kommunikation med kunder, designers och fotografer",
+      "Fastställ först personens roll och arbetets överenskomna syfte. Kunden definierar önskat resultat, designern och stylisten bestämmer hur plagget presenteras och fotografen eller regissören vägleder iscensättningen inom projektet. Vid motstridiga instruktioner, be ansvarig person att samordna en lösning. Ge saklig återkoppling: exempelvis att fållen begränsar steglängden eller att en viss vinkel skymmer plagget. Lova inte resultat på andra yrkespersoners vägnar. Kommunicera respektfullt och behåll rätten att klargöra uppgiftens gränser och avböja icke avtalade handlingar.",
+      "Spela upp en situation där designern begär långa steg medan fotografen begär en statisk pose. Formulera en klargörande fråga till samordnaren och föreslå att uppgifterna genomförs efter varandra.",
+      "Hur bör motstridiga instruktioner från yrkespersoner hanteras?",
+      [
+        "Följa den mest berömda personens instruktioner",
+        "Be dem enas om en samordnad lösning",
+        "Ignorera båda uppgifterna"
+      ],
+      1
+    ],
+    [
+      "Konstruktiv återkoppling och konflikthantering",
+      "Skilj observerbara handlingar från omdömen om personen. Att säga att nästa tagning behöver ett långsammare stopp är mer hjälpsamt än förolämpningar. Lyssna på återkopplingen, klargör förväntat resultat och upprepa uppgiften vid behov. Beskriv vid en tvist det konkreta problemet, dess följder och en möjlig lösning. Svara inte med hot eller offentlig förnedring. Vid trakasserier, hot eller diskriminering går säkerheten före försoning: avbryt kontakten, kontakta ansvarig person eller externt stöd och bevara relevant information om det kan göras säkert.",
+      "Omformulera tre hårda uttalanden till konkret återkoppling på uppgiftens utförande. Förbered ett lugnt svar på konstruktiv kritik och en separat formulering för att stoppa oacceptabelt beteende.",
+      "Hur ser konstruktiv återkoppling ut?",
+      [
+        "En förolämpning om någons utseende",
+        "Ett hot om att förlora arbetet för att ha ställt en fråga",
+        "En konkret observation av en handling och ett tydligt förbättringskriterium"
+      ],
+      2
+    ],
+    [
+      "Sociala evenemang, presentationer och nätverkande",
+      "Kontrollera före ett evenemang format, klädkod, tillträdesregler och fotograferingspolicy. Presentera dig när du träffar någon och visa intresse för personens yrkesarbete utan att göra varje samtal till en ihärdig förfrågan om jobb. Uppta inte gästernas uppmärksamhet helt; avsluta samtal artigt. Utbyte av kontaktuppgifter måste vara frivilligt. Respektera programmet, talarna och fotograferingsreglerna vid presentationer. Att dricka alkohol är ingen yrkesmässig skyldighet; du kan avstå utan förklaring. Sprid inte skvaller eller privat information.",
+      "Förbered en kort presentation för ett modeevenemang, två neutrala yrkesfrågor och ett artigt sätt att avsluta ett samtal. Öva på att utbyta kontaktuppgifter med samtycke.",
+      "Hur bör professionella kontaktuppgifter utbytas?",
+      [
+        "Fråga om personen vill utbyta kontaktuppgifter och respektera ett nej",
+        "Fotografera någons telefon utan tillåtelse",
+        "Kräva varje gästs privata nummer"
+      ],
+      0
+    ],
+    [
+      "Interkulturell kommunikation och inkludering",
+      "Tilltalsformer, personligt avstånd, gester, klädsel och gästfrihet kan variera mellan länder, gemenskaper och individer. Anta inte en persons önskemål utifrån ursprung, religion eller utseende. Lär dig reglerna för den aktuella platsen, klargör hur namn uttalas och använd respektfullt tilltal. Tala tydligt vid språkbarriärer, kontrollera förståelsen och använd vid behov tolk. Ta hänsyn till tillgänglighet och kollegors överenskomna behov utan att offentligt göra antaganden om deras hälsa.",
+      "Överväg en fiktiv internationell fotografering med deltagare som talar olika språk och föredrar olika hälsningar. Föreslå en neutral inledning, en metod för översättning av instruktioner och ett sätt att bekräfta förståelsen.",
+      "Hur kan du ta reda på en persons önskade tilltalsform?",
+      [
+        "Gissa utifrån nationaliteten",
+        "Fråga personen själv på ett artigt sätt",
+        "Använda ett nedsättande smeknamn"
+      ],
+      1
+    ],
+    [
+      "Sociala medier, sekretess och anseende",
+      "Håll isär privat och professionellt innehåll så långt det är praktiskt och säkert. Kontrollera tillstånd och eventuella tidsbegränsningar före publicering av backstagebilder, kollektionsmaterial, kollegors ansikten eller kommersiella produkter. Ange medverkande enligt avtalade villkor. Publicera inte arbetsdokument, kontaktuppgifter eller platsen för en privat lokal utan tillåtelse. Köp inte falska omdömen och påstå inte att samarbeten ägt rum när de inte har det. Rätta felaktiga inlägg och informera berörda deltagare vid behov; radering av ett inlägg garanterar inte att alla kopior försvinner.",
+      "Skriv tre övningsinlägg: ett godkänt projektmeddelande, ett tack till teamet och en portfoliouppdatering. Identifiera för varje inlägg vems tillstånd som behövs, vilken information som ska utelämnas och när publicering är tillåten.",
+      "Vad bör du göra innan konfidentiella backstagebilder publiceras?",
+      [
+        "Publicera dem före konkurrenterna",
+        "Dölja fotografens namn och publicera dem",
+        "Kontrollera tillstånd, tidpunkt och projektbegränsningar"
+      ],
+      2
+    ],
+    [
+      "Avslutande övning: en professionell arbetsdag",
+      "Ett professionellt anseende byggs genom konsekventa förberedelser, tydlig kommunikation, genomförande av avtalade uppgifter, respekt för gränser, omsorg om material och ett korrekt projektavslut. Kontrollera före arbetsdagen uppdrag, schema, kontakter och personlig utrustning; klargör på plats förändringar och följ säkerhetsregler; återlämna därefter rekvisita, bekräfta betalningsvillkor och kontrollera publiceringstillstånd. Lova inte garanterade resultat av en casting eller reklamkampanj. Bedöm arbetet utifrån observerbara färdigheter snarare än popularitet eller utseende.",
+      "Simulera en fullständig arbetsdag: bekräfta bokningen, presentera dig, ta emot uppgiften, avtala en ändring, ta emot återkoppling och avsluta projektet. Gör en checklista med tio handlingar och bedöm tydlig kommunikation, pålitlighet och respekt för gränser.",
+      "Vad kännetecknar ett hållbart professionellt anseende?",
+      [
+        "Att pålitligt uppfylla överenskommelser, visa respekt och kommunicera ansvarsfullt",
+        "Antalet följare oavsett beteende",
+        "Viljan att acceptera varje krav"
+      ],
+      0
+    ]
+  ],
+  "safetyLessons": [
+    [
+      "Verifiering av kunder och säkerhet före arbetet",
+      "Fastställ innan du accepterar ett projekt vem kunden, förmedlaren och ansvarig person på plats är. Verifiera kontakterna via en oberoende officiell kanal och bekräfta adress, arbetets art, betalning, teammedlemmar och ombytesförhållanden. Förlita dig inte på löften om en garanterad karriär eller ett tilltalande konto. Planera vid en obekant plats transport, möjlighet att lämna platsen självständigt och kontakt med en betrodd person. Skicka inte lösenord, bankkoder eller handlingar till en overifierad mottagare. Om arrangören vägrar förklara väsentliga villkor är det rimligt att avböja erbjudandet.",
+      "Granska en fiktiv inbjudan till fotografering från ett okänt konto. Lista sex kontroller, frågor till arrangören och villkor under vilka du skulle avböja mötet.",
+      "Vad bör du göra innan du accepterar ett erbjudande från en okänd kund?",
+      [
+        "Självständigt verifiera organisationen, kontakterna och arbetsvillkoren",
+        "Överföra pengar för att visa engagemang",
+        "Skicka alla handlingar innan villkoren fastställts"
+      ],
+      0
+    ],
+    [
+      "Modellavtalet: parter, omfattning och skyldigheter",
+      "Ett avtal bör tydliggöra vilka som ingår avtalet, vilka tjänster och resultat som förväntas, när och var arbetet sker, parternas skyldigheter, betalning och uppsägningsvillkor. Skilj ett agenturavtal från ett avtal för ett enskilt projekt; modellens rättsliga ställning och dokumentkrav beror på landet och det faktiska förhållandet. Läs alla bilagor, underteckna inte tomma fält och acceptera inte otydliga bestämmelser under press. Begär en kopia av slutversionen och tid att granska den. Rådfråga en oberoende lokal jurist vid betydande åtaganden eller oklara avtal. Lektionen lär ut avtalstolkning och ersätter inte juridisk rådgivning.",
+      "Hitta åtta delar i ett fiktivt avtal: parter, omfattning, plats, datum, betalning, bildanvändningsrättigheter, avbokning och tvistlösning. Identifiera saknade uppgifter och förbered frågor.",
+      "Vad bör du göra om avtalsvillkoren är otydliga?",
+      [
+        "Underteckna utan att läsa bilagorna",
+        "Begära förtydligande och tid för granskning före undertecknandet",
+        "Enbart förlita dig på muntliga löften"
+      ],
+      1
+    ],
+    [
+      "Arvoden, provisioner och arbetskostnader",
+      "Klargör belopp, valuta, betalningsenhet (timme, arbetspass eller projekt), betalningsdatum och betalningssätt, övertidsvillkor, resor och övriga avtalade kostnader. Agenturens provision ska vara transparent: procentsats, beräkningsgrund och vem som gör avdraget. Fastställ vilka skatter och obligatoriska avgifter som kan gälla; reglerna varierar beroende på jurisdiktion och arbetsrättslig ställning. Skilj arvodet för fotograferingen från eventuellt separat arvode för användning av materialet. Betrakta inte utlovat belopp som nettoinkomst innan avdragen är kända. Krav på omedelbar förskottsbetalning för garanterat arbete är ett starkt skäl att verifiera erbjudandet oberoende.",
+      "Beräkna ett övningsexempel: arvode 500 enheter, provision på 20 procent av hela beloppet och avtalade kostnader på 30 som inte ersätts. Kvar före skatter och andra avdrag blir 370. Identifiera ytterligare villkor som behövs för att fastställa slutbeloppet.",
+      "Vilka uppgifter behövs för att bedöma ersättningen?",
+      [
+        "Enbart det annonserade beloppet",
+        "Agenturens antal följare",
+        "Arvode, provision, kostnader, betalningsdatum och tillämpliga avdrag"
+      ],
+      2
+    ],
+    [
+      "Rättigheter till användning av fotografier, video och modellens avbild",
+      "Upphovsrätten till ett fotografi och tillståndet att använda en modells avbild är skilda frågor. Äganderätten till bilden avgörs av tillämplig lag och avtal, medan modellens samtycke till användning av avbilden kan dokumenteras separat. Utgå inte från att deltagande i en fotografering automatiskt ger dig rätt att publicera andras fotografier i din portfolio eller kunden rätt att använda ditt ansikte utan begränsningar. Klargör tillåtna användningsområden, medier, geografiska områden, tidsperiod, kommersiellt syfte, bildändringar och publiceringstillstånd. Sök oberoende juridisk rådgivning vid omtvistade eller otydliga bestämmelser.",
+      "Förbered en övningstabell för ett reklamfotografi: webbplats, sociala medier, tryckt reklam, utomhusreklam och portfolioanvändning. Identifiera för varje användning vilka tillstånd och begränsningar som behöver kontrolleras.",
+      "Ger deltagande i en fotografering automatiskt upphovsrätt till fotografiet?",
+      [
+        "Nej; äganderätt och tillåten användning måste fastställas separat",
+        "Ja, vid varje fotografering",
+        "Ja, om modellen befinner sig i mitten av bilden"
+      ],
+      0
+    ],
+    [
+      "Licenser, exklusivitet och digitala kopior",
+      "En licens definierar tillåten användning av materialet, medan exklusivitet kan begränsa arbete med konkurrenter. Kontrollera produktkategorier, tidsperiod, geografiskt område, undantag och ersättning för begränsningarna. Diskutera retuschering, digitala kopior, syntetiska bilder, röstkloning, träning av AI-system med materialet och filöverföring till tredje part separat. Betrakta inte tillstånd för vanlig reklamfotografering som automatiskt likvärdigt med samtycke till dessa användningar. Begär tydliga villkor om nya syften, lagring och möjligheten att avsluta framtida användning; rättsliga följder beror på avtalet och tillämplig lag.",
+      "Jämför två fiktiva erbjudanden: en begränsad reklamkampanj på tre månader och tillstånd att använda en digital avbild på obestämd tid. Dokumentera skillnader i risker och frågor om geografiskt område, syften, överföring, ersättning och avslutande.",
+      "Vad bör klargöras innan du samtycker till skapandet av en digital kopia?",
+      [
+        "Enbart skärmens upplösning",
+        "Syften, tidsperiod, tillåtna användningar, överföring och ersättning",
+        "Enbart klädernas färg i originalfotografiet"
+      ],
+      1
+    ],
+    [
+      "Avbokning, ombokning och dokumentation av utfört arbete",
+      "Kom i förväg överens om följderna av avbokning och ombokning: tidsfrister för meddelande, eventuell ersättning, kostnadsersättning, reserverade datum och förfarande vid schemaändringar. Utgå inte från att samma ersättningsmodell gäller i varje land eller avtal. För register över faktiskt arbetade timmar, överenskomna ändringar och kostnader, och förvara bevis säkert. Skicka en lugn skriftlig förfrågan med hänvisning till avtalade villkor om betalningen är omtvistad. Underteckna inte en bekräftelse på mottagna pengar som du inte har fått. Undersök lagliga lokala möjligheter till tvistlösning om tvisten kvarstår.",
+      "Överväg ett scenario där kunden skjuter upp fotograferingen efter att du köpt en biljett. Lista dokumenten och de klargörande frågorna, och skriv ett kort neutralt meddelande om ombokning och kostnadsersättning.",
+      "Vad hjälper till att styrka utfört arbete och överenskomna ändringar?",
+      [
+        "Enbart muntliga rykten",
+        "Att radera all korrespondens",
+        "Avtal, arbetstidsregister och relevanta projektbevis"
+      ],
+      2
+    ],
+    [
+      "Samtycke, personliga gränser och oacceptabelt beteende",
+      "Kom före arbetets början överens om kläder, poser, fysisk kontakt, ombytesförhållanden och bildinnehåll. Samtycke till en handling innebär inte samtycke till en annan; diskutera förändringar i förväg. Avbryt kontakten och ta dig om möjligt till säkerhet vid oönskad beröring, hot, tvång eller trakasserier. Kontakta samordnaren, en betrodd person eller behöriga lokala instanser; använd det lokala larmnumret vid omedelbar fara. Kräv inte att den utsatta personen själv konfronterar förövaren. Följder av att avsluta arbetet och rättigheter till redan framställt material måste bedömas separat enligt tillämpliga regler.",
+      "Förbered tre formuleringar för arbetssituationer: klargöra gränser, avböja en icke avtalad pose och begära att oönskad beröring upphör. Beskriv en säker plan för att lämna platsen utan att spela upp en fysisk konfrontation.",
+      "Vad bör du göra om någon försöker tvinga en modell till en icke avtalad handling?",
+      [
+        "Avbryta kontakten, ta dig till säkerhet och söka hjälp",
+        "Uthärda handlingen för att behålla avtalet",
+        "Anta att samtycke har givits automatiskt"
+      ],
+      0
+    ],
+    [
+      "Skydd av minderåriga modeller",
+      "Minderårigas deltagande kräver särskilt skydd. Åldersgränser, tillstånd, tillåtna arbetstider, ledsagning, pauser och andra skyldigheter beror på landets lagstiftning. Arrangören och vårdnadshavaren bör i förväg verifiera projektets laglighet och säkerhet samt säkerställa att barnet förstår villkoren. Skicka inte intimt material, gå inte med på hemliga möten utan en betrodd vuxen och dölj inte arrangörens krav för denne. En deltagare får rapportera obehag och få hjälp; en vuxens samtycke gör inte farliga eller exploaterande handlingar godtagbara.",
+      "Skapa en övningschecklista för en vårdnadshavare: kundverifiering, lokala lagkrav, projektinnehåll, ledsagning, privata ombytesförhållanden, vila, kommunikation och publiceringstillstånd.",
+      "Vad krävs när arbete för en minderårig modell organiseras?",
+      [
+        "Ett hemligt möte utan ledsagning",
+        "Kontroll av lokala krav och förstärkta skyddsåtgärder med vårdnadshavares medverkan",
+        "Att avstå från pauser för schemats skull"
+      ],
+      1
+    ],
+    [
+      "Bedrägeri, personuppgifter och digital säkerhet",
+      "Ett bedrägligt erbjudande kan utge sig för att komma från en verklig agentur, lova avtal i utbyte mot brådskande betalning, begära verifieringskoder eller leda dig till en falsk sida. Verifiera webb- och avsändaradresser oberoende av medföljande länkar; aktivera flerfaktorsautentisering för arbetskonton och använd unika lösenord. Lämna endast nödvändiga uppgifter via verifierade kanaler och placera inte handlingar i en offentlig portfolio. Vid misstanke om bedrägeri, sluta överföra pengar, kontakta banken eller plattformen via officiella kontaktvägar och anmäl vid behov ärendet till behörig myndighet. Bevara relevanta meddelanden om det är säkert.",
+      "Analysera ett fiktivt e-postmeddelande som lovar avtal efter betalning och begär en SMS-kod. Identifiera varningssignaler, skriv ner oberoende verifieringssteg och förklara vad du gör om betalningen redan skickats. Följ inte misstänkta länkar.",
+      "Vad bör du göra om en okänd rekryterare begär en kod från ett bank-SMS?",
+      [
+        "Lämna koden efter ett löfte om arbete",
+        "Publicera koden i en offentlig grupp",
+        "Inte lämna koden; verifiera erbjudandet via en officiell kanal"
+      ],
+      2
+    ],
+    [
+      "Slutlig avtalsgranskning och plan för att skydda yrkesintressen",
+      "Verifiera före accept av ett projekt parternas identitet, arbetsbeskrivning, gränser, lokal, schema, betalning, kostnader, materialrättigheter, exklusivitet, avbokning och tvistlösningsförfarande. Bedöm separat riskerna för hälsa, integritet och digital avbild. Fastställ vilka villkor som styrs av lokal lag och vilka som avtalas av parterna; dra inte allmängiltiga slutsatser utan kontroll. Begär en skriftlig överenskommelse om villkoren förändras betydligt. Vid omedelbar fara går säkerheten före förhandling. Spara dokument och stödkontakter, och sök en kvalificerad yrkesperson vid betydande juridiska frågor.",
+      "Granska ett fiktivt avtal om reklamfotografering: en arbetsdag, fast arvode, ingen angiven period för bildanvändning och exklusivitet utan definierade konkurrenter. Identifiera luckor, förbered sex frågor och avgör vilka villkor som måste klargöras före undertecknandet.",
+      "Vilket är det mest professionella tillvägagångssättet före undertecknande av ett avtal?",
+      [
+        "Kontrollera väsentliga villkor, risker och tillämpliga regler samt klargöra luckor",
+        "Acceptera allt för att få ditt första projekt",
+        "Enbart beakta det utlovade beloppet"
+      ],
+      0
+    ]
   ]
 }
