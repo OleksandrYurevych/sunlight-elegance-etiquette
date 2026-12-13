@@ -1636,5 +1636,357 @@
       ],
       0
     ]
+  ],
+  "exam": [
+    [
+      1,
+      "Podyuma çıkmadan önce ayakkabı tabanlarınızın zeminde kaydığını fark ettiniz. Ne yapmalısınız?",
+      "Koordinatöre haber verip çıkmadan önce güvenli çözüm bulmak",
+      "Zeminle teması azaltmak için hızlanmak",
+      "İzleyiciler bekliyorsa devam etmek"
+    ],
+    [
+      1,
+      "180 derecelik dönüşü güvenli biçimde nasıl yapabilirsiniz?",
+      "Yavaşlayıp basışınızı kontrol ederek yeni yöne adım atmak",
+      "Sabit ayak üzerinde gövdeyi aniden çevirmek",
+      "Tüm ağırlığı ayak parmaklarına verip dizi burmak"
+    ],
+    [
+      1,
+      "Defile sırasında önünüzdeki model aniden yavaşladı. Ne yapmalısınız?",
+      "Temponuzu yumuşak biçimde ayarlayıp mesafeyi korumak",
+      "Hızlanıp dar alanda onu geçmek",
+      "Mesafeye bakmadan önceki hızı korumak"
+    ],
+    [
+      1,
+      "Podyumda düştükten sonra şiddetli ağrı ve baş dönmesi hissediyorsunuz. Ne yapmalısınız?",
+      "Gösteriyi bırakıp yardım istemek",
+      "Hızla kalkıp çıkışı tamamlamak",
+      "Ağrıyı bildirmek için müziğin bitmesini beklemek"
+    ],
+    [
+      2,
+      "Çok yakından çekilen portrede yüzün kameraya yakın kısımları daha büyük görünüyor. Önce neyi değiştirmelisiniz?",
+      "Kamera mesafesini artırıp kadrajı ayarlamak",
+      "Daha koyu arka plan kullanmak",
+      "Düzenleme sırasında kontrastı artırmak"
+    ],
+    [
+      2,
+      "Fotoğrafçı katalog için ceket çekiyor. Modelin eli bağlantıyı kapatıyor. Kare nasıl düzeltilir?",
+      "Bağlantıyı görünür tutacak şekilde el konumunu değiştirmek",
+      "Eli bağlantıya daha güçlü bastırmak",
+      "Yalnızca yüz ifadesini değiştirmek"
+    ],
+    [
+      2,
+      "Bir seri üç farklı duygu aktarmalıdır. Yüz ifadeleriyle nasıl çalışılmalıdır?",
+      "İfadeleri yumuşakça değiştirip kareler arasında gevşemek",
+      "Tüm çekim boyunca gergin ifade kullanmak",
+      "Her zaman aynı bakışı korumak"
+    ],
+    [
+      2,
+      "Yönetmen tanımadığınız dekoratif yapıya oturmanızı öneriyor. Önce ne yapmalısınız?",
+      "Kullanımına izin verildiğini ve yapının sağlamlığını kontrol etmek",
+      "Kontrol etmeden dikkatlice oturmak",
+      "Fotoğrafçıdan daha hızlı çekmesini istemek"
+    ],
+    [
+      3,
+      "Ceketin etiketi her zamanki bedeninizi gösteriyor ancak omuz ve kollarınızı kısıtlıyor. Seçiminizi ne yönlendirmeli?",
+      "Bedene uygunluk, hareket özgürlüğü ve markanın beden tablosu",
+      "Rakam oturuştan önemli olduğu için aynı bedeni tutmak",
+      "Belirgin silüet için daha küçük beden seçmek"
+    ],
+    [
+      3,
+      "Kapsül gardırop oluşturmaya başlamanın pratik yolu nedir?",
+      "Gerçek durumlara uygun, uyumlu parçalar seçip kombinleri denemek",
+      "Yalnızca en yeni koleksiyondan parçalar almak",
+      "Birbiriyle uyumsuz çok sayıda ayrı parça seçmek"
+    ],
+    [
+      3,
+      "Davetiyede black tie yazıyor ancak izin verilen giyim seçenekleri belirsiz. Ne yapmalısınız?",
+      "Gereksinimleri organizatörle netleştirmek",
+      "Her siyah kıyafetin yeterli olduğunu varsaymak",
+      "Normal ofis giyim kurallarına göre seçmek"
+    ],
+    [
+      3,
+      "Katalog çekiminde kombin öncelikle müşterinin kıyafetini sergilemelidir. Nasıl seçilmelidir?",
+      "Brifi, bedene uygunluğu ve ana kıyafetin görünürlüğünü dikkate almak",
+      "Mümkün olduğunca çok parlak aksesuar eklemek",
+      "Yalnızca en pahalı parçaları seçmek"
+    ],
+    [
+      4,
+      "Görsel çeşitliliği koruyarak monokrom kombin nasıl oluşturulur?",
+      "Tek renk tonunu açıklık ve doku çeşitliliğiyle kullanmak",
+      "Renk çemberinde eşit aralıklı üç renk tonu kullanmak",
+      "Yalnızca tamamlayıcı renkleri birleştirmek"
+    ],
+    [
+      4,
+      "Kıyafetin lif bileşimini kontrol etmek için en güvenilir yer neresidir?",
+      "Kıyafetin lif bileşimi etiketi",
+      "Fiyat ve mağaza adı",
+      "Kumaşın parlaklık düzeyi"
+    ],
+    [
+      4,
+      "İnce tekrarlanan desen deneme fotoğrafında moiré oluşturuyor. Ne yapmalısınız?",
+      "Fotoğrafçıyla koşulları değiştirmeyi kararlaştırıp yeni kareyi kontrol etmek",
+      "Sonucu kontrol etmeden çekime devam etmek",
+      "Etkiyi gidermek için kumaşı ıslatmak"
+    ],
+    [
+      4,
+      "Ana konusu elbise olan bir reklam için takılar nasıl seçilmelidir?",
+      "Brife göre seçmek ve ayrıntıları kapatmadığından emin olmak",
+      "Göreve bakmaksızın en büyük parçayı seçmek",
+      "Mevcut bütün takıları takmak"
+    ],
+    [
+      5,
+      "Önemli bir çekimden önce cildinizi nasıl hazırlamalısınız?",
+      "Alışık olduğunuz nazik temizlik ve uygun cilt bakımını kullanmak",
+      "Birden fazla yeni aktif ürünü aynı anda denemek",
+      "Her zaman yoğun peeling yapmak"
+    ],
+    [
+      5,
+      "Makyaj uzmanı ortak maskarayı nasıl daha güvenli kullanabilir?",
+      "Kullanılmış aplikatörü yeniden kaba sokmadan yeni tek kullanımlık aplikatör kullanmak",
+      "Tüm ekip için tek aplikatör kullanmak",
+      "Kullanılmış aplikatörü mendille silip geri sokmak"
+    ],
+    [
+      5,
+      "Fondötenin rengi boyundan belirgin biçimde farklı. Ne yapmalısınız?",
+      "Uygun ışıkta tonu kontrol edip geçişi dağıtmak veya düzeltmek",
+      "Aynı tondan daha kalın katman uygulamak",
+      "Yalnızca portre çekiliyorsa boynu görmezden gelmek"
+    ],
+    [
+      5,
+      "Podyum makyajının yoğunluğu nasıl belirlenmelidir?",
+      "Işığı, konsepti ve deneme karesini dikkate almak",
+      "Her zaman mümkün olan en kalın katmanı uygulamak",
+      "Her yüz ve defile için tek düzen kullanmak"
+    ],
+    [
+      6,
+      "Uzun açık hava çekiminde parlak güneş bekleniyor. Nasıl hazırlanmalısınız?",
+      "Gölge, koruyucu kıyafet, SPF 30+ güneş koruyucu ve talimata göre yenileme planlamak",
+      "Tüm gün için yalnızca bir kez güneş koruyucu uygulamak",
+      "Gölgedeki molalardan kaçınmak"
+    ],
+    [
+      6,
+      "Stilist brifte bulunmayan saç boyamayı öneriyor. Ne yapmalısınız?",
+      "İşlemi önceden görüşüp onay verip vermeyeceğinize özgürce karar vermek",
+      "İş başladığı için otomatik olarak kabul etmek",
+      "Görüşmeyi boyamadan sonraya bırakmak"
+    ],
+    [
+      6,
+      "Ayakta geçecek uzun çalışma gününe nasıl hazırlanmalısınız?",
+      "Düzenli öğünler, su, dinlenme ve rahat ayakkabı planlamak",
+      "Çekim alanından daha az ayrılmak için suyu kısıtlamak",
+      "Görünüm uğruna öğünleri atlamak"
+    ],
+    [
+      6,
+      "Çekim alanında çalışma arkadaşınız kişisel tarağınızı kullanmak istiyor. Hijyeni nasıl korursunuz?",
+      "Uygun temizlik olmadan paylaşmamak ve temiz araç önermek",
+      "Tarağı temizlemeden vermek",
+      "Yalnızca tüm ekip kullandıktan sonra temizlemek"
+    ],
+    [
+      7,
+      "Çekim planında modelin fotoğraf çekimi başlamadan önce varması belirtiliyor. Neden?",
+      "Planlanan hazırlık, kıyafet provası veya makyaj için",
+      "Varış saati her zaman vardiyanın bitişi anlamına geldiği için",
+      "Model talimat almadan çekime başlamalı olduğu için"
+    ],
+    [
+      7,
+      "Model iki video çekiminde ürünü farklı ellerle alıyor. Sorun nedir?",
+      "Kurgu sırasında devamlılık bozulabilir",
+      "Görüntü otomatik olarak bulanıklaşır",
+      "Işık otomatik olarak değişir"
+    ],
+    [
+      7,
+      "Partner karede önerilen temasa onay vermiyor. Ne yapmalısınız?",
+      "Sahnelemenin temassız versiyonunu kararlaştırmak",
+      "Yönetmen onayladığı için eylemi yapmak",
+      "Çekime başlayıp onayı daha sonra görüşmek"
+    ],
+    [
+      7,
+      "Mekân çekiminde güzergâhta tehlikeli ekipman bulundu. Ne yapmalısınız?",
+      "Durmak, sorumlu kişiye haber vermek ve güvenli güzergâh kararlaştırmak",
+      "Tanımadığınız ekipmanı kendiniz düzenlemek",
+      "Tehlikeli bölümden daha hızlı yürümek"
+    ],
+    [
+      8,
+      "Digitals için hangi fotoğraflar en uygundur?",
+      "Görünümü değiştiren filtreler olmadan güncel doğal görüntüler",
+      "Efektlerle yoğun biçimde rötuşlanmış görüntüler",
+      "Yalnızca eski editoryal fotoğraflar"
+    ],
+    [
+      8,
+      "Herkese açık comp card için hangi bilgiler uygundur?",
+      "Profesyonel ad, güncel materyal ve izinli profesyonel iletişim bilgileri",
+      "Ev adresi ve pasaport taraması",
+      "Portföye erişim şifreleri"
+    ],
+    [
+      8,
+      "Self-tape göndermeden önce ne kontrol edilmelidir?",
+      "Talimatlara uygunluk, kadraj, ses ve dosya formatı",
+      "Mümkün olan en yüksek efekt sayısı",
+      "Her çekimin herkese açık olması"
+    ],
+    [
+      8,
+      "Tanımadığınız ajans görevlisi hemen para gönderirseniz garantili sözleşme vaat ediyor. Ne yapmalısınız?",
+      "Baskı altında ödeme yapmamak ve kuruluşu bağımsız doğrulamak",
+      "Teklif geçerliyken para göndermek",
+      "Doğrulama için banka kodu göndermek"
+    ],
+    [
+      9,
+      "Kıyafet provasına geç kalacağınızı fark ettiniz. Profesyonel yanıt nedir?",
+      "Sorumlu kişiye önceden haber verip gerçekçi varış saati belirtmek",
+      "Yalnızca prova sonrasında bildirmek",
+      "Olası gecikmeyi belirtmeden mesaj göndermek"
+    ],
+    [
+      9,
+      "Fotoğrafçı ve tasarımcı çelişkili talimatlar veriyor. En iyi yaklaşım nedir?",
+      "Sorumlu kişiden tek bir çözümü koordine etmesini istemek",
+      "Birbiriyle uyumsuz iki görevi aynı anda yapmak",
+      "Kendi kararınızla tüm ekiple iletişimi kesmek"
+    ],
+    [
+      9,
+      "Uluslararası sunumda birinin selamlaşma tercihlerini bilmiyorsunuz. Nasıl başlamalısınız?",
+      "Nötr, kibar selamla",
+      "Zorunlu fiziksel temasla",
+      "Kişinin kökeni hakkında şakayla"
+    ],
+    [
+      9,
+      "Yeni koleksiyonun kulis fotoğrafını hemen yayımlayabilir misiniz?",
+      "Yalnızca izinleri ve yayın zamanını kontrol ettikten sonra",
+      "Evet, kendi telefonunuzla çektiyseniz",
+      "Evet, tasarımcıyı etiketlemezseniz"
+    ],
+    [
+      10,
+      "Ücret 500, komisyon bu tutarın %20'si ve geri ödenmeyen giderler 30. Vergiden önce ne kadar kalır?",
+      "370",
+      "400",
+      "470"
+    ],
+    [
+      10,
+      "Sözleşme reklam görüntüsünün kullanım süresini belirtmiyor. Ne yapmalısınız?",
+      "İmzalamadan önce süreyi netleştirip kararlaştırmak",
+      "Sürenin otomatik olarak bir ay olduğunu varsaymak",
+      "Müşterinin görüntüyü hiç kullanamayacağını varsaymak"
+    ],
+    [
+      10,
+      "Sıradan fotoğraf çekimi izni dijital kopya oluşturmayı kapsar mı?",
+      "Otomatik olarak değil; bu kullanımın amaç ve koşulları ayrıca netleştirilmelidir",
+      "Fotoğraf dijitalse her zaman",
+      "Müşteri işin ücretini ödediyse her zaman"
+    ],
+    [
+      10,
+      "Reşit olmayan modelle çalışırken ne dikkate alınmalıdır?",
+      "Yerel yasal gereksinimler, yasal vasi katılımı ve güçlendirilmiş koruma",
+      "Yalnızca fotoğrafçının onayı",
+      "Yalnızca model ajansının onayı"
+    ],
+    [
+      11,
+      "Kıyafet provasında uzun etek ucu ayakkabılara takılıyor. Ne yapmalısınız?",
+      "Giydirme görevlisine bildirmek ve güvenli ayarlama kararlaştırmak",
+      "Numuneyi kendiniz kesmek",
+      "Sorunu yalnızca halka açık gösteride kontrol etmek"
+    ],
+    [
+      11,
+      "Hızlı kıyafet değişimi gereksiz risk olmadan nasıl düzenlenir?",
+      "Kombinleri önceden hazırlayıp çıkıştan önce bağlantıları kontrol etmek",
+      "Hazırlık yerine azami hızı kullanmak",
+      "Ayakkabı ve aksesuar kontrolünü atlamak"
+    ],
+    [
+      11,
+      "Koordinatörün çıkış işaretini kaçırdınız. Ne yapmalısınız?",
+      "Güvenli alanda kalıp sonraki adımları netleştirmek",
+      "Dışarı koşup gruba yetişmek",
+      "Kendi inisiyatifinizle yeni yürüyüş başlatmak"
+    ],
+    [
+      11,
+      "Son çıkışınızdan hemen sonra mekânı terk edebilir misiniz?",
+      "Önce işin bittiğini doğrulayıp kararlaştırılan eşyaları iade etmek gerekir",
+      "Evet, hâlâ müşterinin kıyafetlerini giyiyor olsanız bile",
+      "Evet, iade talimatı almadıysanız"
+    ],
+    [
+      12,
+      "Tam podyum yürüyüşünün uygulama provası nasıl değerlendirilmelidir?",
+      "Denge, güzergâhın tekrarlanabilirliği ve brife uygunlukla",
+      "Katılımcının vücut ağırlığıyla",
+      "Tekniğe bakmaksızın hızla"
+    ],
+    [
+      12,
+      "Uygulama portföyünde gerekli bir fotoğraf eksik. Sonucu nasıl kaydetmelisiniz?",
+      "Becerinin değerlendirilmediğini dürüstçe kaydedip uygulama planlamak",
+      "Beceriyi tamamen doğrulanmış olarak işaretlemek",
+      "Başkasının fotoğrafını izinsiz kullanmak"
+    ],
+    [
+      12,
+      "Son stil çalışmasının kalitesi nasıl kontrol edilir?",
+      "Bedene uygunluk, ayrıntıların uyumu, konfor ve brife uygunlukla",
+      "Satın alınan parça sayısıyla",
+      "Başka modele benzerlikle"
+    ],
+    [
+      12,
+      "Bu çevrimiçi akademinin sertifikası neyi doğrular?",
+      "Eğitim kursunun ve öngörülen bilgi değerlendirmesinin tamamlandığını",
+      "Devletçe tanınan mesleki yeterliliği",
+      "Model ajansında garantili istihdamı"
+    ],
+    [
+      1,
+      "Podyumda durduktan sonra poz vermeniz gerekiyor. Dengeyi nasıl koruyabilirsiniz?",
+      "Dizleri kilitlemeden ağırlığı dengeli desteğe yumuşakça aktarmak",
+      "Aniden durup nefesi tutmak",
+      "Görsel etki için ağrılı kavis yapmak"
+    ],
+    [
+      10,
+      "Çekim sırasında kararlaştırılan koşulların dışında bir eylem öneriliyor. Ne yapmalısınız?",
+      "Durmak, yeni koşulları netleştirmek ve onay verip vermemeye özgürce karar vermek",
+      "Önceki onayı evrensel sayarak devam etmek",
+      "Ekiple görüşmekten kaçınmak için kabul etmek"
+    ]
   ]
 }
