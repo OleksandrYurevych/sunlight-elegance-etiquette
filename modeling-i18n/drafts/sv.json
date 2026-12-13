@@ -380,5 +380,249 @@
       ],
       0
     ]
+  ],
+  "colorLessons": [
+    [
+      "Färglärans grunder: kulör, ljushet och mättnad",
+      "Färg beskrivs genom kulör (till exempel blått), ljushet (hur ljus eller mörk färgen är) och mättnad (färgens intensitet). Dessa egenskaper samverkar i klädseln. Två blå plagg kan skilja sig i ljushet och mättnad och skapa en tydlig kontrast. Utgå från huvudplagget eller fotograferingsuppdraget; övriga färger ska stödja den avsedda effekten. Belysning, textur och kameran förändrar färgupplevelsen.",
+      "Välj tre föremål med samma kulör men olika ljushet eller mättnad. Lägg ut dem i diffust dagsljus och beskriv skillnaderna. Jämför dem sedan i artificiell belysning.",
+      "Vad beskriver färgmättnad?",
+      [
+        "Kulörens intensitet",
+        "Plaggets storlek",
+        "Tvättemperaturen"
+      ],
+      0
+    ],
+    [
+      "Färgcirkeln och harmoniska kombinationer",
+      "Färgcirkeln hjälper till att planera förhållanden mellan kulörer. I en traditionell konstnärlig undervisningsmodell kallas närliggande färger analoga, motsatta färger komplementära och tre ungefär jämnt fördelade färger en triad. Exempel är blått och grönt för en analog palett och blått och orange för kontrast. Kulörernas positioner varierar mellan färgmodeller, så bedöm verkliga färgprover. Harmoni beror också på varje färgs relativa yta, ljushet, mättnad och kreativt syfte.",
+      "Skapa tre paletter med kläder eller färgkort: analog, kontrasterande och triadisk. Välj en dominerande färg och en accent i varje. Jämför vilken palett som passar ett återhållsamt kataloguppdrag och vilken som passar en uttrycksfull fotografering.",
+      "Vad kallas färger som ligger bredvid varandra i färgcirkeln?",
+      [
+        "Akromatiska oavsett kulör",
+        "Analoga",
+        "Alltid komplementära"
+      ],
+      1
+    ],
+    [
+      "Neutrala paletter och monokrom klädsel",
+      "Vitt, grått och svart är akromatiska färger; beige, marinblått och vissa bruna nyanser används ofta som praktiska neutrala färger. En monokrom klädsel bygger på en kulör med variationer i ljushet och mättnad. Olika texturer hjälper till att skilja lagren åt. Kritvita och mycket mörka material kan förlora detaljer på fotografier vid olämplig exponering, så kontrollera resultatet med fotografen.",
+      "Sätt ihop en neutral klädsel och en separat monokrom klädsel av tillgängliga plagg. Fotografera dem i identisk belysning och kontrollera om lager, sömmar och viktiga detaljer går att urskilja.",
+      "Vad bygger en monokrom klädsel på?",
+      [
+        "En obligatorisk kombination av tre kontrasterande färger",
+        "Enbart vita kläder",
+        "En kulör med tillåtna variationer"
+      ],
+      2
+    ],
+    [
+      "Färgaccenter och personliga paletter",
+      "En accent är en iögonfallande detalj som styr uppmärksamheten: en scarf, väska, skor eller en plaggdetalj. Förhållandet 60/30/10 kan fungera som vägledning för dominerande, sekundära och accentfärger men är ingen strikt regel. Färgen nära ansiktet påverkar det visuella intrycket beroende på belysning och makeup. Att jämföra tyger nära ansiktet är mer användbart än kategoriska påståenden om att en viss kulör är förbjuden för någon. Välj palett efter personliga önskemål och uppdraget utan att betrakta hud eller utseende som ett fel.",
+      "Prova två olika kulörer nära ansiktet i samma diffusa belysning och lägg till en färgaccent. Kontrollera vilket alternativ som bäst förmedlar den avsedda stämningen. Anteckna observationer utan att värdera utseendet.",
+      "Varför används en färgaccent?",
+      [
+        "För att styra uppmärksamheten och stödja klädselns koncept",
+        "För att alltid dölja ansiktet",
+        "För att göra alla delar lika färgstarka"
+      ],
+      0
+    ],
+    [
+      "Naturfibrer och tygegenskaper",
+      "Bomull absorberar vanligtvis fukt bra och passar många vardagsplagg; linne väljs ofta i varmt väder, med hänsyn till dess benägenhet att skrynklas. Ull används i plagg med varierande värmeisolering, medan siden kan ge en särskild lyster och ett följsamt fall. Egenskaperna beror inte bara på fibern utan även på vävning, täthet, efterbehandling och blandningens sammansättning. Avgör inte fibersammansättningen genom utseende eller farliga hemmatester: läs etiketten.",
+      "Hitta tre plagg med olika angiven fibersammansättning. Jämför täthet, följsamhet, textur och skötselråd. Notera vilken årstid och typ av fotografering varje plagg passar för.",
+      "Vad bör kontrolleras för att fastställa tygets sammansättning?",
+      [
+        "Enbart färgen",
+        "Plaggets etikett med fibersammansättningen",
+        "Lukten när tyget antänds"
+      ],
+      1
+    ],
+    [
+      "Regenererade och syntetiska fibrer",
+      "Viskos, modal och lyocell är fibrer framställda av bearbetad cellulosa; polyester, polyamid och elastan är vanliga syntetfibrer. Elastan tillsätts ofta för elasticitet, medan polyester kan ge formstabilitet och snabb torkning, även om egenskaperna beror på tygets konstruktion. Blandmaterial kombinerar olika egenskaper. Utgå inte från att ett syntetiskt eller naturligt material automatiskt är bättre: beakta komfort, användningsområde, hållbarhet och skötselråd.",
+      "Jämför etiketterna på två plagg av blandmaterial. Kontrollera försiktigt elasticiteten utan att skada tyget och överväg om plaggen passar rörelser på catwalken. Töj inte designers provplagg utan tillåtelse.",
+      "Varför tillsätts ofta elastan?",
+      [
+        "För att garantera vattentäthet",
+        "För att alltid göra tyget tyngre",
+        "För att öka plaggets elasticitet"
+      ],
+      2
+    ],
+    [
+      "Textur, fall och tygets beteende framför kameran",
+      "Textur är tygets upplevda yta, medan fall beskriver hur det bildar veck under sin egen vikt. Matta och blanka ytor reflekterar ljus på olika sätt; täta tyger kan behålla formen, medan följsamma tyger kan betona rörelse. Små upprepade mönster orsakar ibland moaré i digitala fotografier. Kontrollera tyget i rörelse och med en provbild, särskilt vid stark belysning eller kontrasterande mönster. Utsätt inte material för fukt eller överdriven värme utan överenskommelse.",
+      "Välj ett matt, ett blankt och ett mjukt fallande plagg. Fotografera varje plagg i identisk belysning, i en statisk pose och med en liten rörelse. Jämför reflexer, veck och detaljernas synlighet.",
+      "Hur kan oönskad bländning eller moaré upptäckas?",
+      [
+        "Ta en provbild under fotograferingens förhållanden",
+        "Bedöm enbart tygets pris",
+        "Kontrollera enbart etikettens storlek"
+      ],
+      0
+    ],
+    [
+      "Smycken och samordning av proportioner",
+      "Örhängen, ringar, klockor, armband och halsband ska stödja kompositionen utan att hindra rörelse eller presentationen av kläderna. Välj storlek och placering enligt uppdraget: ett stort smycke kan vara huvudmotivet, medan ett minimalistiskt smycke kan komplettera klädseln. Kontrollera lås, hudkontakt och risken att smycket fastnar i tyg. Om smyckena tillhör kunden ska provning, fastsättning, inventering och återlämning avtalas. Ta av smycket om det orsakar hudirritation.",
+      "Skapa två versioner av samma klädsel: en med ett iögonfallande smycke och en med flera små. Kontrollera kragens och knäppningarnas synlighet och rörelsefriheten; avgör vilken version som passar en klädkatalog och vilken som passar smyckesreklam.",
+      "Vad är viktigt att kontrollera innan smycken bärs på catwalken?",
+      [
+        "Enbart kostnaden",
+        "Lås, säkerhet och lämplighet för uppdraget",
+        "Att alla smycken har samma storlek"
+      ],
+      1
+    ],
+    [
+      "Väskor, bälten, scarfar och huvudbonader",
+      "Accessoarer har praktiska eller kompositoriska syften. Ett bälte kan markera midjelinjen, en scarf kan tillföra färg och textur, en väska kan stödja klädselns syfte och en huvudbonad kan fullända silhuetten. Under en visning ska accessoarernas placering låta åskådarna se den marknadsförda produkten utan att begränsa rörelsen. Dra inte åt bälten eller scarfar så hårt att det blir obehagligt; kontrollera knäppningarna och kom överens med stylisten om placeringen.",
+      "Välj två uppsättningar accessoarer till en klädsel: en för ett affärsmöte och en för en redaktionell fotografering. Gör en provgång och ta ett fotografi. Identifiera vilka accessoarer som verkligen stödjer syftet.",
+      "Hur bedöms om en accessoar är lämplig?",
+      [
+        "Efter antalet logotyper",
+        "Genom att kräva att alla material matchar",
+        "Efter funktion, säkerhet och lämplighet för klädseln"
+      ],
+      2
+    ],
+    [
+      "Slutlig styling: palett, texturer och accessoarer",
+      "Arbeta i ordning: läs uppdraget, välj huvudplagget, bestäm paletten, kontrollera materialen, lägg till lämpliga accessoarer och ta en provbild. Beakta evenemangets förhållanden, kulturellt sammanhang, tillåtna handlingar och budget. Kontrollera före visningen att klädseln är komplett och knäppningarna fungerar; återlämna efter fotograferingen andras tillhörigheter i avtalat skick. Motivera valen med professionella kriterier, inte med omdömen om modellens kropp.",
+      "Skapa två klädslar av tillgängliga plagg: en för en återhållsam katalog och en för en uttrycksfull modebild. Skapa en palett för vardera, anteckna sammansättningen hos två tyger, välj en accessoar och förklara dess funktion. Kontrollera resultatet i rörelse och på bild.",
+      "Vad ingår i den slutliga kontrollen av klädseln?",
+      [
+        "Lämplighet för uppdraget, färg, textur, säkerhet och en provbild",
+        "Enbart antalet accessoarer",
+        "Enbart märkenas anseende"
+      ],
+      0
+    ]
+  ],
+  "makeupLessons": [
+    [
+      "Förberedelse av huden före makeup",
+      "Kom före start överens om looken, produkternas ingredienser, kända reaktioner på kosmetika och modellens begränsningar. Tvätta händerna, rengör huden varsamt med en välbekant produkt, applicera en lämplig fuktkräm och låt den absorberas. Använd primer vid behov: den ersätter inte hudvård och krävs inte för varje look. Experimentera inte med nya kraftfulla hudvårdsprodukter omedelbart före fotograferingen. Applicera inte dekorativ kosmetika på skadade eller irriterade områden utan lämplig professionell rådgivning. Sluta använda en produkt om den orsakar sveda.",
+      "Planera förberedelserna för en fotografering i dagsljus på ditt eget ansikte eller en övningsmall för ansiktet. Kontrollera produkternas etiketter och hållbarhet; identifiera vilka steg som behövs och vilka som kan utelämnas.",
+      "Hur bör huden förberedas före makeup?",
+      [
+        "Varsam rengöring, lämplig återfuktning och rena händer",
+        "En obligatorisk intensiv peeling före visningen",
+        "Applicera alla nya produkter samtidigt"
+      ],
+      0
+    ],
+    [
+      "Verktyg, arbetsyta och hygien",
+      "Dela upp arbetsytan i en ren del och en del för använda material. Rengör penslar och återanvändbara verktyg mellan modeller enligt tillverkarens anvisningar och professionella hygienrutiner. Använd engångsapplikatorer för mascara och läpprodukter utan att doppa en använd applikator i en gemensam förpackning igen. För över krämprodukter till en separat palett med en ren spatel. Dela inte personliga ögonprodukter och använd inte kosmetika vars lukt eller konsistens har förändrats. Arbeta med modellens samtycke.",
+      "Förbered en ren arbetsyta, avsätt plats för använda verktyg och ordna penslar efter funktion. Visa på en övningspalett hur en krämprodukt kan tas ut säkert utan att originalförpackningen vidrörs igen med ett använt verktyg.",
+      "Vilket är det säkrare sättet att använda gemensam mascara på flera modeller?",
+      [
+        "En borste för alla",
+        "En ny engångsapplikator utan att doppa den använda igen",
+        "Torka av en använd applikator med en servett och sätta tillbaka den i förpackningen"
+      ],
+      1
+    ],
+    [
+      "Foundation och val av nyans",
+      "Foundation jämnar ut hudfärgens visuella intryck men behöver inte helt dölja hudens naturliga textur. Välj nyans med hänsyn till ansikte, hals och exponerad hud och kontrollera övergången i neutral belysning. Underton och ljushet är olika egenskaper. Applicera en liten mängd i tunna lager från ansiktets mitt och utåt och tona ut kanterna. Täckningsgraden beror på uppdraget och modellens önskemål. Undvik en synlig linje längs käken.",
+      "Jämför två närliggande nyanser på din egen hud om du redan tål produkten väl, eller på en övningsmall för ansiktet. Applicera tunna provytor och bedöm dem i identisk belysning. Öva på att tona ut kanten på mallen.",
+      "Var är det lämpligt att kontrollera övergången mellan foundation och huden?",
+      [
+        "Enbart på flaskans kork",
+        "Enbart på handryggen",
+        "Vid övergången mellan ansikte och hals i lämplig belysning"
+      ],
+      2
+    ],
+    [
+      "Concealer, färgkorrigering och fixering",
+      "Använd concealer lokalt när uppdraget kräver extra täckning. Applicera färgkorrigerande produkt sparsamt och endast där det behövs; välj nyans efter hudtonens djup och den specifika färgskillnaden. Täck inte hela ansiktet med ett tjockt lager i onödan. Applicera ett tunt lager puder där glans behöver minskas eller krämprodukter fixeras. Kontrollera effekten med en provbild inför fotograferingen: överskott av produkt kan framhäva textur och veck.",
+      "Applicera en liten mängd concealer på ett begränsat område av en övningsmall, tona ut kanterna och jämför ett tunt puderlager med ett tjockt. Beskriv skillnaderna i direkt ljus och sidoljus.",
+      "Hur bör concealer användas?",
+      [
+        "Lokalt, i nödvändig mängd och med uttonade kanter",
+        "Obligatoriskt i ett tjockt lager över hela ansiktet",
+        "Enbart som ersättning för alla hudvårdsprodukter"
+      ],
+      0
+    ],
+    [
+      "Rouge, contouring och highlighter",
+      "Contouring använder skillnader i ljushet för att skapa visuellt djup, highlighter framhäver områden genom reflekterat ljus och rouge tillför en färgaccent. Placeringen beror på ansiktsform, belysning, kreativt koncept och personliga önskemål. Det finns ingen enda korrekt placering för alla. Ta lite produkt i taget, tona ut kanterna och kontrollera ansiktet framifrån och från sidan. Skimrande produkter kan öka reflexer på catwalken eller i blixtljus, så testa dem i förväg.",
+      "Markera tre områden på en ansiktsmall av papper: en illustrativ skugga, en färgaccent och en ljusaccent. Skapa två versioner, en mjuk dagslook och en mer uttrycksfull scenlook. Förklara varför placeringen skiljer sig.",
+      "Vad avgör placeringen av contouring?",
+      [
+        "Obligatoriskt identisk placering för varje ansikte",
+        "Konstnärligt syfte, ansiktsdrag och belysning",
+        "Enbart produktens pris"
+      ],
+      1
+    ],
+    [
+      "Ögonmakeup och styling av ögonbryn",
+      "Utgå från den avtalade formen och rena verktyg. Använd en neutral nyans på ögonlocket och en djupare nyans mot den yttre delen för en mjuk look; tona ut övergången jämnt. Forma ögonbrynen enligt hårens naturliga växtriktning och uppdraget. Använd endast produkter avsedda för ögonområdet. Applicera inte kosmetika på irriterade ögon och använd inte någon annans personliga produkter. Lösögonfransar är frivilliga: lim och applicering ska följa anvisningarna och behandlingen avbrytas vid en obehaglig reaktion.",
+      "Rita en mjuk övergång mellan två nyanser och en ögonbrynsform som följer hårens växtriktning på en ögonmall. Jämför en neutral version med en mer kontrastrik version; förklara vilken som bäst passar ett porträtt i dagsljus.",
+      "Vilka produkter får användas nära ögonen?",
+      [
+        "Vilken kroppsfärg som helst",
+        "Vilket hobbyglitter som helst",
+        "Produkter avsedda för det området"
+      ],
+      2
+    ],
+    [
+      "Läppmakeup och balans i looken",
+      "Bedöm först hur läppfärgen samordnas med resten av paletten. Applicera vid behov en välbekant återfuktande läpprodukt och badda försiktigt bort överskottet. Använd läppenna för att definiera konturen och hjälpa färgen att sitta kvar om looken kräver det. Applicera läppstift eller läppglans med ett rent verktyg och ta ut produkten på en separat palett vid arbete med flera modeller. En stark nyans kan fungera som fristående accent, men uttrycksfulla ögon och läppar kan också kombineras när det kreativa uppdraget kräver det.",
+      "Skapa tre versioner på en läppmall: neutral, mättad matt och måttligt glansig. Kombinera varje version med en illustrativ ögonmakeup och identifiera ett lämpligt fotograferingsscenario.",
+      "Hur bör läppfärgens intensitet väljas?",
+      [
+        "Efter helhetskonceptet, paletten och modellens önskemål",
+        "Alltid efter väskans färg",
+        "Alltid genom att välja en helt färglös produkt"
+      ],
+      0
+    ],
+    [
+      "Dagsmakeup, affärsmakeup och naturlig herrmakeup",
+      "Dags- och affärsmakeup bygger ofta på få produkter, naturlig textur och kontroll av oönskad glans. För en naturlig herrlook framför kameran kan lokal tonkorrigering, lätt pudring och vårdad styling av ögonbrynen användas med modellens samtycke. Teknikerna passar personer av alla kön; uppdraget, inte könet, bestämmer intensiteten. Undvik vid ansiktsbehåring synliga ansamlingar av foundation på hårstråna och kontrollera övergången till halsen. Makeup är inget krav för ett vårdat utseende.",
+      "Skapa två lookmallar: ett affärsporträtt i dagsljus och en naturlig herrlook för en katalogfotografering. Välj minsta nödvändiga antal produkter, korrigeringsområden och kriterier för ett naturligt resultat.",
+      "Vad är viktigast för naturlig makeup framför kameran?",
+      [
+        "Obligatorisk full täckning av huden",
+        "Lämplighet för uppdraget och sömlösa övergångar",
+        "Så starka färgaccenter som möjligt för alla"
+      ],
+      1
+    ],
+    [
+      "Kvälls-, catwalk- och kameramakeup",
+      "En kvällslook kan innehålla tydligare kontraster eller uttrycksfulla accenter. Samordna catwalkmakeup med designern och ta hänsyn till betraktningsavstånd, belysning och konstnärligt koncept. Närbilder kräver noggrann uttoning; scenbelysning kan förändra hur färger och ljusaccenter framträder. Applicera inte automatiskt kraftigare makeup: kontrollera den först med en provbild under verkliga förhållanden. Förbered individuella produkter för bättring före entrén; applicera inte produkter nära ögonen i hast eller under rörelse.",
+      "Skapa tre looks på en ansiktsmall av papper: kväll, catwalk och närbild. Identifiera huvudaccent, täckningsgrad och en plan för kontroll i lämplig belysning för varje look.",
+      "Hur bör intensiteten i catwalkmakeup bestämmas?",
+      [
+        "Alltid fördubbla mängden kosmetika",
+        "Enbart förlita sig på dagsljus",
+        "Ta hänsyn till koncept, belysning och provbilder"
+      ],
+      2
+    ],
+    [
+      "Slutförande av makeup, borttagning och avslutande övning",
+      "Kontrollera före fotograferingen looken i angiven belysning, foundationens kanter, renheten längs fransraden, läpparnas skick och detaljernas synlighet. Fråga modellen om komforten. Bättra under en visning endast de områden som behövs med rena verktyg. Avlägsna efter arbetet kosmetikan med en lämplig produkt enligt dess anvisningar utan att gnugga känsliga områden; rengör verktygen, kassera engångsmaterial och lämna arbetsytan ren. Vid kraftig eller ihållande reaktion ska du sluta använda produkten och vid behov söka medicinsk hjälp. Bedöm teknik, hygien och lämplighet för looken snarare än personens utseende.",
+      "Förbered en komplett makeupplan för en katalog eller modevisning: uppdrag, rena verktyg, fem steg i ordning, belysningskontroll, bättring, borttagning och städning. Genomför den på en ansiktsmall eller på dig själv med välbekanta produkter. Identifiera två förbättringar.",
+      "Vad ingår i ett professionellt avslut av arbetet?",
+      [
+        "Kontroll av looken och modellens komfort, säker borttagning och hygien",
+        "Enbart fotografering av resultatet",
+        "Lämna använda verktyg till nästa modell"
+      ],
+      0
+    ]
   ]
 }
