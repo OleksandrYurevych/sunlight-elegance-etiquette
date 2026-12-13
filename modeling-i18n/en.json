@@ -1,0 +1,420 @@
+{
+  "version": 1,
+  "language": "en",
+  "ui": {
+    "Школа подготовки моделей · Подиум · Стиль · Профессиональный этикет": "Model training school · Runway · Style · Professional etiquette",
+    "Для мужчин и женщин. Первый выпуск: русский язык. Остальные переводы будут добавлены по мере наполнения.": "For men and women. Translations are being added in stages.",
+    "Мой прогресс": "My progress",
+    "Прогресс сохраняется только в этом браузере. Практические задания отмечаются самостоятельно; это не очная оценка навыков.": "Progress is saved in this browser only. Practical tasks are self-reported; this is not an in-person skills assessment.",
+    "Браузер не разрешает сохранение прогресса: результаты будут доступны до закрытия страницы.": "The browser does not allow progress to be saved: results will be available until the page is closed.",
+    "Учебная программа": "Curriculum",
+    "Модуль 1 · Подиум и дефиле": "Module 1 · Runway and catwalk",
+    "Цель: освоить устойчивую походку, безопасные повороты, позирование и действия при непредвиденных ситуациях.": "Goal: develop a stable walk, safe turns, posing and responses to unexpected situations.",
+    "Старт": "Start",
+    "Проход": "Walk",
+    "Поза / поворот": "Pose / turn",
+    "Возвращение / выход": "Return / exit",
+    "Модуль 2 · Фотопозирование и мимика": "Module 2 · Photo posing and facial expressions",
+    "Цель: освоить работу с камерой, взглядом, выражением лица, светом и демонстрацией одежды.": "Goal: work with the camera, gaze, facial expressions, lighting and garment presentation.",
+    "Анфас": "Front",
+    "Три четверти": "Three-quarter",
+    "Профиль": "Profile",
+    "Положение модели": "Model position",
+    "Модуль 3 · Стиль и гардероб": "Module 3 · Style and wardrobe",
+    "Цель: научиться подбирать одежду по назначению, посадке, дресс-коду и условиям съёмки, собирать совместимые комплекты без навязанных стандартов внешности.": "Goal: choose clothing by purpose, fit, dress code and shooting conditions, and assemble compatible outfits without imposed appearance standards.",
+    "Задача": "Purpose",
+    "Посадка": "Fit",
+    "Комплект": "Outfit",
+    "Проверка": "Check",
+    "Модуль 4 · Цвет, ткани и аксессуары": "Module 4 · Colour, fabrics and accessories",
+    "Цель: создавать согласованные палитры, выбирать материалы по свойствам и назначению, безопасно работать с украшениями и аксессуарами.": "Goal: create coordinated palettes, choose materials by properties and purpose, and handle jewellery and accessories safely.",
+    "Близкие": "Analogous",
+    "Контраст": "Contrast",
+    "Монохром": "Monochrome",
+    "Модуль 5 · Макияж": "Module 5 · Makeup",
+    "Цель: освоить подготовку кожи, чистые инструменты, нанесение косметики и адаптацию образа к камере, подиуму и дневному освещению.": "Goal: learn skin preparation, clean tools, cosmetic application and adapting a look for the camera, runway and daylight.",
+    "Световой акцент": "Highlight",
+    "Румяна / цвет": "Blush / colour",
+    "Условная тень": "Shadow",
+    "Пример, не универсальное правило": "Example, not a universal rule",
+    "Модуль 6 · Уход и гигиена": "Module 6 · Grooming and hygiene",
+    "Цель: освоить безопасную ежедневную подготовку, уход за собой и восстановление в условиях профессиональной работы модели.": "Goal: learn safe daily preparation, personal care and recovery during professional modelling work.",
+    "Дома": "At home",
+    "Гигиена": "Hygiene",
+    "Личный набор": "Personal kit",
+    "На площадке": "On set",
+    "Согласование": "Agreement",
+    "Вода и отдых": "Water and rest",
+    "После работы": "After work",
+    "Снятие макияжа": "Makeup removal",
+    "Восстановление": "Recovery",
+    "Модуль 7 · Работа на съёмках": "Module 7 · Working on shoots",
+    "Цель: понимать задачи фотосъёмок и видео, работать по брифу, взаимодействовать с командой и безопасно выполнять профессиональные задания.": "Goal: understand photography and video assignments, follow a brief, work with a team and perform professional tasks safely.",
+    "Бриф": "Brief",
+    "Цель / границы": "Goal / boundaries",
+    "Подготовка": "Preparation",
+    "Образ / время": "Look / timing",
+    "Съёмка": "Shoot",
+    "Кадр / дубль": "Frame / take",
+    "Завершение": "Wrap",
+    "Вещи / права": "Items / rights",
+    "Модуль 8 · Портфолио и кастинги": "Module 8 · Portfolio and castings",
+    "Цель: подготовить профессиональные материалы, пройти кастинг, проверить агентство и выстроить безопасную стратегию развития.": "Goal: prepare professional materials, attend castings, verify agencies and build a safe development strategy.",
+    "Портфолио": "Portfolio",
+    "Агентство": "Agency",
+    "Заявка": "Application",
+    "Кастинг": "Casting",
+    "Обратная связь": "Feedback",
+    "Модуль 9 · Профессиональный этикет": "Module 9 · Professional etiquette",
+    "Цель: освоить культуру речи, деловое общение, профессиональное поведение и уважительное взаимодействие с международной командой.": "Goal: develop communication skills, business etiquette, professional conduct and respectful interaction with international teams.",
+    "Выслушать": "Listen",
+    "Задание": "Task",
+    "Уточнить": "Clarify",
+    "Условия": "Terms",
+    "Согласовать": "Agree",
+    "Границы": "Boundaries",
+    "Выполнить": "Perform",
+    "И подтвердить": "And confirm",
+    "Модуль 10 · Безопасность и договоры": "Module 10 · Safety and contracts",
+    "Цель: понимать ключевые условия модельных контрактов, проверять заказчиков, защищать личные границы и осознанно согласовывать права на образ.": "Goal: understand key modelling contract terms, verify clients, protect personal boundaries and make informed agreements about image rights.",
+    "Стороны": "Parties",
+    "Работа": "Work",
+    "Границы / срок": "Scope / term",
+    "Оплата": "Payment",
+    "Расходы": "Expenses",
+    "Права": "Rights",
+    "Лицензия": "Licence",
+    "Дополнительные материалы": "Further reading",
+    "Общие принципы, не юридическая консультация. Источники о мошенничестве могут описывать правила отдельных стран.": "General principles, not legal advice. Fraud prevention resources may describe the rules of particular countries.",
+    "FTC (США): признаки мошенничества в модельной индустрии": "FTC (USA): signs of modelling scams",
+    "WIPO: общие сведения об авторском праве": "WIPO: copyright overview",
+    "Ontario (Канада): пример местного регулирования агентств": "Ontario (Canada): example of local agency regulation",
+    "Модуль 11 · Работа на показах": "Module 11 · Working at fashion shows",
+    "Цель: освоить организацию модного показа, взаимодействие с командой, технические репетиции, смену образов и безопасные действия на подиуме и за кулисами.": "Goal: understand fashion show organisation, teamwork, technical rehearsals, outfit changes and safe runway and backstage conduct.",
+    "Примерка": "Fitting",
+    "Репетиция": "Rehearsal",
+    "Маршрут": "Route",
+    "Выход": "Entrance",
+    "Сигнал": "Cue",
+    "Финал": "Finale",
+    "Возврат вещей": "Return items",
+    "Модуль 12 · Итоговая практика": "Module 12 · Final practical training",
+    "Цель: объединить навыки всех модулей в безопасные практические проекты, выполнить самооценку и подготовиться к итоговому экзамену.": "Goal: combine all modules in safe practical projects, complete a self-assessment and prepare for the final exam.",
+    "План": "Plan",
+    "Критерии": "Criteria",
+    "Практика": "Practice",
+    "Безопасность": "Safety",
+    "Результат": "Result",
+    "Повторение": "Review",
+    "Экзамен": "Exam",
+    "Итоговый экзамен и сертификат": "Final exam and certificate",
+    "50 вопросов по всем 12 модулям. Для допуска завершите 120 уроков. Проходной результат — 45 из 50 (90%). Время не ограничено. Порядок вопросов и вариантов перемешивается при каждой попытке. После неудачной попытки можно повторить экзамен.": "50 questions across all 12 modules. Complete all 120 lessons to qualify. The pass mark is 45 out of 50 (90%). There is no time limit. Questions and options are shuffled on each attempt. You may retake the exam after an unsuccessful attempt.",
+    "Это проверка теоретических знаний в браузере, а не государственная квалификация или очная практическая аттестация. Результат сохраняется локально; он не является защищённой записью об аттестации.": "This is a browser-based theoretical knowledge test, not a state-recognised qualification or in-person skills assessment. Results are saved locally and are not a secure certification record.",
+    "Начать экзамен": "Start exam",
+    "🔒 Получить сертификат": "🔒 Get certificate",
+    "Генератор именного сертификата будет добавлен следующим этапом.": "The personalised certificate generator will be added after localisation.",
+    "← Назад": "← Back",
+    "Далее →": "Next →",
+    "Завершить экзамен": "Finish exam",
+    "Отменить попытку": "Cancel attempt",
+    "Схема выхода: старт, проход, остановка и поворот, выход": "Runway route: start, walk, stop and turn, exit",
+    "Схема трёх направлений съёмки: прямо, три четверти и профиль": "Three shooting angles: front, three-quarter and profile",
+    "Схема подбора образа: задача, посадка, комплект, проверка": "Outfit selection: purpose, fit, outfit and check",
+    "Примеры близких, контрастных и монохромных палитр": "Examples of analogous, contrasting and monochrome palettes",
+    "Условная карта лица: световые, цветовые и теневые акценты; расположение адаптируется к образу": "Illustrative face chart: highlights, colour and shadows; placement depends on the look",
+    "Три этапа подготовки модели: дома, на площадке, после работы": "Three preparation stages: at home, on set and after work",
+    "Рабочий процесс съёмки: бриф, подготовка, съёмка, завершение": "Shoot workflow: brief, preparation, shooting and wrap",
+    "Путь к кастингу: портфолио, проверка агентства, заявка и кастинг": "Path to casting: portfolio, agency verification, application and casting",
+    "Профессиональное общение: выслушать, уточнить, согласовать, выполнить": "Professional communication: listen, clarify, agree and perform",
+    "Проверка договора: стороны, работа, оплата, права": "Contract review: parties, work, payment and rights",
+    "Этапы показа: примерка, репетиция, выход и завершение": "Show stages: fitting, rehearsal, entrance and wrap",
+    "Итоговая практика: план, выполнение, проверка, повторение": "Final practice: plan, perform, review and repeat",
+    " / 120 уроков курса · ": " / 120 course lessons · ",
+    " пройдено": " completed",
+    "В разработке · 10 уроков": "In development · 10 lessons",
+    "Изучить модуль": "Study module",
+    " · ✓ Пройдено": " · ✓ Completed",
+    " Я выполнил(а) практическое задание или разобрал(а) безопасный сценарий.": " I completed the practical task or reviewed a safe scenario.",
+    "Урок пройден": "Lesson completed",
+    "Проверить и завершить урок": "Check and complete lesson",
+    "Выберите ответ.": "Select an answer.",
+    "Ответ неверный. Перечитайте материал и попробуйте ещё раз.": "Incorrect. Review the material and try again.",
+    "Подтвердите выполнение практического задания.": "Confirm completion of the practical task.",
+    "Верно! Урок завершён.": "Correct! Lesson completed.",
+    "Повторить экзамен": "Retake exam",
+    "До допуска осталось ": "Lessons remaining before eligibility: ",
+    " уроков.": ".",
+    "Экзамен сдан: ": "Exam passed: ",
+    "Допуск открыт. Можно начинать экзамен.": "You are eligible. You may start the exam.",
+    "Вопрос ": "Question ",
+    " из 50 · отвечено ": " of 50 · answered ",
+    "Выберите ответ, чтобы продолжить.": "Select an answer to continue.",
+    "Отменить текущую попытку? Ответы этой попытки не сохранятся.": "Cancel this attempt? Answers from this attempt will not be saved.",
+    "Ответьте на все 50 вопросов.": "Answer all 50 questions.",
+    "Экзамен сдан!": "Exam passed!",
+    "Экзамен не сдан": "Exam not passed",
+    "Результат: ": "Result: ",
+    "% · ошибок: ": "% · errors: ",
+    "Успешный результат сохранён в текущем браузере, если доступно локальное хранилище. Сертификат станет доступен после добавления генератора.": "Your passing result has been saved in this browser if local storage is available. The certificate will become available after the generator is added.",
+    "Для сдачи необходимо не менее 45 верных ответов. Повторите указанные темы и попробуйте снова.": "At least 45 correct answers are required. Review the listed topics and try again.",
+    "Темы для повторения": "Topics to review"
+  },
+  "modules": [
+    "Runway and catwalk",
+    "Photo posing and facial expressions",
+    "Style and wardrobe",
+    "Colour, fabrics and accessories",
+    "Makeup",
+    "Grooming and hygiene",
+    "Working on shoots",
+    "Portfolio and castings",
+    "Professional etiquette",
+    "Safety and contracts",
+    "Working at fashion shows",
+    "Final practical training"
+  ],
+  "lessons": [
+    [
+      "Posture and neutral stance",
+      "Stand with a stable base, feet approximately hip-width apart and knees unlocked. Lengthen gently through the crown of your head, relax your shoulders and keep your chin parallel to the floor. Do not arch your lower back or pull your stomach in to the point of discomfort. Your posture should allow you to breathe and move freely.",
+      "In front of a mirror, hold a neutral stance for 20 seconds, then take five ordinary steps and return to the stance. Repeat three times. Stop if you experience pain.",
+      "What is the foundation of a stable stance?",
+      [
+        "Relaxed shoulders and stable support",
+        "An exaggerated lower-back arch",
+        "Fully locked knees"
+      ],
+      0
+    ],
+    [
+      "Basic runway walk",
+      "Start in comfortable shoes on a level, non-slip floor. Look ahead, use a natural stride length and transfer your weight smoothly. Your feet may approach the centre line but do not need to cross it: stability matters more than visual effect. Arm movement depends on the director's brief.",
+      "Mark a straight line on the floor. Walk along it for 5–6 metres three times at a comfortable pace; film yourself from the front and assess stability.",
+      "What matters most when learning the walk?",
+      [
+        "The longest possible stride",
+        "Stability and smooth weight transfer",
+        "Always crossing the feet"
+      ],
+      1
+    ],
+    [
+      "Rhythm and pace",
+      "The show's pace is determined by the music, the director and the spacing between participants. First practise without music, then to an even rhythm. Do not speed up to catch another participant: maintain a safe distance and adjust your pace gradually.",
+      "Walk the same distance at two comfortable speeds. Note which pace allows the most consistent walk.",
+      "How should you adjust your pace during a show?",
+      [
+        "Accelerate abruptly",
+        "Look only at your feet",
+        "Gradually, while maintaining safe spacing"
+      ],
+      2
+    ],
+    [
+      "Arms, shoulders and gaze",
+      "Let your arms move naturally or hold the position required by the look. Avoid tense wrists and clenched fists unless they are part of the artistic brief. Look towards a chosen point while maintaining peripheral awareness of obstacles.",
+      "Record two walks: one with natural arm movement and one with your arms relaxed by your sides. Compare shoulder tension.",
+      "Where should you direct your gaze?",
+      [
+        "Ahead while remaining aware of your surroundings",
+        "Constantly towards the floor",
+        "Only towards spectators at the side"
+      ],
+      0
+    ],
+    [
+      "Stopping and the final pose",
+      "Gradually shorten your stride before the mark, transfer your weight onto a stable base and take the assigned pose. Do not lock your knees or hold your breath. The pose should show the clothing without requiring a painful arch. Agree on its duration with the director.",
+      "Mark the finish. Walk, stop for two seconds and leave the pose. Repeat five times in comfortable shoes.",
+      "What determines the final pose?",
+      [
+        "A mandatory deep arch",
+        "The show brief, clothing and stability",
+        "The longest possible stop"
+      ],
+      1
+    ],
+    [
+      "Turns and changes of direction",
+      "Slow down before turning, establish stable footing and step into the new direction. Do not twist your knee over a stationary foot. Learn turns in heels only after you can perform them confidently in flat shoes.",
+      "Perform three slow 90-degree and 180-degree turns in each direction, allowing sufficient clear space.",
+      "What is the safer way to learn a turn?",
+      [
+        "At maximum speed",
+        "With a sharp twist of the knee",
+        "Slowly, by stepping and controlling your support"
+      ],
+      2
+    ],
+    [
+      "Shoes and heels",
+      "Shoes should fit, hold the foot securely and have intact soles. Start with flat or low, stable shoes. Increasing heel height is optional. Check the surface and obstacles; if you experience pain or instability, stop and change footwear.",
+      "Inspect the soles and fastenings and take a few steps near a stable support. Do not progress to more challenging footwear if you lose your balance.",
+      "When can you make the exercise more challenging?",
+      [
+        "When your basic walk is stable and pain-free",
+        "Even if the shoes slip",
+        "Immediately, using the highest heels"
+      ],
+      0
+    ],
+    [
+      "Falling on the runway",
+      "If you fall, safety takes priority over continuing the show. Do not automatically jump up. Assess your condition; after a head impact, severe pain, dizziness, suspected neck injury or inability to bear weight, do not try to continue and call for help. If there are no signs of injury and you feel stable, rise calmly, with staff assistance if necessary, and follow their directions. Do not practise intentional falls.",
+      "Without falling, rehearse a verbal scenario: stop, assess your condition, request help and notify the person in charge. Discuss where venue staff are located.",
+      "What should you do first after a fall?",
+      [
+        "Jump up immediately",
+        "Assess your condition and call for help if necessary",
+        "Hide the pain and finish the show"
+      ],
+      1
+    ],
+    [
+      "Clothing and prop problems",
+      "Before entering, check fastenings, hem length and freedom of movement. If clothing catches, do not pull it forcefully: stop and release it carefully or request staff assistance. If there is a risk of falling or unwanted exposure, stop the walk and follow the agreed signal.",
+      "In ordinary, safe clothing, practise stopping and signalling for help. With a partner, discuss how to leave the runway if a shoe breaks.",
+      "What should you do if the hem catches?",
+      [
+        "Keep walking forcefully",
+        "Ignore the obstruction",
+        "Stop and remove the obstruction safely or ask for help"
+      ],
+      2
+    ],
+    [
+      "Full runway rehearsal",
+      "Agree on the route, marks, intervals, pace, pose and backstage exit. Walk the route without spectators first. After recording, assess posture, rhythm, stability, turns and garment presentation. Do not evaluate your body by weight or height; evaluate learned skills.",
+      "Complete the full walk in comfortable shoes: start, walk, stop, pose, turn and exit. Record your result and identify two skills to improve.",
+      "What is assessed in the final rehearsal?",
+      [
+        "Movement control, safety and completion of the brief",
+        "The participant's weight and height",
+        "Walking speed alone"
+      ],
+      0
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Camera, angle and distance",
+      "The camera angle determines which surfaces of the face and clothing are visible, while distance affects perspective. When shooting very close, the nose and nearer body parts may appear larger. For a neutral portrait, start with the camera approximately at eye level and at sufficient distance; crop after choosing the distance. Use high and low angles deliberately according to the brief, not as a universal method of changing appearance.",
+      "Place your phone on a stable support. Take three portraits with the same expression: at eye level, slightly higher and slightly lower. Compare two camera distances without judging appearance as good or bad. Note changes in perspective and garment visibility.",
+      "What primarily changes facial perspective?",
+      [
+        "The distance between camera and model",
+        "The background colour",
+        "The file name"
+      ],
+      0
+    ],
+    [
+      "Basic full-length poses",
+      "Start with a stable stance, soft knees and free breathing. Transfer some weight onto one leg, leaving the other available for a small step or natural turn. Torso position depends on the garment: a frontal stance shows symmetry, while a three-quarter turn reveals volume. Do not take painful positions for a photograph.",
+      "Take three full-length photographs: front-facing, with a three-quarter torso turn and with a small forward step. Compare garment silhouette visibility and balance.",
+      "How should you choose a pose for a clothing catalogue?",
+      [
+        "Always arch as far as possible",
+        "Consider garment visibility, the brief and stability",
+        "Always stand on one leg"
+      ],
+      1
+    ],
+    [
+      "Arms, hands and interaction with clothing",
+      "Hands should support the composition: lightly touch a pocket, lapel or belt, or rest naturally by your sides. Avoid compressing the skin, excessive finger tension and covering important garment details. Agree on hand placement with the photographer and stylist; do not pull delicate fabric without permission.",
+      "In the same stance, try three hand positions: relaxed down, lightly touching a lapel and one hand near a pocket. Compare the visibility of accessories, hands and key garment details.",
+      "What should you check when posing your hands?",
+      [
+        "Only the number of fingers in the frame",
+        "That the hands are always completely hidden",
+        "That hands are relaxed and do not cover key details"
+      ],
+      2
+    ],
+    [
+      "Head, neck and chin position",
+      "Keep your neck comfortable. A small change in head angle affects the jawline and distribution of light. First face the camera, then turn slightly towards the light source. Do not overextend your neck or tilt your head back for a long time. Consider the collar, jewellery and the mood of the shot.",
+      "Take five portraits: straight ahead, slightly right, slightly left, chin a little higher and chin a little lower. Compare light and collar visibility; exclude positions that cause discomfort.",
+      "How can you safely change head position?",
+      [
+        "With small, comfortable movements without tension",
+        "By sharply tilting the head backwards",
+        "By extending the neck as far as possible"
+      ],
+      0
+    ],
+    [
+      "Gaze and eye direction",
+      "Your gaze may be directly into the lens, towards a chosen point outside the frame or at an object you interact with. Direct eye contact connects with the viewer, while looking aside can help tell a story. Agree on the focus point before the shoot; do not look directly into a powerful light source and take breaks if your eyes tire.",
+      "Choose three points: the lens, an object near it and a point to the side. Take three images with the same pose, changing only your gaze. Describe the mood of each.",
+      "How should gaze direction be chosen?",
+      [
+        "Always look into the lens",
+        "According to the shot brief and photographer's direction",
+        "Always look directly into the lamp"
+      ],
+      1
+    ],
+    [
+      "Facial expressions and emotional looks",
+      "A neutral expression begins with relaxing your jaw and forehead. For a smile, use a natural emotional cue without holding it until fatigue. Editorial photography may require calmness, determination, joy or thoughtfulness. Transition gradually between expressions and avoid exaggeration unless the artistic brief requires it.",
+      "Take four portraits: neutral, slight smile, confident and thoughtful. Relax your face between shots. Choose a caption conveying each mood.",
+      "How should you transition between expressions?",
+      [
+        "Tense the facial muscles strongly",
+        "Never relax between shots",
+        "Gradually, relaxing between takes"
+      ],
+      2
+    ],
+    [
+      "Seated poses and supporting objects",
+      "Make sure the chair, bench or other object is stable and intended to bear weight. Sit down in a controlled manner, support your feet and keep your back comfortable. Vary torso rotation and arm position while checking folds and garment visibility. Do not lean on fragile scenery or climb onto furniture without permission.",
+      "On a stable chair, try three variants: straight ahead, slightly turned and with a forearm resting on your thigh. Check how leg and arm positions affect garment visibility.",
+      "What should you do before using a prop?",
+      [
+        "Check stability and agree on its use",
+        "Stand on it for a striking pose",
+        "Assume that every object is safe"
+      ],
+      0
+    ],
+    [
+      "Dynamic posing",
+      "A dynamic image can be achieved with a small step, smooth turn, arm movement or movement of fabric. Agree on the capture moment and movement boundaries. Start slowly; do not run on a slippery floor or jump without preparation. Repeatable movement helps the photographer capture the right moment.",
+      "In a clear area, take five slow steps, stopping at the same point. Record a short video or image sequence. Identify the phase in which the garment is most visible while movement remains controlled.",
+      "What helps create a repeatable dynamic shot?",
+      [
+        "Unpredictable abrupt movements",
+        "An agreed route and controlled pace",
+        "Moving without regard for the space"
+      ],
+      1
+    ],
+    [
+      "Lighting, shadows and garment presentation",
+      "Soft, diffused light reduces harsh shadows, while directional light emphasises shape and texture. Turning your body or face relative to the light may reveal or hide a garment detail. Discuss the desired effect with the photographer; do not adjust equipment yourself. Watch for cables, stands and hot equipment.",
+      "In diffused daylight near a window, take three photographs: facing the window, sideways and at an angle. Compare shadows and fabric visibility. Do not look directly at the sun.",
+      "What determines a model's position relative to the light?",
+      [
+        "Only shoe colour",
+        "A fixed rule of always facing away from the window",
+        "The shoot brief, shadows and visibility of details"
+      ],
+      2
+    ],
+    [
+      "Test shoot and professional feedback",
+      "Before a shoot, agree on the purpose of the images, clothing, acceptable poses, publication and interaction boundaries. Change one pose detail at a time so you can compare results. Afterwards assess technical criteria: sharpness, composition, fit with the brief, garment visibility and natural movement. Decline tasks that violate agreed boundaries.",
+      "Prepare a mini-series of six images: portrait, three-quarter, full-length, seated, dynamic and garment detail. Choose three according to technical criteria and record two specific goals for your next practice session. Do not publish other people's images without consent.",
+      "What counts as constructive feedback?",
+      [
+        "Specific comments on pose, lighting and the brief",
+        "Insulting judgements about the body",
+        "A demand to violate agreed boundaries"
+      ],
+      0
+    ]
+  ]
+}
