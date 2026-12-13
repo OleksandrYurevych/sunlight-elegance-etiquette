@@ -64,7 +64,31 @@
     "Агентство": "Ajans",
     "Заявка": "Başvuru",
     "Кастинг": "Seçme",
-    "Обратная связь": "Geri bildirim"
+    "Обратная связь": "Geri bildirim",
+    "Модуль 9 · Профессиональный этикет": "Modül 9 · Profesyonel görgü kuralları",
+    "Цель: освоить культуру речи, деловое общение, профессиональное поведение и уважительное взаимодействие с международной командой.": "Amaç: iletişim becerilerini, iş hayatında görgü kurallarını, profesyonel davranışı ve uluslararası ekiplerle saygılı etkileşimi geliştirmek.",
+    "Выслушать": "Dinle",
+    "Задание": "Görev",
+    "Уточнить": "Netleştir",
+    "Условия": "Koşullar",
+    "Согласовать": "Anlaş",
+    "Границы": "Sınırlar",
+    "Выполнить": "Uygula",
+    "И подтвердить": "Ve doğrula",
+    "Модуль 10 · Безопасность и договоры": "Modül 10 · Güvenlik ve sözleşmeler",
+    "Цель: понимать ключевые условия модельных контрактов, проверять заказчиков, защищать личные границы и осознанно согласовывать права на образ.": "Amaç: modellik sözleşmelerinin temel koşullarını anlamak, müşterileri doğrulamak, kişisel sınırları korumak ve görüntü hakları konusunda bilinçli anlaşmalar yapmak.",
+    "Стороны": "Taraflar",
+    "Работа": "İş",
+    "Границы / срок": "Kapsam / süre",
+    "Оплата": "Ödeme",
+    "Расходы": "Masraflar",
+    "Права": "Haklar",
+    "Лицензия": "Lisans",
+    "Дополнительные материалы": "Ek kaynaklar",
+    "Общие принципы, не юридическая консультация. Источники о мошенничестве могут описывать правила отдельных стран.": "Genel ilkeler, hukuki danışmanlık değildir. Dolandırıcılığı önleme kaynakları belirli ülkelerin kurallarını açıklayabilir.",
+    "FTC (США): признаки мошенничества в модельной индустрии": "FTC (ABD): modellik sektöründe dolandırıcılık belirtileri",
+    "WIPO: общие сведения об авторском праве": "WIPO: telif haklarına genel bakış",
+    "Ontario (Канада): пример местного регулирования агентств": "Ontario (Kanada): yerel ajans düzenlemesi örneği"
   },
   "modules": [
     "Podyum ve defile yürüyüşü",
@@ -1052,6 +1076,250 @@
         "Beceri kalitesi, güncel materyaller ve gerçekçi planın tamamlanmasıyla",
         "Her sözleşmeyi elde etmekle",
         "Vücut ölçülerinin günlük değişimiyle"
+      ],
+      0
+    ]
+  ],
+  "etiquetteLessons": [
+    [
+      "Profesyonel görgü kuralları ve modelin rolü",
+      "Profesyonel görgü kuralları, ekibin kararlaştırılan işi gerçekleştirmesine yardımcı olan öngörülebilir, saygılı ve sorumlu davranışları ifade eder. Model yalnızca kendisini değil, sözleşme kapsamında müşterinin yaratıcı konseptini de temsil eder. Çalışma arkadaşlarınızı selamlayın, sorumlunun kim olduğunu öğrenin, kararlaştırılan mekân kurallarına uyun ve konumu ne olursa olsun herkesin çalışmasına saygı gösterin. Nezaket koşulsuz itaat anlamına gelmez: model güvensiz, aşağılayıcı veya kararlaştırılmamış görevleri reddedebilir. Hatayı gizlemek yerine kabul etmek ve somut bir düzeltme önermek daha iyidir.",
+      "İlk çalışma gününüz için beş profesyonel davranış kuralı yazın. Koordinatörle tanışmayı, bir görevi netleştirmeyi ve kendi hatanızı sakin biçimde bildirmeyi canlandırın.",
+      "Profesyonel görgü kurallarının temeli nedir?",
+      [
+        "Sorumluluk, saygı ve kararlaştırılan koşullara uyum",
+        "Her talebe koşulsuz itaat etmek",
+        "Çalışma arkadaşlarına üstünlük göstermek"
+      ],
+      0
+    ],
+    [
+      "İletişim, selamlaşma ve tanışma",
+      "Açık konuşun, duruma uygun ses tonu ve kişinin tercih ettiği hitap biçimini kullanın. Biriyle tanışırken kendinizi ve gerekirse görevinizi tanıtın. Başkasının sözünü kesmeyin, aksanıyla veya hatalarıyla alay etmeyin. Aşırı samimiyetten ve görünüm hakkında istenmeyen yorumlardan kaçının. Tokalaşma, yanaktan öpme ve diğer fiziksel selamlaşmalar kültüre ve kişisel onaya bağlıdır; tercihler bilinmiyorsa nötr sözlü selam uygundur. Bilmediğiniz bir dilde iletişim kurarken tekrar veya çeviri isteyin.",
+      "Üç tanışma kaydı hazırlayın: müşteriyle, yeni prodüksiyon ekibiyle ve uluslararası etkinlikte. Anlaşılırlığı, süreyi ve saygılı tonu kontrol edin.",
+      "Tercihlerini bilmediğiniz birini nasıl selamlamalısınız?",
+      [
+        "Hemen sarılmak",
+        "Nötr ve kibar bir selamla başlamak",
+        "Kendi geleneklerinize uymasını istemek"
+      ],
+      1
+    ],
+    [
+      "İş yazışmaları ve anlaşmaların doğrulanması",
+      "Mesajları açık konu başlığı, kısa bağlam ve somut taleple yazın. Tarihi, uzaktan çalışma için saat dilimini, adresi, koordinatörün iletişim bilgilerini, kararlaştırılan görevleri ve müsaitliği doğrulayın. Önemli değişiklikleri anlaşılmış kanal üzerinden yazılı olarak kaydedin. Her dakika tekrar mesaj göndermeyin; acil konular için belirlenmiş iletişim yöntemini kullanın. Çalışma arkadaşlarının kişisel iletişim bilgilerini veya gizli proje bilgilerini paylaşmayın. Daveti kabul edemiyorsanız bahane uydurmadan kibarca reddedin.",
+      "Üç kısa mesaj yazın: katılımı doğrulama, belirsiz gereksinimi netleştirme ve gecikmeyi bildirme. Özel bilgileri açıklamadan gerekli ayrıntıları ekleyin.",
+      "Koşullardaki önemli değişiklikler nasıl belgelenmelidir?",
+      [
+        "Yalnızca çalışma arkadaşlarından duyulan söylentilerle",
+        "Hiç belgelenmemelidir",
+        "Kararlaştırılan iş kanalı üzerinden yazılı olarak"
+      ],
+      2
+    ],
+    [
+      "Dakiklik ve çalışma zamanının yönetimi",
+      "Dakiklik yalnızca binaya varmak değil, kararlaştırılan saatte hazır olmak demektir. Ne zaman orada bulunmanız gerektiğini ve prova veya hazırlık için ne kadar süre ayrıldığını doğrulayın. Ulaşım için ek süre ayırın ve gecikmeyi erken bildirin. Birbiriyle uyuşmayan iki projeye söz vermeyin; ulaşımı, kıyafet değişimini ve dinlenmeyi hesaba katın. Program değişirse yeni koşulları, süreyi ve mola olanaklarını netleştirin. Ekibin programına saygı göstermek güvenli dinlenme ve öğün ihtiyacını ortadan kaldırmaz.",
+      "Aynı gün yapılacak iki hayalî proje için ulaşım ve hazırlık sürelerini içeren program oluşturun. Bir zamanlama çakışması belirleyin ve yeni programı kararlaştırmak için uygun mesaj yazın.",
+      "Geç kalacağınızı öngörürseniz ne yapmalısınız?",
+      [
+        "Sorumlu kişiye mümkün olduğunca erken haber vermek ve gerçekçi bir varış saati belirtmek",
+        "Varana kadar yanıt vermemek",
+        "Koşulları açıklamadan çalışma arkadaşlarını suçlamak"
+      ],
+      0
+    ],
+    [
+      "Müşteriler, tasarımcılar ve fotoğrafçılarla iletişim",
+      "Önce kişinin rolünü ve işin kararlaştırılan amacını belirleyin. Müşteri istenen sonucu, tasarımcı ve stilist kıyafetin nasıl sunulacağını belirler; fotoğrafçı veya yönetmen proje kapsamında sahnelemeyi yönlendirir. Talimatlar çelişirse sorumlu kişiden ortak çözüm oluşturmasını isteyin. Olgulara dayalı geri bildirim verin: örneğin etek ucu adımlarınızı kısıtlıyor veya belirli açı kıyafeti kapatıyor. Diğer profesyoneller adına sonuç vaat etmeyin. Görev sınırlarını netleştirme ve kararlaştırılmamış eylemleri reddetme hakkınızı koruyarak saygılı iletişim kurun.",
+      "Tasarımcının uzun adım, fotoğrafçının sabit poz istediği bir durumu canlandırın. Koordinatöre yönelik açıklayıcı soru hazırlayın ve iki görevi sırayla yapmayı önerin.",
+      "Profesyonellerin çelişkili talimatları nasıl ele alınmalıdır?",
+      [
+        "En ünlü kişinin talimatına uymak",
+        "Koordineli bir çözüm üzerinde anlaşmalarını istemek",
+        "Her iki görevi görmezden gelmek"
+      ],
+      1
+    ],
+    [
+      "Yapıcı geri bildirim ve anlaşmazlıkların çözümü",
+      "Gözlemlenebilir eylemleri kişi hakkındaki yargılardan ayırın. 'Bir sonraki çekimde daha yavaş durmak gerekiyor' ifadesi hakaretten daha yararlıdır. Geri bildirimi dinleyin, beklenen sonucu netleştirin ve gerekirse görevi tekrarlayın. Anlaşmazlık çıkarsa somut sorunu, sonuçlarını ve olası çözümü açıklayın. Tehdit veya kamuoyu önünde aşağılama ile karşılık vermeyin. Taciz, tehdit veya ayrımcılık durumlarında güvenlik uzlaşmadan önce gelir: etkileşimi durdurun, sorumlu kişiye veya dış desteğe başvurun ve güvenliyse ilgili bilgileri saklayın.",
+      "Üç sert ifadeyi görev performansına ilişkin somut geri bildirim olarak yeniden yazın. Yapıcı eleştiriye sakin yanıt ve kabul edilemez davranışı durdurmak için ayrı bir ifade hazırlayın.",
+      "Yapıcı geri bildirim nasıl olmalıdır?",
+      [
+        "Birinin görünümüne yönelik hakaret",
+        "Soru sorduğu için işini kaybetme tehdidi",
+        "Eyleme ilişkin somut gözlem ve açık iyileştirme ölçütü"
+      ],
+      2
+    ],
+    [
+      "Sosyal etkinlikler, sunumlar ve mesleki bağlantılar",
+      "Etkinlikten önce formatı, giyim kurallarını, giriş kurallarını ve fotoğraf politikasını kontrol edin. Biriyle tanışırken kendinizi tanıtın ve her konuşmayı ısrarlı iş talebine dönüştürmeden mesleki çalışmalarına ilgi gösterin. Konukların tüm dikkatini kendinize çekmeyin; konuşmaları kibarca bitirin. İletişim bilgisi alışverişi gönüllü olmalıdır. Sunumlarda programa, konuşmacılara ve fotoğraf kurallarına saygı gösterin. Alkol içmek mesleki zorunluluk değildir; açıklama yapmadan reddedebilirsiniz. Dedikodu veya özel bilgi yaymayın.",
+      "Moda sunumu için kısa tanıtım, iki nötr mesleki soru ve konuşmayı kibarca bitirme biçimi hazırlayın. Onayla iletişim bilgisi alışverişini uygulayın.",
+      "Profesyonel iletişim bilgileri nasıl paylaşılmalıdır?",
+      [
+        "İletişim bilgisi alışverişinin uygun olup olmadığını sormak ve redde saygı göstermek",
+        "Birinin telefonunu izinsiz fotoğraflamak",
+        "Her konuğun kişisel numarasını talep etmek"
+      ],
+      0
+    ],
+    [
+      "Kültürlerarası iletişim ve kapsayıcılık",
+      "Hitap biçimleri, kişisel mesafe, jestler, giyim ve misafirperverlik uygulamaları ülkeler, topluluklar ve bireyler arasında değişebilir. Köken, din veya görünüm üzerinden kişinin tercihlerini varsaymayın. Belirli mekânın kurallarını öğrenin, isimlerin telaffuzunu netleştirin ve saygılı hitap biçimleri kullanın. Dil engeli varsa açık konuşun, anlaşılıp anlaşılmadığını kontrol edin ve gerektiğinde tercüman kullanın. Çalışma arkadaşlarının sağlığı hakkında açıkça varsayımlarda bulunmadan erişilebilirliği ve kararlaştırılan ihtiyaçları dikkate alın.",
+      "Katılımcıları farklı diller konuşan ve farklı selamlaşmaları tercih eden hayalî uluslararası çekimi düşünün. Nötr başlangıç, talimatları çevirme yöntemi ve anlaşılmayı doğrulama biçimi önerin.",
+      "Bir kişinin tercih ettiği hitap biçimini nasıl öğrenebilirsiniz?",
+      [
+        "Milliyetinden tahmin ederek",
+        "Kişinin kendisine kibarca sorarak",
+        "Aşağılayıcı bir lakap kullanarak"
+      ],
+      1
+    ],
+    [
+      "Sosyal medya, gizlilik ve itibar",
+      "Kişisel ve profesyonel içeriği pratik ve güvenli olduğu ölçüde ayırın. Kulis fotoğraflarını, koleksiyon materyallerini, çalışma arkadaşlarının yüzlerini veya ticari ürünleri yayımlamadan önce izinleri ve olası zaman kısıtlamalarını kontrol edin. Kararlaştırılan koşullara göre katkı sahiplerini belirtin. İş belgelerini, iletişim bilgilerini veya özel bir mekânın konumunu izinsiz yayımlamayın. Sahte değerlendirmeler satın almayın veya hiç gerçekleşmemiş iş birlikleri iddia etmeyin. Hatalı paylaşımları düzeltin ve gerektiğinde etkilenen katılımcılara bildirin; paylaşımı silmek bütün kopyaların yok olacağını garanti etmez.",
+      "Üç örnek paylaşım taslağı hazırlayın: izinli proje duyurusu, ekibe teşekkür ve portföy güncellemesi. Her biri için kimin izninin gerektiğini, hangi bilgilerin çıkarılacağını ve ne zaman yayımlanabileceğini belirleyin.",
+      "Gizli kulis görüntülerini yayımlamadan önce ne yapılmalıdır?",
+      [
+        "Rakiplerden önce yayımlamak",
+        "Fotoğrafçının adını gizleyip yayımlamak",
+        "İzinleri, zamanlamayı ve proje kısıtlamalarını kontrol etmek"
+      ],
+      2
+    ],
+    [
+      "Son uygulama: profesyonel çalışma günü",
+      "Mesleki itibar tutarlı hazırlık, açık iletişim, kararlaştırılan görevlerin tamamlanması, sınırlara saygı, materyallere özen ve projenin uygun biçimde sonlandırılmasıyla oluşur. Çalışma gününden önce brifi, programı, iletişim bilgilerini ve setinizin eksiksizliğini kontrol edin; çekim alanında değişiklikleri netleştirin ve güvenlik kurallarına uyun; sonrasında aksesuarları iade edin, ödeme düzenini ve yayın izinlerini doğrulayın. Seçme veya reklam kampanyasından garantili sonuç vaat etmeyin. İşinizi popülerlik veya görünüm yerine gözlemlenebilir becerilerle değerlendirin.",
+      "Tam bir çalışma gününü canlandırın: rezervasyonu doğrulayın, kendinizi tanıtın, görevi alın, değişikliği kararlaştırın, geri bildirim alın ve projeyi tamamlayın. On eylemlik kontrol listesi oluşturun; iletişim netliğini, güvenilirliği ve sınırlara saygıyı değerlendirin.",
+      "Sürdürülebilir mesleki itibarı ne gösterir?",
+      [
+        "Anlaşmaları güvenilir biçimde yerine getirmek, saygı ve sorumlu iletişim",
+        "Davranıştan bağımsız takipçi sayısı",
+        "Her talebi kabul etmeye hazır olmak"
+      ],
+      0
+    ]
+  ],
+  "safetyLessons": [
+    [
+      "Müşterileri doğrulama ve iş öncesi güvenlik",
+      "Projeyi kabul etmeden önce müşterinin, aracının ve çekim alanındaki sorumlu kişinin kim olduğunu belirleyin. İletişim bilgilerini bağımsız resmî kanaldan doğrulayın; adresi, işin niteliğini, ödemeyi, ekip üyelerini ve kıyafet değiştirme düzenini teyit edin. Garantili kariyer vaatlerine veya çekici bir hesaba güvenmeyin. Tanımadığınız mekân için ulaşımı, bağımsız biçimde ayrılma olanağını ve güvendiğiniz kişiyle iletişimi planlayın. Doğrulanmamış alıcıya şifre, banka kodu veya belge göndermeyin. Organizatör temel koşulları açıklamayı reddederse teklifi geri çevirmek makuldür.",
+      "Tanımadığınız hesaptan gelen hayalî çekim davetini inceleyin. Altı doğrulama adımını, organizatöre soruları ve hangi koşullarda görüşmeyi reddedeceğinizi listeleyin.",
+      "Tanımadığınız müşteriden gelen teklifi kabul etmeden önce ne yapmalısınız?",
+      [
+        "Kuruluşu, iletişim bilgilerini ve çalışma koşullarını bağımsız doğrulamak",
+        "Bağlılığınızı göstermek için para göndermek",
+        "Koşulları belirlemeden bütün belgeleri göndermek"
+      ],
+      0
+    ],
+    [
+      "Modellik sözleşmesi: taraflar, kapsam ve yükümlülükler",
+      "Sözleşme, anlaşmayı kimin yaptığını, hangi hizmetlerin ve sonuçların beklendiğini, işin ne zaman ve nerede yapılacağını, tarafların görevlerini, ödeme ve fesih koşullarını açıkça belirtmelidir. Ajans anlaşmasını belirli proje sözleşmesinden ayırın; modelin hukuki statüsü ve belge gereksinimleri ülkeye ve gerçek iş ilişkisine bağlıdır. Bütün ekleri okuyun, boş alanları imzalamayın ve baskı altında belirsiz hükümleri kabul etmeyin. Son metnin kopyasını ve inceleme süresi isteyin. Önemli taahhütler veya belirsiz sözleşmeler için bağımsız yerel avukata danışın. Bu ders sözleşme okumayı öğretir, hukuki danışmanlığın yerini tutmaz.",
+      "Hayalî sözleşmede sekiz unsur bulun: taraflar, kapsam, mekân, tarihler, ödeme, görüntü kullanım hakları, iptal ve uyuşmazlık çözümü. Eksik bilgileri belirleyin ve sorular hazırlayın.",
+      "Sözleşme koşulları belirsizse ne yapmalısınız?",
+      [
+        "Ekleri okumadan imzalamak",
+        "İmzalamadan önce açıklama ve inceleme süresi istemek",
+        "Yalnızca sözlü vaatlere güvenmek"
+      ],
+      1
+    ],
+    [
+      "Ücretler, komisyonlar ve çalışma masrafları",
+      "Tutarı, para birimini, ödeme birimini (saat, vardiya veya proje), ödeme tarihini ve yöntemini, fazla mesaiyi, ulaşımı ve diğer kararlaştırılmış giderleri netleştirin. Ajans komisyonu şeffaf olmalıdır: oran, hesaplama tabanı ve kesintiyi kimin yaptığı. Hangi vergilerin ve zorunlu ödemelerin uygulanabileceğini belirleyin; kurallar yargı alanına ve çalışanın statüsüne göre değişir. Çekim ücretini materyalin kullanımı için ödenebilecek ayrı ücretten ayırın. Kesintileri belirlemeden vaat edilen tutarı net gelir saymayın. Garantili iş için hemen avans talep edilmesi, teklifi bağımsız doğrulamak için ciddi bir nedendir.",
+      "Bir örnek hesaplayın: 500 birim ücret, toplam tutarın %20'si komisyon ve 30 birim kararlaştırılmış, geri ödenmeyen gider. Vergiler ve diğer kesintilerden önce kalan tutar 370'tir. Son tutarı belirlemek için gereken ek koşulları belirleyin.",
+      "Ücreti değerlendirmek için hangi bilgiler gerekir?",
+      [
+        "Yalnızca ilan edilen tutar",
+        "Ajansın takipçi sayısı",
+        "Ücret, komisyon, giderler, ödeme tarihleri ve uygulanabilir kesintiler"
+      ],
+      2
+    ],
+    [
+      "Fotoğraf, video ve kişisel görüntü kullanım hakları",
+      "Fotoğrafın telif hakkı ile modelin görüntüsünü kullanma izni ayrı konulardır. Görüntü üzerindeki hak sahipliği geçerli hukuk ve anlaşmalarla belirlenirken modelin kendi görüntüsünün kullanımına ilişkin onayı ayrı belgelenebilir. Çekime katılmanın başkasının fotoğraflarını portföyünüzde otomatik olarak yayımlama izni verdiğini veya müşteriye yüzünüzü sınırsız kullanma hakkı tanıdığını varsaymayın. İzin verilen kullanımları, mecraları, bölgeleri, süreyi, ticari amacı, görüntü değişikliklerini ve yayın izinlerini netleştirin. Tartışmalı veya belirsiz hükümler için bağımsız hukuki görüş alın.",
+      "Reklam fotoğrafı için uygulama tablosu hazırlayın: web sitesi, sosyal medya, basılı reklam, açık hava reklamı ve portföy kullanımı. Her biri için kontrol edilecek izinleri ve kısıtlamaları belirleyin.",
+      "Çekime katılmak fotoğrafın telif hakkı sahipliğini otomatik olarak kazandırır mı?",
+      [
+        "Hayır; hak sahipliği ve izin verilen kullanım ayrı ayrı belirlenmelidir",
+        "Evet, her fotoğraf çekiminde",
+        "Evet, model kadrajın merkezindeyse"
+      ],
+      0
+    ],
+    [
+      "Lisanslama, münhasırlık ve dijital kopyalar",
+      "Lisans materyalin izin verilen kullanımını tanımlar; münhasırlık ise rakiplerle çalışmayı kısıtlayabilir. Ürün kategorilerini, süreyi, bölgeyi, istisnaları ve kısıtlamaların karşılığında ödenecek ücreti kontrol edin. Rötuşu, dijital kopyaları, sentetik görüntüleri, ses klonlamayı, materyalle yapay zekâ sistemlerinin eğitilmesini ve dosyaların üçüncü taraflara aktarılmasını ayrı ayrı görüşün. Sıradan reklam fotoğrafçılığı iznini bu kullanımlara verilmiş otomatik onay saymayın. Yeni amaçlar, saklama ve gelecekteki kullanımı sonlandırma olanağı hakkında açık koşullar isteyin; hukuki sonuçlar anlaşmaya ve geçerli hukuka bağlıdır.",
+      "İki hayalî teklifi karşılaştırın: üç ayla sınırlı reklam kampanyası ve dijital görüntünün süresiz kullanım izni. Risk farklarını ve bölge, amaçlar, aktarım, ücret ve sona erdirme hakkındaki soruları kaydedin.",
+      "Dijital kopya oluşturmayı kabul etmeden önce ne netleştirilmelidir?",
+      [
+        "Yalnızca ekran çözünürlüğü",
+        "Amaçlar, süre, izin verilen kullanımlar, aktarım ve ücret",
+        "Yalnızca orijinal fotoğraftaki kıyafet rengi"
+      ],
+      1
+    ],
+    [
+      "İptal, yeniden planlama ve tamamlanan işin belgelenmesi",
+      "İptal ve yeniden planlamanın sonuçlarını önceden kararlaştırın: bildirim süreleri, olası tazminat, masraf iadesi, ayrılmış tarihler ve program değişikliği süreci. Tek bir tazminat düzeninin her ülkede veya sözleşmede geçerli olduğunu varsaymayın. Gerçekte çalışılan saatleri, kararlaştırılan değişiklikleri ve giderleri kaydedin; kanıtları güvenle saklayın. Ödeme anlaşmazlığında anlaşılmış koşullara atıfta bulunan sakin bir yazılı soru gönderin. Almadığınız parayı aldığınıza ilişkin belgeyi imzalamayın. Anlaşmazlık çözülmezse hukuka uygun yerel çözüm yollarını araştırın.",
+      "Bilet aldıktan sonra müşterinin çekimi ertelediği bir senaryoyu düşünün. Belgeleri ve açıklayıcı soruları listeleyin, ardından yeniden planlama ve masraf iadesi hakkında kısa, nötr mesaj yazın.",
+      "Tamamlanan işi ve kararlaştırılan değişiklikleri ne kanıtlamaya yardımcı olur?",
+      [
+        "Yalnızca sözlü söylentiler",
+        "Bütün yazışmaları silmek",
+        "Anlaşmalar, çalışma süresi kayıtları ve ilgili proje kanıtları"
+      ],
+      2
+    ],
+    [
+      "Onay, kişisel sınırlar ve kabul edilemez davranış",
+      "İşe başlamadan önce kıyafetleri, pozları, fiziksel teması, kıyafet değiştirme düzenini ve görüntü içeriğini kararlaştırın. Bir eyleme onay vermek başka bir eyleme onay anlamına gelmez; değişiklikleri önceden görüşün. İstenmeyen dokunma, tehdit, zorlama veya taciz durumunda etkileşimi durdurun ve mümkünse güvenli yere geçin. Koordinatöre, güvendiğiniz kişiye veya yetkili yerel hizmetlere başvurun; acil tehlikede yerel acil yardım numarasını kullanın. Etkilenen kişinin ihlali yapan kişiyle tek başına yüzleşmesini istemeyin. İşin sona ermesinin sonuçları ve önceden oluşturulmuş materyalin hakları geçerli kurallar uyarınca ayrı değerlendirilmelidir.",
+      "İş ortamı için üç ifade hazırlayın: sınırları netleştirme, kararlaştırılmamış pozu reddetme ve istenmeyen dokunmanın durdurulmasını isteme. Fiziksel yüzleşmeyi canlandırmadan mekândan güvenli ayrılma planını açıklayın.",
+      "Birisi modeli kararlaştırılmamış eyleme zorlamaya çalışırsa ne yapmalısınız?",
+      [
+        "Etkileşimi durdurmak, güvenli yere geçmek ve yardım istemek",
+        "Sözleşmeyi korumak için katlanmak",
+        "Onayın otomatik olarak verildiğini varsaymak"
+      ],
+      0
+    ],
+    [
+      "Reşit olmayan modellerin korunması",
+      "Reşit olmayanların katılımı özel koruma gerektirir. Yaş sınırlamaları, izinler, izin verilen çalışma saatleri, refakat, molalar ve diğer yükümlülükler ülke hukukuna bağlıdır. Organizatör ve yasal vasi önceden projenin yasallığını ve güvenliğini doğrulamalı, çocuğun koşulları anladığından emin olmalıdır. Mahrem materyal göndermeyin, güvenilen yetişkin olmadan gizli buluşmaları kabul etmeyin veya organizatörün taleplerini ondan gizlemeyin. Katılımcı rahatsızlığını bildirebilir ve yardım alabilir; yetişkin onayı tehlikeli veya sömürücü eylemleri kabul edilebilir kılmaz.",
+      "Yasal vasi için örnek kontrol listesi hazırlayın: müşteri doğrulaması, yerel yasal gereksinimler, proje içeriği, refakat, özel kıyafet değiştirme alanı, dinlenme, iletişim ve yayın izinleri.",
+      "Reşit olmayan modelin işi düzenlenirken ne gerekir?",
+      [
+        "Refakatsiz gizli buluşma",
+        "Yerel gereksinimlerin kontrolü ve yasal vasinin katılımıyla güçlendirilmiş koruma",
+        "Program uğruna molalardan vazgeçmek"
+      ],
+      1
+    ],
+    [
+      "Dolandırıcılık, kişisel veriler ve dijital güvenlik",
+      "Sahte teklif gerçek bir ajansı taklit edebilir, acil ödeme karşılığında sözleşme vaat edebilir, doğrulama kodu isteyebilir veya sahte sayfaya yönlendirebilir. Web sitesi ve gönderici adreslerini verilen bağlantılardan bağımsız doğrulayın; iş hesaplarında çok faktörlü kimlik doğrulamayı etkinleştirin ve benzersiz şifreler kullanın. Yalnızca gerekli bilgileri doğrulanmış kanallardan sağlayın ve belgeleri herkese açık portföye koymayın. Dolandırıcılıktan şüpheleniyorsanız para göndermeyi durdurun, banka veya platformla resmî iletişim kanallarından bağlantı kurun ve gerekirse yetkili makama bildirin. Güvenliyse ilgili mesajları saklayın.",
+      "Ödeme sonrasında sözleşme vaat eden ve SMS kodu isteyen hayalî e-postayı inceleyin. Uyarı işaretlerini belirleyin, bağımsız doğrulama adımlarını yazın ve ödeme zaten gönderilmişse ne yapılacağını açıklayın. Şüpheli bağlantıları açmayın.",
+      "Tanımadığınız işe alım görevlisi banka SMS'indeki kodu isterse ne yapmalısınız?",
+      [
+        "İş vaadi aldıktan sonra kodu vermek",
+        "Herkese açık grupta yayımlamak",
+        "Kodu vermemek; teklifi resmî kanaldan doğrulamak"
+      ],
+      2
+    ],
+    [
+      "Son sözleşme incelemesi ve mesleki çıkarları koruma planı",
+      "Projeyi kabul etmeden önce tarafların kimliğini, iş tanımını, sınırları, mekânı, programı, ödemeyi, giderleri, materyal haklarını, münhasırlığı, iptali ve uyuşmazlık çözümü sürecini kontrol edin. Sağlık, mahremiyet ve dijital görüntü risklerini ayrı değerlendirin. Hangi koşulların yerel hukukla, hangilerinin tarafların anlaşmasıyla belirlendiğini saptayın; kontrol etmeden evrensel sonuç çıkarmayın. Koşullar önemli ölçüde değişirse yazılı anlaşma isteyin. Acil tehlikede güvenlik müzakereden önce gelir. Belgeleri ve destek iletişim bilgilerini saklayın, önemli hukuki sorular için nitelikli uzmana başvurun.",
+      "Örnek reklam çekimi sözleşmesini inceleyin: bir çalışma günü, sabit ücret, görüntü kullanım süresinin belirtilmemesi ve rakiplerin tanımlanmadığı münhasırlık. Eksikleri belirleyin, altı soru hazırlayın ve imzadan önce netleştirilmesi gereken koşulları saptayın.",
+      "Sözleşme imzalamadan önce en profesyonel yaklaşım nedir?",
+      [
+        "Temel koşulları, riskleri ve geçerli kuralları kontrol edip eksikleri netleştirmek",
+        "İlk projeyi almak için her şeyi kabul etmek",
+        "Yalnızca vaat edilen tutarı dikkate almak"
       ],
       0
     ]
