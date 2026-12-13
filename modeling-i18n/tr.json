@@ -31,7 +31,23 @@
     "Близкие": "Benzer renkler",
     "Контраст": "Kontrast",
     "Монохром": "Monokrom",
-    "Модуль 5 · Макияж": "Modül 5 · Makyaj"
+    "Модуль 5 · Макияж": "Modül 5 · Makyaj",
+    "Цель: освоить подготовку кожи, чистые инструменты, нанесение косметики и адаптацию образа к камере, подиуму и дневному освещению.": "Amaç: cilt hazırlığını, temiz araç kullanımını, kozmetik uygulamasını ve görünümü kameraya, podyuma ve gün ışığına uyarlamayı öğrenmek.",
+    "Световой акцент": "Aydınlatıcı",
+    "Румяна / цвет": "Allık / renk",
+    "Условная тень": "Örnek gölge",
+    "Пример, не универсальное правило": "Örnek, evrensel bir kural değil",
+    "Модуль 6 · Уход и гигиена": "Modül 6 · Kişisel bakım ve hijyen",
+    "Цель: освоить безопасную ежедневную подготовку, уход за собой и восстановление в условиях профессиональной работы модели.": "Amaç: profesyonel modellik sırasında güvenli günlük hazırlığı, kişisel bakımı ve dinlenerek toparlanmayı öğrenmek.",
+    "Дома": "Evde",
+    "Гигиена": "Hijyen",
+    "Личный набор": "Kişisel bakım seti",
+    "На площадке": "Çekim alanında",
+    "Согласование": "Mutabakat",
+    "Вода и отдых": "Su ve dinlenme",
+    "После работы": "İşten sonra",
+    "Снятие макияжа": "Makyaj temizleme",
+    "Восстановление": "Toparlanma"
   },
   "modules": [
     "Podyum ve defile yürüyüşü",
@@ -531,6 +547,250 @@
         "Talimata uygunluk, renk, doku, güvenlik ve deneme fotoğrafı",
         "Yalnızca aksesuar sayısı",
         "Yalnızca markaların itibarı"
+      ],
+      0
+    ]
+  ],
+  "makeupLessons": [
+    [
+      "Makyaj öncesi cilt hazırlığı",
+      "Başlamadan önce görünümü, ürün içeriklerini, kozmetiklere karşı bilinen reaksiyonları ve modelin sınırlamalarını kararlaştırın. Ellerinizi yıkayın, cildi alışık olduğunuz bir ürünle nazikçe temizleyin, uygun nemlendiriciyi uygulayıp emilmesini bekleyin. Gerekiyorsa makyaj bazı kullanın: bu ürün cilt bakımının yerini tutmaz ve her görünüm için zorunlu değildir. Çekimden hemen önce yeni ve tahriş edici cilt bakım ürünlerini denemeyin. Uygun uzman görüşü olmadan hasarlı veya tahriş olmuş bölgelere makyaj uygulamayın. Yanma hissi oluşturan ürünü kullanmayı bırakın.",
+      "Kendi yüzünüzde veya uygulama amaçlı yüz şemasında gündüz çekimi için hazırlık planlayın. Ürün etiketlerini ve kullanım sürelerini kontrol edin; hangi adımların gerekli, hangilerinin isteğe bağlı olduğunu belirleyin.",
+      "Makyaj öncesinde cilt nasıl hazırlanmalıdır?",
+      [
+        "Nazik temizlik, uygun nemlendirme ve temiz eller",
+        "Gösteri öncesinde zorunlu yoğun peeling",
+        "Tüm yeni ürünleri aynı anda uygulamak"
+      ],
+      0
+    ],
+    [
+      "Araçlar, çalışma alanı ve hijyen",
+      "Çalışma yüzeyini temiz alan ve kullanılmış malzemeler için ayrılmış alan olarak düzenleyin. Fırçaları ve yeniden kullanılabilir araçları modeller arasında üretici talimatlarına ve profesyonel hijyen uygulamalarına göre temizleyin. Maskara ve dudak ürünleri için tek kullanımlık aplikatör kullanın; kullanılmış aplikatörü ortak kaba tekrar sokmayın. Krem ürünleri temiz spatulayla ayrı palete aktarın. Kişisel göz ürünlerini paylaşmayın; kokusu veya dokusu değişmiş kozmetikleri kullanmayın. Modelin onayıyla çalışın.",
+      "Temiz çalışma yüzeyi hazırlayın, kullanılmış araçlar için yer ayırın ve fırçaları işlevlerine göre düzenleyin. Kullanılmış araçla asıl kaba tekrar dokunmadan krem ürünün ayrı palete güvenli biçimde nasıl aktarılacağını gösterin.",
+      "Birden fazla modelde ortak maskara kullanmanın daha güvenli yolu nedir?",
+      [
+        "Herkes için tek fırça",
+        "Kullanılmış aplikatörü tekrar kaba sokmadan yeni tek kullanımlık aplikatör kullanmak",
+        "Kullanılmış aplikatörü mendille silip kaba geri sokmak"
+      ],
+      1
+    ],
+    [
+      "Fondöten ve renk tonu eşleştirme",
+      "Fondöten cilt renginin görünümünü eşitler ancak doğal dokuyu tamamen gizlemek zorunda değildir. Yüzü, boynu ve açıkta kalan cildi dikkate alarak bir ton seçin; geçişi nötr ışıkta kontrol edin. Alt ton ve açıklık farklı özelliklerdir. Az miktarda ürünü yüzün merkezinden dışa doğru ince katmanlar hâlinde uygulayıp kenarları dağıtın. Kapatıcılık talimata ve modelin tercihlerine bağlıdır. Çene hattında belirgin bir çizgi bırakmaktan kaçının.",
+      "Ürünü zaten iyi tolere ediyorsanız kendi cildinizde veya uygulama yüz şemasında birbirine yakın iki tonu karşılaştırın. İnce örnekler uygulayıp aynı ışık altında değerlendirin. Şema üzerinde kenarları dağıtma çalışması yapın.",
+      "Fondöten geçişini nerede kontrol etmek yararlıdır?",
+      [
+        "Yalnızca şişenin kapağında",
+        "Yalnızca elin üstünde",
+        "Uygun ışık altında yüz ile boynun birleşiminde"
+      ],
+      2
+    ],
+    [
+      "Kapatıcı, renk düzeltme ve sabitleme",
+      "Talimat ek kapatıcılık gerektirdiğinde kapatıcıyı bölgesel kullanın. Renk düzelticiyi az miktarda ve yalnızca ihtiyaç olan yerde uygulayın; tonu cilt renginin koyuluğuna ve renk farklılığına göre seçin. Gereksiz yere tüm yüzü kalın katmanla kaplamayın. Parlamanın azaltılması veya krem ürünlerin sabitlenmesi gereken yerlerde ince pudra katmanı uygulayın. Çekim için etkiyi deneme karesinde kontrol edin: fazla ürün dokuyu ve çizgileri belirginleştirebilir.",
+      "Uygulama şemasında sınırlı bir bölgeye az miktarda kapatıcı sürün, kenarları dağıtın ve ince pudra katmanıyla kalın katmanı karşılaştırın. Doğrudan ve yandan ışık altındaki farkları açıklayın.",
+      "Kapatıcı nasıl kullanılmalıdır?",
+      [
+        "Bölgesel, gereken miktarda ve kenarları dağıtılmış olarak",
+        "Tüm yüze zorunlu kalın katman hâlinde",
+        "Yalnızca bütün cilt bakım ürünlerinin yerine"
+      ],
+      0
+    ],
+    [
+      "Allık, kontür ve aydınlatıcı",
+      "Kontür, görsel derinlik oluşturmak için açıklık farklılıklarından yararlanır; aydınlatıcı yansıyan ışıkla bölgeleri vurgular, allık ise renk vurgusu ekler. Uygulama konumu yüz şekline, ışığa, yaratıcı konsepte ve kişisel tercihlere bağlıdır. Herkes için tek doğru yerleşim yoktur. Her seferinde az ürün alın, kenarları dağıtın ve yüzü önden ve yandan kontrol edin. Işıltılı ürünler podyumda veya flaş altında parlamayı artırabilir; önceden deneyin.",
+      "Kâğıt yüz şemasında üç bölge işaretleyin: örnek gölge, renk vurgusu ve aydınlatıcı. Yumuşak gündüz görünümü ve daha belirgin sahne görünümü olmak üzere iki versiyon hazırlayın. Yerleşim farkının nedenini açıklayın.",
+      "Kontürün uygulanacağı yeri ne belirler?",
+      [
+        "Her yüz için zorunlu ve aynı düzen",
+        "Sanatsal amaç, yüz özellikleri ve ışık",
+        "Yalnızca ürünün fiyatı"
+      ],
+      1
+    ],
+    [
+      "Göz makyajı ve kaş şekillendirme",
+      "Kararlaştırılan şekil ve temiz araçlarla başlayın. Yumuşak görünüm için göz kapağına nötr bir ton, dış bölgeye daha koyu bir ton uygulayıp geçişi yumuşatın. Kaşları kılların doğal çıkış yönüne ve talimata göre şekillendirin. Yalnızca göz çevresi için tasarlanmış ürünleri kullanın. Tahriş olmuş gözlere kozmetik uygulamayın veya başkasının kişisel ürünlerini kullanmayın. Takma kirpik isteğe bağlıdır: yapıştırıcı ve uygulama talimatlara uygun olmalı, olumsuz reaksiyonda işlem durdurulmalıdır.",
+      "Göz şemasında iki ton arasında yumuşak geçiş ve kılların çıkış yönüne uygun kaş şekli çizin. Nötr ve daha kontrastlı bir versiyonu karşılaştırın; gündüz portresine hangisinin daha uygun olduğunu açıklayın.",
+      "Göz çevresinde hangi ürünler kullanılabilir?",
+      [
+        "Herhangi bir vücut boyası",
+        "Herhangi bir el işi simi",
+        "Bu bölge için tasarlanmış ürünler"
+      ],
+      2
+    ],
+    [
+      "Dudak makyajı ve görünüm dengesi",
+      "Önce dudak renginin paletin geri kalanıyla uyumunu değerlendirin. Gerekiyorsa alışık olduğunuz nemlendirici dudak ürününü sürün ve fazlasını nazikçe alın. Görünüm gerektiriyorsa hattı belirlemek ve rengi korumaya yardımcı olmak için dudak kalemi kullanın. Ruj veya parlatıcıyı temiz araçla uygulayın; birden fazla modelle çalışırken ürünü ayrı palete aktarın. Canlı bir ton tek başına vurgu olabilir, ancak yaratıcı talimat gerektirdiğinde belirgin göz ve dudak makyajı birlikte kullanılabilir.",
+      "Dudak şemasında üç versiyon oluşturun: nötr, doygun mat ve orta derecede parlak. Her birini örnek göz makyajıyla eşleştirip uygun çekim senaryosunu belirleyin.",
+      "Dudak renginin yoğunluğu nasıl seçilmelidir?",
+      [
+        "Genel konsepte, palete ve modelin tercihlerine göre",
+        "Her zaman çantanın rengine göre",
+        "Her zaman tamamen renksiz ürün seçerek"
+      ],
+      0
+    ],
+    [
+      "Gündüz, iş ve doğal erkek makyajı",
+      "Gündüz ve iş makyajı genellikle az sayıda ürüne, doğal dokuya ve istenmeyen parlamanın kontrolüne dayanır. Kamera önünde doğal erkek görünümü için modelin onayıyla bölgesel ton düzeltme, hafif pudra ve düzenli kaş şekillendirme kullanılabilir. Bu teknikler her cinsiyetten kişiye uygundur; yoğunluğu cinsiyet değil talimat belirler. Sakal ve bıyık varsa fondötenin kıllarda belirgin biçimde birikmesini önleyin ve boyna geçişi kontrol edin. Bakımlı olmak için makyaj zorunlu değildir.",
+      "İki görünüm şeması oluşturun: gündüz iş portresi ve doğal erkek katalog çekimi. Gerekli en az ürünleri, düzeltme bölgelerini ve doğal sonuç ölçütlerini seçin.",
+      "Kamera için doğal makyajda en önemli unsur nedir?",
+      [
+        "Cildin zorunlu olarak tamamen kapatılması",
+        "Talimata uygunluk ve belli olmayan geçişler",
+        "Herkes için mümkün olan en canlı vurgular"
+      ],
+      1
+    ],
+    [
+      "Akşam, podyum ve kamera makyajı",
+      "Akşam görünümü daha belirgin kontrast veya güçlü vurgular içerebilir. Podyum makyajını tasarımcıyla, izleme mesafesiyle, ışıkla ve sanatsal konseptle uyumlu hâle getirin. Yakın çekimler dikkatli dağıtma gerektirir; sahne ışığı renklerin ve aydınlık bölgelerin görünümünü değiştirebilir. Otomatik olarak daha ağır makyaj uygulamayın: önce gerçek koşullarda deneme karesini kontrol edin. Podyuma çıkmadan önce kişisel rötuş ürünlerini hazırlayın; acele ederken veya hareket hâlindeyken göz çevresine ürün sürmeyin.",
+      "Kâğıt yüz şemasında üç görünüm oluşturun: akşam, podyum ve yakın çekim. Her biri için ana vurguyu, kapatıcılık düzeyini ve uygun ışıkta kontrol planını belirleyin.",
+      "Podyum makyajının yoğunluğu nasıl belirlenmelidir?",
+      [
+        "Her zaman kozmetik miktarını iki katına çıkararak",
+        "Yalnızca gün ışığına güvenerek",
+        "Konsepti, ışığı ve deneme karelerini dikkate alarak"
+      ],
+      2
+    ],
+    [
+      "Makyajın tamamlanması, temizlenmesi ve son uygulama",
+      "Çekimden önce belirtilen ışık altında görünümü, fondöten kenarlarını, kirpik hattının temizliğini, dudakların durumunu ve ayrıntıların görünürlüğünü kontrol edin. Modele rahat olup olmadığını sorun. Gösteri sırasında temiz araçlarla yalnızca gerekli bölgelerde rötuş yapın. İşten sonra hassas bölgeleri ovalamadan uygun ürünle ve talimatına göre makyajı temizleyin; araçları temizleyin, tek kullanımlık malzemeleri atın ve çalışma alanını temiz bırakın. Belirgin veya devam eden reaksiyonda ürünü bırakıp gerektiğinde tıbbi yardım alın. Kişinin görünümünü değil, tekniği, hijyeni ve konsepte uygunluğu değerlendirin.",
+      "Katalog veya podyum için eksiksiz makyaj planı hazırlayın: talimat, temiz araçlar, sıralı beş aşama, ışık kontrolü, rötuş, makyajı çıkarma ve temizlik. Yüz şemasında veya alışık olduğunuz ürünlerle kendi üzerinizde uygulayın. İki iyileştirme belirleyin.",
+      "İşi profesyonel biçimde tamamlamanın bir parçası nedir?",
+      [
+        "Görünüm kontrolü, modelin konforu, güvenli temizleme ve hijyen",
+        "Yalnızca sonucun fotoğrafını çekmek",
+        "Kullanılmış araçları sonraki modele bırakmak"
+      ],
+      0
+    ]
+  ],
+  "groomingLessons": [
+    [
+      "Günlük hijyen ve profesyonel hazırlık",
+      "Kişisel hijyen yakın temasla çalışırken modelin ve ekibin konforunu destekler. Düzenli duş alın, kirlenen veya yoğun aktivite sonrası iç çamaşırlarını ve kıyafetleri değiştirin; yüz bakımından önce ve tuvaletten sonra ellerinizi yıkayın. Deodorantı toleransınıza ve mekân gereksinimlerine göre seçin; güçlü kokular kokulara duyarlı çalışma arkadaşlarını etkileyebilir. Kiri parfümle örtmeyin. Bulaşıcı hastalık belirtileri gelişirse ekibin riskini gizlemek yerine organizatöre bildirin ve yeni tarih kararlaştırın.",
+      "Kişisel çekim hazırlığı kontrol listesi oluşturun: temiz kıyafet, yedek iç çamaşırı, kişisel bakım ürünleri, mendil ve temiz tarak. Evde ve çıkmadan hemen önce yapılacakları belirleyin.",
+      "Ekiple çalışmaya hazırlanırken en önemli unsur nedir?",
+      [
+        "Temizlik, konfor ve başkalarına saygı",
+        "Mümkün olan en güçlü parfüm",
+        "Kişisel bakım malzemelerini paylaşmak"
+      ],
+      0
+    ],
+    [
+      "Temel yüz cilt bakımı",
+      "Temel bakım rutini nazik temizlik, gerektiğinde nemlendirme ve ultraviyole ışınlarına maruz kalındığında güneşten korunmayı içerir. Ürünleri yalnızca reklam iddialarına değil, toleransınıza göre seçin. Cildinizi kızarana kadar ovalamayın veya önemli bir çekimden hemen önce birden fazla yeni aktif ürün kullanmaya başlamayın. Sürekli tahriş, döküntü veya ağrılı cilt değişiklikleri için dermatoloğa başvurun. Normal doku, gözenekler ve bireysel özellikler bir modelin mesleki kusuru değildir.",
+      "Her zamanki sabah ve akşam rutinlerinizi yazın. Ürünlerin kullanım sürelerini kontrol edin, rahatsızlık yaratanları not edin. Bilmediğiniz işlemleri eklemeden basit bir çekim günü planı yapın.",
+      "Kozmetikler sürekli tahrişe neden oluyorsa ne yapılmalıdır?",
+      [
+        "Ürünü daha sık uygulamak",
+        "Şüpheli ürünü bırakmak ve gerekirse doktora danışmak",
+        "Tahrişi ağır makyajla kapatıp devam etmek"
+      ],
+      1
+    ],
+    [
+      "Güneşten korunma ve açık havada çalışma",
+      "Açık hava çekimlerinde ultraviyole ışınlarını, sıcağı, soğuğu, rüzgârı ve çalışma süresini dikkate alın. Gölgeden, uygun kıyafetlerden ve açıkta kalan ciltte talimatlarına göre SPF 30 veya üzeri geniş spektrumlu güneş koruyucudan yararlanın. Uzun süre güneşe maruz kalındığında, etikette belirtildiği üzere genellikle yaklaşık iki saatte bir ve yoğun terleme veya yüzmeden sonra tekrar uygulamak gerekir. Molaları ve korunma seçeneklerini stilistle kararlaştırın. Görünüm uğruna güneş yanığı veya bronzlaşma hedeflemeyin.",
+      "Üç saatlik açık hava çekimi planlayın: gölgeye erişim, içme suyu, molalar için kıyafet ve güneş koruyucunun yenilenmesi. Aşırı hava koşulları için alternatif geliştirin.",
+      "Güneşte uzun çekim sırasında korunma nasıl düzenlenmelidir?",
+      [
+        "Tüm gün için bir kez güneş koruyucu sürmek",
+        "Bronzlaşmak için gölgeden kaçınmak",
+        "Güneş koruyucu, gölge, kıyafet ve yeniden uygulamayı birleştirmek"
+      ],
+      2
+    ],
+    [
+      "Saç ve saç derisi bakımı",
+      "Saç yıkama sıklığı saç derisinin durumuna, saç tipine, aktiviteye ve kullanılan ürünlere bağlıdır. Şampuanı ağırlıklı olarak saç derisine, saç kremini ise talimatlarına ve saçın ihtiyaçlarına göre uygulayın. Saç dokusunu dikkate alarak gerilmeyi en aza indiren bölgelerden başlayıp dolaşıklıkları nazikçe açın. Kıvırcık saçlar düz saçlardan farklı tekniklerden yararlanabilir. Uygun temizlik yapılmadan tarak paylaşmayın. Sürekli kaşıntı, hassasiyet veya saç derisinde hasar varsa uzmana danışın.",
+      "Kişisel saç bakım seti hazırlayın. Ürün talimatlarından yararlanarak iki farklı saç tipinin bakım ihtiyaçlarını karşılaştırın ve çekim sırasında doğal dokuyu nasıl koruyacağınızı planlayın.",
+      "Saçın ne sıklıkta yıkanacağını ne belirler?",
+      [
+        "Saç derisinin ve saçın ihtiyaçları ile kişinin yaşam tarzı",
+        "Tüm modeller için tek evrensel kural",
+        "Yalnızca saç uzunluğu"
+      ],
+      0
+    ],
+    [
+      "Saç şekillendirme, ısı koruması ve stilistle çalışma",
+      "Şekillendirmeden önce istenen sonucu, saçın durumunu ve izin verilen işlemleri kararlaştırın. Saç kurutma makinesi, düzleştirici veya maşa kullanırken saç tipine uygun orta sıcaklık seçin ve cihaz ile ısı koruyucu ürünün talimatlarına uyun. Sıcak araçları cilde değdirmeyin ve ıslak saçta sıradan düzleştirici kullanmayın. Aşırı sıkı saç modellerinden ve uzun süreli ağrılı gerilimden kaçının. Saç kesimi, boyama ve diğer önemli değişiklikler modelin önceden gönüllü onayını gerektirir.",
+      "Kâğıt üzerinde iki saç şekillendirme planı hazırlayın: nötr seçme görünümü ve etkileyici podyum görünümü. Gerekli malzemeleri, sıcak araçlara güvenli alternatifleri ve mutabakat gerektiren işlemleri belirleyin.",
+      "Modelin saçında önemli bir değişiklik yapmadan önce ne gerekir?",
+      [
+        "Herhangi bir çalışanın yalnızca sözlü talimatı",
+        "Modelin önceden verdiği gönüllü onay",
+        "Çekim başladıysa hiçbir şey"
+      ],
+      1
+    ],
+    [
+      "El, tırnak ve ayak bakımı",
+      "Temiz eller ve düzenli tırnaklar reklam yakın çekimlerinde özellikle önemlidir. Tırnak uzunluğunu ve stilini talimata göre kararlaştırın; doğal, ojesiz tırnaklar da kabul edilebilir. Tırnak etlerini derinden kesmeyin veya hijyeni yetersiz araçlar kullanmayın. Ağrılı veya şüpheli tırnak değişikliklerini uzmana danışmak yerine ojeyle gizlemeyin. Podyum çalışması için ayaklarda sürtünmeyi ve ayakkabı rahatlığını kontrol edin; temiz çorap ve yedek ayakkabı hazırlayın.",
+      "Ellerinizi, tırnaklarınızı ve ayakkabılarınızı inceleyin. Güvenli bakım seti hazırlayın ve farklı reklam görevleri için iki tırnak görünümü tasarlayın. Yaralanmaya neden olabilecek işlemler yapmayın.",
+      "Gösteriden önce ayakkabı ayağınızı vuruyorsa ne yapmalısınız?",
+      [
+        "Etkinlik bitene kadar ağrıyı görmezden gelmek",
+        "Daha sıkı ayakkabı seçmek",
+        "Sorumlu kişiye haber vermek ve ayakkabıyı değiştirmek veya güvenle ayarlamak"
+      ],
+      2
+    ],
+    [
+      "Ağız hijyeni ve ferah nefes",
+      "Dişlerinizi florürlü diş macunuyla düzenli olarak günde iki kez fırçalayın ve aralarını uygun yöntemle temizleyin. Uzun çalışma günlerinde içme suyu getirin ve her zamanki beslenme düzeninizi sürdürün. Nefes tazeleyiciler günlük hijyenin veya diş sorunlarının tedavisinin yerini tutmaz. Acil çekim için tahriş edici ev yapımı beyazlatıcı karışımlar kullanmayın. Kalıcı ağız kokusu, kanama veya ağrı için diş hekimine danışın. Dişlerin durumu kimseyi küçük düşürme gerekçesi değildir.",
+      "Uzun çalışma günü için küçük bir kişisel set hazırlayın ve sabah-akşam hijyen rutinlerinizi kaydedin. Çalışma alanının temizliğini bozmadan kişisel malzemeleri nerede kullanabileceğinizi düşünün.",
+      "Sürdürülebilir ağız hijyeninin temeli nedir?",
+      [
+        "Düzenli diş fırçalama, diş arası temizliği ve gerekli diş bakımı",
+        "Yalnızca sakız çiğnemek",
+        "Her gün tahriş edici beyazlatma işlemleri"
+      ],
+      0
+    ],
+    [
+      "Kokular, vücut bakımı ve sınırlara saygı",
+      "Vücut bakım ürünlerini toleransa ve çalışma koşullarına göre seçin. Koku hafif olmalı; mekân kokusuz ortam gerektiriyorsa kullanılmamalıdır. Vücut kıllarının alınması kişisel tercihtir; görünümün özel gereksinimleri önceden ve baskı olmadan görüşülmelidir. Çekimden hemen önce bilinmeyen, yaralanmaya yol açabilecek işlemler yapmayın. Kıyafet değiştirme ve vücut ürünlerinin uygulanmasını mahremiyet ve modelin onayıyla düzenleyin. İstenmeyen her türlü temas durdurulabilir.",
+      "İki durum düşünün: küçük, kokusuz bir stüdyoda çekim ve özel alan gerektiren kıyafet provası. Koşulları görüşmek ve istenmeyen işlemleri reddetmek için saygılı ifadeler geliştirin.",
+      "Kişisel sınırları etkileyen bakım işlemi nasıl kararlaştırılmalıdır?",
+      [
+        "Onayı kendiliğinden verilmiş saymak",
+        "Koşulları önceden görüşmek ve gönüllü onay almak",
+        "Rahatsızlığa bakmadan işlemin tamamlanmasını istemek"
+      ],
+      1
+    ],
+    [
+      "Çalışma gününde uyku, toparlanma ve beslenme",
+      "Yeterli uyku, düzenli normal öğünler, içme suyu ve molalar kaliteli çalışma için önemlidir. Uzun süre ayakta geçirilen gün dinlenme fırsatları, sıcak havalarda serinleme ve suya erişim gerektirir. Seçme için aç kalma, susuz kalma, müshil, idrar söktürücü veya aşırı kilo değiştirme yöntemleri kullanmayın. Yemek ve dinlenme düzenini organizatörle görüşün; belirgin halsizlik, baş dönmesi veya başka endişe verici belirtiler oluşursa çalışmayı durdurup yardım isteyin. Sağlık görünüm uğruna feda edilmemelidir.",
+      "Her zamanki öğünlerinizi, suyu, dinlenme sürelerini ve ulaşım güzergâhını içeren gerçekçi çekim günü planı yapın. Kendinizi kötü hissederseniz kime haber vereceğinizi belirleyin. Egzersizin parçası olarak kilo verme hedefi koymayın.",
+      "Uzun çalışma gününe nasıl hazırlanılmalıdır?",
+      [
+        "Bilerek sıvı alımını kısıtlamak",
+        "Tüm öğünleri atlamak",
+        "Yeterli uyku, öğün, su ve mola sağlamak"
+      ],
+      2
+    ],
+    [
+      "Modelin kişisel seti ve son hazırlık",
+      "Hazırlığı üç aşamaya ayırın: önceki gün talimatı, saatleri, koşulları ve gerekli eşyaları doğrulayın; sabah alışık olduğunuz bakım rutinini uygulayıp kıyafetleri ve kişisel seti kontrol edin; çekim alanında saç, makyaj, kıyafet değiştirme alanı ve molaları kararlaştırın. Kişisel sette temiz tarak, kişisel hijyen ürünleri, su, yedek kıyafet ve ayakkabı, mendil ve kişiye özel malzemeler bulunabilir. Gereksinim ve uygun talimat olmadan ilaç veya başkasının ürünlerini kullanmayın. İşten sonra makyajı temizleyin, araçları temizleyip seti tamamlayın ve dinlenin.",
+      "Katalog çekimi ve açık hava defilesi için kontrol listesi hazırlayın. Evde hazırlık, çantadaki eşyalar, çekim alanındaki işlemler ve iş sonrası bakım olarak ayırın. Mahremiyet, güvenlik, hijyen ve toparlanmanın kapsandığını kontrol edin.",
+      "Modelin genel hazırlığı nasıl değerlendirilmelidir?",
+      [
+        "Kararlaştırılan talimatın karşılanması, hijyen, konfor ve güvenlikle",
+        "Yalnızca görünüm ve kiloyla",
+        "Sahip olunan pahalı kozmetiklerin sayısıyla"
       ],
       0
     ]
