@@ -31,7 +31,23 @@
     "Близкие": "Análogas",
     "Контраст": "Contraste",
     "Монохром": "Monocromático",
-    "Модуль 5 · Макияж": "Módulo 5 · Maquiagem"
+    "Модуль 5 · Макияж": "Módulo 5 · Maquiagem",
+    "Цель: освоить подготовку кожи, чистые инструменты, нанесение косметики и адаптацию образа к камере, подиуму и дневному освещению.": "Objetivo: aprender a preparar a pele, usar ferramentas limpas, aplicar cosméticos e adaptar o visual à câmera, à passarela e à luz natural.",
+    "Световой акцент": "Iluminador",
+    "Румяна / цвет": "Blush / cor",
+    "Условная тень": "Sombra ilustrativa",
+    "Пример, не универсальное правило": "Exemplo, não uma regra universal",
+    "Модуль 6 · Уход и гигиена": "Módulo 6 · Cuidados pessoais e higiene",
+    "Цель: освоить безопасную ежедневную подготовку, уход за собой и восстановление в условиях профессиональной работы модели.": "Objetivo: aprender a preparação diária segura, os cuidados pessoais e a recuperação durante o trabalho profissional de modelo.",
+    "Дома": "Em casa",
+    "Гигиена": "Higiene",
+    "Личный набор": "Kit pessoal",
+    "На площадке": "No local da sessão",
+    "Согласование": "Acordo",
+    "Вода и отдых": "Água e descanso",
+    "После работы": "Após o trabalho",
+    "Снятие макияжа": "Remoção da maquiagem",
+    "Восстановление": "Recuperação"
   },
   "modules": [
     "Passarela e desfile",
@@ -531,6 +547,250 @@
         "Adequação às orientações, cor, textura, segurança e foto de teste",
         "Apenas a quantidade de acessórios",
         "Apenas a reputação das marcas"
+      ],
+      0
+    ]
+  ],
+  "makeupLessons": [
+    [
+      "Preparação da pele antes da maquiagem",
+      "Antes de começar, combine o visual, os ingredientes dos produtos, as reações conhecidas a cosméticos e as limitações do modelo. Lave as mãos, limpe delicadamente a pele com um produto conhecido, aplique um hidratante adequado e deixe-o absorver. Use primer se necessário: ele não substitui os cuidados com a pele nem é essencial para todos os visuais. Não experimente novos tratamentos agressivos imediatamente antes de uma sessão. Não aplique maquiagem em áreas lesionadas ou irritadas sem orientação profissional adequada. Interrompa o uso de um produto se causar ardência.",
+      "No próprio rosto ou em um esquema facial de treino, planeje a preparação para uma sessão diurna. Verifique as etiquetas e a validade dos produtos; identifique quais etapas são necessárias e quais podem ser omitidas.",
+      "Como preparar a pele antes da maquiagem?",
+      [
+        "Limpeza suave, hidratação adequada e mãos limpas",
+        "Peeling intensivo obrigatório antes do desfile",
+        "Aplicar todos os produtos novos de uma vez"
+      ],
+      0
+    ],
+    [
+      "Ferramentas, espaço de trabalho e higiene",
+      "Divida a superfície de trabalho em uma área limpa e outra para materiais usados. Limpe pincéis e ferramentas reutilizáveis entre modelos conforme as instruções do fabricante e as práticas profissionais de higiene. Use aplicadores descartáveis para máscara de cílios e produtos labiais, sem mergulhar novamente um aplicador usado no recipiente compartilhado. Transfira produtos cremosos para uma paleta separada com uma espátula limpa. Não compartilhe produtos pessoais para os olhos nem use cosméticos cujo cheiro ou textura tenham mudado. Trabalhe com o consentimento do modelo.",
+      "Prepare uma superfície limpa, reserve um local para ferramentas usadas e organize os pincéis por função. Demonstre em uma paleta de treino como retirar um produto cremoso com segurança, sem voltar a tocar o recipiente original com uma ferramenta usada.",
+      "Qual é a maneira mais segura de usar máscara de cílios compartilhada em vários modelos?",
+      [
+        "Um pincel para todos",
+        "Um novo aplicador descartável, sem mergulhá-lo novamente após o uso",
+        "Limpar um aplicador usado com um lenço e devolvê-lo ao recipiente"
+      ],
+      1
+    ],
+    [
+      "Base e escolha do tom",
+      "A base uniformiza visualmente a cor da pele, mas não precisa ocultar totalmente sua textura natural. Escolha um tom considerando rosto, pescoço e pele exposta, verificando a transição sob iluminação neutra. Subtom e luminosidade são características diferentes. Aplique uma pequena quantidade em camadas finas, do centro do rosto para fora, esfumando as bordas. A cobertura depende das orientações e das preferências do modelo. Evite uma linha visível ao longo da mandíbula.",
+      "Na própria pele, se o produto já for bem tolerado, ou em um esquema facial de treino, compare dois tons semelhantes. Aplique amostras finas e avalie-as sob iluminação idêntica. Pratique esfumar a borda no esquema.",
+      "Onde é útil verificar a transição da base?",
+      [
+        "Apenas na tampa do frasco",
+        "Apenas no dorso da mão",
+        "Na junção do rosto com o pescoço sob iluminação adequada"
+      ],
+      2
+    ],
+    [
+      "Corretivo, correção de cor e fixação",
+      "Use corretivo localmente quando as orientações exigirem cobertura adicional. Aplique o corretor de cor com moderação e apenas onde necessário, escolhendo o tom conforme a profundidade do tom de pele e a variação específica de cor. Não cubra todo o rosto desnecessariamente com uma camada grossa. Aplique uma camada fina de pó onde for preciso reduzir o brilho ou fixar produtos cremosos. Para uma sessão, confira o efeito em uma foto de teste: o excesso de produto pode acentuar a textura e as linhas.",
+      "Aplique uma pequena quantidade de corretivo em uma área limitada de um esquema de treino, esfume as bordas e compare uma camada fina de pó com uma grossa. Descreva as diferenças sob iluminação direta e lateral.",
+      "Como usar o corretivo?",
+      [
+        "Localmente, na quantidade necessária, com bordas esfumadas",
+        "Em uma camada grossa obrigatória sobre todo o rosto",
+        "Apenas como substituto de todos os produtos de cuidados com a pele"
+      ],
+      0
+    ],
+    [
+      "Blush, contorno e iluminador",
+      "O contorno usa diferenças de luminosidade para criar profundidade visual, o iluminador destaca áreas pela luz refletida e o blush acrescenta um acento de cor. A localização depende do formato do rosto, da iluminação, do conceito criativo e das preferências pessoais. Não existe uma única disposição correta para todos. Pegue pouco produto de cada vez, esfume as bordas e verifique o rosto de frente e de lado. Produtos cintilantes podem aumentar o brilho na passarela ou sob flash; teste-os antes.",
+      "Marque três áreas em um esquema facial de papel: sombra ilustrativa, acento de cor e iluminação. Crie duas versões, um visual diurno suave e um visual de palco mais expressivo. Explique por que a localização difere.",
+      "O que determina a localização do contorno?",
+      [
+        "Uma disposição idêntica obrigatória para todos os rostos",
+        "Finalidade artística, características faciais e iluminação",
+        "Apenas o preço do produto"
+      ],
+      1
+    ],
+    [
+      "Maquiagem dos olhos e modelagem das sobrancelhas",
+      "Comece com o formato combinado e ferramentas limpas. Para um visual suave, use um tom neutro na pálpebra e outro mais profundo na parte externa, esfumando a transição. Modele as sobrancelhas conforme a direção natural de crescimento dos pelos e as orientações. Use apenas produtos destinados à área dos olhos. Não aplique cosméticos em olhos irritados nem use produtos pessoais de outra pessoa. Cílios postiços são opcionais: a cola e a aplicação devem seguir as instruções, e o procedimento deve ser interrompido se ocorrer uma reação desagradável.",
+      "Em um esquema dos olhos, desenhe uma transição suave entre dois tons e um formato de sobrancelha que acompanhe o crescimento dos pelos. Compare uma versão neutra com outra de maior contraste; explique qual convém mais a um retrato diurno.",
+      "Quais produtos podem ser usados perto dos olhos?",
+      [
+        "Qualquer tinta corporal",
+        "Qualquer glitter artesanal",
+        "Produtos destinados a essa área"
+      ],
+      2
+    ],
+    [
+      "Maquiagem labial e equilíbrio do visual",
+      "Primeiro avalie como a cor dos lábios combina com o restante da paleta. Se necessário, aplique um hidratante labial conhecido e retire delicadamente o excesso. Use lápis labial para definir o contorno e ajudar a manter a cor se o visual exigir. Aplique batom ou gloss com uma ferramenta limpa, transferindo o produto para uma paleta separada ao trabalhar com vários modelos. Um tom vivo pode ser um destaque independente, mas olhos e lábios expressivos também podem ser combinados quando a proposta criativa exigir.",
+      "Crie três versões em um esquema de lábios: neutra, fosca saturada e moderadamente brilhante. Combine cada uma com um exemplo de maquiagem dos olhos e identifique um cenário de sessão adequado.",
+      "Como escolher a intensidade da cor dos lábios?",
+      [
+        "Conforme o conceito geral, a paleta e as preferências do modelo",
+        "Sempre pela cor da bolsa",
+        "Escolhendo sempre um produto totalmente incolor"
+      ],
+      0
+    ],
+    [
+      "Maquiagem diurna, profissional e masculina natural",
+      "A maquiagem diurna e profissional costuma usar poucos produtos, preservar a textura natural e controlar o brilho indesejado. Para um visual masculino natural diante da câmera, podem ser usados correção localizada do tom, pó leve e arrumação das sobrancelhas com o consentimento do modelo. Essas técnicas servem a pessoas de qualquer gênero; as orientações, não o gênero, determinam a intensidade. Na presença de pelos faciais, evite acúmulo visível de base nos fios e confira a transição para o pescoço. Maquiagem não é requisito para uma aparência cuidada.",
+      "Crie dois esquemas de visual: retrato profissional diurno e sessão de catálogo masculina natural. Escolha o mínimo de produtos necessários, áreas de correção e critérios para um resultado natural.",
+      "O que mais importa na maquiagem natural para a câmera?",
+      [
+        "Cobertura total obrigatória da pele",
+        "Adequação às orientações e transições imperceptíveis",
+        "Os destaques mais intensos possíveis para todos"
+      ],
+      1
+    ],
+    [
+      "Maquiagem noturna, de passarela e para câmera",
+      "Um visual noturno pode incluir contrastes mais marcantes ou destaques expressivos. Coordene a maquiagem de passarela com o designer, a distância de observação, a iluminação e o conceito artístico. Planos próximos exigem esfumado cuidadoso; a iluminação de palco pode alterar a aparência das cores e dos pontos de luz. Não aplique automaticamente maquiagem mais pesada: primeiro confira em uma foto de teste nas condições reais. Prepare produtos individuais para retoques antes da entrada; não aplique produtos perto dos olhos com pressa ou em movimento.",
+      "Crie três visuais em um esquema facial de papel: noturno, passarela e plano próximo. Para cada um, indique o destaque principal, o nível de cobertura e um plano de verificação sob a iluminação adequada.",
+      "Como determinar a intensidade da maquiagem de passarela?",
+      [
+        "Dobrar sempre a quantidade de cosméticos",
+        "Depender exclusivamente da luz natural",
+        "Considerar o conceito, a iluminação e as fotos de teste"
+      ],
+      2
+    ],
+    [
+      "Finalização, remoção da maquiagem e prática final",
+      "Antes da sessão, verifique o visual sob a iluminação especificada, as bordas da base, a limpeza da linha dos cílios, o estado dos lábios e a visibilidade dos detalhes. Pergunte ao modelo sobre o conforto. Durante o desfile, retoque apenas as áreas necessárias com ferramentas limpas. Após o trabalho, remova os cosméticos com produto adequado conforme suas instruções, sem esfregar áreas sensíveis; limpe as ferramentas, descarte materiais de uso único e deixe o local limpo. Se uma reação for intensa ou persistente, suspenda o produto e procure assistência médica conforme necessário. Avalie técnica, higiene e adequação ao visual, não a aparência da pessoa.",
+      "Prepare um plano completo de maquiagem para catálogo ou desfile: orientações, ferramentas limpas, cinco etapas sequenciais, verificação da iluminação, retoques, remoção e limpeza. Execute-o em um esquema facial ou em si mesmo com produtos conhecidos. Identifique duas melhorias.",
+      "O que faz parte da finalização profissional do trabalho?",
+      [
+        "Verificação do visual, conforto do modelo, remoção segura e higiene",
+        "Apenas fotografar o resultado",
+        "Deixar ferramentas usadas para o próximo modelo"
+      ],
+      0
+    ]
+  ],
+  "groomingLessons": [
+    [
+      "Higiene diária e preparação profissional",
+      "A higiene pessoal favorece o conforto do modelo e da equipe durante o trabalho em contato próximo. Tome banho regularmente, troque roupas íntimas e demais peças após sujá-las ou realizar atividade intensa, e lave as mãos antes dos cuidados faciais e após usar o banheiro. Escolha o desodorante conforme a tolerância e as exigências do local; fragrâncias fortes podem afetar colegas sensíveis a aromas. Não disfarce sujeira com perfume. Se apresentar sintomas de doença contagiosa, avise o organizador e combine o reagendamento em vez de ocultar o risco à equipe.",
+      "Faça uma lista pessoal de preparação para a sessão: roupas limpas, roupa íntima reserva, produtos de cuidados pessoais, lenços e pente limpo. Decida o que fazer em casa e o que fazer imediatamente antes de sair.",
+      "O que mais importa ao se preparar para trabalhar com uma equipe?",
+      [
+        "Limpeza, conforto e respeito pelos demais",
+        "O perfume mais forte possível",
+        "Compartilhar itens de cuidados pessoais"
+      ],
+      0
+    ],
+    [
+      "Cuidados básicos com a pele do rosto",
+      "Uma rotina básica inclui limpeza suave, hidratação conforme necessário e proteção solar quando houver exposição à radiação ultravioleta. Escolha produtos conforme a tolerância, não apenas pelas promessas publicitárias. Não esfregue a pele até ficar vermelha nem introduza vários produtos ativos novos imediatamente antes de uma sessão importante. Consulte um dermatologista em caso de irritação persistente, erupções ou alterações dolorosas na pele. Textura normal, poros e características individuais não são deficiências profissionais de um modelo.",
+      "Anote suas rotinas habituais de manhã e à noite. Verifique a validade dos produtos e identifique os que causam desconforto. Faça um plano simples para o dia da sessão, sem introduzir procedimentos desconhecidos.",
+      "O que fazer se os cosméticos causarem irritação persistente?",
+      [
+        "Aplicar o produto com maior frequência",
+        "Suspender o produto suspeito e consultar um médico se necessário",
+        "Cobrir a irritação com maquiagem pesada e continuar"
+      ],
+      1
+    ],
+    [
+      "Proteção solar e trabalho ao ar livre",
+      "Em sessões externas, considere radiação ultravioleta, calor, frio, vento e duração do trabalho. Use sombra, roupas adequadas e protetor solar de amplo espectro com FPS 30 ou superior na pele exposta, conforme as instruções. Durante exposição prolongada ao sol, geralmente é necessário reaplicar aproximadamente a cada duas horas e após transpiração intensa ou natação, conforme o rótulo. Combine pausas e opções de proteção com o estilista. Não busque queimaduras solares ou bronzeamento em nome de um visual.",
+      "Planeje uma sessão externa de três horas: acesso à sombra, água potável, roupas para as pausas e reaplicação do protetor solar. Elabore uma alternativa para condições climáticas extremas.",
+      "Como organizar a proteção durante uma sessão longa ao sol?",
+      [
+        "Aplicar protetor solar uma vez para todo o dia",
+        "Evitar a sombra para se bronzear",
+        "Combinar protetor solar, sombra, roupas e reaplicação"
+      ],
+      2
+    ],
+    [
+      "Cuidados com o cabelo e o couro cabeludo",
+      "A frequência de lavagem depende do estado do couro cabeludo, tipo de cabelo, atividade e produtos utilizados. Aplique xampu principalmente no couro cabeludo e condicionador conforme as instruções e necessidades do cabelo. Desembarace suavemente, começando pelas áreas que minimizem a tensão e considerando a textura dos fios. Cabelos cacheados podem se beneficiar de técnicas diferentes das usadas em cabelos lisos. Não compartilhe pentes sem limpeza adequada. Consulte um especialista em caso de coceira persistente, dor ou lesões no couro cabeludo.",
+      "Prepare um kit pessoal de cuidados capilares. Compare as necessidades de dois tipos diferentes de cabelo usando as instruções dos produtos e planeje como preservar a textura natural durante uma sessão.",
+      "O que determina a frequência de lavagem do cabelo?",
+      [
+        "As necessidades do couro cabeludo e dos fios e o estilo de vida da pessoa",
+        "Uma regra universal para todos os modelos",
+        "Apenas o comprimento do cabelo"
+      ],
+      0
+    ],
+    [
+      "Penteados, proteção térmica e trabalho com o cabeleireiro",
+      "Antes de pentear, combine o resultado desejado, o estado do cabelo e os procedimentos permitidos. Ao usar secador, prancha ou modelador de cachos, escolha uma temperatura moderada adequada ao tipo de cabelo e siga as instruções do equipamento e do protetor térmico. Não toque a pele com ferramentas quentes nem use uma prancha comum em cabelos molhados. Evite penteados excessivamente apertados e tensão dolorosa prolongada. Cortes, coloração e outras mudanças substanciais exigem consentimento prévio e voluntário do modelo.",
+      "Elabore dois planos de penteado no papel: um visual neutro de casting e outro expressivo de passarela. Identifique os materiais necessários, alternativas seguras às ferramentas quentes e procedimentos que exigem acordo.",
+      "O que é necessário antes de mudar substancialmente o penteado de um modelo?",
+      [
+        "Apenas uma instrução verbal de qualquer funcionário",
+        "Consentimento prévio e voluntário do modelo",
+        "Nada, se a sessão já tiver começado"
+      ],
+      1
+    ],
+    [
+      "Cuidados com mãos, unhas e pés",
+      "Mãos limpas e unhas cuidadas são especialmente importantes em planos próximos publicitários. Combine comprimento e estilo das unhas conforme as orientações; unhas naturais, sem esmalte, também são aceitáveis. Não corte profundamente as cutículas nem use ferramentas com higiene inadequada. Não oculte alterações dolorosas ou suspeitas nas unhas com esmalte em vez de consultar um especialista. Para a passarela, verifique atritos nos pés e o conforto dos calçados, e prepare meias limpas e calçados de reserva.",
+      "Inspecione mãos, unhas e calçados. Prepare um kit seguro de cuidados e elabore dois visuais de unhas para diferentes trabalhos publicitários. Não realize procedimentos que possam provocar lesões.",
+      "O que fazer se os calçados causarem atrito nos pés antes de um desfile?",
+      [
+        "Ignorar a dor até o fim do evento",
+        "Escolher calçados ainda mais apertados",
+        "Informar o responsável e substituir ou ajustar os calçados com segurança"
+      ],
+      2
+    ],
+    [
+      "Higiene bucal e hálito fresco",
+      "Escove os dentes regularmente duas vezes por dia com creme dental com flúor e limpe entre eles por um método adequado. Em dias longos de trabalho, leve água potável e mantenha sua rotina alimentar habitual. Refrescantes de hálito não substituem a higiene diária nem o tratamento de problemas dentários. Não use misturas caseiras agressivas de clareamento para uma sessão urgente. Consulte um dentista em caso de mau hálito persistente, sangramento ou dor. A condição dentária não é motivo para humilhar ninguém.",
+      "Monte um kit pessoal compacto para um dia longo de trabalho e registre suas rotinas de higiene matinal e noturna. Considere onde usar materiais pessoais sem comprometer a limpeza do espaço de trabalho.",
+      "Qual é a base de uma higiene bucal sustentável?",
+      [
+        "Escovação regular, limpeza interdental e cuidados odontológicos necessários",
+        "Apenas mascar chiclete",
+        "Procedimentos agressivos de clareamento diariamente"
+      ],
+      0
+    ],
+    [
+      "Fragrâncias, cuidados corporais e respeito aos limites",
+      "Escolha produtos de cuidados corporais conforme a tolerância e as condições de trabalho. A fragrância deve ser moderada ou ausente se o local exigir um ambiente sem aromas. A remoção de pelos corporais é uma escolha pessoal; exigências específicas do visual devem ser discutidas antecipadamente, sem coerção. Não realize procedimentos desconhecidos e potencialmente lesivos imediatamente antes de uma sessão. Organize a troca de roupa e a aplicação de produtos corporais com privacidade e consentimento do modelo. Qualquer toque indesejado pode ser interrompido.",
+      "Considere duas situações: uma sessão em estúdio pequeno sem fragrâncias e uma prova de roupa que exige espaço privado. Elabore frases respeitosas para discutir as condições e recusar procedimentos indesejados.",
+      "Como combinar um procedimento de cuidados que afeta limites pessoais?",
+      [
+        "Presumir consentimento por padrão",
+        "Discutir as condições previamente e obter consentimento voluntário",
+        "Exigir a conclusão independentemente do desconforto"
+      ],
+      1
+    ],
+    [
+      "Sono, recuperação e alimentação durante o dia de trabalho",
+      "Sono adequado, refeições regulares habituais, água potável e pausas são importantes para um trabalho de qualidade. Um dia longo em pé exige oportunidades de descanso e, em clima quente, acesso a resfriamento e água. Não use inanição, desidratação, laxantes, diuréticos ou métodos extremos de alteração de peso para um casting. Discuta as condições de alimentação e descanso com o organizador; se ocorrer fraqueza pronunciada, tontura ou outros sintomas preocupantes, interrompa o trabalho e procure ajuda. A saúde não deve ser sacrificada pela aparência.",
+      "Faça um plano realista para o dia da sessão, incluindo refeições habituais, água, períodos de descanso e trajeto. Identifique quem avisar se sentir mal. Não estabeleça metas de perda de peso como parte do exercício.",
+      "Como se preparar para um dia longo de trabalho?",
+      [
+        "Restringir deliberadamente a ingestão de líquidos",
+        "Pular todas as refeições",
+        "Garantir sono adequado, refeições, água e pausas"
+      ],
+      2
+    ],
+    [
+      "Kit pessoal do modelo e preparação final",
+      "Divida a preparação em três etapas: na véspera, confirme as orientações, horários, condições e itens necessários; pela manhã, siga sua rotina conhecida de cuidados e verifique roupas e kit pessoal; no local, combine penteado, maquiagem, espaço para troca e pausas. O kit pode incluir pente limpo, produtos de higiene pessoal, água, roupas e calçados de reserva, lenços e materiais individuais. Não use medicamentos ou produtos de outras pessoas sem necessidade e orientações adequadas. Após o trabalho, remova a maquiagem, limpe os materiais, reabasteça o kit e descanse.",
+      "Crie uma lista para uma sessão de catálogo e um desfile externo. Divida-a em preparação em casa, itens da bolsa, ações no local e cuidados após o trabalho. Verifique se abrange privacidade, segurança, higiene e recuperação.",
+      "Como avaliar a preparação geral de um modelo?",
+      [
+        "Pelo cumprimento das orientações combinadas, higiene, conforto e segurança",
+        "Apenas pela aparência e pelo peso",
+        "Pela quantidade de cosméticos caros que possui"
       ],
       0
     ]
