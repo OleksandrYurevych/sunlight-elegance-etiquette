@@ -25,7 +25,13 @@
     "Задача": "Finalidade",
     "Посадка": "Caimento",
     "Комплект": "Conjunto",
-    "Проверка": "Verificação"
+    "Проверка": "Verificação",
+    "Модуль 4 · Цвет, ткани и аксессуары": "Módulo 4 · Cores, tecidos e acessórios",
+    "Цель: создавать согласованные палитры, выбирать материалы по свойствам и назначению, безопасно работать с украшениями и аксессуарами.": "Objetivo: criar paletas coordenadas, escolher materiais por suas propriedades e finalidade e manusear joias e acessórios com segurança.",
+    "Близкие": "Análogas",
+    "Контраст": "Contraste",
+    "Монохром": "Monocromático",
+    "Модуль 5 · Макияж": "Módulo 5 · Maquiagem"
   },
   "modules": [
     "Passarela e desfile",
@@ -281,6 +287,250 @@
         "Comentários específicos sobre pose, iluminação e orientações",
         "Julgamentos ofensivos sobre o corpo",
         "Uma exigência para violar limites combinados"
+      ],
+      0
+    ]
+  ],
+  "styleLessons": [
+    [
+      "Estilo pessoal e finalidade do conjunto",
+      "O estilo é um sistema de escolhas, não uma obrigação de seguir tendências. Comece pela finalidade: uso cotidiano, casting, reunião de negócios, desfile ou celebração. Considere o código de vestimenta, clima, movimento, preferências pessoais e orçamento. No trabalho de modelo, o conceito criativo combinado tem prioridade, mas não se sobrepõe à segurança nem aos limites pessoais.",
+      "Escolha três situações: um casting, uma reunião com cliente e um evento noturno. Para cada uma, liste os requisitos de roupa, calçado e conforto e dois conjuntos adequados com peças que já possui.",
+      "Por onde começa a escolha de um conjunto?",
+      [
+        "Identificando a finalidade e as condições",
+        "Comprando a marca mais cara",
+        "Copiando qualquer visual da moda"
+      ],
+      0
+    ],
+    [
+      "Caimento e medidas das roupas",
+      "Um bom caimento significa que o corte se adapta ao corpo e ao uso previsto da peça. Tire as medidas com uma fita flexível, sem apertá-la, e consulte a tabela de tamanhos do fabricante específico. Verifique as costuras dos ombros, a liberdade de movimento no peito e nos quadris, a posição do cós e o comprimento das mangas. Os tamanhos não são equivalentes entre marcas; escolha pelo caimento, não pelo número da etiqueta.",
+      "Meça o comprimento da manga, peito, cintura e quadris sobre roupas leves ou use as medidas de uma peça que vista bem. Compare com a tabela de uma marca. Verifique se consegue sentar, levantar os braços e caminhar confortavelmente.",
+      "O que mais importa ao escolher o tamanho?",
+      [
+        "Escolher sempre um tamanho menor",
+        "Caimento, liberdade de movimento e tabela do fabricante",
+        "Usar o tamanho de outra marca sem experimentar"
+      ],
+      1
+    ],
+    [
+      "Silhueta e proporções visuais",
+      "Silhueta é o contorno externo de um conjunto. Cortes retos, ajustados, volumosos e em linha A criam impressões distintas. O comprimento das peças externas, a linha da cintura, a posição dos bolsos e as divisões contrastantes alteram as proporções percebidas. Não existe um tipo de corpo ideal obrigatório: escolha o efeito que atende à proposta sem julgar o valor de uma pessoa pelo físico.",
+      "Compare dois conjuntos com comprimentos diferentes da camada externa e posições diferentes da cintura. Fotografe à mesma distância. Descreva como o contorno muda sem fazer julgamentos sobre o corpo.",
+      "O que é uma silhueta?",
+      [
+        "O nome de um tamanho de roupa",
+        "O preço do tecido",
+        "O contorno externo de um conjunto"
+      ],
+      2
+    ],
+    [
+      "Peças essenciais e guarda-roupa cápsula",
+      "Um guarda-roupa cápsula é um conjunto de peças que combinam entre si e atendem a necessidades específicas. Comece com cores neutras ou favoritas compatíveis, partes de baixo e de cima adequadas, uma camada adicional e calçados confortáveis. A quantidade depende do estilo de vida, da estação e do acesso à lavagem de roupas. Não é preciso comprar tudo de novo: examine primeiro o guarda-roupa existente.",
+      "Escolha duas partes de baixo, três partes de cima e uma camada adicional das roupas que possui. Monte pelo menos cinco combinações realmente utilizáveis e anote o que de fato falta.",
+      "Qual é a finalidade de um guarda-roupa cápsula?",
+      [
+        "Criar conjuntos compatíveis para as situações necessárias",
+        "Comprar peças idênticas de uma marca",
+        "Eliminar todas as cores vivas"
+      ],
+      0
+    ],
+    [
+      "Casual e smart casual",
+      "A roupa casual é descontraída, enquanto o smart casual combina conforto com uma aparência cuidada e apropriada. Exemplos incluem calças limpas ou jeans adequados, camisa, malha, blazer e calçados apropriados ao evento. Os padrões específicos dependem do organizador e da cultura; em caso de dúvida, esclareça as expectativas antecipadamente. Preste atenção ao estado dos tecidos, calçados e fechos.",
+      "Monte um conjunto casual e transforme-o em smart casual substituindo uma ou duas peças. Explique como o grau de formalidade mudou e por quê.",
+      "O que distingue o smart casual?",
+      [
+        "Um smoking obrigatório",
+        "Uma combinação de conforto descontraído e aparência cuidada e adequada",
+        "A ausência completa de regras"
+      ],
+      1
+    ],
+    [
+      "Códigos de vestimenta profissionais e formais",
+      "O business formal normalmente exige um conjunto mais estruturado e coordenado do que o business casual. Black tie e white tie indicam níveis distintos de formalidade noturna, não simplesmente roupas pretas ou brancas. Consulte sempre o convite e esclareça as exigências do anfitrião. Considere as normas culturais e alternativas equivalentes sem impor estereótipos de gênero.",
+      "Considere três convites fictícios: business casual, business formal e black tie. Descreva um conjunto adequado, os calçados e uma pergunta ao organizador que possa evitar erros.",
+      "Onde verificar as exigências de vestimenta formal?",
+      [
+        "Apenas nas redes sociais",
+        "Pela cor do logotipo do evento",
+        "No convite e com o organizador"
+      ],
+      2
+    ],
+    [
+      "Sobreposição de camadas e roupas sazonais",
+      "As camadas ajudam a adaptar a roupa à temperatura e alterar a silhueta. A camada de base proporciona conforto, a intermediária pode conservar calor e a externa protege do vento e da precipitação conforme necessário. Verifique se as camadas não restringem os movimentos nem criam dobras indesejadas. No calor, escolha materiais leves adequados e evite superaquecimento em nome da aparência.",
+      "Monte um conjunto para uma manhã fria e um dia mais quente. Inclua uma camada removível e verifique a liberdade de movimento em cada variação.",
+      "Qual é a principal finalidade das camadas sazonais?",
+      [
+        "Adaptar-se às condições e manter o conforto",
+        "Usar sempre três camadas grossas",
+        "Ocultar qualquer forma corporal"
+      ],
+      0
+    ],
+    [
+      "Calçados e coordenação do conjunto",
+      "Os calçados devem adequar-se à atividade, à superfície, ao código de vestimenta e ao formato do pé. Estabilidade e conforto são importantes ao ficar de pé ou caminhar por muito tempo; em uma sessão de fotos, combine o efeito visual com o estilista. Verifique solas, fechos e possíveis atritos. Não suporte dor por causa de um visual e leve calçados de reserva para desfiles longos.",
+      "Escolha calçados para um percurso a pé, um evento de negócios e uma sessão em estúdio. Verifique a estabilidade, a combinação com as roupas e a adequação de cada opção às condições.",
+      "Como escolher calçados para um evento longo?",
+      [
+        "Apenas pela altura do salto",
+        "Pelo conforto, estabilidade e exigências do evento",
+        "Pelo tamanho dos calçados de outra pessoa"
+      ],
+      1
+    ],
+    [
+      "Prova, preparação e cuidados com as roupas",
+      "Experimente o conjunto completo com os calçados previstos e camadas inferiores adequadas. Verifique o caimento em movimento, a opacidade sob a iluminação relevante, o estado das costuras, manchas e fechos. Leia a etiqueta de cuidados antes de tratar a peça; não aplique uma temperatura universal de lavagem ou passagem a todos os tecidos. Altere roupas de outras pessoas ou amostras de designers somente com autorização do responsável.",
+      "Prepare um conjunto para uma sessão: inspecione as costuras, teste os movimentos, limpe os calçados, leia a etiqueta de cuidados e liste materiais de reserva.",
+      "O que fazer antes de passar um tecido desconhecido?",
+      [
+        "Usar sempre a temperatura máxima",
+        "Ignorar os símbolos da etiqueta",
+        "Verificar as instruções de cuidados e a configuração adequada"
+      ],
+      2
+    ],
+    [
+      "Criação de um conjunto completo e avaliação do resultado",
+      "Monte o conjunto da finalidade aos detalhes: uso previsto, silhueta, caimento, cor, calçados, acessórios e praticidade. Um destaque expressivo costuma ajudar a manter a clareza visual, mas não é obrigatório. O modelo deve apresentar a roupa do cliente, não ofuscá-la com detalhes alheios à proposta. Baseie o feedback na adequação do conjunto às orientações, não na aparência da pessoa.",
+      "Crie dois conjuntos: um visual neutro para casting e um visual editorial expressivo. Explique cinco escolhas para cada um e verifique caimento, liberdade de movimento e adequação às orientações. Registre uma melhoria.",
+      "Quais critérios avaliam um conjunto profissional finalizado?",
+      [
+        "Adequação às orientações, caimento e coordenação dos detalhes",
+        "Apenas o preço da roupa",
+        "O peso da pessoa"
+      ],
+      0
+    ]
+  ],
+  "colorLessons": [
+    [
+      "Fundamentos da cor: matiz, luminosidade e saturação",
+      "A cor é descrita por matiz (como azul), luminosidade (quanto é clara ou escura) e saturação (intensidade da cor). Essas características atuam em conjunto nas roupas. Duas peças azuis podem diferir em luminosidade e saturação, criando contraste perceptível. Comece pela peça principal ou pelas orientações da sessão; as demais cores devem apoiar o efeito pretendido. Iluminação, textura e câmera alteram a percepção da cor.",
+      "Escolha três peças com o mesmo matiz, mas luminosidade ou saturação diferentes. Disponha-as sob luz natural difusa e descreva as diferenças. Depois compare sob iluminação artificial.",
+      "O que a saturação da cor descreve?",
+      [
+        "A intensidade de um matiz",
+        "O tamanho de uma peça",
+        "A temperatura de lavagem"
+      ],
+      0
+    ],
+    [
+      "Círculo cromático e combinações harmoniosas",
+      "O círculo cromático ajuda a planejar as relações entre matizes. No modelo didático artístico tradicional, cores vizinhas são análogas, opostas são complementares e três cores aproximadamente equidistantes formam uma tríade. Exemplos são azul e verde para uma paleta análoga, e azul e laranja para contraste. As posições dos matizes variam entre modelos cromáticos, portanto avalie amostras reais. A harmonia também depende da área relativa de cada cor, luminosidade, saturação e finalidade criativa.",
+      "Crie três paletas com roupas ou cartões de cor: análoga, contrastante e triádica. Escolha uma cor dominante e um destaque em cada uma. Compare qual convém a um catálogo discreto e qual a uma sessão expressiva.",
+      "Como se chamam as cores vizinhas no círculo cromático?",
+      [
+        "Acromáticas independentemente do matiz",
+        "Análogas",
+        "Necessariamente complementares"
+      ],
+      1
+    ],
+    [
+      "Paletas neutras e conjuntos monocromáticos",
+      "Branco, cinza e preto são cores acromáticas; bege, azul-marinho e alguns marrons são frequentemente usados como neutros práticos. Um conjunto monocromático se organiza em torno de um matiz com variações de luminosidade e saturação. Texturas diferentes ajudam a distinguir as camadas. Materiais brancos puros e muito escuros podem perder detalhes nas fotografias se a exposição for inadequada; confira o resultado com o fotógrafo.",
+      "Monte um conjunto neutro e outro monocromático com peças disponíveis. Fotografe-os sob iluminação idêntica e verifique se camadas, costuras e características essenciais são distinguíveis.",
+      "Em que se baseia um conjunto monocromático?",
+      [
+        "Em uma combinação obrigatória de três cores contrastantes",
+        "Apenas em roupas brancas",
+        "Em um matiz com variações permitidas"
+      ],
+      2
+    ],
+    [
+      "Destaques de cor e paletas pessoais",
+      "Um destaque é um detalhe perceptível que direciona a atenção: lenço, bolsa, calçado ou elemento da roupa. A proporção 60/30/10 pode orientar as cores dominante, secundária e de destaque, mas não é regra rígida. A cor próxima ao rosto influencia a impressão visual conforme a iluminação e a maquiagem. Comparar tecidos perto do rosto é mais útil do que afirmar categoricamente que determinado matiz é proibido para alguém. Escolha a paleta conforme as preferências pessoais e as orientações, sem tratar a pele ou a aparência como defeito.",
+      "Sob a mesma luz difusa, experimente dois matizes diferentes perto do rosto e adicione um destaque de cor. Verifique qual opção transmite melhor a atmosfera pretendida. Registre observações sem julgar a aparência.",
+      "Por que usar um destaque de cor?",
+      [
+        "Para direcionar a atenção e apoiar o conceito do conjunto",
+        "Para ocultar o rosto em todos os casos",
+        "Para tornar todos os elementos igualmente brilhantes"
+      ],
+      0
+    ],
+    [
+      "Fibras naturais e propriedades dos tecidos",
+      "O algodão geralmente absorve bem a umidade e é adequado a muitas roupas cotidianas; o linho é frequentemente escolhido para o calor, considerando sua tendência a amarrotar. A lã é usada em peças com diversos graus de isolamento térmico, enquanto a seda pode oferecer brilho característico e caimento fluido. As propriedades dependem não apenas da fibra, mas também da trama, densidade, acabamento e composição da mistura. Não identifique a composição pela aparência ou por testes domésticos perigosos: leia a etiqueta.",
+      "Encontre três peças com composições de fibras declaradas diferentes. Compare densidade, flexibilidade, textura e instruções de cuidados. Anote a estação e o tipo de sessão adequados a cada peça.",
+      "O que verificar para determinar a composição do tecido?",
+      [
+        "Apenas sua cor",
+        "A etiqueta de composição das fibras da peça",
+        "O cheiro do tecido quando incendiado"
+      ],
+      1
+    ],
+    [
+      "Fibras regeneradas e sintéticas",
+      "Viscose, modal e liocel são fibras derivadas de celulose processada; poliéster, poliamida e elastano são fibras sintéticas comuns. O elastano costuma ser adicionado para aumentar a elasticidade, enquanto o poliéster pode oferecer retenção da forma e secagem rápida, embora as propriedades dependam da construção do tecido. Tecidos mistos combinam qualidades diferentes. Não presuma que qualquer material sintético ou natural seja automaticamente melhor: considere conforto, finalidade, durabilidade e instruções de cuidados.",
+      "Compare as etiquetas de duas peças de tecidos mistos. Verifique suavemente a elasticidade sem danificar o tecido e considere se as peças são adequadas ao movimento na passarela. Não estique amostras de designers sem autorização.",
+      "Por que o elastano costuma ser adicionado?",
+      [
+        "Para garantir impermeabilidade",
+        "Para tornar o tecido mais pesado em todos os casos",
+        "Para aumentar a elasticidade da peça"
+      ],
+      2
+    ],
+    [
+      "Textura, caimento e comportamento do tecido diante da câmera",
+      "A textura é a superfície percebida do tecido, enquanto o caimento descreve como ele forma dobras sob o próprio peso. Superfícies foscas e brilhantes refletem a luz de modos diferentes; tecidos densos podem manter a forma, enquanto tecidos fluidos podem realçar o movimento. Padrões finos repetidos às vezes geram moiré em fotografias digitais. Verifique o tecido em movimento e em uma foto de teste, especialmente sob luz intensa ou com padrões contrastantes. Não exponha materiais à umidade ou calor excessivo sem acordo.",
+      "Escolha uma peça fosca, uma brilhante e outra de caimento suave. Fotografe cada uma sob iluminação idêntica, em pose estática e com pequeno movimento. Compare reflexos, dobras e visibilidade dos detalhes.",
+      "Como identificar reflexos indesejados ou moiré?",
+      [
+        "Fazer uma foto de teste nas condições da sessão",
+        "Avaliar apenas o preço do tecido",
+        "Verificar apenas o tamanho da etiqueta"
+      ],
+      0
+    ],
+    [
+      "Joias e coordenação de escala",
+      "Brincos, anéis, relógios, pulseiras e colares devem apoiar a composição sem interferir no movimento ou na apresentação da roupa. Escolha escala e posição conforme as orientações: uma joia grande pode ser o tema principal, enquanto uma peça minimalista pode complementar o conjunto. Verifique fechos, contato com a pele e risco de prender no tecido. Se as joias pertencerem ao cliente, combine prova, fixação, inventário e devolução. Retire a peça se provocar irritação cutânea.",
+      "Crie duas versões do mesmo conjunto: uma com uma peça de destaque e outra com várias peças pequenas. Verifique a visibilidade da gola e dos fechos e a liberdade de movimento; decida qual convém a um catálogo de roupas e qual à publicidade de joias.",
+      "O que é importante verificar antes de usar joias na passarela?",
+      [
+        "Apenas o custo",
+        "Fechos, segurança e adequação às orientações",
+        "Que todas as peças tenham o mesmo tamanho"
+      ],
+      1
+    ],
+    [
+      "Bolsas, cintos, lenços e acessórios de cabeça",
+      "Os acessórios têm funções práticas ou de composição. Um cinto pode definir a cintura, um lenço acrescentar cor e textura, uma bolsa apoiar a finalidade do conjunto e um acessório de cabeça completar a silhueta. Durante um desfile, a posição dos acessórios deve permitir que o público veja o item anunciado sem restringir o movimento. Não aperte cintos ou lenços a ponto de causar desconforto; verifique os fechos e combine a posição com o estilista.",
+      "Escolha dois conjuntos de acessórios para a mesma roupa: um para reunião de negócios e outro para sessão editorial. Faça uma caminhada de teste e uma fotografia. Identifique quais acessórios realmente apoiam a finalidade.",
+      "Como avaliar se um acessório é apropriado?",
+      [
+        "Pelo número de logotipos",
+        "Exigindo que todos os materiais sejam iguais",
+        "Pela função, segurança e adequação ao conjunto"
+      ],
+      2
+    ],
+    [
+      "Estilização final: paleta, texturas e acessórios",
+      "Trabalhe em sequência: leia as orientações, escolha a peça principal, determine a paleta, verifique os materiais, adicione acessórios adequados e faça uma foto de teste. Considere condições do evento, contexto cultural, ações permitidas e orçamento. Antes de um desfile, verifique a integridade do conjunto e os fechos; após a sessão, devolva os pertences de outras pessoas nas condições combinadas. Explique as escolhas com critérios profissionais, sem julgamentos sobre o corpo do modelo.",
+      "Crie dois conjuntos com peças disponíveis: um para catálogo discreto e outro para imagem de moda expressiva. Para cada um, monte uma paleta, registre a composição de dois tecidos, escolha um acessório e explique sua função. Confira o resultado em movimento e em uma fotografia.",
+      "O que faz parte da verificação final de um conjunto?",
+      [
+        "Adequação às orientações, cor, textura, segurança e foto de teste",
+        "Apenas a quantidade de acessórios",
+        "Apenas a reputação das marcas"
       ],
       0
     ]
