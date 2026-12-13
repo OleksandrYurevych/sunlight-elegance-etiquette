@@ -1,0 +1,384 @@
+{
+  "version": 1,
+  "language": "no",
+  "modules": [
+    "Catwalk og modellgang",
+    "Fotoposering og ansiktsuttrykk",
+    "Stil og garderobe",
+    "Farger, tekstiler og tilbehør",
+    "Sminke",
+    "Personlig pleie og hygiene",
+    "Arbeid ved fotografering",
+    "Portefølje og castinger",
+    "Profesjonell etikette",
+    "Sikkerhet og kontrakter",
+    "Arbeid ved motevisninger",
+    "Avsluttende praktisk trening"
+  ],
+  "lessons": [
+    [
+      "Kroppsholdning og nøytral ståstilling",
+      "Stå stødig med føttene omtrent i hoftebreddes avstand og knærne uten å låse dem. Strekk deg forsiktig opp gjennom issen, slapp av i skuldrene og hold haken parallelt med gulvet. Ikke svai overdrevent i korsryggen eller trekk inn magen så mye at det blir ubehagelig. Holdningen skal gjøre det mulig å puste og bevege seg fritt.",
+      "Hold en nøytral ståstilling foran et speil i 20 sekunder, ta deretter fem vanlige skritt og gå tilbake til stillingen. Gjenta tre ganger. Stopp hvis du opplever smerte.",
+      "Hva er grunnlaget for en stabil ståstilling?",
+      [
+        "Avslappede skuldre og stabil støtte",
+        "Overdrevet svai i korsryggen",
+        "Helt låste knær"
+      ],
+      0
+    ],
+    [
+      "Grunnleggende catwalkgang",
+      "Begynn med komfortable sko på et plant, sklisikkert gulv. Se fremover, bruk naturlig skrittlengde og overfør vekten jevnt. Føttene kan nærme seg midtlinjen, men trenger ikke krysse den: stabilitet er viktigere enn den visuelle effekten. Armbevegelsene avhenger av regissørens instruksjoner.",
+      "Marker en rett linje på gulvet. Gå 5–6 meter langs linjen tre ganger i et behagelig tempo. Film deg selv forfra og vurder stabiliteten.",
+      "Hva er viktigst når du lærer catwalkgang?",
+      [
+        "Lengst mulige skritt",
+        "Stabilitet og jevn vektoverføring",
+        "Alltid å krysse føttene"
+      ],
+      1
+    ],
+    [
+      "Rytme og tempo",
+      "Tempoet på visningen bestemmes av musikken, regissøren og avstanden mellom deltakerne. Øv først uten musikk og deretter til en jevn rytme. Ikke øk farten for å ta igjen en annen deltaker: hold trygg avstand og tilpass tempoet gradvis.",
+      "Gå samme strekning i to behagelige hastigheter. Noter hvilket tempo som gir mest jevn gange.",
+      "Hvordan bør du tilpasse tempoet under en visning?",
+      [
+        "Øke farten brått",
+        "Bare se på føttene",
+        "Gradvis, med trygg avstand"
+      ],
+      2
+    ],
+    [
+      "Armer, skuldre og blikk",
+      "La armene bevege seg naturlig eller hold dem i stillingen som uttrykket krever. Unngå spente håndledd og knyttede never med mindre de inngår i den kunstneriske instruksen. Rett blikket mot et valgt punkt samtidig som du er oppmerksom på hindringer i sidesynet.",
+      "Film to gangsekvenser: én med naturlige armbevegelser og én med armene avslappet langs sidene. Sammenlign spenningen i skuldrene.",
+      "Hvor bør du rette blikket?",
+      [
+        "Fremover, samtidig som du er oppmerksom på omgivelsene",
+        "Hele tiden mot gulvet",
+        "Bare mot tilskuerne på siden"
+      ],
+      0
+    ],
+    [
+      "Stopp og avsluttende positur",
+      "Forkort skrittene gradvis før markeringen, overfør vekten til et stabilt underlag og innta den angitte posituren. Ikke lås knærne eller hold pusten. Posituren skal vise klærne uten å kreve smertefull svai. Avtal varigheten med regissøren.",
+      "Marker endepunktet. Gå dit, stopp i to sekunder og gå ut av posituren. Gjenta fem ganger i komfortable sko.",
+      "Hva bestemmer den avsluttende posituren?",
+      [
+        "Obligatorisk dyp svai",
+        "Visningens instruksjoner, klærne og stabiliteten",
+        "Et lengst mulig stopp"
+      ],
+      1
+    ],
+    [
+      "Vendinger og retningsendringer",
+      "Senk farten før vendingen, sørg for stabilt fotfeste og ta et skritt i den nye retningen. Ikke vri kneet over en stillestående fot. Lær vendinger i hæler først når du kan utføre dem sikkert i flate sko.",
+      "Utfør tre langsomme vendinger på 90 og 180 grader i hver retning, med tilstrekkelig fri plass.",
+      "Hva er den sikrere måten å lære en vending på?",
+      [
+        "Med maksimal hastighet",
+        "Med en kraftig vridning av kneet",
+        "Langsomt, ved å ta skritt og kontrollere støtten"
+      ],
+      2
+    ],
+    [
+      "Sko og hæler",
+      "Skoene skal passe, holde foten sikkert og ha hele såler. Begynn med flate eller lave, stabile sko. Høyere hæler er valgfritt. Kontroller underlaget og hindringer; stopp og bytt sko hvis du opplever smerte eller ustabilitet.",
+      "Undersøk såler og lukkinger og ta noen skritt nær en stabil støtte. Ikke gå videre til mer krevende sko hvis du mister balansen.",
+      "Når kan du gjøre øvelsen mer krevende?",
+      [
+        "Når grunnleggende gange er stabil og smertefri",
+        "Selv om skoene glir",
+        "Umiddelbart, med de høyeste hælene"
+      ],
+      0
+    ],
+    [
+      "Fall på catwalken",
+      "Hvis du faller, går sikkerheten foran videre visning. Ikke hopp automatisk opp. Vurder tilstanden din; etter slag mot hodet, sterke smerter, svimmelhet, mistanke om nakkeskade eller manglende evne til å belaste kroppen skal du ikke prøve å fortsette, men tilkalle hjelp. Hvis det ikke er tegn på skade og du føler deg stabil, reis deg rolig, om nødvendig med hjelp fra personalet, og følg instruksjonene deres. Ikke øv på tilsiktede fall.",
+      "Øv uten å falle på et muntlig scenario: stopp, vurder tilstanden din, be om hjelp og informer ansvarlig person. Diskuter hvor personalet på stedet befinner seg.",
+      "Hva bør du gjøre først etter et fall?",
+      [
+        "Hoppe opp umiddelbart",
+        "Vurdere tilstanden og tilkalle hjelp ved behov",
+        "Skjule smerten og fullføre visningen"
+      ],
+      1
+    ],
+    [
+      "Problemer med klær og rekvisitter",
+      "Kontroller lukkinger, faldlengde og bevegelsesfrihet før du går inn. Hvis klærne setter seg fast, ikke trekk hardt i dem: stopp og løsne dem forsiktig eller be personalet om hjelp. Ved fare for fall eller uønsket avdekking av kroppen, stopp gangen og følg avtalt signal.",
+      "Øv i vanlige, trygge klær på å stoppe og signalisere etter hjelp. Diskuter med en partner hvordan du forlater catwalken hvis en sko går i stykker.",
+      "Hva bør du gjøre hvis falden setter seg fast?",
+      [
+        "Fortsette å gå med makt",
+        "Ignorere hindringen",
+        "Stoppe og fjerne hindringen trygt eller be om hjelp"
+      ],
+      2
+    ],
+    [
+      "Fullstendig catwalkprøve",
+      "Avtal rute, markeringer, intervaller, tempo, positur og utgang til backstage. Gå først ruten uten tilskuere. Etter opptaket vurderer du holdning, rytme, stabilitet, vendinger og presentasjon av plagget. Ikke vurder kroppen etter vekt eller høyde, men vurder ferdighetene du har lært.",
+      "Gjennomfør hele gangen i komfortable sko: start, gange, stopp, positur, vending og utgang. Dokumenter resultatet og velg to ferdigheter å forbedre.",
+      "Hva vurderes i den avsluttende prøven?",
+      [
+        "Bevegelseskontroll, sikkerhet og gjennomføring av oppdraget",
+        "Deltakerens vekt og høyde",
+        "Bare ganghastigheten"
+      ],
+      0
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Kamera, vinkel og avstand",
+      "Kameravinkelen bestemmer hvilke flater av ansiktet og klærne som er synlige, mens avstanden påvirker perspektivet. Ved fotografering svært nær kan nesen og kroppsdeler nærmere kameraet virke større. For et nøytralt portrett, begynn med kameraet omtrent i øyehøyde og på tilstrekkelig avstand; beskjær etter at avstanden er valgt. Bruk høye og lave vinkler bevisst etter oppdraget, ikke som en universell metode for å endre utseendet.",
+      "Plasser telefonen på en stabil støtte. Ta tre portretter med samme uttrykk: i øyehøyde, litt høyere og litt lavere. Sammenlign to kameraavstander uten å bedømme utseendet som godt eller dårlig. Noter endringer i perspektiv og synlighet av klær.",
+      "Hva endrer først og fremst ansiktsperspektivet?",
+      [
+        "Avstanden mellom kamera og modell",
+        "Bakgrunnsfargen",
+        "Filnavnet"
+      ],
+      0
+    ],
+    [
+      "Grunnleggende helkroppspositurer",
+      "Begynn med stabil ståstilling, myke knær og fri pust. Overfør noe av vekten til ett ben slik at det andre kan brukes til et lite skritt eller en naturlig vending. Overkroppens stilling avhenger av plagget: en frontal stilling viser symmetrien, mens en trekvartsvending viser volumet. Ikke innta smertefulle stillinger for et fotografi.",
+      "Ta tre helkroppsbilder: forfra, med overkroppen vridd i trekvartsstilling og med et lite skritt fremover. Sammenlign synligheten av plaggets silhuett og balansen.",
+      "Hvordan bør du velge en positur for en kleskatalog?",
+      [
+        "Alltid svaie så mye som mulig",
+        "Ta hensyn til plaggets synlighet, oppdraget og stabiliteten",
+        "Alltid stå på ett ben"
+      ],
+      1
+    ],
+    [
+      "Armer, hender og samspill med klær",
+      "Hendene skal støtte komposisjonen: berør lett en lomme, et jakkeslag eller et belte, eller la dem hvile naturlig langs sidene. Unngå å presse sammen huden, spenne fingrene for mye eller dekke viktige plaggdetaljer. Avtal plassering av hendene med fotografen og stylisten; ikke trekk i ømfintlig stoff uten tillatelse.",
+      "Prøv tre håndstillinger i samme positur: avslappet ned, lett berøring av et jakkeslag og én hånd nær en lomme. Sammenlign synligheten av tilbehør, hender og viktige plaggdetaljer.",
+      "Hva bør du kontrollere når du poserer med hendene?",
+      [
+        "Bare antallet fingre i bildet",
+        "At hendene alltid er helt skjult",
+        "At hendene er avslappet og ikke dekker viktige detaljer"
+      ],
+      2
+    ],
+    [
+      "Hodets, nakkens og hakens stilling",
+      "Hold nakken komfortabel. En liten endring i hodevinkelen påvirker kjevelinjen og lysfordelingen. Vend deg først mot kameraet, deretter litt mot lyskilden. Ikke overstrekk nakken eller len hodet bakover lenge. Ta hensyn til kragen, smykkene og stemningen i bildet.",
+      "Ta fem portretter: rett frem, litt til høyre, litt til venstre, haken litt høyere og litt lavere. Sammenlign lys og kragens synlighet; utelat stillinger som gir ubehag.",
+      "Hvordan kan du trygt endre hodets stilling?",
+      [
+        "Med små, behagelige bevegelser uten spenning",
+        "Ved å lene hodet brått bakover",
+        "Ved å strekke nakken så langt som mulig"
+      ],
+      0
+    ],
+    [
+      "Blikk og øyeretning",
+      "Blikket kan rettes direkte inn i objektivet, mot et valgt punkt utenfor bildet eller mot en gjenstand du samhandler med. Direkte øyekontakt skaper forbindelse med betrakteren, mens et blikk til siden kan bidra til å fortelle en historie. Avtal blikkpunktet før fotograferingen; ikke se direkte inn i en kraftig lyskilde og ta pauser hvis øynene blir slitne.",
+      "Velg tre punkter: objektivet, en gjenstand nær det og et punkt til siden. Ta tre bilder med samme positur og endre bare blikket. Beskriv stemningen i hvert bilde.",
+      "Hvordan bør blikkretningen velges?",
+      [
+        "Alltid se inn i objektivet",
+        "Etter bildeoppdraget og fotografens veiledning",
+        "Alltid se direkte inn i lampen"
+      ],
+      1
+    ],
+    [
+      "Ansiktsuttrykk og følelsesmessige uttrykk",
+      "Et nøytralt uttrykk begynner med å slappe av i kjeven og pannen. For et smil, bruk en naturlig følelsesmessig impuls uten å holde smilet til du blir sliten. Redaksjonell fotografering kan kreve ro, besluttsomhet, glede eller ettertenksomhet. Gå gradvis mellom uttrykkene og unngå overdrivelse med mindre det kunstneriske oppdraget krever det.",
+      "Ta fire portretter: nøytralt, med et lite smil, selvsikkert og ettertenksomt. Slapp av i ansiktet mellom bildene. Velg en bildetekst som formidler hver stemning.",
+      "Hvordan bør du gå mellom ansiktsuttrykk?",
+      [
+        "Spenn ansiktsmusklene kraftig",
+        "Aldri slappe av mellom bildene",
+        "Gradvis, med avslapning mellom opptakene"
+      ],
+      2
+    ],
+    [
+      "Sittende positurer og støttende gjenstander",
+      "Sørg for at stolen, benken eller en annen gjenstand er stabil og beregnet på å bære vekt. Sett deg kontrollert, gi føttene støtte og hold ryggen komfortabel. Varier overkroppens rotasjon og armstillingen mens du kontrollerer folder og plaggets synlighet. Ikke len deg mot skjør dekor eller klatre opp på møbler uten tillatelse.",
+      "Prøv tre varianter på en stabil stol: rett frem, litt vendt og med en underarm hvilende på låret. Kontroller hvordan ben- og armstillingene påvirker plaggets synlighet.",
+      "Hva bør du gjøre før du bruker en rekvisitt?",
+      [
+        "Kontrollere stabiliteten og avtale bruken",
+        "Stå oppå den for en effektfull positur",
+        "Anta at alle gjenstander er trygge"
+      ],
+      0
+    ],
+    [
+      "Dynamisk posering",
+      "Et dynamisk bilde kan skapes med et lite skritt, en jevn vending, en armbevegelse eller stoff i bevegelse. Avtal fotograferingsøyeblikket og bevegelsens grenser. Begynn langsomt; ikke løp på glatt gulv eller hopp uten forberedelse. En bevegelse som kan gjentas, hjelper fotografen med å fange riktig øyeblikk.",
+      "Ta fem langsomme skritt på et fritt område og stopp ved samme punkt. Spill inn en kort video eller bildeserie. Finn fasen der plagget er mest synlig samtidig som bevegelsen er kontrollert.",
+      "Hva bidrar til et dynamisk bilde som kan gjentas?",
+      [
+        "Uforutsigbare, brå bevegelser",
+        "En avtalt rute og kontrollert tempo",
+        "Bevegelse uten hensyn til plassen"
+      ],
+      1
+    ],
+    [
+      "Belysning, skygger og presentasjon av klær",
+      "Mykt, diffust lys reduserer harde skygger, mens retningsbestemt lys fremhever form og tekstur. Ved å vende kroppen eller ansiktet i forhold til lyset kan du vise eller skjule en plaggdetalj. Diskuter ønsket effekt med fotografen; ikke juster utstyret selv. Vær oppmerksom på kabler, stativer og varmt utstyr.",
+      "Ta tre bilder i diffust dagslys nær et vindu: vendt mot vinduet, sidelengs og på skrå. Sammenlign skygger og stoffets synlighet. Ikke se direkte på solen.",
+      "Hva bestemmer modellens plassering i forhold til lyset?",
+      [
+        "Bare skofargen",
+        "En fast regel om alltid å vende seg bort fra vinduet",
+        "Fotograferingsoppdraget, skyggene og detaljenes synlighet"
+      ],
+      2
+    ],
+    [
+      "Testfotografering og profesjonell tilbakemelding",
+      "Avtal før fotograferingen formålet med bildene, klær, akseptable positurer, publisering og grenser for samhandling. Endre én detalj i posituren om gangen slik at resultatene kan sammenlignes. Vurder deretter tekniske kriterier: skarphet, komposisjon, samsvar med oppdraget, plaggets synlighet og naturlig bevegelse. Avslå oppgaver som overskrider avtalte grenser.",
+      "Lag en miniserie med seks bilder: portrett, trekvart, helkropp, sittende, dynamisk og en plaggdetalj. Velg tre etter tekniske kriterier og noter to konkrete mål for neste økt. Ikke publiser andres bilder uten samtykke.",
+      "Hva regnes som konstruktiv tilbakemelding?",
+      [
+        "Konkrete kommentarer om positur, belysning og oppdrag",
+        "Fornærmende vurderinger av kroppen",
+        "Et krav om å overskride avtalte grenser"
+      ],
+      0
+    ]
+  ],
+  "styleLessons": [
+    [
+      "Personlig stil og antrekkets formål",
+      "Stil er et system av valg, ikke en plikt til å følge trender. Begynn med formålet: hverdagsklær, casting, forretningsmøte, motevisning eller feiring. Ta hensyn til kleskode, klima, bevegelse, personlige preferanser og budsjett. I modellarbeid har det avtalte kreative konseptet prioritet, men det går ikke foran sikkerhet eller personlige grenser.",
+      "Velg tre situasjoner: casting, kundemøte og kveldsarrangement. Noter for hver situasjon krav til klær, sko og komfort samt to passende antrekk med plagg du allerede eier.",
+      "Hvor begynner valget av antrekk?",
+      [
+        "Med å fastslå formålet og forholdene",
+        "Med å kjøpe det dyreste merket",
+        "Med å kopiere et vilkårlig moteriktig uttrykk"
+      ],
+      0
+    ],
+    [
+      "Passform og mål",
+      "God passform betyr at plaggets snitt passer kroppen og tiltenkt bruk. Ta mål med et mykt målebånd uten å stramme det og bruk størrelsestabellen til den aktuelle produsenten. Kontroller skuldersømmer, bevegelsesfrihet rundt bryst og hofter, linningens plassering og ermelengde. Størrelser er ikke like på tvers av merker; velg klær etter passform fremfor tallet på etiketten.",
+      "Mål ermelengde, bryst, midje og hofter over lette klær eller bruk målene til et plagg som passer godt. Sammenlign med ett merkes størrelsestabell. Kontroller om du kan sitte, løfte armene og gå komfortabelt.",
+      "Hva er viktigst når du velger størrelse?",
+      [
+        "Alltid å velge en mindre størrelse",
+        "Passform, bevegelsesfrihet og produsentens størrelsestabell",
+        "Å bruke størrelsen til et annet merke uten å prøve"
+      ],
+      1
+    ],
+    [
+      "Silhuett og visuelle proporsjoner",
+      "En silhuett er antrekkets ytre kontur. Rette, tettsittende, voluminøse og A-formede snitt gir ulike inntrykk. Lengden på ytterplagget, midjelinjen, lommenes plassering og kontrastgrenser endrer de oppfattede proporsjonene. Det finnes ingen obligatorisk ideell kroppstype: velg effekten som passer oppdraget uten å bedømme en persons verdi etter kroppsbygning.",
+      "Sammenlign to antrekk med ulike lengder på ytterlaget og ulik plassering av midjelinjen. Fotografer dem fra samme avstand. Beskriv hvordan konturen endres uten å bedømme kroppen.",
+      "Hva er en silhuett?",
+      [
+        "Navnet på en klesstørrelse",
+        "Prisen på stoffet",
+        "Antrekkets ytre kontur"
+      ],
+      2
+    ],
+    [
+      "Basisplagg og kapselgarderobe",
+      "En kapselgarderobe er en samling plagg som fungerer sammen og dekker bestemte behov. Begynn med nøytrale eller foretrukne farger som passer sammen, passende under- og overdeler, ett ekstra lag og komfortable sko. Antallet plagg avhenger av livsstil, årstid og tilgang til vaskemuligheter. Du trenger ikke kjøpe alt nytt: gjennomgå først garderoben du allerede har.",
+      "Velg to underdeler, tre overdeler og ett ekstra lag fra din egen garderobe. Sett sammen minst fem kombinasjoner som faktisk kan brukes, og noter hva som virkelig mangler.",
+      "Hva er formålet med en kapselgarderobe?",
+      [
+        "Å skape kombinerbare antrekk til situasjonene du trenger dem for",
+        "Å kjøpe identiske plagg fra ett merke",
+        "Å utelukke alle sterke farger"
+      ],
+      0
+    ],
+    [
+      "Casual og smart casual",
+      "Casual er avslappet klesstil, mens smart casual kombinerer komfort med et velstelt og gjennomtenkt uttrykk. Eksempler er rene bukser eller passende jeans, skjorte, strikkeplagg, blazer og sko tilpasset arrangementet. Spesifikke krav avhenger av arrangør og kultur; ved tvil bør forventningene avklares på forhånd. Vær oppmerksom på tilstanden til stoff, sko og lukkinger.",
+      "Sett sammen et casual antrekk og gjør det til smart casual ved å bytte ett eller to plagg. Forklar hvordan graden av formalitet endret seg og hvorfor.",
+      "Hva kjennetegner smart casual?",
+      [
+        "Obligatorisk smoking",
+        "En kombinasjon av avslappet komfort og et velstelt, passende uttrykk",
+        "Fullstendig fravær av regler"
+      ],
+      1
+    ],
+    [
+      "Forretningsmessige og formelle kleskoder",
+      "Business formal krever vanligvis et mer strukturert og samordnet antrekk enn business casual. Black tie og white tie angir ulike nivåer av formell kveldskledning, ikke bare svarte eller hvite klær. Les alltid invitasjonen og avklar vertens krav. Ta hensyn til kulturelle normer og likeverdige alternativer uten å påtvinge kjønnsstereotypier.",
+      "Vurder tre fiktive invitasjoner: business casual, business formal og black tie. Beskriv passende antrekk, sko og ett spørsmål til arrangøren som kan forebygge feil.",
+      "Hvor bør du kontrollere kravene til formelle klær?",
+      [
+        "Bare på sosiale medier",
+        "Ut fra fargen på arrangementets logo",
+        "I invitasjonen og hos arrangøren"
+      ],
+      2
+    ],
+    [
+      "Lag på lag og sesongtilpassede klær",
+      "Lag gjør det lettere å tilpasse klærne til temperaturen og endrer silhuetten. Et basislag gir komfort, et mellomlag kan holde på varmen, og et ytterlag beskytter ved behov mot vind og nedbør. Kontroller at lagene ikke begrenser bevegelse eller skaper uønskede folder. Velg egnede lette materialer i varmt vær og unngå overoppheting for utseendets skyld.",
+      "Sett sammen et antrekk for en kjølig morgen og en varmere dag. Inkluder et lag som kan tas av, og kontroller bevegelsesfriheten i hver variant.",
+      "Hva er hovedformålet med sesongtilpasset lagdeling?",
+      [
+        "Å tilpasse seg forholdene og bevare komforten",
+        "Alltid å bruke tre tykke lag",
+        "Å skjule alle kroppsformer"
+      ],
+      0
+    ],
+    [
+      "Sko og samordning av antrekket",
+      "Sko skal passe aktiviteten, underlaget, kleskoden og fotens form. Stabilitet og komfort er viktig ved langvarig ståing eller gange; avtal den visuelle effekten med stylisten ved fotografering. Kontroller såler, lukkinger og mulig gnaging. Ikke uthold smerte for et antrekks skyld, og ta med reservesko til lange visninger.",
+      "Velg sko for en gangrute, et forretningsarrangement og en studiofotografering. Kontroller stabilitet, samordning med antrekket og egnethet for forholdene i hvert alternativ.",
+      "Hvordan bør du velge sko til et langt arrangement?",
+      [
+        "Bare etter hælhøyde",
+        "Etter komfort, stabilitet og arrangementets krav",
+        "Etter skostørrelsen til en annen person"
+      ],
+      1
+    ],
+    [
+      "Prøving, forberedelse og pleie av klær",
+      "Prøv hele antrekket med de tiltenkte skoene og egnede underlag. Kontroller passform i bevegelse, om plagget er ugjennomsiktig i aktuell belysning, sømmenes tilstand, flekker og lukkinger. Les vaskeanvisningen før behandling; ikke bruk én universell vaske- eller stryketemperatur for alle stoffer. Endre andres klær eller designerens prøveplagg bare med ansvarlig persons tillatelse.",
+      "Forbered ett antrekk til fotografering: undersøk sømmene, test bevegelse, rengjør skoene, les vaskeanvisningen og lag en liste over reserveutstyr.",
+      "Hva bør du gjøre før du stryker et ukjent stoff?",
+      [
+        "Alltid bruke høyeste temperatur",
+        "Ignorere symbolene på etiketten",
+        "Kontrollere pleieanvisningen og egnet innstilling"
+      ],
+      2
+    ],
+    [
+      "Å sette sammen et komplett antrekk og vurdere resultatet",
+      "Bygg antrekket fra formål til detaljer: tiltenkt bruk, silhuett, passform, farge, sko, tilbehør og praktisk funksjon. Ett uttrykksfullt aksentpunkt bidrar ofte til visuell tydelighet, men er ikke obligatorisk. Modellen skal fremheve kundens plagg fremfor å overskygge det med uvedkommende detaljer. Tilbakemeldinger skal handle om antrekkets samsvar med oppdraget, ikke om personens utseende.",
+      "Lag to antrekk: et nøytralt castinguttrykk og et uttrykksfullt redaksjonelt uttrykk. Forklar fem valg for hvert og kontroller passform, bevegelsesfrihet og egnethet for oppdraget. Noter én forbedring.",
+      "Hvilke kriterier brukes til å vurdere et ferdig profesjonelt antrekk?",
+      [
+        "Egnethet for oppdraget, passform og samordning av detaljer",
+        "Bare prisen på klærne",
+        "Personens vekt"
+      ],
+      0
+    ]
+  ]
+}
