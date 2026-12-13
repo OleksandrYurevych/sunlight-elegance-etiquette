@@ -1148,5 +1148,249 @@
       ],
       0
     ]
+  ],
+  "etiquetteLessons": [
+    [
+      "Etykieta zawodowa i rola modela",
+      "Etykieta zawodowa to przewidywalne, pełne szacunku i odpowiedzialne zachowanie, które pomaga zespołowi wykonywać uzgodnioną pracę. Model reprezentuje nie tylko siebie, lecz także koncepcję twórczą klienta w granicach umowy. Przywitaj się z zespołem, ustal nazwisko osoby odpowiedzialnej, przestrzegaj uzgodnionych zasad planu i szanuj pracę każdego uczestnika niezależnie od stanowiska. Uprzejmość nie oznacza bezwarunkowego posłuszeństwa: model może odmówić zadania niebezpiecznego, poniżającego lub nieuzgodnionego. Lepiej przyznać się do błędu i zaproponować konkretną poprawkę, niż go ukrywać.",
+      "Sformułuj pięć zasad zachowania podczas pierwszego dnia pracy. Odegraj poznanie koordynatora, wyjaśnianie zadania i spokojne zgłoszenie własnego błędu.",
+      "Co stanowi podstawę etykiety zawodowej?",
+      [
+        "Odpowiedzialność, szacunek i przestrzeganie uzgodnionych warunków",
+        "Bezwarunkowe podporządkowanie wszystkim wymaganiom",
+        "Okazywanie wyższości nad współpracownikami"
+      ],
+      0
+    ],
+    [
+      "Kultura wypowiedzi, powitania i przedstawianie się",
+      "Mów zrozumiale, dobieraj ton do sytuacji i używaj preferowanej przez rozmówcę formy zwracania się do niego. Przy poznawaniu nowych osób przedstaw siebie i swoją rolę, jeśli jest to potrzebne. Nie przerywaj, nie wyśmiewaj akcentu ani błędów. Unikaj nadmiernej poufałości i nieproszonych uwag o wyglądzie. Uścisk dłoni, pocałunek w policzek i inne powitania z kontaktem fizycznym zależą od kultury i osobistej zgody; neutralne powitanie słowne jest właściwe, gdy preferencje nie są znane. W obcym języku poproś o powtórzenie lub tłumaczenie.",
+      "Nagraj trzy autoprezentacje: przed klientem, nowym zespołem zdjęciowym i na międzynarodowym wydarzeniu. Sprawdź jasność, długość i pełen szacunku ton.",
+      "Jak przywitać osobę, której preferencji nie znasz?",
+      [
+        "Natychmiast ją objąć",
+        "Zacząć od neutralnego, uprzejmego powitania",
+        "Wymagać przestrzegania własnych zwyczajów"
+      ],
+      1
+    ],
+    [
+      "Korespondencja biznesowa i potwierdzanie ustaleń",
+      "Pisz wiadomości z jasnym tematem, krótkim kontekstem i konkretną prośbą. Potwierdzaj datę, strefę czasową przy pracy zdalnej, adres, kontakt do koordynatora, uzgodnione zadania i dostępność. Istotne zmiany warunków zapisuj na piśmie ustalonym kanałem. Nie wysyłaj ponawianych wiadomości co minutę; w pilnych sprawach korzystaj z wyznaczonego sposobu kontaktu. Nie ujawniaj prywatnych kontaktów współpracowników ani poufnych informacji projektu. Jeśli nie możesz przyjąć zaproszenia, odmów uprzejmie bez wymyślania powodów.",
+      "Napisz trzy krótkie wiadomości: potwierdzenie udziału, wyjaśnienie niezrozumiałego wymagania i informację o opóźnieniu. Uwzględnij potrzebne szczegóły bez ujawniania danych prywatnych.",
+      "Jak najlepiej dokumentować istotne zmiany warunków?",
+      [
+        "Wyłącznie przez pogłoski od współpracowników",
+        "W ogóle ich nie dokumentować",
+        "Pisemnie przez uzgodniony kanał zawodowy"
+      ],
+      2
+    ],
+    [
+      "Punktualność i zarządzanie czasem pracy",
+      "Punktualność oznacza gotowość o uzgodnionej porze, a nie tylko dotarcie do budynku. Ustal godzinę przybycia i czas przeznaczony na przymiarkę lub przygotowania. Planuj dojazd z zapasem i wcześnie zgłaszaj opóźnienie. Nie zobowiązuj się do dwóch kolidujących czasowo projektów; uwzględnij dojazd, przebieranie i odpoczynek. Przy zmianie grafiku ustal nowe warunki, długość pracy i dostępność przerw. Szacunek dla harmonogramu nie wyklucza bezpiecznego odpoczynku i posiłków.",
+      "Sporządź harmonogram dwóch fikcyjnych projektów w jednym dniu z dojazdem i przygotowaniem. Znajdź konflikt godzin i napisz odpowiednią wiadomość proponującą nowy grafik.",
+      "Co zrobić, gdy przewidujesz spóźnienie?",
+      [
+        "Jak najwcześniej uprzedzić odpowiedzialną osobę i podać realistyczną godzinę przybycia",
+        "Nie odpowiadać aż do przybycia",
+        "Obwinić współpracowników bez wyjaśniania okoliczności"
+      ],
+      0
+    ],
+    [
+      "Komunikacja z klientem, projektantem i fotografem",
+      "Najpierw ustal rolę rozmówcy i uzgodniony cel pracy. Klient określa wymagany rezultat, projektant i stylista sposób prezentacji produktu, fotograf lub reżyser kieruje inscenizacją w ramach projektu. Jeśli polecenia są sprzeczne, poproś odpowiedzialną osobę o uzgodnienie rozwiązania. Udzielaj informacji zwrotnej o faktach: np. dół ubrania ogranicza krok lub kąt zasłania produkt. Nie obiecuj rezultatów za innych specjalistów. Zachowuj szacunek, ale też prawo do wyjaśniania granic zadania i odmowy nieuzgodnionych działań.",
+      "Odegraj sytuację, w której projektant prosi o długi krok, a fotograf o statyczną pozę. Sformułuj pytanie do koordynatora i zaproponuj kolejne wykonanie obu zadań.",
+      "Jak postąpić przy sprzecznych poleceniach specjalistów?",
+      [
+        "Wybrać polecenie najbardziej znanej osoby",
+        "Poprosić o uzgodnienie wspólnego rozwiązania",
+        "Zignorować oba zadania"
+      ],
+      1
+    ],
+    [
+      "Konstruktywna informacja zwrotna i rozwiązywanie konfliktów",
+      "Oddzielaj obserwowalne działanie od oceny osoby. Zdanie „w kolejnym ujęciu potrzebne jest wolniejsze zatrzymanie” jest bardziej użyteczne niż obelgi. Wysłuchaj uwagi, wyjaśnij oczekiwany rezultat i w razie potrzeby powtórz zadanie. W sporze opisz konkretny problem, skutki i możliwe rozwiązanie. Nie odpowiadaj groźbami ani publicznym poniżaniem. Przy nękaniu, zagrożeniu lub dyskryminacji bezpieczeństwo jest ważniejsze od pojednania: przerwij kontakt, zwróć się do odpowiedzialnej osoby lub po zewnętrzną pomoc i zachowaj informacje dotyczące sytuacji, jeśli jest to bezpieczne.",
+      "Przekształć trzy ostre wypowiedzi w konkretne uwagi o wykonaniu zadania. Przygotuj spokojną odpowiedź na konstruktywną krytykę i osobne zdanie do przerwania niedopuszczalnego zachowania.",
+      "Jak wygląda konstruktywna informacja zwrotna?",
+      [
+        "Obrażanie wyglądu osoby",
+        "Grożenie utratą pracy za każde pytanie",
+        "Konkretna uwaga o działaniu i jasne kryterium poprawy"
+      ],
+      2
+    ],
+    [
+      "Wydarzenia towarzyskie, prezentacje i networking",
+      "Przed wydarzeniem ustal format, dress code, zasady dostępu i fotografowania. Przedstaw się, okaż zainteresowanie zawodową działalnością rozmówcy i nie zamieniaj każdej rozmowy w uporczywą prośbę o pracę. Nie monopolizuj uwagi gości; kończ rozmowy uprzejmie. Wymiana kontaktów musi być dobrowolna. Na prezentacjach szanuj program, występujących i zasady fotografowania. Picie alkoholu nie jest obowiązkiem zawodowym; można odmówić bez wyjaśnienia. Nie rozpowszechniaj plotek ani prywatnych informacji.",
+      "Przygotuj krótkie przedstawienie na prezentację mody, dwa neutralne pytania zawodowe i uprzejme zakończenie rozmowy. Przećwicz wymianę kontaktów za zgodą.",
+      "Jak prawidłowo wymieniać kontakty zawodowe?",
+      [
+        "Zapytać, czy wymiana kontaktów jest dogodna, i uszanować odmowę",
+        "Sfotografować cudzy telefon bez zgody",
+        "Żądać prywatnego numeru od każdego gościa"
+      ],
+      0
+    ],
+    [
+      "Komunikacja międzykulturowa i inkluzywność",
+      "Formy zwracania się, dystans, gesty, ubiór i gościnność mogą różnić się między krajami, społecznościami i osobami. Nie przypisuj preferencji na podstawie pochodzenia, religii ani wyglądu. Poznaj zasady konkretnego miejsca, ustal wymowę imion i używaj pełnych szacunku form zwracania się. Przy barierze językowej mów jasno, sprawdzaj zrozumienie i w razie potrzeby korzystaj z tłumacza. Uwzględniaj dostępność przestrzeni i uzgodnione potrzeby współpracowników bez publicznych przypuszczeń o ich zdrowiu.",
+      "Przeanalizuj fikcyjną międzynarodową sesję, której uczestnicy mówią różnymi językami i preferują różne powitania. Zaproponuj neutralne rozpoczęcie, tłumaczenie poleceń i sposób sprawdzania zrozumienia.",
+      "Jak poznać preferowaną formę zwracania się do osoby?",
+      [
+        "Zgadnąć według narodowości",
+        "Uprzejmie zapytać tę osobę",
+        "Użyć poniżającego przezwiska"
+      ],
+      1
+    ],
+    [
+      "Media społecznościowe, poufność i reputacja",
+      "Oddzielaj treści prywatne od zawodowych na tyle, na ile jest to wygodne i bezpieczne. Przed publikacją zdjęć zza kulis, materiałów kolekcji, twarzy współpracowników lub produktu komercyjnego sprawdź zgodę i ograniczenia czasowe. Podawaj autorstwo zgodnie z ustaleniami. Nie publikuj dokumentów roboczych, kontaktów ani lokalizacji prywatnego planu bez pozwolenia. Nie kupuj fałszywych opinii ani nie deklaruj nieistniejącej współpracy. Popraw błędną publikację i w razie potrzeby powiadom zainteresowanych; usunięcie wpisu nie gwarantuje zniknięcia wszystkich kopii.",
+      "Opracuj trzy ćwiczeniowe publikacje: dozwoloną zapowiedź projektu, podziękowanie dla zespołu i aktualizację portfolio. W każdej określ, czyjej zgody potrzeba, co pominąć i kiedy można publikować.",
+      "Co zrobić przed publikacją poufnych zdjęć zza kulis?",
+      [
+        "Opublikować je przed konkurencją",
+        "Ukryć nazwisko fotografa i opublikować",
+        "Sprawdzić zgody, terminy i ograniczenia projektu"
+      ],
+      2
+    ],
+    [
+      "Praktyka końcowa: zawodowy dzień pracy",
+      "Reputacja zawodowa wynika z konsekwentnego przygotowania, jasnej komunikacji, realizacji uzgodnionych zadań, szacunku dla granic, dbałości o materiały i właściwego zakończenia projektu. Przed dniem pracy sprawdź brief, grafik, kontakty i kompletność rzeczy; na planie wyjaśniaj zmiany i przestrzegaj zasad bezpieczeństwa; po pracy oddaj rekwizyty, ustal rozliczenia i dopuszczalność publikacji. Nie obiecuj gwarantowanych wyników castingu czy kampanii. Oceniaj pracę według obserwowalnych umiejętności, nie popularności lub wyglądu.",
+      "Zasymuluj cały dzień: potwierdzenie zlecenia, poznanie zespołu, otrzymanie zadania, uzgodnienie zmiany, informację zwrotną i zakończenie. Sporządź listę dziesięciu działań i oceń jasność komunikacji, rzetelność i szacunek dla granic.",
+      "Co świadczy o trwałej reputacji zawodowej?",
+      [
+        "Rzetelne dotrzymywanie ustaleń, szacunek i odpowiedzialna komunikacja",
+        "Liczba obserwujących niezależnie od zachowania",
+        "Gotowość do spełnienia wszystkich wymagań"
+      ],
+      0
+    ]
+  ],
+  "safetyLessons": [
+    [
+      "Weryfikacja klienta i bezpieczeństwo przed pracą",
+      "Przed przyjęciem projektu ustal, kto jest klientem, pośrednikiem i osobą odpowiedzialną na planie. Zweryfikuj kontakty niezależnym oficjalnym kanałem, ustal adres, rodzaj pracy, wynagrodzenie, skład zespołu i warunki przebierania. Nie polegaj na obietnicach gwarantowanej kariery ani atrakcyjnym koncie. Przy nieznanym miejscu zaplanuj transport, możliwość samodzielnego opuszczenia obiektu i kontakt z zaufaną osobą. Nie wysyłaj haseł, kodów bankowych ani dokumentów niezweryfikowanemu odbiorcy. Jeśli organizator odmawia wyjaśnienia istotnych warunków, rozsądnie jest odrzucić ofertę.",
+      "Przeanalizuj fikcyjne zaproszenie na sesję z nieznanego konta. Sporządź listę sześciu sprawdzeń, pytań do organizatora i warunków odmowy spotkania.",
+      "Co zrobić przed przyjęciem oferty nieznanego klienta?",
+      [
+        "Niezależnie sprawdzić organizację, kontakty i warunki pracy",
+        "Przelać pieniądze na dowód zaangażowania",
+        "Wysłać wszystkie dokumenty przed ustaleniem warunków"
+      ],
+      0
+    ],
+    [
+      "Umowa modelingowa: strony, przedmiot i zobowiązania",
+      "Umowa powinna wyjaśniać, kto ją zawiera, jakie usługi i wyniki są oczekiwane, kiedy i gdzie odbywa się praca, jakie są obowiązki stron, wynagrodzenie i warunki zakończenia. Rozróżniaj umowę agencyjną i umowę konkretnego projektu; status prawny modela i wymagania dokumentacyjne zależą od kraju oraz faktycznych relacji. Przeczytaj załączniki, nie podpisuj pustych pól i nie przyjmuj niejasnych zapisów pod presją. Poproś o kopię końcowego tekstu i czas na zapoznanie się. Przy znaczących zobowiązaniach lub niejasnej umowie skonsultuj się z niezależnym lokalnym prawnikiem. Lekcja uczy czytania umów, nie zastępuje porady prawnej.",
+      "W fikcyjnej umowie znajdź osiem elementów: strony, przedmiot, miejsce, terminy, wynagrodzenie, prawa użycia zdjęć, odwołanie i rozwiązywanie sporów. Wskaż braki i przygotuj pytania.",
+      "Co zrobić, jeśli warunki umowy są niezrozumiałe?",
+      [
+        "Podpisać bez czytania załączników",
+        "Poprosić o wyjaśnienia i czas na sprawdzenie przed podpisem",
+        "Polegać wyłącznie na ustnych obietnicach"
+      ],
+      1
+    ],
+    [
+      "Wynagrodzenie, prowizje i wydatki zawodowe",
+      "Ustal kwotę, walutę, jednostkę rozliczenia (godzina, zmiana lub projekt), termin i sposób zapłaty, nadgodziny, transport i inne uzgodnione koszty. Prowizja agencji powinna być przejrzysta: procent, podstawa naliczania i osoba dokonująca potrącenia. Ustal możliwe podatki i obowiązkowe opłaty; zasady zależą od jurysdykcji i statusu pracownika. Odróżniaj zapłatę za sesję od ewentualnej osobnej opłaty za wykorzystanie materiału. Nie uznawaj obiecanej kwoty za dochód netto przed ustaleniem potrąceń. Żądanie natychmiastowej zaliczki za gwarantowaną pracę jest poważnym powodem do niezależnej weryfikacji.",
+      "Oblicz przykład: wynagrodzenie 500 jednostek, prowizja 20% całej kwoty, uzgodnione koszty bez zwrotu 30. Przed podatkami i pozostałymi potrąceniami zostaje 370. Zapisz warunki potrzebne do ustalenia ostatecznej sumy.",
+      "Jakie informacje są potrzebne do oceny wynagrodzenia?",
+      [
+        "Tylko reklamowana kwota",
+        "Liczba obserwujących agencję",
+        "Stawka, prowizja, wydatki, terminy zapłaty i stosowne potrącenia"
+      ],
+      2
+    ],
+    [
+      "Prawa do zdjęć, filmów i wizerunku",
+      "Prawo autorskie do fotografii i zgoda na wykorzystanie wizerunku modela to odrębne kwestie. Uprawnionego do zdjęcia określają właściwe przepisy i ustalenia, a zgoda modela na wykorzystanie wizerunku może być udokumentowana osobno. Nie zakładaj, że udział w sesji automatycznie daje prawo do publikowania cudzych zdjęć w portfolio lub umożliwia klientowi dowolne wykorzystanie twarzy. Ustal dopuszczalne sposoby użycia, media, terytorium, czas, cel komercyjny, modyfikacje i zgody na publikację. Przy spornym lub niejasnym zapisie skorzystaj z niezależnej porady prawnej.",
+      "Sporządź tabelę dla zdjęcia reklamowego: strona internetowa, media społecznościowe, druk, reklama zewnętrzna i portfolio. W każdym wierszu zaznacz zgody i ograniczenia do sprawdzenia.",
+      "Czy udział w sesji automatycznie daje prawa autorskie do zdjęcia?",
+      [
+        "Nie, uprawnionego i dozwolone użycie ustala się oddzielnie",
+        "Tak, przy każdej sesji",
+        "Tak, gdy model znajduje się w środku kadru"
+      ],
+      0
+    ],
+    [
+      "Licencje, wyłączność i cyfrowe kopie wizerunku",
+      "Licencja określa dozwolone użycie materiału, a wyłączność może ograniczać pracę dla konkurencji. Sprawdź kategorie produktów, okres, terytorium, wyjątki i wynagrodzenie za ograniczenia. Osobno omawiaj retusz, cyfrowe repliki, obrazy syntetyczne, klonowanie głosu, trenowanie systemów AI na materiałach i przekazywanie plików osobom trzecim. Nie traktuj zgody na zwykłą sesję reklamową jako automatycznej zgody na takie użycie. Poproś o jasne warunki nowych celów, czasu przechowywania i możliwości zakończenia przyszłego użycia; skutki prawne zależą od umowy i właściwych przepisów.",
+      "Porównaj dwie fikcyjne oferty: ograniczoną trzymiesięczną kampanię i bezterminowe wykorzystanie cyfrowego wizerunku. Zapisz różnice ryzyka oraz pytania o terytorium, cele, przekazywanie, wynagrodzenie i zakończenie.",
+      "Co ustalić przed zgodą na cyfrową replikę?",
+      [
+        "Tylko rozdzielczość ekranu",
+        "Cele, okres, dozwolone sposoby użycia, przekazywanie i wynagrodzenie",
+        "Tylko kolor odzieży na oryginalnym zdjęciu"
+      ],
+      1
+    ],
+    [
+      "Odwołanie, zmiana terminu i dokumentowanie wykonanej pracy",
+      "Z góry uzgodnij skutki odwołania i zmiany terminu: okres powiadomienia, możliwą rekompensatę, zwrot wydatków, rezerwację dat i sposób zmiany grafiku. Nie zakładaj jednej zasady rekompensaty we wszystkich krajach i umowach. Zapisuj faktyczny czas pracy, uzgodnione zmiany i wydatki, przechowując dowody bezpiecznie. Przy sporze o zapłatę wyślij spokojne pisemne zapytanie z odniesieniem do ustaleń. Nie podpisuj potwierdzenia otrzymania pieniędzy, których nie otrzymano. Przy nierozwiązanym sporze sprawdź lokalne legalne środki ochrony.",
+      "Przeanalizuj sytuację: klient przekłada sesję po zakupie biletu. Przygotuj listę dokumentów, pytań i krótką neutralną wiadomość o zmianie terminu i zwrocie kosztów.",
+      "Co pomaga potwierdzić wykonaną pracę i uzgodnione zmiany?",
+      [
+        "Wyłącznie ustne pogłoski",
+        "Usunięcie całej korespondencji",
+        "Ustalenia, ewidencja czasu i dowody dotyczące projektu"
+      ],
+      2
+    ],
+    [
+      "Zgoda, granice osobiste i niedopuszczalne zachowanie",
+      "Przed pracą uzgodnij ubranie, pozy, dotyk, przebieranie i treść ujęć. Zgoda na jedno działanie nie oznacza zgody na inne; każdą zmianę omów wcześniej. Przy niechcianym dotyku, groźbach, przymusie lub nękaniu przerwij interakcję i w miarę możliwości przejdź w bezpieczne miejsce. Skontaktuj się z koordynatorem, zaufaną osobą lub właściwymi lokalnymi służbami; przy bezpośrednim zagrożeniu użyj lokalnego numeru alarmowego. Nie wymagaj od poszkodowanej osoby samodzielnej konfrontacji ze sprawcą. Skutki przerwania pracy i prawa do powstałych materiałów należy rozpatrywać oddzielnie według właściwych zasad.",
+      "Opracuj trzy zdania do sytuacji zawodowych: wyjaśnienie granic, odmowa nieuzgodnionej pozy i prośba o przerwanie niechcianego dotyku. Opisz bezpieczny plan opuszczenia planu bez odgrywania fizycznej konfrontacji.",
+      "Co zrobić przy próbie zmuszenia modela do nieuzgodnionej czynności?",
+      [
+        "Przerwać kontakt, przejść w bezpieczne miejsce i poszukać pomocy",
+        "Znieść to dla utrzymania kontraktu",
+        "Uznać zgodę za automatycznie udzieloną"
+      ],
+      0
+    ],
+    [
+      "Ochrona niepełnoletnich modeli",
+      "Udział niepełnoletnich wymaga szczególnej ochrony. Ograniczenia wieku, pozwolenia, dopuszczalne godziny pracy, opieka, przerwy i pozostałe obowiązki zależą od prawa danego kraju. Organizator i przedstawiciel ustawowy powinni wcześniej sprawdzić legalność i bezpieczeństwo projektu oraz zrozumiałość warunków dla dziecka. Nie wysyłaj intymnych materiałów, nie zgadzaj się na tajne spotkania bez zaufanej dorosłej osoby i nie ukrywaj przed nią wymagań organizatora. Uczestnik ma prawo zgłaszać dyskomfort i otrzymać pomoc; zgoda dorosłego nie usprawiedliwia działań niebezpiecznych lub wykorzystujących.",
+      "Przygotuj listę kontrolną dla przedstawiciela ustawowego: weryfikacja klienta, wymogi lokalne, treść projektu, opieka, prywatne przebieranie, odpoczynek, kontakt i zgody na publikację.",
+      "Co jest potrzebne przy organizacji pracy niepełnoletniego modela?",
+      [
+        "Tajne spotkanie bez opieki",
+        "Sprawdzenie lokalnych wymogów i wzmocniona ochrona z udziałem przedstawiciela ustawowego",
+        "Rezygnacja z przerw dla harmonogramu"
+      ],
+      1
+    ],
+    [
+      "Oszustwa, dane osobowe i bezpieczeństwo cyfrowe",
+      "Oszukańcza oferta może podszywać się pod prawdziwą agencję, obiecywać kontrakt za pilny przelew, żądać kodów lub kierować na fałszywą stronę. Weryfikuj adresy stron i nadawców niezależnie od otrzymanych linków; włącz uwierzytelnianie wieloskładnikowe kont zawodowych i stosuj unikalne hasła. Przekazuj tylko niezbędne dane sprawdzonymi kanałami, nie zamieszczaj dokumentów w publicznym portfolio. Przy podejrzeniu oszustwa przerwij przelewy, skontaktuj się z bankiem lub platformą przez oficjalne kontakty i w razie potrzeby zgłoś sprawę właściwym organom. Zachowaj odpowiednie wiadomości, jeśli jest to bezpieczne.",
+      "Przeanalizuj fikcyjny e-mail obiecujący kontrakt po zapłacie i wpisaniu kodu SMS. Wskaż sygnały ryzyka, kroki niezależnej weryfikacji i działania po już wykonanym przelewie. Nie otwieraj podejrzanych linków.",
+      "Co zrobić, gdy nieznany rekruter prosi o kod z bankowego SMS-a?",
+      [
+        "Podać kod po obietnicy pracy",
+        "Opublikować go w publicznej grupie",
+        "Nie podawać kodu i zweryfikować ofertę oficjalnym kanałem"
+      ],
+      2
+    ],
+    [
+      "Końcowy przegląd umowy i plan ochrony interesów",
+      "Przed przyjęciem projektu sprawdź tożsamość stron, opis pracy, granice, miejsce, grafik, wynagrodzenie, wydatki, prawa do materiałów, wyłączność, odwołanie i rozstrzyganie sporów. Osobno oceń zagrożenia dla zdrowia, prywatności i cyfrowego wizerunku. Ustal, które postanowienia wynikają z lokalnego prawa, a które ustalają strony; nie wyciągaj uniwersalnych wniosków bez sprawdzenia. Przy istotnej zmianie warunków poproś o pisemne uzgodnienie. Przy bezpośrednim zagrożeniu bezpieczeństwo jest ważniejsze od negocjacji. Przechowuj dokumenty i kontakty pomocowe, a przy ważnych kwestiach prawnych korzystaj z kwalifikowanego specjalisty.",
+      "Przeanalizuj przykładową umowę reklamową: jednodniowa praca, stała stawka, brak terminu użycia wizerunku i wyłączność bez określenia konkurencji. Znajdź luki, przygotuj sześć pytań i wskaż warunki do wyjaśnienia przed podpisem.",
+      "Jakie podejście jest najbardziej profesjonalne przed podpisaniem umowy?",
+      [
+        "Sprawdzić istotne warunki, ryzyko i właściwe przepisy oraz wyjaśnić luki",
+        "Zgodzić się na wszystko dla pierwszego projektu",
+        "Kierować się wyłącznie obiecaną kwotą"
+      ],
+      0
+    ]
   ]
 }
