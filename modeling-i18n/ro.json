@@ -660,5 +660,249 @@
       ],
       0
     ]
+  ],
+  "makeupLessons": [
+    [
+      "Pregătirea pielii înainte de machiaj",
+      "Înainte de lucru stabilește aspectul dorit, ingredientele, reacțiile cunoscute și limitele modelului. Spală mâinile, curăță delicat pielea cu un produs familiar, aplică hidratarea potrivită și așteaptă absorbția. Baza de machiaj este opțională și nu înlocuiește îngrijirea. Nu experimenta tratamente agresive noi înaintea ședinței. Nu aplica machiaj pe zone lezate sau iritate fără recomandare de specialitate. Dacă apare usturime, întrerupe utilizarea.",
+      "Pe fața proprie sau o fișă de machiaj planifică pregătirea pentru o ședință de zi. Verifică etichetele și termenele; separă etapele necesare de cele opționale.",
+      "Cum pregătești pielea?",
+      [
+        "Curățare blândă, hidratare adecvată și mâini curate",
+        "Exfoliere intensivă obligatorie înainte de defilare",
+        "Aplicarea simultană a tuturor produselor noi"
+      ],
+      0
+    ],
+    [
+      "Instrumente, post de lucru și igienă",
+      "Împarte suprafața în zonă curată și zonă pentru instrumente folosite. Curăță pensulele și instrumentele reutilizabile între modele conform instrucțiunilor și regulilor profesionale. Folosește aplicatoare de unică folosință pentru mascara și buze, fără a reintroduce aplicatorul folosit în recipientul comun. Prelevează cremele cu spatulă curată pe paletă separată. Nu împărți produsele personale pentru ochi și nu folosi cosmetice cu miros sau consistență schimbată. Lucrează cu acordul modelului.",
+      "Pregătește suprafața curată, locul instrumentelor folosite și ordonează pensulele. Demonstrează pe paletă prelevarea cremei fără a atinge din nou recipientul cu instrumentul folosit.",
+      "Cum folosești mascara comună mai sigur?",
+      [
+        "O periuță pentru toți",
+        "Un aplicator nou de unică folosință fără reintroducere",
+        "Ștergerea aplicatorului folosit și reintroducerea lui"
+      ],
+      1
+    ],
+    [
+      "Fond de ten și alegerea nuanței",
+      "Fondul de ten uniformizează vizual culoarea pielii fără a trebui să ascundă întreaga textură naturală. Alege nuanța ținând cont de față, gât și pielea expusă; verifică trecerea în lumină neutră. Subtonul și luminozitatea sunt distincte. Aplică puțin produs în straturi fine din centru spre exterior, estompând marginile. Acoperirea depinde de brief și preferințe. Evită linia vizibilă la mandibulă.",
+      "Pe pielea proprie dacă produsul este deja tolerat sau pe o fișă, compară două nuanțe apropiate. Aplică mostre fine la aceeași lumină și estompează marginile.",
+      "Unde verifici trecerea fondului de ten?",
+      [
+        "Doar pe capac",
+        "Doar pe dosul mâinii",
+        "La trecerea dintre față și gât în lumină adecvată"
+      ],
+      2
+    ],
+    [
+      "Corector, corecție cromatică și fixare",
+      "Folosește corector local când trebuie acoperire suplimentară. Aplică produse corectoare colorate cu măsură, ținând cont de profunzimea tonului pielii și diferența concretă de culoare. Nu acoperi inutil toată fața cu strat gros. Aplică pudră fină unde trebuie redus luciul sau fixate cremele. Verifică prin fotografie de probă: excesul poate accentua textura și pliurile.",
+      "Pe o fișă aplică local puțin corector, estompează și compară strat subțire cu strat gros de pudră. Descrie diferențele în lumină frontală și laterală.",
+      "Cum folosești corectorul?",
+      [
+        "Local, în cantitatea necesară, cu margini estompate",
+        "Obligatoriu în strat gros pe toată fața",
+        "Doar pentru a înlocui toate produsele de îngrijire"
+      ],
+      0
+    ],
+    [
+      "Fard de obraz, contur și iluminator",
+      "Conturul creează profunzime prin diferențe de luminozitate, iluminatorul evidențiază prin reflexie, iar fardul adaugă culoare. Poziția depinde de trăsături, lumină, concept și preferințe; nu există o schemă universală. Ia puțin produs, estompează și verifică din față și profil. Produsele strălucitoare pot amplifica reflexiile la reflectoare sau bliț; testează-le înainte.",
+      "Pe o fișă de hârtie marchează umbra, culoarea și lumina. Creează un machiaj delicat de zi și unul scenic mai expresiv. Explică diferențele.",
+      "Ce determină amplasarea conturului?",
+      [
+        "O schemă identică obligatorie",
+        "Scopul artistic, trăsăturile și iluminarea",
+        "Doar prețul produsului"
+      ],
+      1
+    ],
+    [
+      "Machiajul ochilor și sprâncenelor",
+      "Începe cu forma convenită și instrumente curate. Pentru aspect delicat folosește o nuanță neutră pe pleoapă și una mai închisă spre exterior, estompând trecerea. Aranjează sprâncenele în direcția naturală a creșterii conform briefului. Folosește lângă ochi numai produse destinate zonei. Nu machia ochi iritați și nu folosi produse personale ale altora. Genele false sunt opționale; respectă instrucțiunile adezivului și întrerupe dacă apare o reacție neplăcută.",
+      "Pe o fișă de ochi desenează o trecere lină între două nuanțe și sprâncenele după direcția creșterii. Compară variante neutră și contrastantă pentru portret de zi.",
+      "Ce produse poți folosi lângă ochi?",
+      [
+        "Orice vopsea pentru corp",
+        "Orice sclipici pentru lucrări manuale",
+        "Produse destinate acestei zone"
+      ],
+      2
+    ],
+    [
+      "Machiajul buzelor și echilibrul aspectului",
+      "Verifică armonia culorii buzelor cu paleta. Dacă este necesar aplică hidratant familiar și tamponează excesul. Creionul definește conturul și susține rezistența culorii conform cerințelor. Aplică ruj sau luciu cu instrument curat; pentru mai multe modele prelevează produsul separat. O nuanță puternică poate fi accent unic, dar și ochii și buzele expresive pot fi combinate dacă se potrivesc conceptului.",
+      "Creează trei variante pe o fișă de buze: neutră, mată intensă și moderat lucioasă. Asociază fiecăreia un machiaj al ochilor și un scenariu de fotografiere.",
+      "Cum alegi intensitatea culorii buzelor?",
+      [
+        "După concept, paletă și preferințe",
+        "Mereu după culoarea genții",
+        "Mereu un produs incolor"
+      ],
+      0
+    ],
+    [
+      "Machiaj de zi, profesional și masculin natural",
+      "Machiajul de zi și profesional folosește deseori puține produse, păstrează textura naturală și reduce luciul nedorit. Pentru aspect masculin natural la cameră sunt posibile corecția locală, pudra fină și aranjarea sprâncenelor cu acord. Tehnicile se potrivesc oricărui gen; intensitatea depinde de brief. La barbă evită acumulările de fond de ten pe fire și verifică trecerea la gât. Machiajul nu este o condiție pentru aspect îngrijit.",
+      "Pregătește două fișe: portret profesional de zi și catalog masculin natural. Alege produse minime, zone de corecție și criterii de naturalețe.",
+      "Ce contează la machiajul natural pentru cameră?",
+      [
+        "Acoperire totală obligatorie",
+        "Respectarea briefului și treceri imperceptibile",
+        "Accente puternice pentru toți"
+      ],
+      1
+    ],
+    [
+      "Machiaj de seară, podium și cameră",
+      "Aspectul de seară poate include contraste sau accente mai puternice. Stabilește machiajul de podium cu designerul, considerând distanța publicului, lumina și conceptul. Prim-planurile cer estompare atentă; lumina scenică modifică culorile și reflexiile. Nu crește automat acoperirea: verifică un cadru de probă în condiții reale. Pregătește produse individuale pentru retușuri; nu machia ochii în grabă sau mișcare.",
+      "Creează trei fișe: seară, podium și prim-plan. Definește accentul principal, acoperirea și controlul în lumina potrivită.",
+      "Cum stabilești intensitatea machiajului de podium?",
+      [
+        "Dublezi mereu cantitatea produselor",
+        "Te ghidezi doar după lumina zilei",
+        "Consideri conceptul, iluminarea și cadrele de probă"
+      ],
+      2
+    ],
+    [
+      "Finalizare, demachiere și practică",
+      "Înainte de fotografiere verifică aspectul în lumina prevăzută, marginile fondului de ten, linia genelor, buzele și detaliile. Întreabă dacă modelul se simte confortabil. Retușează doar zonele necesare cu instrumente curate. După lucru demachiază cu produs adecvat conform instrucțiunilor, fără frecarea zonelor sensibile; curăță instrumentele, aruncă materialele de unică folosință și lasă locul curat. La reacție puternică sau persistentă oprește produsul și caută ajutor medical dacă este necesar. Evaluează tehnica, igiena și adecvarea, nu aspectul persoanei.",
+      "Planifică machiaj complet de catalog sau podium: brief, instrumente curate, cinci etape, controlul luminii, retuș, demachiere și curățare. Exersează pe fișă sau pe tine cu produse cunoscute. Notează două îmbunătățiri.",
+      "Ce include finalizarea profesională?",
+      [
+        "Controlul aspectului, confort, demachiere sigură și igienă",
+        "Doar fotografierea rezultatului",
+        "Lăsarea instrumentelor folosite pentru următorul model"
+      ],
+      0
+    ]
+  ],
+  "groomingLessons": [
+    [
+      "Igienă zilnică și pregătire profesională",
+      "Igiena personală susține confortul modelului și echipei la contact apropiat. Fă duș regulat, schimbă lenjeria și hainele murdare sau după efort intens, spală mâinile înainte de îngrijirea feței și după toaletă. Alege deodorant după toleranță și reguli; parfumurile puternice pot deranja persoanele sensibile. Nu masca murdăria cu parfum. La simptome contagioase informează organizatorul și stabilește amânarea fără a ascunde riscurile.",
+      "Pregătește o listă: haine curate, lenjerie de rezervă, produse personale, șervețele și pieptene curat. Separă pregătirile de acasă de cele înaintea plecării.",
+      "Ce contează la pregătirea pentru lucrul în echipă?",
+      [
+        "Curățenie, confort și respect",
+        "Parfum cât mai puternic",
+        "Împărțirea instrumentelor personale"
+      ],
+      0
+    ],
+    [
+      "Îngrijire de bază a feței",
+      "Îngrijirea include curățare blândă, hidratare după nevoie și protecție solară la expunere UV. Alege produse după toleranță, nu doar reclame. Nu freca până la roșeață și nu introduce simultan mai multe ingrediente active noi înainte de ședințe importante. Consultă dermatologul la iritație persistentă, erupții sau modificări dureroase. Textura naturală, porii și trăsăturile individuale nu sunt defecte profesionale.",
+      "Notează rutina dimineața și seara, termenele și produsele incomode. Planifică o rutină simplă fără tratamente necunoscute pentru ziua ședinței.",
+      "Ce faci la iritație persistentă?",
+      [
+        "Folosești produsul mai des",
+        "Oprești produsul suspect și consulți un medic dacă este necesar",
+        "Acoperi cu machiaj gros și continui"
+      ],
+      1
+    ],
+    [
+      "Protecție solară și lucru în aer liber",
+      "Consideră radiațiile UV, căldura, frigul, vântul și durata. Folosește umbră, haine adecvate și protecție cu spectru larg SPF 30 sau mai mare pe pielea expusă, conform instrucțiunilor. La expunere prelungită reaplicarea este de obicei necesară aproximativ la două ore și după transpirație intensă sau înot, conform etichetei. Stabilește pauzele și protecția cu stilistul. Nu urmări arsuri sau bronz pentru aspect.",
+      "Planifică trei ore în exterior: umbră, apă, haine pentru pauze și reaplicare. Pregătește alternativă pentru condiții meteorologice extreme.",
+      "Cum organizezi protecția la o ședință lungă la soare?",
+      [
+        "Aplici o singură dată pentru toată ziua",
+        "Eviți umbra pentru bronzare",
+        "Combini protecția solară, umbra, hainele și reaplicarea"
+      ],
+      2
+    ],
+    [
+      "Îngrijirea părului și scalpului",
+      "Frecvența spălării depinde de scalp, tipul părului, activitate și produse. Aplică șamponul mai ales pe scalp, balsamul conform instrucțiunilor și nevoilor. Descurcă delicat, limitând tracțiunea și ținând cont de structură. Părul creț poate necesita tehnici diferite față de cel drept. Nu împărți piepteni necurățați. La mâncărime persistentă, durere sau leziuni consultă specialistul.",
+      "Pregătește trusa personală. Compară îngrijirea a două tipuri de păr pe baza instrucțiunilor și planifică păstrarea texturii naturale.",
+      "De ce depinde frecvența spălării?",
+      [
+        "De nevoile scalpului, părului și stilul de viață",
+        "De o regulă universală",
+        "Doar de lungime"
+      ],
+      0
+    ],
+    [
+      "Coafare, protecție termică și colaborare",
+      "Stabilește rezultatul, starea părului și procedurile permise. La uscător, placă sau ondulator folosește temperatură moderată potrivită și respectă instrucțiunile aparatului și protecției termice. Nu atinge pielea cu instrumente fierbinți și nu folosi placa obișnuită pe păr ud. Evită coafuri prea strânse și tracțiune dureroasă prelungită. Tunsul, vopsitul și schimbările importante cer acord voluntar prealabil.",
+      "Desenează două coafuri: neutră pentru casting și expresivă pentru podium. Enumeră instrumente, alternative sigure la căldură și proceduri care cer acord.",
+      "Ce este necesar înaintea unei schimbări importante a coafurii?",
+      [
+        "Doar ordinul unui angajat",
+        "Acordul prealabil voluntar al modelului",
+        "Nimic dacă ședința a început"
+      ],
+      1
+    ],
+    [
+      "Îngrijirea mâinilor, unghiilor și picioarelor",
+      "Mâinile curate și unghiile îngrijite contează mai ales în prim-planuri publicitare. Stabilește lungime și stil conform briefului; unghiile naturale sunt acceptabile. Nu tăia adânc cuticulele și nu folosi instrumente neigienice. Nu ascunde modificări dureroase sau suspecte cu ojă în loc de consult. Pentru podium verifică frecarea și confortul pantofilor, pregătește șosete curate și încălțăminte de rezervă.",
+      "Inspectează mâinile, unghiile și pantofii. Pregătește o trusă sigură și două stiluri pentru sarcini publicitare. Nu executa proceduri care pot răni.",
+      "Ce faci dacă pantofii rod înainte de defilare?",
+      [
+        "Ignori durerea până la final",
+        "Alegi pantofi și mai strâmți",
+        "Anunți responsabilul și schimbi sau ajustezi sigur pantofii"
+      ],
+      2
+    ],
+    [
+      "Igienă orală și respirație proaspătă",
+      "Periază dinții de două ori pe zi cu pastă cu fluor și curăță spațiile interdentare adecvat. În zile lungi ia apă și păstrează mesele obișnuite. Produsele pentru respirație nu înlocuiesc igiena sau tratamentul dentar. Nu folosi amestecuri casnice agresive pentru albire înaintea unei ședințe urgente. La respirație neplăcută persistentă, sângerare sau durere consultă dentistul. Starea dinților nu justifică umilirea.",
+      "Pregătește o trusă compactă și notează igiena de dimineață și seară. Planifică un loc pentru utilizare fără a murdări platoul.",
+      "Care este baza igienei orale durabile?",
+      [
+        "Periaj regulat, curățare interdentară și îngrijire necesară",
+        "Doar gumă de mestecat",
+        "Albire agresivă zilnică"
+      ],
+      0
+    ],
+    [
+      "Parfumuri, îngrijire corporală și limite",
+      "Alege produsele după toleranță și condițiile de lucru. Parfumul trebuie să fie moderat sau absent dacă locul cere. Îndepărtarea părului corporal este alegere personală; cerințele speciale se discută înainte fără constrângere. Evită proceduri necunoscute potențial traumatizante chiar înainte de ședință. Organizează schimbarea hainelor și aplicarea produselor cu intimitate și acord. Orice contact nedorit poate fi întrerupt.",
+      "Analizează un studio fără parfumuri și o probă care necesită intimitate. Formulează expresii respectuoase pentru stabilirea condițiilor și refuzul procedurilor.",
+      "Cum stabilești o procedură ce implică limite personale?",
+      [
+        "Presupui acordul",
+        "Discuți înainte și obții consimțământ voluntar",
+        "Insistă asupra procedurii în ciuda disconfortului"
+      ],
+      1
+    ],
+    [
+      "Somn, recuperare și alimentație la lucru",
+      "Somnul suficient, mesele normale regulate, apa și pauzele favorizează munca. Zilele lungi în picioare cer odihnă și, pe căldură, acces la răcorire și apă. Nu folosi înfometare, deshidratare, laxative, diuretice sau schimbări extreme de greutate pentru casting. Stabilește mesele și pauzele; la slăbiciune pronunțată, amețeală ori simptome îngrijorătoare oprește munca și cere ajutor. Nu sacrifica sănătatea pentru aspect.",
+      "Planifică o zi realistă cu mese obișnuite, apă, odihnă și transport. Identifică persoana de anunțat dacă te simți rău. Nu stabili obiective de slăbire.",
+      "Cum te pregătești pentru o zi lungă?",
+      [
+        "Limitezi deliberat băuturile",
+        "Sari peste toate mesele",
+        "Asiguri somn, mese, apă și pauze"
+      ],
+      2
+    ],
+    [
+      "Trusă personală și pregătire finală",
+      "Împarte pregătirea în trei etape: cu o zi înainte confirmă brieful, orarul, condițiile și obiectele; dimineața fă îngrijirea obișnuită și verifică hainele și trusa; pe platou stabilește coafura, machiajul, vestiarul și pauzele. Trusa poate conține pieptene curat, produse de igienă, apă, haine și încălțăminte de rezervă, șervețele și instrumente individuale. Nu folosi medicamente sau produse ale altora fără nevoie și indicații adecvate. După lucru demachiază-te, curăță, completează trusa și odihnește-te.",
+      "Creează liste pentru catalog și prezentare în exterior: pregătirea acasă, conținutul genții, acțiunile pe platou și îngrijirea ulterioară. Verifică intimitatea, siguranța, igiena și recuperarea.",
+      "Cum evaluezi pregătirea generală?",
+      [
+        "Respectarea briefului, igienă, confort și siguranță",
+        "Doar aspect și greutate",
+        "Numărul cosmeticelor scumpe"
+      ],
+      0
+    ]
   ]
 }
