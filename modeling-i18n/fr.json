@@ -1,0 +1,420 @@
+{
+  "version": 1,
+  "language": "fr",
+  "ui": {
+    "Школа подготовки моделей · Подиум · Стиль · Профессиональный этикет": "École de mannequinat · Défilé · Style · Étiquette professionnelle",
+    "Для мужчин и женщин. Первый выпуск: русский язык. Остальные переводы будут добавлены по мере наполнения.": "Pour femmes et hommes. Les traductions sont ajoutées progressivement.",
+    "Мой прогресс": "Ma progression",
+    "Прогресс сохраняется только в этом браузере. Практические задания отмечаются самостоятельно; это не очная оценка навыков.": "La progression est enregistrée uniquement dans ce navigateur. Les exercices pratiques sont déclarés par l'élève ; il ne s'agit pas d'une évaluation en présentiel.",
+    "Браузер не разрешает сохранение прогресса: результаты будут доступны до закрытия страницы.": "Le navigateur ne permet pas l'enregistrement : les résultats restent disponibles jusqu'à la fermeture de la page.",
+    "Учебная программа": "Programme de formation",
+    "Модуль 1 · Подиум и дефиле": "Module 1 · Podium et défilé",
+    "Цель: освоить устойчивую походку, безопасные повороты, позирование и действия при непредвиденных ситуациях.": "Objectif : maîtriser une démarche stable, les rotations sûres, les poses et la conduite à tenir face aux imprévus.",
+    "Старт": "Départ",
+    "Проход": "Marche",
+    "Поза / поворот": "Pose / rotation",
+    "Возвращение / выход": "Retour / sortie",
+    "Модуль 2 · Фотопозирование и мимика": "Module 2 · Poses photo et expressions",
+    "Цель: освоить работу с камерой, взглядом, выражением лица, светом и демонстрацией одежды.": "Objectif : maîtriser le travail avec l'appareil photo, le regard, les expressions, la lumière et la présentation des vêtements.",
+    "Анфас": "De face",
+    "Три четверти": "Trois quarts",
+    "Профиль": "Profil",
+    "Положение модели": "Position du mannequin",
+    "Модуль 3 · Стиль и гардероб": "Module 3 · Style et garde-robe",
+    "Цель: научиться подбирать одежду по назначению, посадке, дресс-коду и условиям съёмки, собирать совместимые комплекты без навязанных стандартов внешности.": "Objectif : choisir des vêtements selon leur usage, leur coupe, le code vestimentaire et les conditions de prise de vue, sans normes d'apparence imposées.",
+    "Задача": "Objectif",
+    "Посадка": "Ajustement",
+    "Комплект": "Tenue",
+    "Проверка": "Contrôle",
+    "Модуль 4 · Цвет, ткани и аксессуары": "Module 4 · Couleurs, tissus et accessoires",
+    "Цель: создавать согласованные палитры, выбирать материалы по свойствам и назначению, безопасно работать с украшениями и аксессуарами.": "Objectif : composer des palettes harmonieuses, choisir les matières selon leurs propriétés et utiliser bijoux et accessoires en toute sécurité.",
+    "Близкие": "Analogues",
+    "Контраст": "Contraste",
+    "Монохром": "Monochrome",
+    "Модуль 5 · Макияж": "Module 5 · Maquillage",
+    "Цель: освоить подготовку кожи, чистые инструменты, нанесение косметики и адаптацию образа к камере, подиуму и дневному освещению.": "Objectif : préparer la peau, utiliser des outils propres, appliquer les cosmétiques et adapter le maquillage à la caméra, au podium et à la lumière du jour.",
+    "Световой акцент": "Point lumineux",
+    "Румяна / цвет": "Blush / couleur",
+    "Условная тень": "Ombre indicative",
+    "Пример, не универсальное правило": "Exemple, pas une règle universelle",
+    "Модуль 6 · Уход и гигиена": "Module 6 · Soins et hygiène",
+    "Цель: освоить безопасную ежедневную подготовку, уход за собой и восстановление в условиях профессиональной работы модели.": "Objectif : maîtriser la préparation quotidienne, les soins personnels et la récupération dans le cadre du mannequinat.",
+    "Дома": "À domicile",
+    "Гигиена": "Hygiène",
+    "Личный набор": "Trousse personnelle",
+    "На площадке": "Sur le plateau",
+    "Согласование": "Accord",
+    "Вода и отдых": "Eau et repos",
+    "После работы": "Après le travail",
+    "Снятие макияжа": "Démaquillage",
+    "Восстановление": "Récupération",
+    "Модуль 7 · Работа на съёмках": "Module 7 · Travail sur les prises de vue",
+    "Цель: понимать задачи фотосъёмок и видео, работать по брифу, взаимодействовать с командой и безопасно выполнять профессиональные задания.": "Objectif : comprendre les missions photo et vidéo, respecter le brief, collaborer avec l'équipe et travailler en sécurité.",
+    "Бриф": "Brief",
+    "Цель / границы": "Objectif / limites",
+    "Подготовка": "Préparation",
+    "Образ / время": "Tenue / horaire",
+    "Съёмка": "Prise de vue",
+    "Кадр / дубль": "Image / prise",
+    "Завершение": "Clôture",
+    "Вещи / права": "Objets / droits",
+    "Модуль 8 · Портфолио и кастинги": "Module 8 · Portfolio et castings",
+    "Цель: подготовить профессиональные материалы, пройти кастинг, проверить агентство и выстроить безопасную стратегию развития.": "Objectif : préparer des supports professionnels, passer des castings, vérifier les agences et élaborer une stratégie de développement sûre.",
+    "Портфолио": "Portfolio",
+    "Агентство": "Agence",
+    "Заявка": "Candidature",
+    "Кастинг": "Casting",
+    "Обратная связь": "Retour",
+    "Модуль 9 · Профессиональный этикет": "Module 9 · Étiquette professionnelle",
+    "Цель: освоить культуру речи, деловое общение, профессиональное поведение и уважительное взаимодействие с международной командой.": "Objectif : maîtriser la communication, les relations professionnelles, le comportement au travail et la collaboration internationale respectueuse.",
+    "Выслушать": "Écouter",
+    "Задание": "Tâche",
+    "Уточнить": "Clarifier",
+    "Условия": "Conditions",
+    "Согласовать": "Convenir",
+    "Границы": "Limites",
+    "Выполнить": "Exécuter",
+    "И подтвердить": "Et confirmer",
+    "Модуль 10 · Безопасность и договоры": "Module 10 · Sécurité et contrats",
+    "Цель: понимать ключевые условия модельных контрактов, проверять заказчиков, защищать личные границы и осознанно согласовывать права на образ.": "Objectif : comprendre les clauses essentielles des contrats, vérifier les clients, protéger ses limites personnelles et convenir des droits à l'image.",
+    "Стороны": "Parties",
+    "Работа": "Travail",
+    "Границы / срок": "Portée / durée",
+    "Оплата": "Rémunération",
+    "Расходы": "Frais",
+    "Права": "Droits",
+    "Лицензия": "Licence",
+    "Дополнительные материалы": "Ressources complémentaires",
+    "Общие принципы, не юридическая консультация. Источники о мошенничестве могут описывать правила отдельных стран.": "Principes généraux, pas un conseil juridique. Les ressources sur la fraude peuvent décrire les règles propres à certains pays.",
+    "FTC (США): признаки мошенничества в модельной индустрии": "FTC (États-Unis) : signes d'arnaques dans le mannequinat",
+    "WIPO: общие сведения об авторском праве": "OMPI : aperçu du droit d'auteur",
+    "Ontario (Канада): пример местного регулирования агентств": "Ontario (Canada) : exemple de réglementation locale des agences",
+    "Модуль 11 · Работа на показах": "Module 11 · Travail lors des défilés",
+    "Цель: освоить организацию модного показа, взаимодействие с командой, технические репетиции, смену образов и безопасные действия на подиуме и за кулисами.": "Objectif : maîtriser l'organisation des défilés, la collaboration, les répétitions techniques, les changements de tenue et la sécurité sur le podium et en coulisses.",
+    "Примерка": "Essayage",
+    "Репетиция": "Répétition",
+    "Маршрут": "Parcours",
+    "Выход": "Entrée",
+    "Сигнал": "Signal",
+    "Финал": "Finale",
+    "Возврат вещей": "Restitution",
+    "Модуль 12 · Итоговая практика": "Module 12 · Pratique finale",
+    "Цель: объединить навыки всех модулей в безопасные практические проекты, выполнить самооценку и подготовиться к итоговому экзамену.": "Objectif : réunir les compétences dans des projets pratiques sûrs, s'autoévaluer et préparer l'examen final.",
+    "План": "Plan",
+    "Критерии": "Critères",
+    "Практика": "Pratique",
+    "Безопасность": "Sécurité",
+    "Результат": "Résultat",
+    "Повторение": "Révision",
+    "Экзамен": "Examen",
+    "Итоговый экзамен и сертификат": "Examen final et certificat",
+    "50 вопросов по всем 12 модулям. Для допуска завершите 120 уроков. Проходной результат — 45 из 50 (90%). Время не ограничено. Порядок вопросов и вариантов перемешивается при каждой попытке. После неудачной попытки можно повторить экзамен.": "50 questions sur les 12 modules. Pour être admis, terminez les 120 leçons. Seuil de réussite : 45 sur 50 (90 %). Pas de limite de temps. Les questions et réponses sont mélangées à chaque tentative. En cas d'échec, l'examen peut être repassé.",
+    "Это проверка теоретических знаний в браузере, а не государственная квалификация или очная практическая аттестация. Результат сохраняется локально; он не является защищённой записью об аттестации.": "Il s'agit d'une évaluation théorique dans le navigateur, et non d'une qualification d'État ou d'une évaluation pratique en présentiel. Le résultat est enregistré localement et ne constitue pas un justificatif sécurisé.",
+    "Начать экзамен": "Commencer l'examen",
+    "🔒 Получить сертификат": "🔒 Obtenir le certificat",
+    "Генератор именного сертификата будет добавлен следующим этапом.": "Le générateur de certificats nominatifs sera ajouté après la traduction.",
+    "← Назад": "← Retour",
+    "Далее →": "Suivant →",
+    "Завершить экзамен": "Terminer l'examen",
+    "Отменить попытку": "Annuler la tentative",
+    "Схема выхода: старт, проход, остановка и поворот, выход": "Schéma du défilé : départ, marche, arrêt et rotation, sortie",
+    "Схема трёх направлений съёмки: прямо, три четверти и профиль": "Trois angles de prise de vue : face, trois quarts et profil",
+    "Схема подбора образа: задача, посадка, комплект, проверка": "Choix de la tenue : objectif, ajustement, ensemble, contrôle",
+    "Примеры близких, контрастных и монохромных палитр": "Exemples de palettes analogues, contrastées et monochromes",
+    "Условная карта лица: световые, цветовые и теневые акценты; расположение адаптируется к образу": "Schéma du visage : lumière, couleur et ombre selon le maquillage",
+    "Три этапа подготовки модели: дома, на площадке, после работы": "Trois étapes de préparation : à domicile, sur le plateau, après le travail",
+    "Рабочий процесс съёмки: бриф, подготовка, съёмка, завершение": "Déroulement : brief, préparation, prise de vue et clôture",
+    "Путь к кастингу: портфолио, проверка агентства, заявка и кастинг": "Parcours vers le casting : portfolio, vérification de l'agence, candidature et casting",
+    "Профессиональное общение: выслушать, уточнить, согласовать, выполнить": "Communication professionnelle : écouter, clarifier, convenir, exécuter",
+    "Проверка договора: стороны, работа, оплата, права": "Vérification du contrat : parties, travail, rémunération et droits",
+    "Этапы показа: примерка, репетиция, выход и завершение": "Étapes du défilé : essayage, répétition, entrée et clôture",
+    "Итоговая практика: план, выполнение, проверка, повторение": "Pratique finale : planifier, réaliser, vérifier, recommencer",
+    " / 120 уроков курса · ": " / 120 leçons du cours · ",
+    " пройдено": " terminées",
+    "В разработке · 10 уроков": "En préparation · 10 leçons",
+    "Изучить модуль": "Étudier le module",
+    " · ✓ Пройдено": " · ✓ Terminé",
+    " Я выполнил(а) практическое задание или разобрал(а) безопасный сценарий.": " J'ai effectué l'exercice pratique ou analysé un scénario sûr.",
+    "Урок пройден": "Leçon terminée",
+    "Проверить и завершить урок": "Vérifier et terminer la leçon",
+    "Выберите ответ.": "Choisissez une réponse.",
+    "Ответ неверный. Перечитайте материал и попробуйте ещё раз.": "Réponse incorrecte. Relisez le contenu et réessayez.",
+    "Подтвердите выполнение практического задания.": "Confirmez la réalisation de l'exercice pratique.",
+    "Верно! Урок завершён.": "Bonne réponse ! Leçon terminée.",
+    "Повторить экзамен": "Repasser l'examen",
+    "До допуска осталось ": "Il reste ",
+    " уроков.": " leçons avant l'admission.",
+    "Экзамен сдан: ": "Examen réussi : ",
+    "Допуск открыт. Можно начинать экзамен.": "Vous pouvez commencer l'examen.",
+    "Вопрос ": "Question ",
+    " из 50 · отвечено ": " sur 50 · réponses : ",
+    "Выберите ответ, чтобы продолжить.": "Choisissez une réponse pour continuer.",
+    "Отменить текущую попытку? Ответы этой попытки не сохранятся.": "Annuler cette tentative ? Ses réponses ne seront pas enregistrées.",
+    "Ответьте на все 50 вопросов.": "Répondez aux 50 questions.",
+    "Экзамен сдан!": "Examen réussi !",
+    "Экзамен не сдан": "Examen non réussi",
+    "Результат: ": "Résultat : ",
+    "% · ошибок: ": "% · erreurs : ",
+    "Успешный результат сохранён в текущем браузере, если доступно локальное хранилище. Сертификат станет доступен после добавления генератора.": "Le résultat positif est enregistré dans ce navigateur si le stockage local est disponible. Le certificat sera disponible après l'ajout du générateur.",
+    "Для сдачи необходимо не менее 45 верных ответов. Повторите указанные темы и попробуйте снова.": "Au moins 45 bonnes réponses sont nécessaires. Révisez les thèmes indiqués et réessayez.",
+    "Темы для повторения": "Thèmes à réviser"
+  },
+  "modules": [
+    "Podium et défilé",
+    "Poses photo et expressions",
+    "Style et garde-robe",
+    "Couleurs, tissus et accessoires",
+    "Maquillage",
+    "Soins et hygiène",
+    "Travail sur les prises de vue",
+    "Portfolio et castings",
+    "Étiquette professionnelle",
+    "Sécurité et contrats",
+    "Travail lors des défilés",
+    "Pratique finale"
+  ],
+  "lessons": [
+    [
+      "Posture et position neutre",
+      "Tenez-vous sur des appuis stables, pieds à peu près à la largeur du bassin et genoux non verrouillés. Allongez doucement la posture vers le sommet du crâne, relâchez les épaules et gardez le menton parallèle au sol. Ne cambrez pas exagérément les lombaires et ne rentrez pas le ventre au point d'être gêné. La posture doit permettre de respirer et de bouger librement.",
+      "Devant un miroir, maintenez la position neutre pendant 20 secondes, faites cinq pas ordinaires et reprenez la position. Répétez trois fois. Arrêtez en cas de douleur.",
+      "Quelle est la base d'une position stable ?",
+      [
+        "Épaules détendues et appuis stables",
+        "Cambrure lombaire excessive",
+        "Genoux complètement verrouillés"
+      ],
+      0
+    ],
+    [
+      "Démarche de base sur le podium",
+      "Commencez avec des chaussures confortables sur un sol plat et antidérapant. Regardez devant vous, avancez avec des pas naturels et transférez votre poids progressivement. Les pieds peuvent se rapprocher de l'axe central sans devoir se croiser : la stabilité prime sur l'effet visuel. Le mouvement des bras dépend des consignes de mise en scène.",
+      "Tracez une ligne droite au sol. Parcourez-la sur 5 à 6 mètres trois fois à un rythme confortable ; filmez-vous de face et évaluez votre stabilité.",
+      "Qu'est-ce qui importe le plus pour apprendre la démarche ?",
+      [
+        "Faire les pas les plus longs possible",
+        "La stabilité et le transfert fluide du poids",
+        "Toujours croiser les pieds"
+      ],
+      1
+    ],
+    [
+      "Rythme et allure",
+      "Le rythme du défilé dépend de la musique, de la mise en scène et de l'espacement des participants. Entraînez-vous sans musique, puis sur un rythme régulier. N'accélérez pas pour rattraper une autre personne : gardez une distance sûre et adaptez progressivement votre allure.",
+      "Parcourez la même distance à deux allures confortables. Notez celle qui permet la démarche la plus régulière.",
+      "Comment adapter son allure pendant un défilé ?",
+      [
+        "Accélérer brusquement",
+        "Regarder uniquement ses pieds",
+        "Progressivement, en conservant une distance sûre"
+      ],
+      2
+    ],
+    [
+      "Bras, épaules et regard",
+      "Laissez vos bras bouger naturellement ou adoptez la position prévue par le look. Évitez les poignets crispés et les poings serrés sauf exigence artistique. Regardez un point choisi tout en restant attentif aux obstacles dans votre champ de vision périphérique.",
+      "Filmez deux passages : avec un mouvement naturel des bras puis les bras relâchés le long du corps. Comparez la tension des épaules.",
+      "Où diriger le regard ?",
+      [
+        "Vers l'avant en restant attentif à l'environnement",
+        "Toujours vers le sol",
+        "Uniquement vers les spectateurs sur le côté"
+      ],
+      0
+    ],
+    [
+      "Arrêt et pose finale",
+      "Raccourcissez progressivement le pas avant le repère, transférez votre poids sur des appuis stables et prenez la pose demandée. Ne verrouillez pas les genoux et ne retenez pas votre respiration. La pose doit présenter le vêtement sans imposer de cambrure douloureuse. Convenez de sa durée avec la mise en scène.",
+      "Marquez l'arrivée. Marchez, arrêtez-vous deux secondes et quittez la pose. Répétez cinq fois avec des chaussures confortables.",
+      "Qu'est-ce qui détermine la pose finale ?",
+      [
+        "Une cambrure profonde obligatoire",
+        "Les consignes du défilé, le vêtement et la stabilité",
+        "Un arrêt aussi long que possible"
+      ],
+      1
+    ],
+    [
+      "Rotations et changements de direction",
+      "Ralentissez avant de tourner, prenez des appuis stables et faites un pas dans la nouvelle direction. Ne tordez pas le genou sur un pied immobile. Apprenez à tourner avec des talons seulement lorsque vous maîtrisez les rotations en chaussures plates.",
+      "Effectuez trois rotations lentes de 90 et 180 degrés dans chaque direction, avec suffisamment d'espace libre.",
+      "Comment apprendre une rotation plus sûrement ?",
+      [
+        "À vitesse maximale",
+        "En tordant brusquement le genou",
+        "Lentement, en faisant des pas et en contrôlant les appuis"
+      ],
+      2
+    ],
+    [
+      "Chaussures et talons",
+      "Les chaussures doivent être à la bonne taille, maintenir le pied et avoir des semelles intactes. Commencez par des chaussures plates ou basses et stables. Augmenter la hauteur du talon reste facultatif. Vérifiez le sol et les obstacles ; en cas de douleur ou d'instabilité, arrêtez et changez de chaussures.",
+      "Inspectez les semelles et les attaches, puis faites quelques pas près d'un support stable. Ne passez pas à des chaussures plus difficiles si vous perdez l'équilibre.",
+      "Quand peut-on augmenter la difficulté ?",
+      [
+        "Quand la démarche de base est stable et indolore",
+        "Même si les chaussures glissent",
+        "Immédiatement avec les talons les plus hauts"
+      ],
+      0
+    ],
+    [
+      "Chute sur le podium",
+      "En cas de chute, la sécurité prime sur la poursuite du défilé. Ne vous relevez pas par réflexe. Évaluez votre état ; après un choc à la tête, une douleur forte, des vertiges, une suspicion de blessure cervicale ou une impossibilité de prendre appui, ne continuez pas et appelez à l'aide. En l'absence de signes de blessure et si vous vous sentez stable, relevez-vous calmement avec l'aide du personnel si nécessaire et suivez ses consignes. Ne pratiquez pas de chutes volontaires.",
+      "Sans tomber, répétez verbalement le scénario : arrêter, évaluer son état, demander de l'aide et prévenir le responsable. Repérez où trouver le personnel.",
+      "Que faire en premier après une chute ?",
+      [
+        "Se relever immédiatement",
+        "Évaluer son état et appeler à l'aide si nécessaire",
+        "Cacher la douleur et terminer le défilé"
+      ],
+      1
+    ],
+    [
+      "Problèmes de vêtements et d'accessoires",
+      "Avant d'entrer, vérifiez les fermetures, la longueur de l'ourlet et la liberté de mouvement. Si le vêtement s'accroche, ne tirez pas de force : arrêtez-vous et libérez-le délicatement ou demandez l'aide du personnel. En cas de risque de chute ou de dévoilement involontaire, interrompez le passage et suivez le signal convenu.",
+      "Avec des vêtements ordinaires et sûrs, entraînez-vous à vous arrêter et à signaler un besoin d'aide. Discutez avec un partenaire de la sortie du podium si une chaussure se casse.",
+      "Que faire si l'ourlet s'accroche ?",
+      [
+        "Continuer en forçant",
+        "Ignorer l'obstacle",
+        "S'arrêter et dégager l'obstacle en sécurité ou demander de l'aide"
+      ],
+      2
+    ],
+    [
+      "Répétition du passage complet",
+      "Convenez du parcours, des repères, des intervalles, du rythme, de la pose et de la sortie en coulisses. Répétez d'abord sans public. Après l'enregistrement, évaluez posture, rythme, stabilité, rotations et présentation du vêtement. N'évaluez pas le corps selon le poids ou la taille, mais les compétences acquises.",
+      "Effectuez le passage complet avec des chaussures confortables : départ, marche, arrêt, pose, rotation et sortie. Notez le résultat et deux compétences à améliorer.",
+      "Que faut-il évaluer lors de la répétition finale ?",
+      [
+        "Contrôle du mouvement, sécurité et réalisation du brief",
+        "Poids et taille du participant",
+        "Uniquement la vitesse"
+      ],
+      0
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Appareil photo, angle et distance",
+      "L'angle de prise de vue détermine les surfaces visibles du visage et du vêtement, tandis que la distance influence la perspective. À très courte distance, le nez et les parties proches du corps peuvent paraître plus grands. Pour un portrait neutre, placez l'appareil à hauteur des yeux et à une distance suffisante ; cadrez ensuite. Utilisez les angles hauts et bas selon le brief, pas comme méthode universelle de modification de l'apparence.",
+      "Posez le téléphone sur un support stable. Prenez trois portraits avec la même expression : à hauteur des yeux, un peu plus haut et plus bas. Comparez deux distances sans juger l'apparence. Notez les changements de perspective et de visibilité du vêtement.",
+      "Qu'est-ce qui modifie principalement la perspective du visage ?",
+      [
+        "La distance entre l'appareil et le mannequin",
+        "La couleur du fond",
+        "Le nom du fichier"
+      ],
+      0
+    ],
+    [
+      "Poses de base en pied",
+      "Commencez sur des appuis stables, genoux souples et respiration libre. Transférez une partie du poids sur une jambe en laissant l'autre disponible pour un petit pas ou une rotation naturelle. La position du torse dépend du vêtement : de face, on montre la symétrie ; de trois quarts, le volume. Ne prenez pas de poses douloureuses pour une photo.",
+      "Prenez trois photos en pied : de face, le buste de trois quarts et avec un petit pas en avant. Comparez la visibilité de la silhouette du vêtement et l'équilibre.",
+      "Comment choisir une pose pour un catalogue de vêtements ?",
+      [
+        "Toujours se cambrer au maximum",
+        "Tenir compte du vêtement, du brief et de la stabilité",
+        "Toujours se tenir sur une jambe"
+      ],
+      1
+    ],
+    [
+      "Bras, mains et interaction avec le vêtement",
+      "Les mains doivent servir la composition : effleurez une poche, un revers ou une ceinture, ou laissez-les naturellement le long du corps. Évitez de comprimer la peau, de crisper les doigts ou de masquer les détails importants. Convenez de la position des mains avec le photographe et le styliste ; ne tirez pas sur un tissu délicat sans autorisation.",
+      "Dans la même posture, essayez trois positions des mains : relâchées vers le bas, effleurant le revers, une main près de la poche. Comparez la visibilité des accessoires, des mains et des détails du vêtement.",
+      "Que vérifier lors de la pose des mains ?",
+      [
+        "Uniquement le nombre de doigts visibles",
+        "Que les mains soient entièrement cachées",
+        "Que les mains soient détendues et ne masquent pas les détails essentiels"
+      ],
+      2
+    ],
+    [
+      "Position de la tête, du cou et du menton",
+      "Gardez le cou dans une position confortable. Une petite variation de l'angle de la tête modifie la ligne de la mâchoire et la répartition de la lumière. Orientez d'abord le visage vers l'appareil, puis légèrement vers la source lumineuse. N'étirez pas le cou excessivement et ne renversez pas longtemps la tête. Tenez compte du col, des bijoux et de l'ambiance de l'image.",
+      "Prenez cinq portraits : de face, légèrement à droite puis à gauche, menton un peu plus haut puis plus bas. Comparez la lumière et la visibilité du col ; écartez les positions inconfortables.",
+      "Comment modifier la position de la tête en sécurité ?",
+      [
+        "Par de petits mouvements confortables sans tension",
+        "En rejetant brusquement la tête en arrière",
+        "En étirant le cou au maximum"
+      ],
+      0
+    ],
+    [
+      "Regard et direction des yeux",
+      "Le regard peut viser l'objectif, un point hors cadre ou un objet avec lequel vous interagissez. Un regard direct crée un lien avec le spectateur ; un regard de côté peut servir le récit. Convenez du point de fixation avant la séance ; ne fixez pas une source lumineuse puissante et faites des pauses si vos yeux fatiguent.",
+      "Choisissez trois points : l'objectif, un objet proche et un point latéral. Prenez trois images avec la même pose en changeant seulement le regard. Décrivez l'ambiance de chacune.",
+      "Comment choisir la direction du regard ?",
+      [
+        "Toujours regarder l'objectif",
+        "Selon le brief de l'image et les consignes du photographe",
+        "Toujours fixer la lampe"
+      ],
+      1
+    ],
+    [
+      "Expressions du visage et émotions",
+      "Une expression neutre commence par relâcher la mâchoire et le front. Pour sourire, utilisez une émotion naturelle sans maintenir le sourire jusqu'à la fatigue. Une séance éditoriale peut demander calme, détermination, joie ou réflexion. Passez progressivement d'une expression à l'autre et évitez l'exagération sauf nécessité artistique.",
+      "Prenez quatre portraits : neutre, léger sourire, assuré et pensif. Relâchez votre visage entre les prises. Choisissez une légende adaptée à chaque ambiance.",
+      "Comment passer d'une expression à une autre ?",
+      [
+        "Contracter fortement les muscles du visage",
+        "Ne jamais se détendre entre les prises",
+        "Progressivement, en relâchant le visage entre les prises"
+      ],
+      2
+    ],
+    [
+      "Poses assises et objets d'appui",
+      "Assurez-vous que la chaise, le banc ou l'objet est stable et prévu pour supporter votre poids. Asseyez-vous de façon contrôlée, gardez les pieds en appui et le dos confortable. Variez la rotation du torse et la position des bras en surveillant les plis et la visibilité du vêtement. Ne vous appuyez pas sur des décors fragiles et ne montez pas sur les meubles sans autorisation.",
+      "Sur une chaise stable, essayez trois variantes : face, légèrement tourné, avant-bras posé sur la cuisse. Vérifiez l'influence des bras et jambes sur la visibilité du vêtement.",
+      "Que faire avant d'utiliser un accessoire de décor ?",
+      [
+        "Vérifier sa stabilité et convenir de son usage",
+        "Monter dessus pour une pose spectaculaire",
+        "Supposer que tout objet est sûr"
+      ],
+      0
+    ],
+    [
+      "Poses dynamiques",
+      "Un petit pas, une rotation fluide, un mouvement du bras ou du tissu peuvent créer une image dynamique. Convenez du moment de prise de vue et des limites de déplacement. Commencez lentement ; ne courez pas sur un sol glissant et ne sautez pas sans préparation. Un mouvement reproductible aide le photographe à saisir le bon instant.",
+      "Dans un espace dégagé, faites cinq pas lents en vous arrêtant au même endroit. Enregistrez une courte vidéo ou une série d'images. Repérez la phase où le vêtement est le plus visible et le mouvement contrôlé.",
+      "Qu'est-ce qui facilite une prise dynamique reproductible ?",
+      [
+        "Des mouvements brusques imprévisibles",
+        "Un parcours convenu et une allure contrôlée",
+        "Se déplacer sans tenir compte de l'espace"
+      ],
+      1
+    ],
+    [
+      "Lumière, ombres et présentation du vêtement",
+      "La lumière douce et diffuse atténue les ombres dures ; la lumière directionnelle souligne formes et textures. L'orientation du corps ou du visage par rapport à la lumière peut révéler ou masquer un détail. Discutez de l'effet souhaité avec le photographe ; ne modifiez pas le matériel vous-même. Attention aux câbles, pieds et équipements chauds.",
+      "Près d'une fenêtre en lumière diffuse, prenez trois photos : face à la fenêtre, de côté et en biais. Comparez les ombres et la visibilité du tissu. Ne regardez pas directement le soleil.",
+      "Qu'est-ce qui détermine la position du mannequin par rapport à la lumière ?",
+      [
+        "Uniquement la couleur des chaussures",
+        "Toujours tourner le dos à la fenêtre",
+        "Le brief, les ombres et la visibilité des détails"
+      ],
+      2
+    ],
+    [
+      "Séance test et retour professionnel",
+      "Avant la séance, convenez du but des images, des vêtements, des poses autorisées, de la publication et des limites d'interaction. Changez un seul détail de la pose à la fois pour comparer les résultats. Évaluez ensuite netteté, composition, conformité au brief, visibilité du vêtement et naturel du mouvement. Refusez les tâches qui dépassent les limites convenues.",
+      "Préparez six images : portrait, trois quarts, en pied, assis, dynamique et détail du vêtement. Sélectionnez-en trois selon des critères techniques et notez deux objectifs précis pour la prochaine séance. Ne publiez pas les images d'autrui sans consentement.",
+      "Qu'est-ce qu'un retour constructif ?",
+      [
+        "Des remarques précises sur la pose, la lumière et le brief",
+        "Des jugements insultants sur le corps",
+        "Une demande de franchir les limites convenues"
+      ],
+      0
+    ]
+  ]
+}
