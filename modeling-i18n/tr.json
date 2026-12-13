@@ -25,7 +25,13 @@
     "Задача": "Amaç",
     "Посадка": "Bedene uygunluk",
     "Комплект": "Kombin",
-    "Проверка": "Kontrol"
+    "Проверка": "Kontrol",
+    "Модуль 4 · Цвет, ткани и аксессуары": "Modül 4 · Renk, kumaşlar ve aksesuarlar",
+    "Цель: создавать согласованные палитры, выбирать материалы по свойствам и назначению, безопасно работать с украшениями и аксессуарами.": "Amaç: uyumlu renk paletleri oluşturmak, malzemeleri özelliklerine ve kullanım amacına göre seçmek, takı ve aksesuarları güvenle kullanmak.",
+    "Близкие": "Benzer renkler",
+    "Контраст": "Kontrast",
+    "Монохром": "Monokrom",
+    "Модуль 5 · Макияж": "Modül 5 · Makyaj"
   },
   "modules": [
     "Podyum ve defile yürüyüşü",
@@ -281,6 +287,250 @@
         "Poz, ışık ve talimat hakkında somut yorumlar",
         "Vücut hakkında aşağılayıcı yargılar",
         "Kararlaştırılmış sınırları ihlal etme talebi"
+      ],
+      0
+    ]
+  ],
+  "styleLessons": [
+    [
+      "Kişisel stil ve kombinin amacı",
+      "Stil bir seçimler sistemidir; trendleri takip etme zorunluluğu değildir. Önce amacı belirleyin: günlük giyim, seçme, iş toplantısı, defile veya kutlama. Giyim kurallarını, iklimi, hareketi, kişisel tercihleri ve bütçeyi dikkate alın. Modellikte kararlaştırılan yaratıcı konsept önceliklidir ancak güvenliğin ve kişisel sınırların önüne geçmez.",
+      "Üç durum seçin: bir seçme, müşteri toplantısı ve akşam etkinliği. Her biri için kıyafet, ayakkabı ve konfor gereksinimlerini ve zaten sahip olduğunuz parçalardan iki uygun kombini listeleyin.",
+      "Kombin seçimi nereden başlar?",
+      [
+        "Amaç ve koşulları belirlemekten",
+        "En pahalı markayı satın almaktan",
+        "Herhangi bir moda görünümünü kopyalamaktan"
+      ],
+      0
+    ],
+    [
+      "Kıyafetin bedene uygunluğu ve ölçüler",
+      "İyi oturuş, kıyafetin kesiminin vücuda ve kullanım amacına uygun olmasıdır. Esnek bir mezurayla sıkmadan ölçü alın ve ilgili üreticinin beden tablosuna bakın. Omuz dikişlerini, göğüs ve kalça çevresindeki hareket özgürlüğünü, bel bandının konumunu ve kol uzunluğunu kontrol edin. Bedenler markalar arasında eşdeğer değildir; kıyafeti etiketteki rakama değil, bedene uygunluğuna göre seçin.",
+      "İnce kıyafetler üzerinden kol uzunluğunu, göğüs, bel ve kalça çevresini ölçün veya üzerinize iyi oturan bir kıyafetin ölçülerini kullanın. Bunları bir markanın beden tablosuyla karşılaştırın. Rahatça oturabildiğinizi, kollarınızı kaldırabildiğinizi ve yürüyebildiğinizi kontrol edin.",
+      "Beden seçiminde en önemli ölçüt nedir?",
+      [
+        "Her zaman daha küçük beden almak",
+        "Bedene uygunluk, hareket özgürlüğü ve üreticinin beden tablosu",
+        "Denemeden başka bir markanın bedenini kullanmak"
+      ],
+      1
+    ],
+    [
+      "Silüet ve görsel oranlar",
+      "Silüet, bir kombinin dış hatlarıdır. Düz, vücuda oturan, hacimli ve A kesim kıyafetler farklı izlenimler yaratır. Dış giysinin uzunluğu, bel çizgisi, ceplerin konumu ve kontrastlı sınırlar algılanan oranları değiştirir. Zorunlu bir ideal vücut tipi yoktur: kişinin değerini fiziksel yapısıyla yargılamadan talimata hizmet eden etkiyi seçin.",
+      "Dış katman uzunlukları ve bel çizgileri farklı iki kombini karşılaştırın. Aynı mesafeden fotoğraf çekin. Vücut hakkında yargıda bulunmadan dış hatların nasıl değiştiğini açıklayın.",
+      "Silüet nedir?",
+      [
+        "Kıyafet bedeninin adı",
+        "Kumaşın fiyatı",
+        "Kombinin dış hatları"
+      ],
+      2
+    ],
+    [
+      "Gardırobun temel parçaları ve kapsül gardırop",
+      "Kapsül gardırop birbiriyle uyumlu ve belirli ihtiyaçları karşılayan parçalardan oluşur. Nötr veya sevdiğiniz uyumlu renkler, uygun alt ve üst giysiler, ek bir katman ve rahat ayakkabılarla başlayın. Parça sayısı yaşam tarzına, mevsime ve çamaşır yıkama olanaklarına bağlıdır. Her şeyi yeniden satın almanız gerekmez: önce mevcut gardırobunuzu inceleyin.",
+      "Mevcut kıyafetlerinizden iki alt giysi, üç üst giysi ve bir ek katman seçin. Gerçekten giyilebilir en az beş kombin oluşturun ve gerçekten eksik olanları not edin.",
+      "Kapsül gardırobun amacı nedir?",
+      [
+        "İhtiyaç duyulan durumlar için uyumlu kombinler oluşturmak",
+        "Tek markadan aynı parçaları almak",
+        "Tüm canlı renkleri elemek"
+      ],
+      0
+    ],
+    [
+      "Casual ve smart casual",
+      "Casual giyim rahat bir tarzdır; smart casual ise rahatlığı özenli ve düzenli bir görünümle birleştirir. Temiz pantolon veya uygun kot pantolon, gömlek, triko, blazer ceket ve etkinliğe uygun ayakkabılar örnek olabilir. Belirli standartlar organizatöre ve kültüre bağlıdır; şüpheniz varsa beklentileri önceden netleştirin. Kumaşların, ayakkabıların ve bağlantıların durumuna dikkat edin.",
+      "Bir casual kombin oluşturun ve bir veya iki parçayı değiştirerek smart casual tarza dönüştürün. Resmiyet derecesinin nasıl ve neden değiştiğini açıklayın.",
+      "Smart casual tarzı ne ayırt eder?",
+      [
+        "Zorunlu smokin",
+        "Rahatlık ile özenli ve uygun görünümün birleşimi",
+        "Hiçbir kuralın bulunmaması"
+      ],
+      1
+    ],
+    [
+      "İş hayatı ve resmî giyim kuralları",
+      "Business formal genellikle business casual tarzından daha yapılandırılmış ve uyumlu bir kombin gerektirir. Black tie ve white tie yalnızca siyah veya beyaz kıyafetleri değil, farklı akşam resmiyeti düzeylerini ifade eder. Her zaman davetiyeyi inceleyin ve ev sahibinin gereksinimlerini netleştirin. Cinsiyet kalıplarını dayatmadan kültürel normları ve eşdeğer alternatifleri dikkate alın.",
+      "Üç hayalî davet düşünün: business casual, business formal ve black tie. Uygun bir kombin, ayakkabı ve hatayı önlemeye yardımcı olacak, organizatöre yönelik bir soru açıklayın.",
+      "Resmî giyim gereksinimleri nereden kontrol edilmelidir?",
+      [
+        "Yalnızca sosyal medyadan",
+        "Etkinlik logosunun renginden",
+        "Davetiyeden ve organizatörden"
+      ],
+      2
+    ],
+    [
+      "Katmanlı giyim ve mevsimsel kıyafet seçimi",
+      "Katmanlar kıyafetleri sıcaklığa uyarlamaya ve silüeti değiştirmeye yardımcı olur. Temel katman konfor sağlar, orta katman sıcaklığı koruyabilir ve dış katman gerektiğinde rüzgâr ve yağıştan korur. Katmanların hareketi kısıtlamadığını ve istenmeyen kırışıklıklar oluşturmadığını kontrol edin. Sıcak havalarda uygun hafif malzemeler seçin ve görünüm uğruna aşırı ısınmaktan kaçının.",
+      "Serin bir sabah ve daha sıcak bir gün için kombin hazırlayın. Çıkarılabilir bir katman ekleyin ve her seçenekte hareket özgürlüğünü kontrol edin.",
+      "Mevsimsel katmanlı giyimin temel amacı nedir?",
+      [
+        "Koşullara uyum sağlamak ve konforu korumak",
+        "Her zaman üç kalın katman giymek",
+        "Her vücut biçimini gizlemek"
+      ],
+      0
+    ],
+    [
+      "Ayakkabı ve kombin uyumu",
+      "Ayakkabı etkinliğe, zemine, giyim kurallarına ve ayağın biçimine uygun olmalıdır. Uzun süre ayakta durma veya yürüyüş için denge ve konfor önemlidir; fotoğraf çekiminde görsel etkiyi stilistle kararlaştırın. Tabanları, bağlantıları ve sürtünme ihtimalini kontrol edin. Kombin uğruna ağrıya katlanmayın ve uzun defilelere yedek ayakkabı götürün.",
+      "Yürüyüş güzergâhı, iş etkinliği ve stüdyo çekimi için ayakkabı seçin. Her seçeneğin dengesini, kombin uyumunu ve koşullara uygunluğunu kontrol edin.",
+      "Uzun bir etkinlik için ayakkabı nasıl seçilmelidir?",
+      [
+        "Yalnızca topuk yüksekliğine göre",
+        "Konfora, dengeye ve etkinliğin gereksinimlerine göre",
+        "Başkasının ayakkabı numarasına göre"
+      ],
+      1
+    ],
+    [
+      "Prova, hazırlık ve kıyafet bakımı",
+      "Kombinin tamamını kullanılacak ayakkabılar ve uygun iç katmanlarla deneyin. Hareket hâlinde oturuşu, ilgili ışık altında opaklığı, dikişlerin durumunu, lekeleri ve bağlantıları kontrol edin. Kıyafete işlem yapmadan önce bakım etiketini okuyun; tüm kumaşlara tek bir yıkama veya ütü sıcaklığı uygulamayın. Başkasının kıyafetini veya tasarımcı numunesini yalnızca sorumlu kişinin izniyle değiştirin.",
+      "Çekim için bir kombin hazırlayın: dikişleri inceleyin, hareketi test edin, ayakkabıları temizleyin, bakım etiketini okuyun ve yedek malzemelerin listesini yapın.",
+      "Tanımadığınız bir kumaşı ütülemeden önce ne yapmalısınız?",
+      [
+        "Her zaman en yüksek sıcaklığı kullanmak",
+        "Etiketteki simgeleri görmezden gelmek",
+        "Bakım talimatlarını ve uygun ayarı kontrol etmek"
+      ],
+      2
+    ],
+    [
+      "Tam bir kombin oluşturma ve sonucu değerlendirme",
+      "Kombini amaçtan ayrıntılara doğru oluşturun: kullanım amacı, silüet, bedene uygunluk, renk, ayakkabı, aksesuar ve pratiklik. Belirgin bir vurgu genellikle görsel sadeliği korumaya yardımcı olur, ancak zorunlu değildir. Model, müşterinin kıyafetini ilgisiz ayrıntılarla gölgelemek yerine sergilemelidir. Geri bildirimi kişinin görünümüne değil, kombinin talimata uygunluğuna dayandırın.",
+      "İki kombin oluşturun: nötr bir seçme görünümü ve etkileyici bir editoryal görünüm. Her biri için beş seçiminizi açıklayın; bedene uygunluğu, hareket özgürlüğünü ve talimata uygunluğu kontrol edin. Bir iyileştirme kaydedin.",
+      "Tamamlanmış profesyonel bir kombin hangi ölçütlerle değerlendirilir?",
+      [
+        "Talimata uygunluk, bedene uygunluk ve ayrıntıların uyumu",
+        "Yalnızca kıyafetlerin fiyatı",
+        "Kişinin kilosu"
+      ],
+      0
+    ]
+  ],
+  "colorLessons": [
+    [
+      "Rengin temelleri: renk tonu, açıklık ve doygunluk",
+      "Renk; renk tonu (örneğin mavi), açıklık (ne kadar açık veya koyu olduğu) ve doygunluk (rengin yoğunluğu) ile tanımlanır. Bu özellikler kıyafetlerde birlikte etkili olur. İki mavi kıyafet açıklık ve doygunluk bakımından farklılaşarak belirgin kontrast oluşturabilir. Ana kıyafet veya çekim talimatından başlayın; diğer renkler hedeflenen etkiyi desteklemelidir. Işık, doku ve kamera renk algısını değiştirir.",
+      "Aynı renk tonuna sahip ancak açıklığı veya doygunluğu farklı üç parça seçin. Bunları dağınık gün ışığında yan yana yerleştirip farkları açıklayın. Ardından yapay ışık altında karşılaştırın.",
+      "Renk doygunluğu neyi ifade eder?",
+      [
+        "Renk tonunun yoğunluğunu",
+        "Kıyafetin bedenini",
+        "Yıkama sıcaklığını"
+      ],
+      0
+    ],
+    [
+      "Renk çemberi ve uyumlu kombinasyonlar",
+      "Renk çemberi, renk tonları arasındaki ilişkileri planlamaya yardımcı olur. Geleneksel sanat eğitimi modelinde yan yana bulunan renkler benzer, karşılıklı renkler tamamlayıcı, yaklaşık eşit aralıklı üç renk ise üçlü renk uyumu olarak adlandırılır. Örneğin mavi ve yeşil benzer palet, mavi ve turuncu kontrast oluşturur. Renk tonlarının konumları farklı renk modellerinde değişebilir; gerçek örnekleri değerlendirin. Uyum ayrıca her rengin kapladığı alana, açıklığa, doygunluğa ve yaratıcı amaca bağlıdır.",
+      "Kıyafet veya renk kartlarıyla üç palet oluşturun: benzer, kontrastlı ve üçlü. Her birinde baskın renk ve vurgu rengi seçin. Hangisinin sade katalog talimatına, hangisinin etkileyici çekime uygun olduğunu karşılaştırın.",
+      "Renk çemberinde yan yana bulunan renklere ne denir?",
+      [
+        "Renk tonundan bağımsız olarak akromatik",
+        "Benzer renkler",
+        "Mutlaka tamamlayıcı renkler"
+      ],
+      1
+    ],
+    [
+      "Nötr paletler ve monokrom kombinler",
+      "Beyaz, gri ve siyah akromatik renklerdir; bej, lacivert ve bazı kahverengiler pratik nötr renkler olarak sık kullanılır. Monokrom kombin, açıklık ve doygunluk değişimleriyle tek renk tonu etrafında oluşturulur. Farklı dokular katmanları ayırt etmeye yardımcı olur. Uygun olmayan pozlamada saf beyaz ve çok koyu malzemeler fotoğraflarda ayrıntılarını kaybedebilir; sonucu fotoğrafçıyla kontrol edin.",
+      "Mevcut parçalardan bir nötr kombin ve ayrı bir monokrom kombin oluşturun. Aynı ışık koşullarında fotoğraflarını çekin ve katmanların, dikişlerin ve önemli özelliklerin ayırt edilip edilmediğini kontrol edin.",
+      "Monokrom kombin neye dayanır?",
+      [
+        "Üç kontrast rengin zorunlu birleşimine",
+        "Yalnızca beyaz kıyafetlere",
+        "İzin verilen çeşitliliklerle tek renk tonuna"
+      ],
+      2
+    ],
+    [
+      "Renk vurguları ve kişisel paletler",
+      "Vurgu dikkati yönlendiren belirgin bir ayrıntıdır: eşarp, çanta, ayakkabı veya kıyafet unsuru. 60/30/10 oranı baskın, ikincil ve vurgu renkleri için bir rehber olabilir ancak katı kural değildir. Yüze yakın renkler, ışık ve makyaja bağlı olarak görsel izlenimi etkiler. Kumaşları yüzün yakınında karşılaştırmak, belirli bir renk tonunun bir kişiye yasak olduğu yönündeki kesin iddialardan daha faydalıdır. Cilt veya görünümü kusur saymadan kişisel tercihlere ve talimata uygun palet seçin.",
+      "Aynı dağınık ışık altında yüzünüzün yakınında iki farklı renk tonu deneyin ve bir renk vurgusu ekleyin. Hangi seçeneğin hedeflenen duyguyu daha etkili aktardığını kontrol edin. Görünüm hakkında yargıda bulunmadan gözlemlerinizi kaydedin.",
+      "Renk vurgusu neden kullanılır?",
+      [
+        "Dikkati yönlendirmek ve kombin konseptini desteklemek için",
+        "Her durumda yüzü gizlemek için",
+        "Her unsuru eşit derecede parlak yapmak için"
+      ],
+      0
+    ],
+    [
+      "Doğal lifler ve kumaş özellikleri",
+      "Pamuk genellikle nemi iyi emer ve birçok günlük kıyafete uygundur; keten, kırışma eğilimi dikkate alınarak sıcak havalarda sıkça tercih edilir. Yün farklı derecelerde ısı yalıtımı sağlayan kıyafetlerde kullanılırken ipek kendine özgü parlaklık ve akıcı döküm sunabilir. Özellikler yalnızca life değil, dokumaya, yoğunluğa, bitim işlemlerine ve karışım bileşimine bağlıdır. Bileşimi görünümden veya tehlikeli ev testlerinden belirlemeyin: etiketi okuyun.",
+      "Belirtilen lif bileşimleri farklı üç kıyafet bulun. Yoğunluklarını, esnekliklerini, dokularını ve bakım talimatlarını karşılaştırın. Her kıyafetin hangi mevsime ve çekim türüne uygun olduğunu not edin.",
+      "Kumaş bileşimini belirlemek için ne kontrol edilmelidir?",
+      [
+        "Yalnızca rengi",
+        "Kıyafetin lif bileşimi etiketi",
+        "Kumaş yakıldığında çıkan koku"
+      ],
+      1
+    ],
+    [
+      "Rejenere ve sentetik lifler",
+      "Viskon, modal ve liyosel işlenmiş selülozdan elde edilen liflerdir; polyester, poliamid ve elastan yaygın sentetik liflerdir. Elastan genellikle esneklik için eklenir; polyester biçim koruma ve hızlı kuruma sağlayabilir, ancak özellikler kumaş yapısına bağlıdır. Karışımlı kumaşlar farklı nitelikleri birleştirir. Her sentetik veya doğal malzemenin kendiliğinden daha iyi olduğunu varsaymayın: konforu, kullanım amacını, dayanıklılığı ve bakım talimatlarını dikkate alın.",
+      "Karışımlı kumaştan iki kıyafetin etiketlerini karşılaştırın. Kumaşa zarar vermeden esnekliği nazikçe kontrol edin ve parçaların podyum hareketlerine uygunluğunu değerlendirin. Tasarımcı numunelerini izinsiz esnetmeyin.",
+      "Elastan neden sıkça eklenir?",
+      [
+        "Su geçirmezliği garanti etmek için",
+        "Kumaşı her durumda ağırlaştırmak için",
+        "Kıyafetin esnekliğini artırmak için"
+      ],
+      2
+    ],
+    [
+      "Doku, döküm ve kumaşın kamera karşısındaki davranışı",
+      "Doku kumaşın algılanan yüzeyidir; döküm ise kumaşın kendi ağırlığıyla nasıl kıvrımlar oluşturduğunu anlatır. Mat ve parlak yüzeyler ışığı farklı yansıtır; yoğun kumaşlar biçimini koruyabilir, akıcı kumaşlar hareketi vurgulayabilir. İnce tekrarlanan desenler bazen dijital fotoğraflarda moiré etkisine neden olur. Özellikle güçlü ışıkta veya kontrast desenlerde kumaşı hareket hâlinde ve deneme çekiminde kontrol edin. Malzemeleri anlaşma olmadan neme veya aşırı ısıya maruz bırakmayın.",
+      "Mat, parlak ve yumuşak dökümlü birer kıyafet seçin. Her birini aynı ışık altında sabit pozda ve küçük bir hareketle fotoğraflayın. Parlamaları, kıvrımları ve ayrıntıların görünürlüğünü karşılaştırın.",
+      "İstenmeyen parlama veya moiré etkisi nasıl tespit edilir?",
+      [
+        "Çekim koşullarında deneme fotoğrafı çekerek",
+        "Yalnızca kumaş fiyatını değerlendirerek",
+        "Yalnızca etiket boyutunu kontrol ederek"
+      ],
+      0
+    ],
+    [
+      "Takılar ve ölçek uyumu",
+      "Küpeler, yüzükler, saatler, bileklikler ve kolyeler hareketi veya kıyafet sunumunu engellemeden kompozisyonu desteklemelidir. Boyutu ve konumu talimata göre seçin: büyük bir takı ana konu olabilirken minimalist bir parça kombini tamamlayabilir. Bağlantıları, cilt temasını ve kumaşa takılma riskini kontrol edin. Takılar müşteriye aitse prova, sabitleme, envanter ve iade koşullarını kararlaştırın. Ciltte tahriş oluşursa takıyı çıkarın.",
+      "Aynı kombinin iki versiyonunu oluşturun: biri dikkat çekici tek parçayla, diğeri birkaç küçük parçayla. Yaka ve bağlantıların görünürlüğünü ve hareket özgürlüğünü kontrol edin; hangisinin kıyafet kataloğuna, hangisinin takı reklamına uygun olduğuna karar verin.",
+      "Podyumda takı kullanmadan önce neyi kontrol etmek önemlidir?",
+      [
+        "Yalnızca maliyetini",
+        "Bağlantıları, güvenliği ve talimata uygunluğu",
+        "Bütün parçaların aynı boyutta olmasını"
+      ],
+      1
+    ],
+    [
+      "Çantalar, kemerler, eşarplar ve baş aksesuarları",
+      "Aksesuarlar pratik veya kompozisyonel amaçlara hizmet eder. Kemer bel çizgisini belirginleştirebilir, eşarp renk ve doku katabilir, çanta kombinin amacını destekleyebilir ve baş aksesuarı silüeti tamamlayabilir. Gösteri sırasında aksesuarların konumu, hareketi kısıtlamadan izleyicilerin tanıtılan ürünü görmesini sağlamalıdır. Kemer veya eşarpları rahatsızlık yaratacak kadar sıkmayın; bağlantıları kontrol edin ve aksesuar konumunu stilistle kararlaştırın.",
+      "Bir kombin için iki aksesuar seti seçin: biri iş toplantısı, diğeri editoryal çekim için. Deneme yürüyüşü yapın ve bir fotoğraf çekin. Hangi aksesuarların gerçekten amaca hizmet ettiğini belirleyin.",
+      "Bir aksesuarın uygunluğu nasıl değerlendirilir?",
+      [
+        "Logo sayısına göre",
+        "Tüm malzemelerin aynı olmasını şart koşarak",
+        "İşlevine, güvenliğine ve kombine uygunluğuna göre"
+      ],
+      2
+    ],
+    [
+      "Son stil çalışması: palet, dokular ve aksesuarlar",
+      "Sırayla çalışın: talimatı okuyun, ana kıyafeti seçin, paleti belirleyin, malzemeleri kontrol edin, uygun aksesuarları ekleyin ve deneme fotoğrafı çekin. Etkinlik koşullarını, kültürel bağlamı, izin verilen hareketleri ve bütçeyi dikkate alın. Gösteriden önce kombinin bütünlüğünü ve bağlantıları kontrol edin; çekimden sonra başkalarının eşyalarını kararlaştırılan durumda iade edin. Seçimlerinizi modelin vücudu hakkındaki yargılar yerine profesyonel ölçütlerle açıklayın.",
+      "Mevcut parçalardan iki kombin oluşturun: biri sade katalog, diğeri etkileyici moda görüntüsü için. Her biri için palet oluşturun, iki kumaşın bileşimini kaydedin, aksesuar seçin ve işlevini açıklayın. Sonucu hareket hâlinde ve fotoğrafta kontrol edin.",
+      "Son kombin kontrolüne neler dahildir?",
+      [
+        "Talimata uygunluk, renk, doku, güvenlik ve deneme fotoğrafı",
+        "Yalnızca aksesuar sayısı",
+        "Yalnızca markaların itibarı"
       ],
       0
     ]
