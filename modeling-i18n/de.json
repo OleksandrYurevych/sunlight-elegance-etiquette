@@ -1636,5 +1636,357 @@
       ],
       0
     ]
+  ],
+  "exam": [
+    [
+      1,
+      "Vor dem Auftritt bemerkst du, dass die Schuhsohlen auf der Oberfläche rutschen. Was tun?",
+      "Koordination informieren und vor dem Auftritt eine sichere Lösung finden",
+      "Schneller gehen, um den Bodenkontakt zu verkürzen",
+      "Fortfahren, wenn das Publikum bereits wartet"
+    ],
+    [
+      1,
+      "Wie führt man eine 180-Grad-Drehung sicher aus?",
+      "Verlangsamen und mit kontrolliertem Stand in die neue Richtung treten",
+      "Oberkörper ruckartig auf feststehendem Fuß drehen",
+      "Gesamtes Gewicht auf die Zehen verlagern und Knie verdrehen"
+    ],
+    [
+      1,
+      "Das Model vor dir wird während der Schau plötzlich langsamer. Was tun?",
+      "Tempo sanft anpassen und Abstand halten",
+      "Beschleunigen und auf engem Abschnitt überholen",
+      "Bisheriges Tempo unabhängig vom Abstand beibehalten"
+    ],
+    [
+      1,
+      "Nach einem Sturz hast du starke Schmerzen und Schwindel. Was tun?",
+      "Auftritt abbrechen und Hilfe rufen",
+      "Schnell aufstehen und Auftritt beenden",
+      "Erst nach Ende der Musik Schmerzen melden"
+    ],
+    [
+      2,
+      "Bei einem zu nah aufgenommenen Porträt wirken nähere Gesichtsteile größer. Was zuerst ändern?",
+      "Kameraabstand vergrößern und danach Bildausschnitt anpassen",
+      "Dunkleren Hintergrund wählen",
+      "Kontrast bei Bearbeitung erhöhen"
+    ],
+    [
+      2,
+      "Bei einer Katalogaufnahme verdeckt die Hand des Models den Jackenverschluss. Wie korrigieren?",
+      "Handposition ändern, sodass der Verschluss sichtbar bleibt",
+      "Hand stärker auf Verschluss drücken",
+      "Nur Gesichtsausdruck ändern"
+    ],
+    [
+      2,
+      "Eine Serie soll drei Stimmungen vermitteln. Wie mit Mimik arbeiten?",
+      "Ausdrücke sanft wechseln und zwischen Aufnahmen entspannen",
+      "Während des ganzen Shootings angespannt bleiben",
+      "Immer dieselbe Blickrichtung halten"
+    ],
+    [
+      2,
+      "Die Regie schlägt vor, auf einer unbekannten Dekoration zu sitzen. Was zuerst tun?",
+      "Erlaubnis und Stabilität prüfen",
+      "Ohne Prüfung vorsichtig hinsetzen",
+      "Fotografen um schnellere Aufnahme bitten"
+    ],
+    [
+      3,
+      "Die Jacke hat deine übliche Größe, schränkt aber Schulter und Arme ein. Woran orientieren?",
+      "Passform, Bewegungsfreiheit und Größentabelle der Marke",
+      "Größe behalten, da Zahl wichtiger ist",
+      "Noch kleinere Größe für definierte Silhouette wählen"
+    ],
+    [
+      3,
+      "Wie beginnt man praktisch eine Capsule Wardrobe?",
+      "Kombinierbare Stücke für reale Situationen wählen und testen",
+      "Nur Stücke der neuesten Kollektion kaufen",
+      "Viele unvereinbare Einzelteile wählen"
+    ],
+    [
+      3,
+      "Einladung nennt Black Tie, zulässige Kleidung ist unklar. Was tun?",
+      "Anforderungen beim Veranstalter klären",
+      "Annehmen, dass schwarze Kleidung genügt",
+      "Normalen Büro-Dresscode wählen"
+    ],
+    [
+      3,
+      "Ein Katalogoutfit soll vor allem das Kundenprodukt zeigen. Wie auswählen?",
+      "Briefing, Passform und Sichtbarkeit des Hauptstücks beachten",
+      "Möglichst viele bunte Accessoires hinzufügen",
+      "Nur teuerste Stücke wählen"
+    ],
+    [
+      4,
+      "Wie schafft man ein monochromes Outfit mit visueller Vielfalt?",
+      "Einen Farbton mit Helligkeits- und Texturvariationen nutzen",
+      "Drei gleichmäßig verteilte Farbtöne wählen",
+      "Nur Komplementärfarben kombinieren"
+    ],
+    [
+      4,
+      "Wo prüft man die Faserzusammensetzung am zuverlässigsten?",
+      "Auf der Faserkennzeichnung des Kleidungsstücks",
+      "An Preis und Ladenname",
+      "Am Stoffglanz"
+    ],
+    [
+      4,
+      "Ein feines Muster erzeugt Moiré im Testbild. Was tun?",
+      "Geänderte Bedingungen mit Fotografen abstimmen und neues Bild prüfen",
+      "Ohne Kontrolle weiterarbeiten",
+      "Stoff nass machen"
+    ],
+    [
+      4,
+      "Wie Schmuck für Kleidwerbung wählen, wenn das Kleid Hauptmotiv ist?",
+      "Nach Briefing wählen und sicherstellen, dass Details sichtbar bleiben",
+      "Unabhängig vom Auftrag größten Schmuck wählen",
+      "Alle verfügbaren Schmuckstücke tragen"
+    ],
+    [
+      5,
+      "Wie die Haut vor wichtigen Aufnahmen vorbereiten?",
+      "Vertraute sanfte Reinigung und passende Pflege nutzen",
+      "Mehrere neue Wirkstoffe gleichzeitig testen",
+      "Immer intensives Peeling durchführen"
+    ],
+    [
+      5,
+      "Wie verwendet ein Make-up-Artist gemeinsame Mascara sicherer?",
+      "Neue Einmalapplikatoren ohne erneutes Eintauchen benutzen",
+      "Einen Applikator für das ganze Team verwenden",
+      "Gebrauchten Applikator nach Abwischen zurückstecken"
+    ],
+    [
+      5,
+      "Foundation unterscheidet sich sichtbar vom Hals. Was tun?",
+      "Farbton bei geeignetem Licht prüfen und Übergang verblenden oder korrigieren",
+      "Dickere Schicht desselben Tons auftragen",
+      "Hals bei Porträt ignorieren"
+    ],
+    [
+      5,
+      "Wie bestimmt man die Intensität des Laufsteg-Make-ups?",
+      "Licht, Konzept und Testaufnahme berücksichtigen",
+      "Immer möglichst dick auftragen",
+      "Dasselbe Schema für alle Gesichter und Schauen nutzen"
+    ],
+    [
+      6,
+      "Bei langen Außenaufnahmen wird starke Sonne erwartet. Wie vorbereiten?",
+      "Schatten, Schutzkleidung, LSF 30+ und erneutes Auftragen nach Anleitung planen",
+      "Einmal für den ganzen Tag auftragen",
+      "Schattenpausen vermeiden"
+    ],
+    [
+      6,
+      "Styling schlägt nicht vereinbarte Haarfärbung vor. Was tun?",
+      "Vorher besprechen und freiwillig über Zustimmung entscheiden",
+      "Automatisch zustimmen, weil Arbeit begonnen hat",
+      "Erst nach Färbung besprechen"
+    ],
+    [
+      6,
+      "Wie auf einen langen Arbeitstag im Stehen vorbereiten?",
+      "Normale Mahlzeiten, Wasser, Ruhe und bequeme Schuhe planen",
+      "Trinken einschränken",
+      "Mahlzeiten fürs Aussehen auslassen"
+    ],
+    [
+      6,
+      "Ein Kollege möchte deinen persönlichen Kamm benutzen. Wie Hygiene wahren?",
+      "Nicht ohne angemessene Reinigung teilen und sauberes Werkzeug anbieten",
+      "Kamm ungereinigt weitergeben",
+      "Erst nach Nutzung durch ganzes Team reinigen"
+    ],
+    [
+      7,
+      "Call Sheet verlangt Ankunft vor Aufnahmebeginn. Warum?",
+      "Für geplante Vorbereitung, Anprobe oder Make-up",
+      "Weil Ankunft immer Schichtende bedeutet",
+      "Weil Model ohne Anweisung beginnen muss"
+    ],
+    [
+      7,
+      "Das Model nimmt in zwei Videotakes das Produkt mit verschiedenen Händen. Welches Problem entsteht?",
+      "Kontinuität beim Schnitt kann gestört werden",
+      "Bild wird automatisch unscharf",
+      "Licht ändert sich automatisch"
+    ],
+    [
+      7,
+      "Ein Partner stimmt Berührung im Bild nicht zu. Was tun?",
+      "Kontaktfreie Inszenierung vereinbaren",
+      "Handlung ausführen, weil Regie zustimmt",
+      "Take beginnen und Zustimmung danach klären"
+    ],
+    [
+      7,
+      "Auf der Route bei Außenaufnahmen wird gefährliches Gerät entdeckt. Was tun?",
+      "Stoppen, zuständige Person informieren und sichere Route vereinbaren",
+      "Unbekanntes Gerät selbst umstellen",
+      "Gefährlichen Abschnitt schneller durchqueren"
+    ],
+    [
+      8,
+      "Welche Bilder eignen sich für Digitals?",
+      "Aktuelle natürliche Bilder ohne aussehensverändernde Filter",
+      "Stark retuschierte Bilder mit Effekten",
+      "Nur alte Editorialbilder"
+    ],
+    [
+      8,
+      "Welche Daten sind auf öffentlicher Sedcard angemessen?",
+      "Beruflicher Name, aktuelle Unterlagen und erlaubter Berufskontakt",
+      "Privatadresse und Passscan",
+      "Portfolio-Passwörter"
+    ],
+    [
+      8,
+      "Was vor Versand eines Self-Tapes prüfen?",
+      "Anforderungstreue, Bildausschnitt, Ton und Dateiformat",
+      "Möglichst viele Effekte",
+      "Öffentliche Verfügbarkeit jedes Takes"
+    ],
+    [
+      8,
+      "Unbekannter Agent garantiert Vertrag nach sofortiger Überweisung. Was tun?",
+      "Nicht unter Druck zahlen und Organisation unabhängig prüfen",
+      "Geld überweisen, solange Angebot gilt",
+      "Bankcode zur Bestätigung senden"
+    ],
+    [
+      9,
+      "Du wirst dich zur Anprobe verspäten. Wie professionell reagieren?",
+      "Zuständige Person früh informieren und realistische Ankunft nennen",
+      "Erst nach Anprobe informieren",
+      "Nachricht ohne Hinweis auf Verspätung senden"
+    ],
+    [
+      9,
+      "Fotograf und Designer geben widersprüchliche Anweisungen. Was ist sinnvoll?",
+      "Zuständige Person um gemeinsame Lösung bitten",
+      "Beide unvereinbaren Aufgaben gleichzeitig ausführen",
+      "Kommunikation mit ganzem Team eigenmächtig beenden"
+    ],
+    [
+      9,
+      "Bei internationaler Präsentation kennst du die Begrüßungsvorlieben nicht. Wie beginnen?",
+      "Mit neutraler höflicher Begrüßung",
+      "Mit obligatorischem Körperkontakt",
+      "Mit Witz über Herkunft"
+    ],
+    [
+      9,
+      "Darf ein Backstagefoto neuer Kollektion sofort veröffentlicht werden?",
+      "Erst nach Prüfung von Erlaubnissen und Veröffentlichungsterminen",
+      "Ja, wenn mit eigenem Telefon aufgenommen",
+      "Ja, ohne Designer zu markieren"
+    ],
+    [
+      10,
+      "Honorar 500, Provision 20 % davon, nicht erstattete Kosten 30. Was bleibt vor Steuern?",
+      "370",
+      "400",
+      "470"
+    ],
+    [
+      10,
+      "Der Vertrag nennt keine Dauer der Werbebildnutzung. Was tun?",
+      "Dauer vor Unterschrift klären und vereinbaren",
+      "Automatisch einen Monat annehmen",
+      "Annehmen, dass Kunde das Bild gar nicht nutzen darf"
+    ],
+    [
+      10,
+      "Umfasst Zustimmung zur normalen Fotografie die Erstellung digitaler Repliken?",
+      "Nicht automatisch; Zwecke und Bedingungen separat klären",
+      "Immer, wenn das Foto digital ist",
+      "Immer, wenn der Kunde bezahlt hat"
+    ],
+    [
+      10,
+      "Was ist bei minderjährigen Models zu beachten?",
+      "Lokale Rechtsanforderungen, gesetzliche Vertretung und besonderer Schutz",
+      "Nur Zustimmung des Fotografen",
+      "Nur Zustimmung der Agentur"
+    ],
+    [
+      11,
+      "Bei Anprobe bleibt langer Saum an Schuhen hängen. Was tun?",
+      "Ankleidepersonal informieren und sichere Anpassung vereinbaren",
+      "Muster selbst abschneiden",
+      "Problem erst auf öffentlicher Schau prüfen"
+    ],
+    [
+      11,
+      "Wie organisiert man schnellen Outfitwechsel ohne unnötiges Risiko?",
+      "Outfits vorher bereitlegen und Verschlüsse vor Auftritt prüfen",
+      "Vorbereitung durch Höchstgeschwindigkeit ersetzen",
+      "Schuhe und Accessoires nicht prüfen"
+    ],
+    [
+      11,
+      "Du hast Auftrittssignal verpasst. Was tun?",
+      "Im sicheren Bereich bleiben und nächste Schritte klären",
+      "Hinausrennen und Gruppe einholen",
+      "Eigenständig neuen Gang beginnen"
+    ],
+    [
+      11,
+      "Darfst du nach letztem Auftritt sofort gehen?",
+      "Zuerst Arbeitsende bestätigen und vereinbarte Sachen zurückgeben",
+      "Ja, auch in Kundenkleidung",
+      "Ja, wenn keine Rückgabeanweisung kam"
+    ],
+    [
+      12,
+      "Wie bewertet man eine vollständige Laufstegprobe?",
+      "Stabilität, Wiederholbarkeit der Route und Briefingtreue",
+      "Körpergewicht der Person",
+      "Geschwindigkeit unabhängig von Technik"
+    ],
+    [
+      12,
+      "Im Übungsportfolio fehlt ein praktisches Bild. Wie Ergebnis dokumentieren?",
+      "Ehrlich als nicht geprüft kennzeichnen und Übung planen",
+      "Fähigkeit als vollständig bestätigt markieren",
+      "Fremdes Foto ohne Erlaubnis verwenden"
+    ],
+    [
+      12,
+      "Wie prüft man die Qualität des Abschlussstylings?",
+      "Passform, Detailabstimmung, Komfort und Briefingtreue",
+      "Zahl gekaufter Sachen",
+      "Ähnlichkeit mit anderem Model"
+    ],
+    [
+      12,
+      "Was bestätigt das Zertifikat dieser Onlineakademie?",
+      "Abschluss des Kurses und vorgesehene Wissensprüfung",
+      "Staatlich anerkannte berufliche Qualifikation",
+      "Garantierte Beschäftigung in Modelagentur"
+    ],
+    [
+      1,
+      "Nach dem Stopp sollst du posieren. Wie stabil bleiben?",
+      "Gewicht sanft auf sichere Basis verlagern, Knie nicht durchdrücken",
+      "Abrupt stoppen und Atem anhalten",
+      "Schmerzhaftes Hohlkreuz einnehmen"
+    ],
+    [
+      10,
+      "Beim Shooting wird eine nicht vereinbarte Handlung vorgeschlagen. Was tun?",
+      "Stoppen, neue Bedingungen klären und freiwillig über Zustimmung entscheiden",
+      "Fortfahren, frühere Zustimmung als allgemeingültig behandeln",
+      "Zustimmen, um Diskussion zu vermeiden"
+    ]
   ]
 }
