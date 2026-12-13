@@ -64,7 +64,31 @@
     "Агентство": "Agência",
     "Заявка": "Candidatura",
     "Кастинг": "Casting",
-    "Обратная связь": "Feedback"
+    "Обратная связь": "Feedback",
+    "Модуль 9 · Профессиональный этикет": "Módulo 9 · Etiqueta profissional",
+    "Цель: освоить культуру речи, деловое общение, профессиональное поведение и уважительное взаимодействие с международной командой.": "Objetivo: desenvolver habilidades de comunicação, etiqueta empresarial, conduta profissional e interação respeitosa com equipes internacionais.",
+    "Выслушать": "Escutar",
+    "Задание": "Tarefa",
+    "Уточнить": "Esclarecer",
+    "Условия": "Condições",
+    "Согласовать": "Combinar",
+    "Границы": "Limites",
+    "Выполнить": "Executar",
+    "И подтвердить": "E confirmar",
+    "Модуль 10 · Безопасность и договоры": "Módulo 10 · Segurança e contratos",
+    "Цель: понимать ключевые условия модельных контрактов, проверять заказчиков, защищать личные границы и осознанно согласовывать права на образ.": "Objetivo: compreender as principais condições dos contratos de modelo, verificar clientes, proteger limites pessoais e negociar conscientemente os direitos de imagem.",
+    "Стороны": "Partes",
+    "Работа": "Trabalho",
+    "Границы / срок": "Escopo / prazo",
+    "Оплата": "Pagamento",
+    "Расходы": "Despesas",
+    "Права": "Direitos",
+    "Лицензия": "Licença",
+    "Дополнительные материалы": "Leituras complementares",
+    "Общие принципы, не юридическая консультация. Источники о мошенничестве могут описывать правила отдельных стран.": "Princípios gerais, não orientação jurídica. Recursos de prevenção de fraudes podem descrever regras de países específicos.",
+    "FTC (США): признаки мошенничества в модельной индустрии": "FTC (EUA): sinais de fraude no setor de modelos",
+    "WIPO: общие сведения об авторском праве": "OMPI: visão geral dos direitos autorais",
+    "Ontario (Канада): пример местного регулирования агентств": "Ontário (Canadá): exemplo de regulamentação local de agências"
   },
   "modules": [
     "Passarela e desfile",
@@ -1052,6 +1076,250 @@
         "Pela qualidade das habilidades, materiais atuais e execução de um plano realista",
         "Pela obtenção de todos os contratos",
         "Pelas mudanças diárias nas medidas corporais"
+      ],
+      0
+    ]
+  ],
+  "etiquetteLessons": [
+    [
+      "Etiqueta profissional e papel do modelo",
+      "A etiqueta profissional consiste em uma conduta previsível, respeitosa e responsável que ajuda a equipe a realizar o trabalho combinado. O modelo representa não apenas a si mesmo, mas também o conceito criativo do cliente dentro do contrato. Cumprimente os colegas, identifique quem está encarregado, siga as regras combinadas do local e respeite o trabalho de todos, independentemente do cargo. Cortesia não significa obediência incondicional: o modelo pode recusar tarefas inseguras, degradantes ou não combinadas. É melhor reconhecer um erro e propor uma correção específica do que escondê-lo.",
+      "Escreva cinco regras de conduta profissional para seu primeiro dia de trabalho. Simule um encontro com o coordenador, o esclarecimento de uma tarefa e a comunicação tranquila de um erro próprio.",
+      "Qual é a base da etiqueta profissional?",
+      [
+        "Responsabilidade, respeito e cumprimento das condições combinadas",
+        "Obediência incondicional a todas as exigências",
+        "Demonstrar superioridade sobre os colegas"
+      ],
+      0
+    ],
+    [
+      "Comunicação, cumprimentos e apresentações",
+      "Use linguagem clara, tom adequado à situação e a forma de tratamento preferida pela pessoa. Ao conhecer alguém, apresente-se e informe sua função se necessário. Não interrompa nem ridicularize o sotaque ou os erros de outra pessoa. Evite familiaridade excessiva e comentários não solicitados sobre aparência. Apertos de mão, beijos no rosto e outros cumprimentos físicos dependem da cultura e do consentimento pessoal; um cumprimento verbal neutro é adequado quando as preferências são desconhecidas. Ao comunicar-se em um idioma desconhecido, peça repetição ou tradução.",
+      "Grave três apresentações: para um cliente, para uma nova equipe de produção e em um evento internacional. Verifique clareza, duração e tom respeitoso.",
+      "Como cumprimentar alguém cujas preferências são desconhecidas?",
+      [
+        "Abraçar imediatamente",
+        "Começar com um cumprimento neutro e educado",
+        "Exigir que siga seus próprios costumes"
+      ],
+      1
+    ],
+    [
+      "Correspondência profissional e confirmação de acordos",
+      "Escreva mensagens com assunto claro, contexto breve e pedido específico. Confirme data, fuso horário para trabalho remoto, endereço, contato do coordenador, tarefas combinadas e disponibilidade. Documente mudanças importantes por escrito pelo canal acordado. Não envie mensagens repetidas a cada minuto; para assuntos urgentes, use o método de contato designado. Não divulgue contatos pessoais dos colegas nem informações confidenciais do projeto. Se não puder aceitar um convite, recuse educadamente, sem inventar desculpas.",
+      "Escreva três mensagens curtas: confirmação de participação, esclarecimento de requisito ambíguo e aviso de atraso. Inclua os detalhes necessários sem divulgar informações privadas.",
+      "Como documentar mudanças importantes nas condições?",
+      [
+        "Apenas por rumores de colegas",
+        "Não documentá-las",
+        "Por escrito, pelo canal de trabalho combinado"
+      ],
+      2
+    ],
+    [
+      "Pontualidade e gestão do tempo de trabalho",
+      "Pontualidade significa estar pronto no horário combinado, não apenas chegar ao prédio. Confirme quando deve estar presente e quanto tempo está reservado para prova ou preparação. Reserve tempo extra para deslocamento e avise sobre atrasos com antecedência. Não assuma dois projetos incompatíveis; considere deslocamento, trocas de roupa e descanso. Se o cronograma mudar, esclareça as novas condições, duração e disponibilidade de pausas. Respeitar o horário da equipe não elimina a necessidade de descanso e refeições em condições seguras.",
+      "Crie um cronograma para dois projetos fictícios no mesmo dia, incluindo deslocamento e preparação. Identifique um conflito de horários e escreva uma mensagem apropriada para negociar um novo cronograma.",
+      "O que fazer se prever um atraso?",
+      [
+        "Avisar o responsável o mais cedo possível e dar uma estimativa realista de horário",
+        "Não responder até chegar",
+        "Culpar os colegas sem explicar as circunstâncias"
+      ],
+      0
+    ],
+    [
+      "Comunicação com clientes, designers e fotógrafos",
+      "Primeiro esclareça a função da pessoa e o objetivo combinado do trabalho. O cliente define o resultado desejado; o designer e o estilista determinam como a roupa é apresentada; o fotógrafo ou diretor orienta a encenação dentro do projeto. Se as instruções entrarem em conflito, peça ao responsável que coordene uma solução. Dê feedback factual: por exemplo, a barra restringe os passos ou determinado ângulo oculta a roupa. Não prometa resultados em nome de outros profissionais. Comunique-se respeitosamente, preservando o direito de esclarecer limites das tarefas e recusar ações não combinadas.",
+      "Simule um designer solicitando passos longos enquanto o fotógrafo pede uma pose estática. Formule uma pergunta ao coordenador para esclarecer as instruções e sugira realizar as duas tarefas em sequência.",
+      "Como lidar com instruções profissionais conflitantes?",
+      [
+        "Seguir a instrução da pessoa mais famosa",
+        "Pedir que concordem com uma solução coordenada",
+        "Ignorar ambas as tarefas"
+      ],
+      1
+    ],
+    [
+      "Feedback construtivo e resolução de conflitos",
+      "Separe ações observáveis de julgamentos sobre a pessoa. 'A próxima tomada precisa de uma parada mais lenta' é mais útil que insultos. Escute o feedback, esclareça o resultado esperado e repita a tarefa se necessário. Se houver uma divergência, descreva o problema específico, suas consequências e uma solução possível. Não responda com ameaças ou humilhação pública. Em casos de assédio, ameaças ou discriminação, a segurança tem prioridade sobre a reconciliação: interrompa a interação, procure o responsável ou apoio externo e preserve informações relevantes se for seguro.",
+      "Reformule três afirmações agressivas como feedback específico sobre a execução de tarefas. Prepare uma resposta tranquila à crítica construtiva e uma frase distinta para interromper conduta inaceitável.",
+      "Como é um feedback construtivo?",
+      [
+        "Um insulto sobre a aparência de alguém",
+        "Uma ameaça de perder o trabalho por fazer perguntas",
+        "Uma observação específica sobre uma ação e um critério claro de melhoria"
+      ],
+      2
+    ],
+    [
+      "Eventos sociais, apresentações e networking",
+      "Antes de um evento, verifique formato, código de vestimenta, regras de acesso e política de fotografia. Ao conhecer alguém, apresente-se e demonstre interesse por seu trabalho profissional sem transformar toda conversa em um pedido insistente de emprego. Não monopolize a atenção dos convidados; encerre conversas educadamente. A troca de contatos deve ser voluntária. Em apresentações, respeite o programa, os palestrantes e as regras de fotografia. Beber álcool não é uma obrigação profissional; você pode recusar sem explicações. Não espalhe fofocas ou informações privadas.",
+      "Prepare uma breve apresentação pessoal para um evento de moda, duas perguntas profissionais neutras e uma forma educada de encerrar a conversa. Pratique a troca de contatos com consentimento.",
+      "Como trocar contatos profissionais?",
+      [
+        "Perguntar se é conveniente trocar contatos e respeitar uma recusa",
+        "Fotografar o celular de alguém sem permissão",
+        "Exigir o número pessoal de todos os convidados"
+      ],
+      0
+    ],
+    [
+      "Comunicação intercultural e inclusão",
+      "Formas de tratamento, distância pessoal, gestos, vestimenta e práticas de hospitalidade podem variar entre países, comunidades e indivíduos. Não presuma as preferências de uma pessoa com base em origem, religião ou aparência. Aprenda as regras do local específico, esclareça a pronúncia dos nomes e use formas de tratamento respeitosas. Quando houver barreira linguística, fale claramente, verifique a compreensão e use um intérprete se necessário. Considere a acessibilidade e as necessidades combinadas dos colegas sem fazer suposições públicas sobre sua saúde.",
+      "Considere uma sessão internacional fictícia cujos participantes falam idiomas diferentes e preferem cumprimentos distintos. Proponha uma abertura neutra, um método para traduzir instruções e uma forma de confirmar a compreensão.",
+      "Como descobrir a forma de tratamento preferida por uma pessoa?",
+      [
+        "Adivinhar pela nacionalidade",
+        "Perguntar educadamente à própria pessoa",
+        "Usar um apelido degradante"
+      ],
+      1
+    ],
+    [
+      "Redes sociais, confidencialidade e reputação",
+      "Separe conteúdo pessoal e profissional na medida em que seja prático e seguro. Antes de publicar fotografias dos bastidores, materiais da coleção, rostos dos colegas ou produtos comerciais, verifique permissões e possíveis restrições de horário. Atribua os créditos conforme combinado. Não publique documentos de trabalho, contatos ou a localização de um espaço privado sem permissão. Não compre avaliações falsas nem alegue colaborações que nunca ocorreram. Corrija publicações equivocadas e avise os participantes afetados quando necessário; excluir uma publicação não garante que todas as cópias desapareçam.",
+      "Redija três publicações de treino: anúncio autorizado de projeto, agradecimento à equipe e atualização do portfólio. Para cada uma, identifique de quem precisa de autorização, quais informações excluir e quando a publicação é permitida.",
+      "O que fazer antes de publicar imagens confidenciais dos bastidores?",
+      [
+        "Publicá-las antes dos concorrentes",
+        "Ocultar o nome do fotógrafo e publicá-las",
+        "Verificar permissões, prazos e restrições do projeto"
+      ],
+      2
+    ],
+    [
+      "Prática final: um dia de trabalho profissional",
+      "A reputação profissional é construída por preparação consistente, comunicação clara, cumprimento de tarefas combinadas, respeito aos limites, cuidado com materiais e encerramento adequado do projeto. Antes do dia de trabalho, confira o briefing, cronograma, contatos e integridade do kit; no set, esclareça mudanças e siga as regras de segurança; depois, devolva objetos de cena, confirme condições de pagamento e verifique permissões de publicação. Não prometa resultados garantidos de um casting ou campanha publicitária. Avalie seu trabalho por habilidades observáveis, não por popularidade ou aparência.",
+      "Simule um dia completo de trabalho: confirme a contratação, apresente-se, receba a tarefa, combine uma mudança, receba feedback e encerre o projeto. Faça uma lista de dez ações e avalie clareza da comunicação, confiabilidade e respeito aos limites.",
+      "O que indica uma reputação profissional sustentável?",
+      [
+        "Cumprimento confiável dos acordos, respeito e comunicação responsável",
+        "Número de seguidores independentemente da conduta",
+        "Disposição para aceitar todas as exigências"
+      ],
+      0
+    ]
+  ],
+  "safetyLessons": [
+    [
+      "Verificação de clientes e segurança antes do trabalho",
+      "Antes de aceitar um projeto, identifique o cliente, o intermediário e a pessoa responsável no local. Verifique os contatos por um canal oficial independente e confirme endereço, natureza do trabalho, pagamento, integrantes da equipe e condições para troca de roupa. Não confie em promessas de carreira garantida ou em um perfil atraente. Para um local desconhecido, planeje transporte, possibilidade de sair de forma independente e contato com uma pessoa de confiança. Não envie senhas, códigos bancários ou documentos a um destinatário não verificado. Se o organizador se recusar a explicar condições essenciais, é razoável recusar a oferta.",
+      "Examine um convite fictício para uma sessão recebido de um perfil desconhecido. Liste seis verificações, perguntas ao organizador e condições em que recusaria o encontro.",
+      "O que fazer antes de aceitar uma oferta de um cliente desconhecido?",
+      [
+        "Verificar de forma independente a organização, os contatos e as condições de trabalho",
+        "Transferir dinheiro para demonstrar comprometimento",
+        "Enviar todos os documentos antes de estabelecer as condições"
+      ],
+      0
+    ],
+    [
+      "Contrato de modelo: partes, escopo e obrigações",
+      "Um contrato deve esclarecer quem celebra o acordo, quais serviços e resultados são esperados, quando e onde o trabalho ocorre, as obrigações das partes, pagamento e condições de rescisão. Distinga um contrato de agência de um contrato para um projeto específico; a situação jurídica do modelo e os requisitos documentais dependem do país e da relação efetiva. Leia todos os anexos, não assine campos em branco nem aceite cláusulas obscuras sob pressão. Solicite uma cópia do texto final e tempo para analisá-lo. Para compromissos importantes ou contratos pouco claros, consulte um advogado local independente. Esta aula ensina a ler contratos, não substitui orientação jurídica.",
+      "Em um contrato fictício, encontre oito elementos: partes, escopo, local, datas, pagamento, direitos de uso de imagem, cancelamento e resolução de disputas. Identifique informações ausentes e prepare perguntas.",
+      "O que fazer se as condições do contrato não estiverem claras?",
+      [
+        "Assinar sem ler os anexos",
+        "Solicitar esclarecimentos e tempo para analisar antes de assinar",
+        "Confiar apenas em promessas verbais"
+      ],
+      1
+    ],
+    [
+      "Remuneração, comissões e despesas de trabalho",
+      "Esclareça o valor, moeda, unidade de pagamento (hora, turno ou projeto), data e método de pagamento, condições de horas extras, deslocamento e outras despesas combinadas. A comissão da agência deve ser transparente: percentual, base de cálculo e quem a desconta. Determine quais impostos e pagamentos obrigatórios podem incidir; as regras variam por jurisdição e situação do trabalhador. Distinga a remuneração da sessão de qualquer pagamento separado pelo uso do material. Não trate o valor prometido como renda líquida antes de identificar os descontos. Uma exigência de adiantamento imediato por trabalho garantido é motivo sério para verificar a oferta de forma independente.",
+      "Calcule um exemplo: remuneração de 500 unidades, comissão de 20% do valor total e despesas não reembolsáveis combinadas de 30. O valor restante antes dos impostos e outros descontos é 370. Identifique condições adicionais necessárias para determinar o valor final.",
+      "Quais informações são necessárias para avaliar a remuneração?",
+      [
+        "Apenas o valor anunciado",
+        "O número de seguidores da agência",
+        "Tarifa, comissão, despesas, datas de pagamento e descontos aplicáveis"
+      ],
+      2
+    ],
+    [
+      "Direitos de uso de fotografias, vídeos e imagem pessoal",
+      "Os direitos autorais de uma fotografia e a permissão de uso da imagem de um modelo são questões distintas. A titularidade da imagem é determinada pela legislação aplicável e pelos acordos, enquanto o consentimento do modelo para uso de sua imagem pode ser documentado separadamente. Não presuma que participar de uma sessão autorize automaticamente publicar fotografias alheias em seu portfólio ou permita ao cliente usar seu rosto sem limites. Esclareça usos permitidos, meios, territórios, prazo, finalidade comercial, alterações de imagem e permissões de publicação. Para cláusulas controvertidas ou obscuras, obtenha orientação jurídica independente.",
+      "Prepare uma tabela de treino para uma fotografia publicitária: site, redes sociais, publicidade impressa, publicidade externa e portfólio. Para cada uso, identifique permissões e restrições a verificar.",
+      "Participar de uma sessão concede automaticamente os direitos autorais da fotografia?",
+      [
+        "Não; a titularidade e os usos permitidos devem ser estabelecidos separadamente",
+        "Sim, em qualquer sessão fotográfica",
+        "Sim, se o modelo estiver no centro do enquadramento"
+      ],
+      0
+    ],
+    [
+      "Licenciamento, exclusividade e réplicas digitais",
+      "Uma licença define os usos permitidos do material, enquanto a exclusividade pode restringir o trabalho com concorrentes. Verifique categorias de produtos, duração, território, exceções e compensação pelas restrições. Discuta separadamente retoques, réplicas digitais, imagens sintéticas, clonagem de voz, treinamento de sistemas de IA com o material e transferência de arquivos a terceiros. Não trate a permissão para fotografia publicitária comum como automaticamente equivalente ao consentimento para esses usos. Solicite condições claras sobre novas finalidades, retenção e possibilidade de encerrar o uso futuro; as consequências jurídicas dependem do acordo e da legislação aplicável.",
+      "Compare duas ofertas fictícias: campanha publicitária limitada a três meses e permissão para uso indefinido de uma imagem digital. Registre diferenças de risco e perguntas sobre território, finalidades, transferência, remuneração e encerramento.",
+      "O que esclarecer antes de concordar com a criação de uma réplica digital?",
+      [
+        "Apenas a resolução da tela",
+        "Finalidades, duração, usos permitidos, transferência e remuneração",
+        "Apenas a cor da roupa na fotografia original"
+      ],
+      1
+    ],
+    [
+      "Cancelamento, reagendamento e documentação do trabalho realizado",
+      "Combine antecipadamente as consequências do cancelamento e reagendamento: prazos de aviso, possível compensação, reembolso, datas reservadas e processo de alteração de horários. Não presuma que um único regime de compensação se aplique a todos os países ou contratos. Registre as horas efetivamente trabalhadas, mudanças combinadas e despesas, guardando as provas de forma segura. Se houver disputa de pagamento, envie uma consulta escrita e tranquila, citando as condições acordadas. Não assine confirmação de recebimento de dinheiro que não recebeu. Se a disputa persistir, investigue os recursos legais locais.",
+      "Considere uma situação em que um cliente adia a sessão depois de você comprar uma passagem. Liste os documentos e perguntas de esclarecimento e escreva uma mensagem curta e neutra sobre reagendamento e reembolso.",
+      "O que ajuda a comprovar o trabalho realizado e as mudanças combinadas?",
+      [
+        "Apenas rumores verbais",
+        "Apagar toda a correspondência",
+        "Acordos, registros de horas trabalhadas e provas relevantes do projeto"
+      ],
+      2
+    ],
+    [
+      "Consentimento, limites pessoais e conduta inaceitável",
+      "Antes de trabalhar, combine roupas, poses, contato físico, condições de troca de roupa e conteúdo das imagens. Consentir com uma ação não implica consentimento para outra; discuta mudanças antecipadamente. Em caso de toque indesejado, ameaças, coerção ou assédio, interrompa a interação e vá para um local seguro, se possível. Contate o coordenador, pessoa de confiança ou serviços locais competentes; em perigo imediato, use o número local de emergência. Não exija que a pessoa afetada confronte o agressor sozinha. As consequências do encerramento do trabalho e os direitos sobre materiais já criados devem ser analisados separadamente conforme as regras aplicáveis.",
+      "Prepare três frases para situações de trabalho: esclarecer limites, recusar uma pose não combinada e pedir que um toque indesejado cesse. Descreva um plano seguro para sair do local sem encenar confronto físico.",
+      "O que fazer se alguém tentar coagir um modelo a realizar ação não combinada?",
+      [
+        "Interromper a interação, ir para um local seguro e procurar ajuda",
+        "Suportar a situação para preservar o contrato",
+        "Presumir que o consentimento foi dado automaticamente"
+      ],
+      0
+    ],
+    [
+      "Proteção de modelos menores de idade",
+      "A participação de menores exige proteção especial. Restrições de idade, autorizações, horários de trabalho permitidos, acompanhamento, pausas e outras obrigações dependem das leis do país. O organizador e o responsável legal devem verificar previamente a legalidade e a segurança do projeto e assegurar que a criança compreenda as condições. Não envie material íntimo, não aceite encontros secretos sem um adulto de confiança nem esconda dele as exigências do organizador. O participante pode comunicar desconforto e receber ajuda; o consentimento de um adulto não torna aceitáveis ações perigosas ou exploratórias.",
+      "Crie uma lista de treino para o responsável legal: verificação do cliente, exigências legais locais, conteúdo do projeto, acompanhamento, espaço privado para troca de roupa, descanso, comunicação e permissões de publicação.",
+      "O que é necessário ao organizar trabalho para um modelo menor de idade?",
+      [
+        "Encontro secreto sem acompanhamento",
+        "Verificação das exigências locais e proteção reforçada com participação do responsável legal",
+        "Renunciar às pausas em nome do cronograma"
+      ],
+      1
+    ],
+    [
+      "Fraude, dados pessoais e segurança digital",
+      "Uma oferta fraudulenta pode se passar por uma agência real, prometer contrato em troca de pagamento urgente, pedir códigos de verificação ou direcionar a uma página falsa. Verifique endereços de sites e remetentes independentemente dos links fornecidos; ative a autenticação multifator nas contas de trabalho e use senhas exclusivas. Forneça apenas informações necessárias por canais verificados e não coloque documentos em portfólio público. Se suspeitar de fraude, interrompa transferências, contate seu banco ou plataforma pelos contatos oficiais e, se necessário, informe uma autoridade competente. Preserve as mensagens relevantes se for seguro.",
+      "Analise um e-mail fictício que promete contrato após pagamento e pede um código SMS. Identifique sinais de alerta, anote etapas de verificação independente e explique o que fazer se o pagamento já tiver sido enviado. Não siga links suspeitos.",
+      "O que fazer se um recrutador desconhecido pedir um código de SMS bancário?",
+      [
+        "Fornecê-lo após receber promessa de trabalho",
+        "Publicá-lo em um grupo público",
+        "Não fornecer o código; verificar a oferta por um canal oficial"
+      ],
+      2
+    ],
+    [
+      "Revisão final do contrato e plano de proteção dos interesses profissionais",
+      "Antes de aceitar um projeto, verifique a identidade das partes, descrição do trabalho, limites, local, cronograma, pagamento, despesas, direitos sobre materiais, exclusividade, cancelamento e procedimento de resolução de disputas. Avalie separadamente os riscos à saúde, privacidade e imagem digital. Determine quais condições são regidas pela lei local e quais são acordadas pelas partes; não tire conclusões universais sem verificar. Se as condições mudarem significativamente, solicite acordo por escrito. Em perigo imediato, a segurança tem prioridade sobre a negociação. Guarde documentos e contatos de apoio e procure um profissional qualificado para questões jurídicas importantes.",
+      "Revise um contrato de treino para sessão publicitária: um dia de trabalho, remuneração fixa, ausência de prazo definido para uso da imagem e exclusividade sem concorrentes definidos. Identifique lacunas, prepare seis perguntas e determine quais condições devem ser esclarecidas antes de assinar.",
+      "Qual é a abordagem mais profissional antes de assinar um contrato?",
+      [
+        "Verificar condições essenciais, riscos e regras aplicáveis e esclarecer lacunas",
+        "Aceitar tudo para obter o primeiro projeto",
+        "Considerar apenas o valor prometido"
       ],
       0
     ]
