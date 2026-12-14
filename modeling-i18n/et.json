@@ -1,0 +1,1992 @@
+{
+  "version": 1,
+  "language": "et",
+  "ui": {
+    "Школа подготовки моделей · Подиум · Стиль · Профессиональный этикет": "Modellikool · Moelava · Stiil · Kutse-etikett",
+    "Для мужчин и женщин. Первый выпуск: русский язык. Остальные переводы будут добавлены по мере наполнения.": "Meestele ja naistele. Tõlkeid lisatakse järk-järgult.",
+    "Мой прогресс": "Minu edusammud",
+    "Прогресс сохраняется только в этом браузере. Практические задания отмечаются самостоятельно; это не очная оценка навыков.": "Edusammud salvestatakse ainult sellesse brauserisse. Praktiliste ülesannete täitmise märgib õppija ise; tegemist ei ole kohapealse oskuste hindamisega.",
+    "Браузер не разрешает сохранение прогресса: результаты будут доступны до закрытия страницы.": "Brauser ei võimalda edusamme salvestada: tulemused on saadaval kuni lehe sulgemiseni.",
+    "Учебная программа": "Õppekava",
+    "Модуль 1 · Подиум и дефиле": "1. moodul · Moelava ja defilee",
+    "Цель: освоить устойчивую походку, безопасные повороты, позирование и действия при непредвиденных ситуациях.": "Eesmärk: omandada stabiilne kõnnak, ohutud pöörded, poseerimine ja tegutsemine ootamatutes olukordades.",
+    "Старт": "Algus",
+    "Проход": "Kõnd",
+    "Поза / поворот": "Poos / pööre",
+    "Возвращение / выход": "Tagasitee / lahkumine",
+    "Модуль 2 · Фотопозирование и мимика": "2. moodul · Fotodel poseerimine ja näoilmed",
+    "Цель: освоить работу с камерой, взглядом, выражением лица, светом и демонстрацией одежды.": "Eesmärk: õppida töötama kaamera, pilgu, näoilmete ja valgusega ning esitlema rõivaid.",
+    "Анфас": "Otsevaade",
+    "Три четверти": "Kolmveerandvaade",
+    "Профиль": "Profiil",
+    "Положение модели": "Modelli asend",
+    "Модуль 3 · Стиль и гардероб": "3. moodul · Stiil ja garderoob",
+    "Цель: научиться подбирать одежду по назначению, посадке, дресс-коду и условиям съёмки, собирать совместимые комплекты без навязанных стандартов внешности.": "Eesmärk: valida rõivaid otstarbe, istuvuse, riietumisreeglite ja võttetingimuste järgi ning koostada sobivaid komplekte ilma pealesurutud välimusstandarditeta.",
+    "Задача": "Otstarve",
+    "Посадка": "Istuvus",
+    "Комплект": "Komplekt",
+    "Проверка": "Kontroll",
+    "Модуль 4 · Цвет, ткани и аксессуары": "4. moodul · Värvid, kangad ja aksessuaarid",
+    "Цель: создавать согласованные палитры, выбирать материалы по свойствам и назначению, безопасно работать с украшениями и аксессуарами.": "Eesmärk: luua kooskõlalisi värvipalette, valida materjale omaduste ja otstarbe järgi ning käsitseda ehteid ja aksessuaare ohutult.",
+    "Близкие": "Naabervärvid",
+    "Контраст": "Kontrast",
+    "Монохром": "Monokroomne",
+    "Модуль 5 · Макияж": "5. moodul · Jumestus",
+    "Цель: освоить подготовку кожи, чистые инструменты, нанесение косметики и адаптацию образа к камере, подиуму и дневному освещению.": "Eesmärk: õppida naha ettevalmistamist, puhaste töövahendite kasutamist, kosmeetika pealekandmist ning välimuse kohandamist kaamera, moelava ja päevavalguse jaoks.",
+    "Световой акцент": "Valgusaktsent",
+    "Румяна / цвет": "Põsepuna / värv",
+    "Условная тень": "Tinglik vari",
+    "Пример, не универсальное правило": "Näide, mitte üldkehtiv reegel",
+    "Модуль 6 · Уход и гигиена": "6. moodul · Hooldus ja hügieen",
+    "Цель: освоить безопасную ежедневную подготовку, уход за собой и восстановление в условиях профессиональной работы модели.": "Eesmärk: omandada ohutu igapäevane ettevalmistus, enesehooldus ja taastumine professionaalses modellitöös.",
+    "Дома": "Kodus",
+    "Гигиена": "Hügieen",
+    "Личный набор": "Isiklik tarvikukomplekt",
+    "На площадке": "Võtteplatsil",
+    "Согласование": "Kooskõlastamine",
+    "Вода и отдых": "Vesi ja puhkus",
+    "После работы": "Pärast tööd",
+    "Снятие макияжа": "Jumestuse eemaldamine",
+    "Восстановление": "Taastumine",
+    "Модуль 7 · Работа на съёмках": "7. moodul · Töö foto- ja videovõtetel",
+    "Цель: понимать задачи фотосъёмок и видео, работать по брифу, взаимодействовать с командой и безопасно выполнять профессиональные задания.": "Eesmärk: mõista foto- ja videovõtete ülesandeid, järgida lähteülesannet, teha meeskonnatööd ja täita kutsealaseid ülesandeid ohutult.",
+    "Бриф": "Lähteülesanne",
+    "Цель / границы": "Eesmärk / piirid",
+    "Подготовка": "Ettevalmistus",
+    "Образ / время": "Välimus / ajastus",
+    "Съёмка": "Võte",
+    "Кадр / дубль": "Kaader / duubel",
+    "Завершение": "Lõpetamine",
+    "Вещи / права": "Esemed / õigused",
+    "Модуль 8 · Портфолио и кастинги": "8. moodul · Portfoolio ja casting'ud",
+    "Цель: подготовить профессиональные материалы, пройти кастинг, проверить агентство и выстроить безопасную стратегию развития.": "Eesmärk: valmistada ette professionaalsed materjalid, osaleda casting'utel, kontrollida agentuure ja kujundada turvaline arengustrateegia.",
+    "Портфолио": "Portfoolio",
+    "Агентство": "Agentuur",
+    "Заявка": "Kandideerimine",
+    "Кастинг": "Casting",
+    "Обратная связь": "Tagasiside",
+    "Модуль 9 · Профессиональный этикет": "9. moodul · Kutse-etikett",
+    "Цель: освоить культуру речи, деловое общение, профессиональное поведение и уважительное взаимодействие с международной командой.": "Eesmärk: arendada suhtlemisoskust, ärietiketti, professionaalset käitumist ja lugupidavat koostööd rahvusvahelise meeskonnaga.",
+    "Выслушать": "Kuula",
+    "Задание": "Ülesanne",
+    "Уточнить": "Täpsusta",
+    "Условия": "Tingimused",
+    "Согласовать": "Kooskõlasta",
+    "Границы": "Piirid",
+    "Выполнить": "Täida",
+    "И подтвердить": "Ja kinnita",
+    "Модуль 10 · Безопасность и договоры": "10. moodul · Ohutus ja lepingud",
+    "Цель: понимать ключевые условия модельных контрактов, проверять заказчиков, защищать личные границы и осознанно согласовывать права на образ.": "Eesmärk: mõista modellilepingute põhilisi tingimusi, kontrollida kliente, kaitsta isiklikke piire ning sõlmida teadlikke kokkuleppeid kujutise kasutusõiguste kohta.",
+    "Стороны": "Pooled",
+    "Работа": "Töö",
+    "Границы / срок": "Ulatus / tähtaeg",
+    "Оплата": "Tasu",
+    "Расходы": "Kulud",
+    "Права": "Õigused",
+    "Лицензия": "Litsents",
+    "Дополнительные материалы": "Lisamaterjalid",
+    "Общие принципы, не юридическая консультация. Источники о мошенничестве могут описывать правила отдельных стран.": "Üldised põhimõtted, mitte õigusnõustamine. Pettuste ennetamise allikad võivad kirjeldada konkreetsete riikide reegleid.",
+    "FTC (США): признаки мошенничества в модельной индустрии": "FTC (USA): modellindusega seotud pettuste tunnused",
+    "WIPO: общие сведения об авторском праве": "WIPO: autoriõiguse ülevaade",
+    "Ontario (Канада): пример местного регулирования агентств": "Ontario (Kanada): näide agentuuride kohalikust regulatsioonist",
+    "Модуль 11 · Работа на показах": "11. moodul · Töö moeetendustel",
+    "Цель: освоить организацию модного показа, взаимодействие с командой, технические репетиции, смену образов и безопасные действия на подиуме и за кулисами.": "Eesmärk: mõista moeetenduse korraldust, meeskonnatööd, tehnilisi proove, rõivavahetust ning ohutut käitumist moelaval ja lava taga.",
+    "Примерка": "Rõivaproov",
+    "Репетиция": "Proov",
+    "Маршрут": "Marsruut",
+    "Выход": "Lavale minek",
+    "Сигнал": "Märguanne",
+    "Финал": "Finaal",
+    "Возврат вещей": "Esemete tagastamine",
+    "Модуль 12 · Итоговая практика": "12. moodul · Lõpupraktika",
+    "Цель: объединить навыки всех модулей в безопасные практические проекты, выполнить самооценку и подготовиться к итоговому экзамену.": "Eesmärk: ühendada kõigi moodulite oskused ohututes praktilistes projektides, teha enesehindamine ja valmistuda lõpueksamiks.",
+    "План": "Plaan",
+    "Критерии": "Kriteeriumid",
+    "Практика": "Praktika",
+    "Безопасность": "Ohutus",
+    "Результат": "Tulemus",
+    "Повторение": "Kordamine",
+    "Экзамен": "Eksam",
+    "Итоговый экзамен и сертификат": "Lõpueksam ja tunnistus",
+    "50 вопросов по всем 12 модулям. Для допуска завершите 120 уроков. Проходной результат — 45 из 50 (90%). Время не ограничено. Порядок вопросов и вариантов перемешивается при каждой попытке. После неудачной попытки можно повторить экзамен.": "50 küsimust kõigi 12 mooduli kohta. Eksamile pääsemiseks läbige kõik 120 õppetundi. Lävend on 45 õiget vastust 50-st (90%). Ajapiirangut ei ole. Küsimuste ja vastusevariantide järjekord segatakse igal katsel. Ebaõnnestunud katse järel saab eksamit korrata.",
+    "Это проверка теоретических знаний в браузере, а не государственная квалификация или очная практическая аттестация. Результат сохраняется локально; он не является защищённой записью об аттестации.": "See on brauseris toimuv teoreetiliste teadmiste kontroll, mitte riiklikult tunnustatud kvalifikatsioon ega kohapealne praktiliste oskuste hindamine. Tulemus salvestatakse lokaalselt ega ole kaitstud atesteerimisandmete kirje.",
+    "Начать экзамен": "Alusta eksamit",
+    "🔒 Получить сертификат": "🔒 Hangi tunnistus",
+    "Генератор именного сертификата будет добавлен следующим этапом.": "Isikustatud tunnistuse generaator lisatakse pärast lokaliseerimist.",
+    "← Назад": "← Tagasi",
+    "Далее →": "Edasi →",
+    "Завершить экзамен": "Lõpeta eksam",
+    "Отменить попытку": "Tühista katse",
+    "Схема выхода: старт, проход, остановка и поворот, выход": "Moelava marsruut: algus, kõnd, peatumine ja pööre, lahkumine",
+    "Схема трёх направлений съёмки: прямо, три четверти и профиль": "Kolm võttenurka: otsevaade, kolmveerandvaade ja profiil",
+    "Схема подбора образа: задача, посадка, комплект, проверка": "Riietuse valik: otstarve, istuvus, komplekt ja kontroll",
+    "Примеры близких, контрастных и монохромных палитр": "Naabervärvide, kontrastsete ja monokroomsete palettide näited",
+    "Условная карта лица: световые, цветовые и теневые акценты; расположение адаптируется к образу": "Näo näitlik skeem: valgus-, värvi- ja varjuaktsendid; paigutus sõltub välimusest",
+    "Три этапа подготовки модели: дома, на площадке, после работы": "Ettevalmistuse kolm etappi: kodus, võtteplatsil ja pärast tööd",
+    "Рабочий процесс съёмки: бриф, подготовка, съёмка, завершение": "Võtete töövoog: lähteülesanne, ettevalmistus, võte ja lõpetamine",
+    "Путь к кастингу: портфолио, проверка агентства, заявка и кастинг": "Tee casting'ule: portfoolio, agentuuri kontroll, kandideerimine ja casting",
+    "Профессиональное общение: выслушать, уточнить, согласовать, выполнить": "Professionaalne suhtlus: kuula, täpsusta, kooskõlasta ja täida",
+    "Проверка договора: стороны, работа, оплата, права": "Lepingu kontroll: pooled, töö, tasu ja õigused",
+    "Этапы показа: примерка, репетиция, выход и завершение": "Etenduse etapid: rõivaproov, proov, lavale minek ja lõpetamine",
+    "Итоговая практика: план, выполнение, проверка, повторение": "Lõpupraktika: plaan, täitmine, kontroll ja kordamine",
+    " / 120 уроков курса · ": " / 120 kursuse õppetunnist · ",
+    " пройдено": " läbitud",
+    "В разработке · 10 уроков": "Arendamisel · 10 õppetundi",
+    "Изучить модуль": "Õpi moodulit",
+    " · ✓ Пройдено": " · ✓ Läbitud",
+    " Я выполнил(а) практическое задание или разобрал(а) безопасный сценарий.": " Täitsin praktilise ülesande või analüüsisin ohutut stsenaariumi.",
+    "Урок пройден": "Õppetund läbitud",
+    "Проверить и завершить урок": "Kontrolli ja lõpeta õppetund",
+    "Выберите ответ.": "Vali vastus.",
+    "Ответ неверный. Перечитайте материал и попробуйте ещё раз.": "Vale vastus. Loe materjal uuesti läbi ja proovi veel kord.",
+    "Подтвердите выполнение практического задания.": "Kinnita praktilise ülesande täitmine.",
+    "Верно! Урок завершён.": "Õige! Õppetund on läbitud.",
+    "Повторить экзамен": "Soorita eksam uuesti",
+    "До допуска осталось ": "Eksamile pääsemiseks on jäänud õppetunde: ",
+    " уроков.": ".",
+    "Экзамен сдан: ": "Eksam sooritatud: ",
+    "Допуск открыт. Можно начинать экзамен.": "Eksamile pääs on avatud. Võid eksamit alustada.",
+    "Вопрос ": "Küsimus ",
+    " из 50 · отвечено ": " / 50 · vastatud ",
+    "Выберите ответ, чтобы продолжить.": "Jätkamiseks vali vastus.",
+    "Отменить текущую попытку? Ответы этой попытки не сохранятся.": "Kas tühistada praegune katse? Selle katse vastuseid ei salvestata.",
+    "Ответьте на все 50 вопросов.": "Vasta kõigile 50 küsimusele.",
+    "Экзамен сдан!": "Eksam sooritatud!",
+    "Экзамен не сдан": "Eksam ei ole sooritatud",
+    "Результат: ": "Tulemus: ",
+    "% · ошибок: ": "% · vigu: ",
+    "Успешный результат сохранён в текущем браузере, если доступно локальное хранилище. Сертификат станет доступен после добавления генератора.": "Positiivne tulemus on salvestatud sellesse brauserisse, kui kohalik salvestusruum on saadaval. Tunnistus muutub kättesaadavaks pärast generaatori lisamist.",
+    "Для сдачи необходимо не менее 45 верных ответов. Повторите указанные темы и попробуйте снова.": "Eksami sooritamiseks on vaja vähemalt 45 õiget vastust. Korda loetletud teemasid ja proovi uuesti.",
+    "Темы для повторения": "Kordamist vajavad teemad"
+  },
+  "modules": [
+    "Moelava ja defilee",
+    "Fotodel poseerimine ja näoilmed",
+    "Stiil ja garderoob",
+    "Värvid, kangad ja aksessuaarid",
+    "Jumestus",
+    "Hooldus ja hügieen",
+    "Töö foto- ja videovõtetel",
+    "Portfoolio ja casting'ud",
+    "Kutse-etikett",
+    "Ohutus ja lepingud",
+    "Töö moeetendustel",
+    "Lõpupraktika"
+  ],
+  "lessons": [
+    [
+      "Kehahoid ja neutraalne seisuasend",
+      "Seisa stabiilselt, jalad ligikaudu puusade laiuselt ja põlved lukustamata. Sirutu kergelt pealae kaudu üles, lõdvesta õlad ja hoia lõug põrandaga paralleelselt. Ära nõgusta alaselga ega tõmba kõhtu sisse ebamugavustundeni. Kehahoid peab võimaldama vabalt hingata ja liikuda.",
+      "Hoia peegli ees neutraalset seisuasendit 20 sekundit, tee viis tavalist sammu ja naase algasendisse. Korda kolm korda. Valu tekkimisel lõpeta.",
+      "Mis on stabiilse seisuasendi alus?",
+      [
+        "Lõdvestunud õlad ja kindel toetus",
+        "Liialdatud alaselja nõgusus",
+        "Täielikult lukustatud põlved"
+      ],
+      0
+    ],
+    [
+      "Põhiline moelavakõnd",
+      "Alusta mugavates jalatsites tasasel mittelibiseval põrandal. Vaata ette, kasuta loomulikku sammupikkust ja kanna keharaskust sujuvalt üle. Jalad võivad läheneda keskjoonele, kuid neid ei pea ristama: stabiilsus on visuaalsest efektist olulisem. Käte liikumine sõltub lavastaja ülesandest.",
+      "Märgi põrandale sirge joon. Kõnni seda mööda 5–6 meetrit kolm korda mugavas tempos; filmi end eest ja hinda stabiilsust.",
+      "Mis on kõnnaku õppimisel kõige tähtsam?",
+      [
+        "Võimalikult pikk samm",
+        "Stabiilsus ja sujuv keharaskuse ülekandmine",
+        "Jalgade pidev ristamine"
+      ],
+      1
+    ],
+    [
+      "Rütm ja tempo",
+      "Etenduse tempo määravad muusika, lavastaja ja osalejate vahekaugus. Harjuta esmalt ilma muusikata, seejärel ühtlases rütmis. Ära kiirenda teisele osalejale järelejõudmiseks: hoia ohutut vahet ja kohanda tempot järk-järgult.",
+      "Kõnni sama vahemaa kahe mugava kiirusega. Märgi, milline tempo võimaldab kõige ühtlasemat kõndi.",
+      "Kuidas kohandada tempot moeetenduse ajal?",
+      [
+        "Kiirenda järsult",
+        "Vaata ainult oma jalgu",
+        "Järk-järgult, hoides ohutut vahet"
+      ],
+      2
+    ],
+    [
+      "Käed, õlad ja pilk",
+      "Lase kätel loomulikult liikuda või hoia neid välimusele vastavas asendis. Väldi pinges randmeid ja rusikasse surutud käsi, kui need ei kuulu kunstilise ülesande juurde. Vaata valitud punkti, jälgides samal ajal kõrvalnägemisega takistusi.",
+      "Salvesta kaks kõndi: loomuliku käeliikumisega ja lõdvestunud kätega külgedel. Võrdle õlgade pinget.",
+      "Kuhu tuleb pilk suunata?",
+      [
+        "Ettepoole, jälgides ka ümbrust",
+        "Pidevalt põrandale",
+        "Ainult küljel olevate vaatajate poole"
+      ],
+      0
+    ],
+    [
+      "Peatumine ja lõpupoos",
+      "Enne märgist lühenda sammu järk-järgult, kanna keharaskus stabiilsele toele ja võta etteantud poos. Ära lukusta põlvi ega hoia hinge kinni. Poos peab esitlema rõivaid, nõudmata valulikku selja nõgusust. Kooskõlasta poosi kestus lavastajaga.",
+      "Märgi lõpp-punkt. Kõnni, peatu kaheks sekundiks ja välju poosist. Korda viis korda mugavates jalatsites.",
+      "Mis määrab lõpupoosi?",
+      [
+        "Kohustuslik sügav seljanõgusus",
+        "Etenduse ülesanne, rõivad ja stabiilsus",
+        "Võimalikult pikk peatus"
+      ],
+      1
+    ],
+    [
+      "Pöörded ja suunamuutused",
+      "Enne pööret aeglusta, leia stabiilne toetus ja astu uues suunas. Ära vääna põlve paigal oleva jalalaba kohal. Kontsakingades õpi pöördeid alles siis, kui suudad neid kindlalt teha lamedates jalatsites.",
+      "Tee mõlemas suunas kolm aeglast 90- ja 180-kraadist pööret, jättes piisavalt vaba ruumi.",
+      "Kuidas on ohutum pööret õppida?",
+      [
+        "Maksimaalse kiirusega",
+        "Põlve järsu väänamisega",
+        "Aeglaselt, astudes ja toetust kontrollides"
+      ],
+      2
+    ],
+    [
+      "Jalatsid ja kontsad",
+      "Jalatsid peavad sobima, hoidma jalga kindlalt ja olema tervete taldadega. Alusta lamedate või madalate stabiilsete jalatsitega. Kontsa kõrguse suurendamine ei ole kohustuslik. Kontrolli pinda ja takistusi; valu või ebastabiilsuse tekkimisel peatu ja vaheta jalatsid.",
+      "Kontrolli taldu ja kinnitusi ning tee kindla toe lähedal paar sammu. Kui kaotad tasakaalu, ära mine üle keerukamatele jalatsitele.",
+      "Millal võib harjutust raskendada?",
+      [
+        "Kui põhikõnd on stabiilne ja valutu",
+        "Isegi siis, kui jalatsid libisevad",
+        "Kohe, kasutades kõige kõrgemaid kontsi"
+      ],
+      0
+    ],
+    [
+      "Kukkumine moelaval",
+      "Kukkumise korral on ohutus etenduse jätkamisest olulisem. Ära hüppa automaatselt püsti. Hinda oma seisundit; pealöögi, tugeva valu, pearingluse, kaelavigastuse kahtluse või jalale toetumise võimetuse korral ära jätka ja kutsu abi. Kui vigastuse tunnuseid ei ole ja tunned end stabiilselt, tõuse rahulikult, vajaduse korral personali abiga, ning järgi nende juhiseid. Ära harjuta tahtlikke kukkumisi.",
+      "Harjuta ilma kukkumata suulist stsenaariumi: peatu, hinda seisundit, palu abi ja teavita vastutavat isikut. Arutage, kus asub ürituse personal.",
+      "Mida teha kõigepealt pärast kukkumist?",
+      [
+        "Hüppa kohe püsti",
+        "Hinda oma seisundit ja vajaduse korral kutsu abi",
+        "Varja valu ja lõpeta etendus"
+      ],
+      1
+    ],
+    [
+      "Rõivaste ja rekvisiitide probleemid",
+      "Enne lavale minekut kontrolli kinnitusi, allääre pikkust ja liikumisvabadust. Kui rõivas takerdub, ära tõmba seda jõuga: peatu ja vabasta see ettevaatlikult või palu personali abi. Kukkumise või soovimatu paljastumise ohu korral katkesta kõnd ja järgi kokkulepitud märguannet.",
+      "Harjuta tavalistes ohututes rõivastes peatumist ja abi märguannet. Aruta partneriga, kuidas moelavalt lahkuda, kui jalats puruneb.",
+      "Mida teha, kui rõiva alläär takerdub?",
+      [
+        "Jätka jõuga kõndimist",
+        "Eira takistust",
+        "Peatu ja kõrvalda takistus ohutult või palu abi"
+      ],
+      2
+    ],
+    [
+      "Täielik moelavaproov",
+      "Kooskõlasta marsruut, märgised, vahed, tempo, poos ja lava taha lahkumine. Esmalt läbi marsruut ilma vaatajateta. Pärast salvestamist hinda kehahoidu, rütmi, stabiilsust, pöördeid ja rõivaste esitlust. Ära hinda keha kaalu või pikkuse järgi, vaid omandatud oskusi.",
+      "Tee mugavates jalatsites kogu kõnd: algus, kõnd, peatumine, poos, pööre ja lahkumine. Pane tulemus kirja ning nimeta kaks oskust, mida parandada.",
+      "Mida hinnatakse lõpuproovis?",
+      [
+        "Liikumise kontrolli, ohutust ja ülesande täitmist",
+        "Osaleja kaalu ja pikkust",
+        "Ainult kõndimise kiirust"
+      ],
+      0
+    ]
+  ],
+  "exam": [
+    [
+      1,
+      "Enne lavale minekut märkad, et jalatsite tallad libisevad pinnal. Mida teha?",
+      "Teavita koordinaatorit ja leia enne lavale minekut ohutu lahendus",
+      "Suurenda kiirust, et vähendada kokkupuudet põrandaga",
+      "Jätka, kui publik juba ootab"
+    ],
+    [
+      1,
+      "Kuidas teha ohutult 180-kraadist pööret?",
+      "Aeglusta ja astu uues suunas, kontrollides jalgealust",
+      "Keera ülakeha järsult paigal oleva jala kohal",
+      "Kanna kogu raskus varvastele ja vääna põlve"
+    ],
+    [
+      1,
+      "Moelaval aeglustab eespool olev modell ootamatult sammu. Mida teha?",
+      "Kohanda tempot sujuvalt ja hoia vahekaugust",
+      "Kiirenda ja möödu temast kitsas kohas",
+      "Säilita senine kiirus vahekaugusest sõltumata"
+    ],
+    [
+      1,
+      "Pärast moelaval kukkumist tunned tugevat valu ja pearinglust. Mida teha?",
+      "Katkesta esinemine ja kutsu abi",
+      "Tõuse kiiresti ja lõpeta oma etteaste",
+      "Oota muusika lõpuni, enne kui valust teatad"
+    ],
+    [
+      2,
+      "Liiga lähedalt tehtud portreel tunduvad näo lähemad osad suuremad. Mida muuta esimesena?",
+      "Suurenda kaamera kaugust, seejärel kohanda kadreringut",
+      "Kasuta tumedamat tausta",
+      "Suurenda töötluses kontrasti"
+    ],
+    [
+      2,
+      "Fotograaf pildistab kataloogi jaoks jakki. Modelli käsi varjab kinnitust. Kuidas kaadrit parandada?",
+      "Muuda käe asendit, et kinnitus oleks nähtav",
+      "Suru käsi tugevamalt kinnituse vastu",
+      "Muuda ainult näoilmet"
+    ],
+    [
+      2,
+      "Fotoseeria peab väljendama kolme erinevat meeleolu. Kuidas töötada näoilmetega?",
+      "Muuda ilmeid sujuvalt ja lõdvesta nägu kaadrite vahel",
+      "Hoia pinges näoilmet kogu võtte vältel",
+      "Säilita alati sama pilk"
+    ],
+    [
+      2,
+      "Lavastaja soovitab istuda tundmatule dekoratiivsele konstruktsioonile. Mida teha kõigepealt?",
+      "Kontrolli, kas seda tohib kasutada ja kas see on stabiilne",
+      "Istu ettevaatlikult ilma kontrollimata",
+      "Palu fotograafil kiiremini pildistada"
+    ],
+    [
+      3,
+      "Jaki sildil on sinu tavapärane suurus, kuid see piirab õlgade ja käte liikumist. Millest valikul lähtuda?",
+      "Istuvusest, liikumisvabadusest ja kaubamärgi suurustabelist",
+      "Jäta sama suurus, sest number on istuvusest tähtsam",
+      "Vali selgema silueti jaoks veel väiksem suurus"
+    ],
+    [
+      3,
+      "Kuidas on praktiline alustada kapselgarderoobi koostamist?",
+      "Vali tegelikeks olukordadeks omavahel sobivad esemed ja katseta komplekte",
+      "Osta ainult uusima kollektsiooni esemeid",
+      "Vali palju eraldi esemeid, mis omavahel ei sobi"
+    ],
+    [
+      3,
+      "Kutsel on märgitud black tie, kuid lubatud riietusvariandid pole selged. Mida teha?",
+      "Täpsusta nõudeid korraldajaga",
+      "Eelda, et igasugune must riietus sobib",
+      "Vali tavalisele kontoririietusele vastav komplekt"
+    ],
+    [
+      3,
+      "Kataloogivõttel peab komplekt eelkõige esitlema kliendi rõivast. Kuidas seda valida?",
+      "Arvesta lähteülesannet, istuvust ja põhirõiva nähtavust",
+      "Lisa võimalikult palju erksaid aksessuaare",
+      "Vali ainult kõige kallimad esemed"
+    ],
+    [
+      4,
+      "Kuidas luua monokroomne komplekt, säilitades visuaalse mitmekesisuse?",
+      "Kasuta üht värvitooni erineva heleduse ja tekstuuriga",
+      "Kasuta kolme värvirattal võrdsete vahedega paiknevat tooni",
+      "Kombineeri ainult vastandvärve"
+    ],
+    [
+      4,
+      "Kust saab kõige usaldusväärsemalt kontrollida rõiva kiulist koostist?",
+      "Rõiva kiukoostise etiketilt",
+      "Hinna ja kaupluse nime järgi",
+      "Kanga läike järgi"
+    ],
+    [
+      4,
+      "Peen korduv muster tekitab proovifotol muaree. Mida teha?",
+      "Kooskõlasta fotograafiga muudetud tingimused ja kontrolli uut kaadrit",
+      "Jätka võtet tulemust kontrollimata",
+      "Tee kangas efekti eemaldamiseks märjaks"
+    ],
+    [
+      4,
+      "Kuidas valida ehteid kleidireklaami jaoks, kui kleit on põhiobjekt?",
+      "Vali ehted lähteülesande järgi ja veendu, et need ei varja detaile",
+      "Vali ülesandest sõltumata suurim ehe",
+      "Kanna kõiki saadaolevaid ehteid"
+    ],
+    [
+      5,
+      "Kuidas valmistada nahka ette enne tähtsat võtet?",
+      "Kasuta tuttavat õrna puhastust ja sobivat nahahooldust",
+      "Katseta korraga mitut uut aktiivtoodet",
+      "Tee alati intensiivne koorimine"
+    ],
+    [
+      5,
+      "Kuidas saab jumestaja kasutada ühist ripsmetušši ohutumalt?",
+      "Kasuta uut ühekordset aplikaatorit, kastmata kasutatud aplikaatorit uuesti tuubi",
+      "Kasuta kogu meeskonna jaoks üht aplikaatorit",
+      "Pane kasutatud aplikaator pärast salvrätiga pühkimist tagasi"
+    ],
+    [
+      5,
+      "Jumestuskreemi toon erineb nähtavalt kaela toonist. Mida teha?",
+      "Kontrolli tooni sobivas valguses ja hajuta või korrigeeri üleminekut",
+      "Kanna peale paksem kiht sama tooni",
+      "Eira kaela, kui tehakse ainult portree"
+    ],
+    [
+      5,
+      "Kuidas määrata moelavajumestuse intensiivsust?",
+      "Arvesta valgustust, kontseptsiooni ja proovikaadrit",
+      "Kanna alati peale võimalikult paks kiht",
+      "Kasuta iga näo ja etenduse jaoks ühesugust skeemi"
+    ],
+    [
+      6,
+      "Pikal välivõttel on oodata eredat päikest. Kuidas valmistuda?",
+      "Planeeri varjus viibimine, kaitseriietus, SPF 30+ päikesekaitse ja selle korduv pealekandmine juhendi järgi",
+      "Kanna päikesekaitset peale ainult üks kord kogu päevaks",
+      "Väldi varjus puhkepause"
+    ],
+    [
+      6,
+      "Stilist soovitab juuste värvimist, mida lähteülesandes polnud. Mida teha?",
+      "Aruta protseduuri eelnevalt ja otsusta vabalt, kas nõustud",
+      "Nõustu automaatselt, sest töö on alanud",
+      "Lükka arutelu värvimisjärgsele ajale"
+    ],
+    [
+      6,
+      "Kuidas valmistuda pikaks jalgadel veedetavaks tööpäevaks?",
+      "Planeeri regulaarsed söögikorrad, vesi, puhkus ja mugavad jalatsid",
+      "Piira joomist, et võtteplatsilt harvem lahkuda",
+      "Jäta välimuse nimel söögikorrad vahele"
+    ],
+    [
+      6,
+      "Kolleeg soovib võtteplatsil kasutada sinu isiklikku kammi. Kuidas tagada hügieen?",
+      "Ära jaga kammi korraliku puhastuseta ning paku puhast töövahendit",
+      "Anna kamm puhastamata",
+      "Puhasta kamm alles pärast seda, kui kogu meeskond on seda kasutanud"
+    ],
+    [
+      7,
+      "Võttepäeva ajakavas on modelli saabumine ette nähtud enne pildistamise algust. Miks?",
+      "Planeeritud ettevalmistuseks, rõivaprooviks või jumestuseks",
+      "Sest saabumisaeg tähendab alati vahetuse lõppu",
+      "Sest modell peab alustama võtteid ilma juhisteta"
+    ],
+    [
+      7,
+      "Modell võtab kahes videoduublis toote erineva käega. Milles seisneb probleem?",
+      "Montaažis võib katkeda tegevuse järjepidevus",
+      "Kaader muutub automaatselt uduseks",
+      "Valgustus muutub automaatselt"
+    ],
+    [
+      7,
+      "Partner ei nõustu kaadris kavandatud puudutusega. Mida teha?",
+      "Kooskõlasta lavastuse kontaktivaba variant",
+      "Tee tegevus ära, sest lavastaja kiitis selle heaks",
+      "Alusta duublit ja aruta nõusolekut hiljem"
+    ],
+    [
+      7,
+      "Välivõtte marsruudil avastatakse ohtlik varustus. Mida teha?",
+      "Peatu, teavita vastutavat isikut ja kooskõlasta ohutu marsruut",
+      "Paiguta tundmatu varustus ise ümber",
+      "Läbi ohtlik lõik kiiremini"
+    ],
+    [
+      8,
+      "Millised fotod sobivad kõige paremini naturaalfotodeks ehk digitals'iteks?",
+      "Aktuaalsed loomulikud pildid ilma välimust muutvate filtriteta",
+      "Tugevalt retušeeritud efektidega pildid",
+      "Ainult vanad moetoimetuse fotod"
+    ],
+    [
+      8,
+      "Milline teave sobib avalikule modelli visiitkaardile?",
+      "Professionaalne nimi, aktuaalsed materjalid ja lubatud töökontakt",
+      "Kodune aadress ja passi skaneering",
+      "Portfooliole juurdepääsu paroolid"
+    ],
+    [
+      8,
+      "Mida kontrollida enne iseseisvalt salvestatud casting'u video saatmist?",
+      "Vastavust juhistele, kadreringut, heli ja failivormingut",
+      "Võimalikult suurt efektide arvu",
+      "Kõigi duublite avalikku kättesaadavust"
+    ],
+    [
+      8,
+      "Tundmatu agent lubab pärast kohest rahaülekannet garanteeritud lepingut. Mida teha?",
+      "Ära maksa surve all ja kontrolli organisatsiooni sõltumatult",
+      "Kanna raha üle, kuni pakkumine kehtib",
+      "Saada kinnituseks pangakood"
+    ],
+    [
+      9,
+      "Mõistad, et hilined rõivaproovi. Milline on professionaalne reaktsioon?",
+      "Teavita vastutavat isikut eelnevalt ja anna realistlik saabumisaeg",
+      "Teata sellest alles pärast rõivaproovi",
+      "Saada sõnum võimalikku hilinemist mainimata"
+    ],
+    [
+      9,
+      "Fotograaf ja disainer annavad vastuolulisi juhiseid. Mida on kõige parem teha?",
+      "Palu vastutaval isikul kooskõlastada ühine lahendus",
+      "Täida korraga mõlemad omavahel sobimatud ülesanded",
+      "Lõpeta omal algatusel suhtlus kogu meeskonnaga"
+    ],
+    [
+      9,
+      "Rahvusvahelisel esitlusel ei tea sa inimese tervituseelistusi. Kuidas alustada?",
+      "Neutraalse viisaka tervitusega",
+      "Kohustusliku füüsilise kontaktiga",
+      "Naljaga inimese päritolu kohta"
+    ],
+    [
+      9,
+      "Kas uue kollektsiooni lavataguse foto võib kohe avaldada?",
+      "Ainult pärast lubade ja avaldamisaja kontrollimist",
+      "Jah, kui pildistasid oma telefoniga",
+      "Jah, kui sa disainerit ei märgi"
+    ],
+    [
+      10,
+      "Tasu on 500, vahendustasu sellest 20% ja hüvitamata kulud 30. Kui palju jääb alles enne maksustamist?",
+      "370",
+      "400",
+      "470"
+    ],
+    [
+      10,
+      "Lepingus pole määratud reklaampildi kasutustähtaega. Mida teha?",
+      "Täpsusta ja lepi tähtaeg kokku enne allkirjastamist",
+      "Eelda, et tähtaeg on automaatselt üks kuu",
+      "Eelda, et klient ei tohi pilti üldse kasutada"
+    ],
+    [
+      10,
+      "Kas tavalise fotosessiooni luba hõlmab digitaalse koopia loomist?",
+      "Mitte automaatselt: sellise kasutuse eesmärgid ja tingimused tuleb eraldi täpsustada",
+      "Alati, kui foto on digitaalne",
+      "Alati, kui klient on töö eest tasunud"
+    ],
+    [
+      10,
+      "Mida tuleb arvestada alaealise modelliga töötades?",
+      "Kohalikke õigusnõudeid, seadusliku esindaja kaasamist ja tugevdatud kaitsemeetmeid",
+      "Ainult fotograafi nõusolekut",
+      "Ainult modelliagentuuri nõusolekut"
+    ],
+    [
+      11,
+      "Rõivaproovis takerdub pikk alläär jalatsitesse. Mida teha?",
+      "Teavita riietajat ja lepi kokku ohutu kohandus",
+      "Lõika näidisrõivast ise",
+      "Kontrolli probleemi alles avalikul etendusel"
+    ],
+    [
+      11,
+      "Kuidas korraldada kiire rõivavahetus tarbetu riskita?",
+      "Paiguta rõivad eelnevalt valmis ja kontrolli kinnitusi enne lavale minekut",
+      "Asenda ettevalmistus maksimaalse kiirusega",
+      "Jäta jalatsid ja aksessuaarid kontrollimata"
+    ],
+    [
+      11,
+      "Jäid koordinaatori lavale mineku märguandest ilma. Mida teha?",
+      "Jää ohutusse kohta ja täpsusta järgmised sammud",
+      "Jookse lavale ja jõua grupile järele",
+      "Alusta omal algatusel uut kõndi"
+    ],
+    [
+      11,
+      "Kas pärast viimast etteastet võib kohe ürituselt lahkuda?",
+      "Kõigepealt kinnita töö lõppemine ja tagasta kokkulepitud esemed",
+      "Jah, isegi kui kannad veel kliendi rõivaid",
+      "Jah, kui tagastamisjuhiseid ei antud"
+    ],
+    [
+      12,
+      "Kuidas hinnata tervikliku moelavakõnni harjutusproovi?",
+      "Stabiilsuse, marsruudi korratavuse ja lähteülesande täitmise järgi",
+      "Osaleja kehakaalu järgi",
+      "Kiiruse järgi, tehnikast sõltumata"
+    ],
+    [
+      12,
+      "Harjutusportfooliost puudub praktiline foto. Kuidas tulemus kirja panna?",
+      "Märgi ausalt, et oskust pole hinnatud, ja planeeri harjutamine",
+      "Märgi oskus täielikult kinnitatuks",
+      "Kasuta loata teise inimese fotot"
+    ],
+    [
+      12,
+      "Kuidas kontrollida lõpliku stilistika kvaliteeti?",
+      "Istuvuse, detailide kooskõla, mugavuse ja lähteülesande täitmise järgi",
+      "Ostetud esemete arvu järgi",
+      "Teise modelliga sarnasuse järgi"
+    ],
+    [
+      12,
+      "Mida kinnitab selle veebiakadeemia tunnistus?",
+      "Õppekursuse läbimist ja ettenähtud teadmiste kontrolli sooritamist",
+      "Riiklikult tunnustatud kutsekvalifikatsiooni",
+      "Garanteeritud töökohta modelliagentuuris"
+    ],
+    [
+      1,
+      "Pärast moelaval peatumist tuleb võtta poos. Kuidas säilitada stabiilsust?",
+      "Kanna keharaskus sujuvalt kindlale toele ilma põlvi lukustamata",
+      "Peatu järsult ja hoia hinge kinni",
+      "Võta visuaalse efekti jaoks valulik nõgus poos"
+    ],
+    [
+      10,
+      "Võttel pakutakse välja tegevus, mis ei kuulu kokkulepitud tingimustesse. Mida teha?",
+      "Peatu, täpsusta uusi tingimusi ja otsusta vabalt, kas nõustud",
+      "Jätka, pidades varasemat nõusolekut universaalseks",
+      "Nõustu, et vältida meeskonnaga arutamist"
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Kaamera, võttenurk ja kaugus",
+      "Kaamera nurk määrab, millised näo ja rõiva pinnad on nähtavad, kaugus aga mõjutab perspektiivi. Väga lähedalt pildistades võivad nina ja lähemad kehaosad tunduda suuremad. Neutraalse portree jaoks alusta kaameraga ligikaudu silmade kõrgusel ja piisaval kaugusel; kärbi pilti pärast kauguse valimist. Kasuta kõrgeid ja madalaid võttenurki teadlikult vastavalt lähteülesandele, mitte universaalse välimuse muutmise meetodina.",
+      "Aseta telefon kindlale alusele. Tee kolm sama näoilmega portreed: silmade kõrguselt, veidi kõrgemalt ja veidi madalamalt. Võrdle kaht kaamerakaugust ilma välimust heaks või halvaks hindamata. Märgi perspektiivi ja rõiva nähtavuse muutused.",
+      "Mis muudab eelkõige näo perspektiivi?",
+      [
+        "Kaamera ja modelli vaheline kaugus",
+        "Tausta värv",
+        "Faili nimi"
+      ],
+      0
+    ],
+    [
+      "Põhilised täispikkuses poosid",
+      "Alusta stabiilsest asendist, lõdvestunud põlvedest ja vabast hingamisest. Kanna osa keharaskusest ühele jalale, jättes teise väikese sammu või loomuliku pöörde jaoks vabaks. Ülakeha asend sõltub rõivast: otseasend näitab sümmeetriat, kolmveerandpööre toob esile ruumilisuse. Ära võta foto nimel valulikke poose.",
+      "Tee kolm täispikkuses fotot: otse, ülakeha kolmveerandpöördega ja väikese sammuga ettepoole. Võrdle rõiva silueti nähtavust ja tasakaalu.",
+      "Kuidas valida poosi rõivakataloogile?",
+      [
+        "Nõgusta selga alati nii palju kui võimalik",
+        "Arvesta rõiva nähtavust, lähteülesannet ja stabiilsust",
+        "Seisa alati ühel jalal"
+      ],
+      1
+    ],
+    [
+      "Käed, sõrmed ja suhtlus rõivaga",
+      "Käed peavad kompositsiooni toetama: puuduta kergelt taskut, revääri või vööd või lase kätel loomulikult külgedel puhata. Väldi naha kokkusurumist, liigset sõrmede pinget ja oluliste rõivadetailide varjamist. Kooskõlasta käte asend fotograafi ja stilistiga; ära tõmba õrna kangast loata.",
+      "Proovi samas poosis kolme käte asendit: lõdvestunult külgedel, kergelt revääri puudutades ja ühe käega tasku lähedal. Võrdle aksessuaaride, käte ja oluliste rõivadetailide nähtavust.",
+      "Mida kontrollida kätega poseerides?",
+      [
+        "Ainult kaadris olevate sõrmede arvu",
+        "Kas käed on alati täielikult varjatud",
+        "Kas käed on lõdvestunud ega varja olulisi detaile"
+      ],
+      2
+    ],
+    [
+      "Pea, kaela ja lõua asend",
+      "Hoia kaela mugavas asendis. Väike pea nurga muutus mõjutab lõuajoont ja valguse jaotumist. Esmalt ole näoga kaamera poole, seejärel pööra veidi valgusallika poole. Ära siruta kaela üleliia ega hoia pead pikalt kuklas. Arvesta krae, ehete ja kaadri meeleoluga.",
+      "Tee viis portreed: otse, veidi paremale, veidi vasakule, lõug veidi kõrgemal ja veidi madalamal. Võrdle valgust ja krae nähtavust; jäta välja ebamugavad asendid.",
+      "Kuidas muuta pea asendit ohutult?",
+      [
+        "Väikeste mugavate liigutustega ilma pingeta",
+        "Pea järsu tahakallutamisega",
+        "Kaela võimalikult kaugele sirutamisega"
+      ],
+      0
+    ],
+    [
+      "Pilk ja silmade suund",
+      "Pilk võib olla suunatud otse objektiivi, valitud punkti väljaspool kaadrit või esemele, millega tegutsed. Otsene silmside loob vaatajaga kontakti, kõrvale vaatamine võib aidata lugu jutustada. Kooskõlasta pilgu sihtpunkt enne võtet; ära vaata otse tugevasse valgusallikasse ja puhka, kui silmad väsivad.",
+      "Vali kolm punkti: objektiiv, selle lähedal olev ese ja punkt küljel. Tee kolm sama poosiga pilti, muutes ainult pilku. Kirjelda iga pildi meeleolu.",
+      "Kuidas valida pilgu suunda?",
+      [
+        "Vaata alati objektiivi",
+        "Vastavalt kaadri lähteülesandele ja fotograafi juhistele",
+        "Vaata alati otse lampi"
+      ],
+      1
+    ],
+    [
+      "Näoilmed ja emotsionaalsed ilmed",
+      "Neutraalne näoilme algab lõua ja otsmiku lõdvestamisest. Naeratuse jaoks kasuta loomulikku emotsionaalset ajendit ega hoia naeratust väsimuseni. Moetoimetuse fotod võivad nõuda rahu, otsustavust, rõõmu või mõtlikkust. Liigu ilmete vahel järk-järgult ja väldi liialdamist, kui kunstiline ülesanne seda ei nõua.",
+      "Tee neli portreed: neutraalne, kerge naeratusega, enesekindel ja mõtlik. Lõdvesta nägu kaadrite vahel. Vali igale meeleolu väljendav pildiallkiri.",
+      "Kuidas liikuda ühelt näoilmelt teisele?",
+      [
+        "Pingesta näolihaseid tugevalt",
+        "Ära lõdvesta nägu kunagi kaadrite vahel",
+        "Järk-järgult, lõdvestudes duublite vahel"
+      ],
+      2
+    ],
+    [
+      "Istuvad poosid ja toetavad esemed",
+      "Veendu, et tool, pink või muu ese on stabiilne ja mõeldud raskust kandma. Istu kontrollitult, toeta jalad ja hoia selg mugavalt. Muuda ülakeha pöördenurka ja käte asendit, kontrollides volte ning rõiva nähtavust. Ära toetu haprale dekoratsioonile ega roni mööblile loata.",
+      "Proovi stabiilsel toolil kolme varianti: otse, kergelt pööratult ja küünarvarrega reiele toetudes. Kontrolli, kuidas jalgade ja käte asendid mõjutavad rõiva nähtavust.",
+      "Mida teha enne rekvisiidi kasutamist?",
+      [
+        "Kontrolli stabiilsust ja kooskõlasta kasutamine",
+        "Astu sellele efektse poosi saamiseks",
+        "Eelda, et iga ese on ohutu"
+      ],
+      0
+    ],
+    [
+      "Dünaamiline poseerimine",
+      "Dünaamilise pildi saab luua väikese sammu, sujuva pöörde, käeliigutuse või kanga liikumisega. Kooskõlasta jäädvustamise hetk ja liikumise piirid. Alusta aeglaselt; ära jookse libedal põrandal ega hüppa ettevalmistuseta. Korratav liikumine aitab fotograafil tabada õiget hetke.",
+      "Tee vabal alal viis aeglast sammu, peatudes samas punktis. Salvesta lühike video või pildiseeria. Leia etapp, kus rõivas on kõige paremini nähtav ja liikumine püsib kontrolli all.",
+      "Mis aitab luua korratava dünaamilise kaadri?",
+      [
+        "Ettearvamatud järsud liigutused",
+        "Kokkulepitud marsruut ja kontrollitud tempo",
+        "Liikumine ruumiga arvestamata"
+      ],
+      1
+    ],
+    [
+      "Valgustus, varjud ja rõiva esitlemine",
+      "Pehme hajutatud valgus vähendab teravaid varje, suunatud valgus rõhutab kuju ja tekstuuri. Keha või näo pööramine valguse suhtes võib rõiva detaili esile tuua või varjata. Aruta soovitud efekti fotograafiga; ära reguleeri ise varustust. Pane tähele kaableid, statiive ja kuuma varustust.",
+      "Tee akna lähedal hajutatud päevavalguses kolm fotot: näoga akna poole, külg ees ja nurga all. Võrdle varje ja kanga nähtavust. Ära vaata otse päikesesse.",
+      "Mis määrab modelli asendi valguse suhtes?",
+      [
+        "Ainult jalatsite värv",
+        "Kindel reegel olla alati seljaga akna poole",
+        "Võtte lähteülesanne, varjud ja detailide nähtavus"
+      ],
+      2
+    ],
+    [
+      "Proovivõte ja professionaalne tagasiside",
+      "Enne võtet kooskõlasta piltide eesmärk, rõivad, lubatud poosid, avaldamine ja suhtluse piirid. Muuda korraga üht poosi detaili, et tulemusi võrrelda. Seejärel hinda tehnilisi kriteeriume: teravust, kompositsiooni, vastavust lähteülesandele, rõiva nähtavust ja liikumise loomulikkust. Keeldu kokkulepitud piire rikkuvatest ülesannetest.",
+      "Koosta kuuest pildist miniseeria: portree, kolmveerandvaade, täispikkuses vaade, istuv poos, dünaamiline kaader ja rõivadetail. Vali tehniliste kriteeriumide põhjal kolm ning pane kirja kaks konkreetset eesmärki järgmiseks harjutuskorraks. Ära avalda teiste inimeste pilte nõusolekuta.",
+      "Milline on konstruktiivne tagasiside?",
+      [
+        "Konkreetsed tähelepanekud poosi, valguse ja lähteülesande kohta",
+        "Solvavad hinnangud kehale",
+        "Nõue rikkuda kokkulepitud piire"
+      ],
+      0
+    ]
+  ],
+  "styleLessons": [
+    [
+      "Isiklik stiil ja rõivakomplekti otstarve",
+      "Stiil on valikute süsteem, mitte kohustus järgida trende. Alusta otstarbest: igapäevane riietus, casting, ärikohtumine, moeetendus või pidu. Arvesta riietumisreegleid, kliimat, liikumist, isiklikke eelistusi ja eelarvet. Modellitöös on esikohal kokkulepitud loominguline kontseptsioon, kuid see ei tühista ohutust ega isiklikke piire.",
+      "Vali kolm olukorda: casting, kohtumine kliendiga ja õhtune üritus. Loetle igaühe jaoks rõivastele, jalatsitele ja mugavusele esitatavad nõuded ning kaks sobivat komplekti olemasolevatest esemetest.",
+      "Millest algab rõivakomplekti valimine?",
+      [
+        "Otstarbe ja tingimuste määratlemisest",
+        "Kõige kallima kaubamärgi ostmisest",
+        "Mis tahes moeka välimuse kopeerimisest"
+      ],
+      0
+    ],
+    [
+      "Rõiva istuvus ja mõõdud",
+      "Hea istuvus tähendab, et lõige sobib kehale ja rõiva kavandatud kasutusele. Võta mõõdud painduva mõõdulindiga seda pingutamata ning vaata konkreetse tootja suurustabelit. Kontrolli õlaõmblusi, liikumisvabadust rinna ja puusade piirkonnas, värvli asendit ja varrukate pikkust. Eri kaubamärkide suurused ei ole samaväärsed; vali rõivas istuvuse, mitte etiketil oleva numbri järgi.",
+      "Mõõda õhukeste rõivaste pealt varruka pikkus ning rinna-, vöö- ja puusaümbermõõt või kasuta hästi istuva rõiva mõõte. Võrdle neid ühe kaubamärgi suurustabeliga. Kontrolli, kas saad mugavalt istuda, käsi tõsta ja kõndida.",
+      "Mis on suuruse valikul kõige olulisem?",
+      [
+        "Alati väiksema suuruse valimine",
+        "Istuvus, liikumisvabadus ja tootja suurustabel",
+        "Teise kaubamärgi suuruse kasutamine proovimata"
+      ],
+      1
+    ],
+    [
+      "Siluett ja visuaalsed proportsioonid",
+      "Siluett on rõivakomplekti väliskontuur. Sirged, liibuvad, mahukad ja A-lõikelised rõivad loovad erineva mulje. Pealisrõiva pikkus, vööjoon, taskute asukoht ja kontrastsed piirjooned muudavad komplekti tajutavaid proportsioone. Kohustuslikku ideaalset kehatüüpi ei ole: vali ülesannet toetav efekt, hindamata inimese väärtust tema kehaehituse järgi.",
+      "Võrdle kaht komplekti, mille pealmise kihi pikkus ja vööjoone asukoht erinevad. Pildista samalt kauguselt. Kirjelda kontuuri muutust, andmata kehale hinnanguid.",
+      "Mis on siluett?",
+      [
+        "Rõivasuuruse nimetus",
+        "Kanga hind",
+        "Rõivakomplekti väliskontuur"
+      ],
+      2
+    ],
+    [
+      "Garderoobi põhiesemed ja kapselgarderoob",
+      "Kapselgarderoob on omavahel sobivate esemete kogum, mis vastab konkreetsetele vajadustele. Alusta neutraalsetest või lemmikutest omavahel sobivatest värvidest, sobivatest ala- ja ülakeharõivastest, ühest lisakihist ning mugavatest jalatsitest. Esemete arv sõltub elustiilist, aastaajast ja pesupesemise võimalustest. Kõike ei pea uuesti ostma: vaata esmalt üle olemasolev garderoob.",
+      "Vali olemasolevate rõivaste seast kaks alaosa, kolm ülaosa ja üks lisakiht. Koosta vähemalt viis tegelikult kantavat komplekti ning märgi, millest päriselt puudust tunned.",
+      "Mis on kapselgarderoobi eesmärk?",
+      [
+        "Luua vajalikeks olukordadeks omavahel sobivaid komplekte",
+        "Osta ühe kaubamärgi identseid esemeid",
+        "Kõrvaldada kõik erksad värvid"
+      ],
+      0
+    ],
+    [
+      "Casual ja smart casual",
+      "Casual-riietus on vaba, smart casual ühendab mugavuse korrektse ja läbimõeldud välimusega. Näiteks sobivad puhtad püksid või asjakohased teksad, särk, kudum, pintsak ja üritusele vastavad jalatsid. Täpsed standardid sõltuvad korraldajast ja kultuurist; kahtluse korral täpsusta ootusi eelnevalt. Pööra tähelepanu kanga, jalatsite ja kinnituste seisukorrale.",
+      "Koosta casual-komplekt ning muuda see ühe või kahe eseme vahetamisega smart casual'i komplektiks. Selgita, kuidas ja miks muutus formaalsuse aste.",
+      "Mis eristab smart casual'i?",
+      [
+        "Kohustuslik smoking",
+        "Vaba mugavuse ja korrektse, sobiva välimuse ühendamine",
+        "Reeglite täielik puudumine"
+      ],
+      1
+    ],
+    [
+      "Äri- ja piduliku riietuse reeglid",
+      "Business formal eeldab tavaliselt struktureeritumat ja kooskõlalisemat komplekti kui business casual. Black tie ja white tie tähistavad õhtuse riietuse erinevaid formaalsusastmeid, mitte lihtsalt musti või valgeid rõivaid. Vaata alati kutset ja täpsusta võõrustaja nõudeid. Arvesta kultuurinorme ning samaväärseid alternatiive ilma soostereotüüpe peale surumata.",
+      "Vaatle kolme väljamõeldud kutset: business casual, business formal ja black tie. Kirjelda sobivat rõivakomplekti, jalatseid ning üht küsimust korraldajale, mis aitaks viga vältida.",
+      "Kust kontrollida piduliku riietuse nõudeid?",
+      [
+        "Ainult sotsiaalmeediast",
+        "Ürituse logo värvi järgi",
+        "Kutselt ja korraldajalt"
+      ],
+      2
+    ],
+    [
+      "Kihiline riietumine ja aastaajad",
+      "Rõivakihid aitavad kohaneda temperatuuriga ning muuta siluetti. Aluskiht pakub mugavust, vahekiht võib hoida sooja ja pealiskiht kaitseb vajaduse korral tuule ning sademete eest. Kontrolli, et kihid ei piiraks liikumist ega tekitaks soovimatuid volte. Palava ilmaga vali sobivad kerged materjalid ja väldi välimuse nimel ülekuumenemist.",
+      "Koosta rõivakomplekt jahedaks hommikuks ja soojemaks päevaks. Lisa eemaldatav kiht ja kontrolli mõlema variandi liikumisvabadust.",
+      "Mis on hooajalise kihilise riietumise peamine eesmärk?",
+      [
+        "Tingimustega kohanemine ja mugavuse säilitamine",
+        "Alati kolme paksu kihi kandmine",
+        "Igasuguse kehakuju varjamine"
+      ],
+      0
+    ],
+    [
+      "Jalatsid ja rõivakomplekti kooskõla",
+      "Jalatsid peavad sobima tegevuse, pinna, riietumisreeglite ja jalalaba kujuga. Pikaajalisel seismisel või kõndimisel on olulised stabiilsus ja mugavus; fotosessiooniks kooskõlasta stilistiga visuaalne efekt. Kontrolli taldu, kinnitusi ja võimalikke hõõrumiskohti. Ära talu rõivakomplekti nimel valu ning võta pikkadele etendustele kaasa varujalatsid.",
+      "Vali jalatsid jalutuskäiguks, äriürituseks ja stuudiovõtteks. Kontrolli iga variandi stabiilsust, kooskõla rõivastega ja sobivust tingimustega.",
+      "Kuidas valida jalatseid pikaks ürituseks?",
+      [
+        "Ainult kontsa kõrguse järgi",
+        "Mugavuse, stabiilsuse ja ürituse nõuete järgi",
+        "Kellegi teise jalatsinumbri järgi"
+      ],
+      1
+    ],
+    [
+      "Rõivaproov, ettevalmistus ja hooldus",
+      "Proovi kogu komplekti koos kavandatud jalatsite ja sobivate aluskihtidega. Kontrolli istuvust liikumisel, läbipaistmatust asjaomases valguses, õmbluste seisukorda, plekke ja kinnitusi. Enne rõiva töötlemist loe hooldusetiketti; ära kasuta kõigi kangaste jaoks üht universaalset pesemis- või triikimistemperatuuri. Muuda teiste inimeste rõivaid või disaineri näidiseid ainult vastutava isiku loal.",
+      "Valmista üks komplekt võtteks ette: vaata õmblused üle, katseta liikumist, puhasta jalatsid, loe hooldusetiketti ja koosta varutarvikute nimekiri.",
+      "Mida teha enne tundmatu kanga triikimist?",
+      [
+        "Kasuta alati kõrgeimat temperatuuri",
+        "Eira etiketil olevaid sümboleid",
+        "Kontrolli hooldusjuhiseid ja sobivat seadistust"
+      ],
+      2
+    ],
+    [
+      "Tervikliku rõivakomplekti loomine ja tulemuse hindamine",
+      "Koosta komplekt otstarbest detailideni: kavandatud kasutus, siluett, istuvus, värv, jalatsid, aksessuaarid ja praktilisus. Üks väljendusrikas aktsent aitab sageli säilitada visuaalset selgust, kuid pole kohustuslik. Modell peab esitlema kliendi rõivast, mitte varjutama seda asjassepuutumatute detailidega. Anna tagasisidet komplekti vastavuse kohta lähteülesandele, mitte inimese välimuse kohta.",
+      "Loo kaks komplekti: neutraalne casting'u välimus ja väljendusrikas moetoimetuse välimus. Selgita kummagi viit valikut ning kontrolli istuvust, liikumisvabadust ja vastavust ülesandele. Pane kirja üks parendus.",
+      "Milliste kriteeriumide järgi hinnatakse valmis professionaalset komplekti?",
+      [
+        "Vastavus ülesandele, istuvus ja detailide kooskõla",
+        "Ainult rõivaste hind",
+        "Inimese kehakaal"
+      ],
+      0
+    ]
+  ],
+  "colorLessons": [
+    [
+      "Värvi alused: toon, heledus ja küllastus",
+      "Värvi kirjeldavad toon (näiteks sinine), heledus (kui hele või tume see on) ja küllastus (värvi intensiivsus). Need omadused toimivad rõivastes koos. Kaks sinist rõivast võivad heleduse ja küllastuse poolest erineda ning tekitada märgatava kontrasti. Alusta põhirõivast või võtte lähteülesandest; ülejäänud värvid peavad toetama kavandatud efekti. Valgus, tekstuur ja kaamera muudavad värvitaju.",
+      "Vali kolm sama tooniga, kuid erineva heleduse või küllastusega eset. Aseta need hajutatud päevavalgusse ja kirjelda erinevusi. Seejärel võrdle neid tehisvalguses.",
+      "Mida kirjeldab värvi küllastus?",
+      [
+        "Tooni intensiivsust",
+        "Rõiva suurust",
+        "Pesemistemperatuuri"
+      ],
+      0
+    ],
+    [
+      "Värviratas ja harmoonilised kombinatsioonid",
+      "Värviratas aitab planeerida toonide suhteid. Traditsioonilises kunstiõpetuse mudelis nimetatakse kõrvuti olevaid värve analoogvärvideks, vastasasuvaid täiendvärvideks ning kolme ligikaudu võrdse vahega värvi triaadiks. Näiteks sinine ja roheline moodustavad analoogse paleti, sinine ja oranž kontrasti. Toonide asetus erineb värvimudelite vahel, seetõttu hinda tegelikke näidiseid. Harmoonia sõltub ka iga värvi suhtelisest pindalast, heledusest, küllastusest ja loomingulisest eesmärgist.",
+      "Loo rõivaste või värvikaartide abil kolm paletti: analoogne, kontrastne ja triaadiline. Vali igas domineeriv värv ja aktsent. Võrdle, milline sobib tagasihoidlikule kataloogiülesandele ning milline väljendusrikkale võttele.",
+      "Kuidas nimetatakse värvirattal kõrvuti olevaid värve?",
+      [
+        "Akromaatilisteks sõltumata toonist",
+        "Analoogvärvideks",
+        "Tingimata täiendvärvideks"
+      ],
+      1
+    ],
+    [
+      "Neutraalsed paletid ja monokroomsed komplektid",
+      "Valge, hall ja must on akromaatilised värvid; beeži, tumesinist ja mõningaid pruune kasutatakse sageli praktiliste neutraalvärvidena. Monokroomne komplekt põhineb ühel toonil, mille heledus ja küllastus varieeruvad. Erinevad tekstuurid aitavad kihte eristada. Puhasvalged ja väga tumedad materjalid võivad ebasobiva särituse korral fotodel detaile kaotada, seega kontrolli tulemust fotograafiga.",
+      "Koosta olemasolevatest esemetest neutraalne ja eraldi monokroomne komplekt. Pildista neid ühesuguses valguses ja kontrolli, kas kihid, õmblused ja põhidetailid on eristatavad.",
+      "Millel põhineb monokroomne komplekt?",
+      [
+        "Kolme kontrastse värvi kohustuslikul ühendamisel",
+        "Ainult valgetel rõivastel",
+        "Ühel toonil koos lubatud variatsioonidega"
+      ],
+      2
+    ],
+    [
+      "Värviaktsendid ja isiklikud paletid",
+      "Aktsent on tähelepanu suunav märgatav detail: sall, kott, jalatsid või rõivaelement. Suhe 60/30/10 võib olla domineeriva, teisese ja aktsentvärvi orientiir, kuid pole range reegel. Näo lähedal olev värv mõjutab visuaalset muljet sõltuvalt valgusest ja jumestusest. Kangaste võrdlemine näo juures on kasulikum kui kategooriline väide, et mingi toon on inimesele keelatud. Vali palett eelistuste ja ülesande järgi, pidamata nahka ega välimust puuduseks.",
+      "Proovi samas hajutatud valguses näo lähedal kaht erinevat tooni ja lisa üks värviaktsent. Kontrolli, kumb variant edastab kavandatud meeleolu tõhusamalt. Pane tähelepanekud kirja välimust hindamata.",
+      "Miks kasutada värviaktsenti?",
+      [
+        "Tähelepanu suunamiseks ja komplekti kontseptsiooni toetamiseks",
+        "Näo varjamiseks igal juhul",
+        "Kõigi elementide võrdselt erksaks muutmiseks"
+      ],
+      0
+    ],
+    [
+      "Looduslikud kiud ja kanga omadused",
+      "Puuvill imab üldiselt hästi niiskust ja sobib paljudele igapäevarõivastele; lina valitakse sageli sooja ilmaga, arvestades selle kortsumist. Villa kasutatakse erineva soojapidavusega rõivastes, siid võib pakkuda iseloomulikku läiget ja voolavat langevust. Omadused sõltuvad lisaks kiule koest, tihedusest, viimistlusest ja segu koostisest. Ära määra koostist välimuse ega ohtlike koduste katsete järgi: loe etiketti.",
+      "Leia kolm erineva märgitud kiukoostisega rõivast. Võrdle nende tihedust, painduvust, tekstuuri ja hooldusjuhiseid. Märgi iga rõiva jaoks sobiv aastaaeg ja võtte liik.",
+      "Mida kontrollida kanga koostise määramiseks?",
+      [
+        "Ainult selle värvi",
+        "Rõiva kiukoostise etiketti",
+        "Kanga lõhna süütamisel"
+      ],
+      1
+    ],
+    [
+      "Regenereeritud ja sünteetilised kiud",
+      "Viskoos, modaal ja lüotsell on töödeldud tselluloosist saadud kiud; polüester, polüamiid ja elastaan on levinud sünteetilised kiud. Elastaan lisatakse sageli venivuse suurendamiseks, polüester võib aidata säilitada kuju ja kiiresti kuivada, kuigi omadused sõltuvad kanga ehitusest. Segukangad ühendavad erinevaid omadusi. Ära eelda, et sünteetiline või looduslik materjal on automaatselt parem: arvesta mugavust, kasutusotstarvet, vastupidavust ja hooldusjuhiseid.",
+      "Võrdle kahe segukangast rõiva etikette. Kontrolli õrnalt venivust kangast kahjustamata ning kaalu, kas esemed sobivad moelaval liikumiseks. Ära venita disaineri näidiseid loata.",
+      "Miks lisatakse sageli elastaani?",
+      [
+        "Veekindluse tagamiseks",
+        "Kanga igal juhul raskemaks muutmiseks",
+        "Rõiva venivuse suurendamiseks"
+      ],
+      2
+    ],
+    [
+      "Tekstuur, langevus ja kanga käitumine kaamera ees",
+      "Tekstuur on kanga tajutav pind, langevus kirjeldab aga seda, kuidas kangas oma raskuse all volte moodustab. Matid ja läikivad pinnad peegeldavad valgust erinevalt; tihedad kangad võivad säilitada kuju, voolavad kangad rõhutada liikumist. Peened korduvad mustrid põhjustavad digifotodel mõnikord muareed. Kontrolli kangast liikumisel ja proovikaadris, eriti tugeva valguse või kontrastsete mustrite korral. Ära puutu materjale kokkuleppeta kokku niiskuse või liigse kuumusega.",
+      "Vali matt, läikiv ja pehmelt langev rõivas. Pildista kõiki samas valguses, staatilises poosis ja väikese liigutusega. Võrdle helke, volte ja detailide nähtavust.",
+      "Kuidas tuvastada soovimatut helki või muareed?",
+      [
+        "Tee proovikaader võttetingimustes",
+        "Hinda ainult kanga hinda",
+        "Kontrolli ainult etiketi suurust"
+      ],
+      0
+    ],
+    [
+      "Ehted ja mõõtkava kooskõla",
+      "Kõrvarõngad, sõrmused, kellad, käevõrud ja kaelakeed peavad toetama kompositsiooni, segamata liikumist ega rõiva esitlemist. Vali suurus ja paigutus ülesande järgi: suur ehe võib olla põhiobjekt, minimalistlik ehe täiendada komplekti. Kontrolli kinnitusi, kokkupuudet nahaga ja kangasse takerdumise ohtu. Kui ehted kuuluvad kliendile, kooskõlasta proovimine, kinnitamine, arvestus ja tagastamine. Eemalda ehe, kui see põhjustab nahaärritust.",
+      "Loo samast komplektist kaks varianti: üks suure pilkupüüdva ehtega, teine mitme väikese ehtega. Kontrolli krae ja kinnituste nähtavust ning liikumisvabadust; otsusta, kumb sobib rõivakataloogi ja kumb ehtereklaami.",
+      "Mida on oluline kontrollida enne ehete kandmist moelaval?",
+      [
+        "Ainult nende maksumust",
+        "Kinnitusi, ohutust ja vastavust ülesandele",
+        "Kas kõik ehted on ühesuurused"
+      ],
+      1
+    ],
+    [
+      "Kotid, vööd, sallid ja peakatted",
+      "Aksessuaaridel on praktiline või kompositsiooniline otstarve. Vöö võib rõhutada vööjoont, sall lisada värvi ja tekstuuri, kott toetada komplekti otstarvet ning peakate täiendada siluetti. Etendusel peab aksessuaaride asetus võimaldama vaatajatel näha reklaamitavat eset ilma liikumist piiramata. Ära pinguta vöid ega salle ebamugavustundeni; kontrolli kinnitusi ja kooskõlasta paigutus stilistiga.",
+      "Vali ühele komplektile kaks aksessuaaride kogumit: üks ärikohtumiseks ja teine moetoimetuse võtteks. Tee proovikõnd ja pildista. Selgita, millised aksessuaarid tegelikult otstarvet toetavad.",
+      "Kuidas hinnata aksessuaari sobivust?",
+      [
+        "Logode arvu järgi",
+        "Nõudes kõigi materjalide kokkulangevust",
+        "Funktsiooni, ohutuse ja rõivakomplekti sobivuse järgi"
+      ],
+      2
+    ],
+    [
+      "Lõplik stilistika: palett, tekstuurid ja aksessuaarid",
+      "Tööta järjekorras: loe lähteülesannet, vali põhirõivas, määra palett, kontrolli materjale, lisa sobivad aksessuaarid ja tee proovikaader. Arvesta ürituse tingimusi, kultuurikonteksti, lubatud tegevusi ja eelarvet. Enne etendust kontrolli komplekti terviklikkust ja kinnitusi; pärast võtet tagasta teiste esemed kokkulepitud seisukorras. Põhjenda valikuid professionaalsete kriteeriumidega, mitte hinnangutega modelli kehale.",
+      "Loo olemasolevatest esemetest kaks komplekti: üks tagasihoidlikule kataloogile ja teine väljendusrikkale moefotole. Koosta kummalegi palett, märgi kahe kanga koostis, vali aksessuaar ja selgita selle funktsiooni. Kontrolli tulemust liikumisel ja fotol.",
+      "Mis kuulub komplekti lõppkontrolli?",
+      [
+        "Vastavus ülesandele, värv, tekstuur, ohutus ja proovikaader",
+        "Ainult aksessuaaride arv",
+        "Ainult kaubamärkide maine"
+      ],
+      0
+    ]
+  ],
+  "makeupLessons": [
+    [
+      "Naha ettevalmistamine enne jumestust",
+      "Enne alustamist kooskõlasta välimus, toodete koostis, teadaolevad reaktsioonid kosmeetikale ja modelli piirangud. Pese käed, puhasta nahk õrnalt tuttava vahendiga, kanna peale sobiv niisutaja ja lase sellel imenduda. Vajaduse korral kasuta jumestusaluskreemi: see ei asenda nahahooldust ega ole iga välimuse puhul vajalik. Ära katseta uusi tugevaid hooldustooteid vahetult enne võtet. Ära kanna dekoratiivkosmeetikat kahjustatud ega ärritunud nahale ilma asjakohase spetsialisti nõuandeta. Põletustunde tekkimisel lõpeta toote kasutamine.",
+      "Planeeri oma näol või harjutusskeemil ettevalmistus päevaseks võtteks. Kontrolli toodete etikette ja kasutuskõlblikkuse aega; määra vajalikud ja vahelejäetavad etapid.",
+      "Kuidas valmistada nahka ette enne jumestust?",
+      [
+        "Õrn puhastamine, sobiv niisutamine ja puhtad käed",
+        "Kohustuslik intensiivne koorimine enne etendust",
+        "Kõigi uute toodete korraga pealekandmine"
+      ],
+      0
+    ],
+    [
+      "Töövahendid, töökoht ja hügieen",
+      "Jaga tööpind puhtaks alaks ja kasutatud tarvikute alaks. Puhasta pintslid ja korduvkasutatavad vahendid modellide vahel tootja juhiste ning professionaalsete hügieenitavade järgi. Kasuta ripsmetuši ja huuletoodete jaoks ühekordseid aplikaatoreid, kastmata kasutatud aplikaatorit tagasi ühisesse pakendisse. Tõsta kreemjad tooted puhta spaatliga eraldi paletile. Ära jaga isiklikke silmatooteid ega kasuta muutunud lõhna või tekstuuriga kosmeetikat. Tööta modelli nõusolekul.",
+      "Valmista ette puhas tööpind, määra koht kasutatud vahenditele ja sorteeri pintslid otstarbe järgi. Näita harjutuspaletil, kuidas võtta kreemjat toodet ohutult ilma kasutatud vahendiga originaalpakendit uuesti puudutamata.",
+      "Kuidas kasutada ühist ripsmetušši mitmel modellil ohutumalt?",
+      [
+        "Üks hari kõigile",
+        "Uus ühekordne aplikaator ilma korduva sissekastmiseta",
+        "Kasutatud aplikaatori pühkimine salvrätiga ja tagasipanemine pakendisse"
+      ],
+      1
+    ],
+    [
+      "Jumestuskreem ja tooni sobitamine",
+      "Jumestuskreem ühtlustab visuaalselt nahavärvi, kuid ei pea täielikult varjama naha loomulikku tekstuuri. Vali toon nägu, kaela ja paljast nahka arvestades ning kontrolli üleminekut neutraalses valguses. Alatoon ja heledus on erinevad omadused. Kanna väike kogus õhukeste kihtidena näo keskelt väljapoole, hajutades piirjooni. Katvuse määravad lähteülesanne ja modelli eelistused. Väldi nähtavat joont lõualuu ääres.",
+      "Võrdle kaht sarnast tooni oma nahal, kui toode on juba hästi talutav, või harjutusskeemil. Kanna õhukesed tooniproovid ja hinda neid samas valguses. Harjuta piirjoone hajutamist skeemil.",
+      "Kus on kasulik kontrollida jumestuskreemi üleminekut?",
+      [
+        "Ainult pudelikorgil",
+        "Ainult käeseljal",
+        "Näo ja kaela üleminekukohal sobivas valguses"
+      ],
+      2
+    ],
+    [
+      "Peitekreem, värvikorrektsioon ja kinnitamine",
+      "Kasuta peitekreemi lokaalselt, kui ülesanne nõuab lisakatvust. Kanna värvikorrektorit säästlikult ja ainult vajalikele kohtadele, valides tooni nahatooni sügavuse ning konkreetse värvierinevuse järgi. Ära kata kogu nägu tarbetult paksu kihiga. Kanna õhuke puudrikiht kohtadesse, kus on vaja vähendada läiget või kinnitada kreemjaid tooteid. Võtte puhul kontrolli efekti proovikaadris: liigne toode võib rõhutada tekstuuri ja kortse.",
+      "Kanna väike kogus peitekreemi harjutusskeemi piiratud alale, hajuta piirjooned ja võrdle õhukest puudrikihti paksuga. Kirjelda erinevusi otse- ja külgvalguses.",
+      "Kuidas kasutada peitekreemi?",
+      [
+        "Lokaalselt, vajalikus koguses ja hajutatud piirjoontega",
+        "Kohustusliku paksu kihina kogu näol",
+        "Ainult kõigi nahahooldustoodete asendajana"
+      ],
+      0
+    ],
+    [
+      "Põsepuna, kontuurimine ja valgustpeegeldav toode",
+      "Kontuurimine kasutab heleduse erinevusi visuaalse sügavuse loomiseks, valgustpeegeldav toode rõhutab alasid peegeldunud valgusega ja põsepuna lisab värviaktsendi. Paigutus sõltub näokujust, valgusest, loomingulisest kontseptsioonist ja isiklikest eelistustest. Kõigile sobivat ainsat õiget paigutust ei ole. Võta korraga vähe toodet, hajuta servad ja kontrolli nägu eest ning küljelt. Sätendavad tooted võivad moelaval või välklambi all suurendada helki, seega katseta neid eelnevalt.",
+      "Märgi paberist näoskeemile kolm ala: näitlik vari, värviaktsent ja valgusaktsent. Loo kaks varianti, pehme päevane ja väljendusrikkam lavavälimus. Selgita paigutuse erinevusi.",
+      "Mis määrab kontuurimise paigutuse?",
+      [
+        "Kohustuslik identne skeem igale näole",
+        "Kunstiline eesmärk, näojooned ja valgus",
+        "Ainult toote hind"
+      ],
+      1
+    ],
+    [
+      "Silmameik ja kulmude kujundamine",
+      "Alusta kokkulepitud kujust ja puhastest töövahenditest. Pehme välimuse jaoks kasuta silmalaul neutraalset tooni ning välisosas tumedamat tooni, hajutades ülemineku sujuvalt. Kujunda kulmud vastavalt karvade loomulikule kasvusuunale ja ülesandele. Kasuta ainult silmaümbrusele mõeldud tooteid. Ära kanna kosmeetikat ärritunud silmadele ega kasuta teiste isiklikke tooteid. Kunstripsmed on valikulised: liimi ja paigaldamise puhul järgi juhiseid ning ebameeldiva reaktsiooni korral katkesta protseduur.",
+      "Joonista silmaskeemile pehme üleminek kahe tooni vahel ja karvade kasvusuunda järgiv kulmukuju. Võrdle neutraalset varianti kontrastsemaga; selgita, kumb sobib paremini päevasele portreele.",
+      "Milliseid tooteid võib silmade lähedal kasutada?",
+      [
+        "Mis tahes kehavärve",
+        "Mis tahes käsitöösädelust",
+        "Sellele piirkonnale mõeldud tooteid"
+      ],
+      2
+    ],
+    [
+      "Huulemeik ja välimuse tasakaal",
+      "Kõigepealt hinda huulevärvi kooskõla ülejäänud paletiga. Vajaduse korral kanna peale tuttav niisutav huuletoode ja tupsuta ülejääk õrnalt ära. Kui välimus seda nõuab, kasuta huulepliiatsit kontuuri määramiseks ja värvi püsimise toetamiseks. Kanna huulepulk või -läige peale puhta vahendiga; mitme modelliga töötades tõsta toode eraldi paletile. Erk toon võib olla iseseisev aktsent, kuid väljendusrikkaid silmi ja huuli võib ühendada, kui loominguline ülesanne seda nõuab.",
+      "Loo huuleskeemil kolm varianti: neutraalne, küllastunud matt ja mõõdukalt läikiv. Sobita igaühega näitlik silmameik ja määra sobiv võttestsenaarium.",
+      "Kuidas valida huulevärvi intensiivsust?",
+      [
+        "Üldise kontseptsiooni, paleti ja modelli eelistuste järgi",
+        "Alati koti värvi järgi",
+        "Alati täiesti värvitut toodet valides"
+      ],
+      0
+    ],
+    [
+      "Päevane, äristiilis ja loomulik meeste jumestus",
+      "Päevane ja äristiilis jumestus põhineb sageli vähestel toodetel, loomulikul tekstuuril ja soovimatu läike kontrollimisel. Meeste loomuliku kaameravälimuse jaoks võib modelli nõusolekul kasutada lokaalset toonikorrektsiooni, kerget puudrit ja korrastatud kulme. Need võtted sobivad igast soost inimestele; intensiivsuse määrab ülesanne, mitte sugu. Habeme või muu näokarvastuse puhul väldi jumestuskreemi nähtavat kogunemist karvadele ning kontrolli üleminekut kaelale. Jumestus ei ole hoolitsetud välimuse eeltingimus.",
+      "Loo kaks välimuseskeemi: päevane äriportree ja loomulik meeste kataloogivõte. Vali minimaalselt vajalikud tooted, korrektsioonialad ja loomuliku tulemuse kriteeriumid.",
+      "Mis on loomuliku kaamerajumestuse puhul kõige tähtsam?",
+      [
+        "Kohustuslik täielik nahakatvus",
+        "Vastavus ülesandele ja märkamatud üleminekud",
+        "Võimalikult eredad aktsendid kõigile"
+      ],
+      1
+    ],
+    [
+      "Õhtune, moelava- ja kaamerajumestus",
+      "Õhtune välimus võib sisaldada tugevamat kontrasti või väljendusrikkamaid aktsente. Kooskõlasta moelavajumestus disaineriga, arvestades vaatamiskaugust, valgustust ja kunstilist kontseptsiooni. Lähivõtted nõuavad hoolikat hajutamist; lavavalgus võib muuta värvide ja helkide väljanägemist. Ära kanna automaatselt paksemat jumestust: kontrolli seda esmalt tegelikes tingimustes proovikaadris. Valmista enne lavale minekut ette isiklikud parandustooted; ära kanna tooteid silmade lähedale kiirustades või liikudes.",
+      "Loo paberist näoskeemil kolm välimust: õhtune, moelava ja lähivõtte jaoks. Määra igale põhiaktsent, katvuse aste ja sobivas valguses kontrollimise plaan.",
+      "Kuidas määrata moelavajumestuse intensiivsust?",
+      [
+        "Kahekordista alati kosmeetika kogust",
+        "Tugine ainult päevavalgusele",
+        "Arvesta kontseptsiooni, valgustust ja proovikaadreid"
+      ],
+      2
+    ],
+    [
+      "Jumestuse lõpetamine, eemaldamine ja lõpupraktika",
+      "Enne võtet kontrolli välimust ettenähtud valguses, jumestuskreemi servasid, ripsmepiiri puhtust, huulte seisukorda ja detailide nähtavust. Küsi modellilt mugavuse kohta. Etenduse ajal paranda ainult vajalikke alasid puhaste vahenditega. Pärast tööd eemalda kosmeetika sobiva tootega vastavalt juhistele, tundlikke piirkondi hõõrumata; puhasta töövahendid, viska ühekordsed tarvikud ära ja jäta töökoht puhtaks. Tugeva või püsiva reaktsiooni korral lõpeta toote kasutamine ning pöördu vajaduse korral arsti poole. Hinda tehnikat, hügieeni ja vastavust välimuse ülesandele, mitte inimese välimust.",
+      "Koosta täielik jumestusplaan kataloogi või moeetenduse jaoks: lähteülesanne, puhtad vahendid, viis järjestikust etappi, valguse kontroll, parandused, eemaldamine ja koristamine. Teosta see näoskeemil või endal tuttavate toodetega. Määra kaks parendust.",
+      "Mis kuulub töö professionaalse lõpetamise juurde?",
+      [
+        "Välimuse kontroll, modelli mugavus, ohutu eemaldamine ja hügieen",
+        "Ainult tulemuse pildistamine",
+        "Kasutatud töövahendite jätmine järgmisele modellile"
+      ],
+      0
+    ]
+  ],
+  "groomingLessons": [
+    [
+      "Igapäevane hügieen ja professionaalne ettevalmistus",
+      "Isiklik hügieen toetab modelli ja meeskonna mugavust lähikontaktis töötamisel. Käi regulaarselt duši all, vaheta aluspesu ja rõivaid pärast määrdumist või intensiivset tegevust ning pese käsi enne näohooldust ja pärast tualeti kasutamist. Vali deodorant taluvuse ja töökoha nõuete järgi; tugevad lõhnad võivad häirida lõhnatundlikke kolleege. Ära varja mustust parfüümiga. Nakkushaiguse sümptomite tekkimisel teavita korraldajat ja lepi kokku uus aeg, selle asemel et varjata meeskonnale tekkivat ohtu.",
+      "Koosta isiklik võtteks valmistumise kontrollnimekiri: puhtad rõivad, varualuspesu, isiklikud hooldustooted, salvrätid ja puhas kamm. Otsusta, mida tuleb teha kodus ja mida vahetult enne lahkumist.",
+      "Mis on meeskonnaga töötamiseks valmistumisel kõige olulisem?",
+      [
+        "Puhtus, mugavus ja lugupidamine teiste vastu",
+        "Võimalikult tugev parfüüm",
+        "Isiklike hooldusvahendite jagamine"
+      ],
+      0
+    ],
+    [
+      "Näonaha hoolduse alused",
+      "Põhiline nahahooldus hõlmab õrna puhastamist, vajaduspõhist niisutamist ja päikesekaitset ultraviolettkiirgusega kokkupuutel. Vali tooted taluvuse, mitte ainult reklaamiväidete järgi. Ära hõõru nahka punetuseni ega võta vahetult enne tähtsat võtet kasutusele mitut uut aktiivtoimeainet sisaldavat toodet. Püsiva ärrituse, lööbe või valulike nahamuutuste korral pöördu dermatoloogi poole. Normaalne nahatekstuur, poorid ja individuaalsed eripärad ei ole modelli kutsealased puudused.",
+      "Pane kirja oma tavapärane hommikune ja õhtune hooldus. Kontrolli toodete kasutuskõlblikkuse aega ja märgi ebamugavust tekitavad tooted. Koosta lihtne võttepäeva plaan ilma tundmatuid protseduure lisamata.",
+      "Mida teha, kui kosmeetika põhjustab püsivat ärritust?",
+      [
+        "Kasuta toodet sagedamini",
+        "Lõpeta kahtlustatava toote kasutamine ja pöördu vajaduse korral arsti poole",
+        "Kata ärritus paksu jumestusega ja jätka"
+      ],
+      1
+    ],
+    [
+      "Päikesekaitse ja töö välitingimustes",
+      "Välivõtetel arvesta ultraviolettkiirgust, kuumust, külma, tuult ja töö kestust. Kasuta varju, sobivat riietust ning katmata nahal laia spektriga päikesekaitsevahendit SPF 30 või enam vastavalt juhendile. Pikaajalisel päikese käes viibimisel on üldjuhul vaja vahendit uuesti peale kanda ligikaudu iga kahe tunni järel ning pärast tugevat higistamist või ujumist, nagu etiketil juhendatud. Kooskõlasta stilistiga puhkepausid ja kaitsevõimalused. Ära taotle välimuse nimel päikesepõletust ega päevitust.",
+      "Planeeri kolmetunnine välivõte: juurdepääs varjule, joogivesi, pausideks sobivad rõivad ja päikesekaitse korduv pealekandmine. Koosta äärmuslike ilmaolude jaoks alternatiiv.",
+      "Kuidas korraldada kaitset pika päikese käes toimuva võtte ajal?",
+      [
+        "Kanna päikesekaitset peale üks kord terveks päevaks",
+        "Väldi päevituse saamiseks varju",
+        "Ühenda päikesekaitse, vari, riietus ja korduv pealekandmine"
+      ],
+      2
+    ],
+    [
+      "Juuste ja peanaha hooldus",
+      "Juuste pesemise sagedus sõltub peanaha seisundist, juuksetüübist, tegevusest ja kasutatavatest toodetest. Kanna šampoon peamiselt peanahale ning kasuta palsamit juhiste ja juuste vajaduste järgi. Haruta pusad õrnalt lahti, alustades kohtadest, kus tekib kõige vähem pinget, ja arvesta juuste tekstuuri. Lokkis juustele võivad sobida teised võtted kui sirgetele. Ära jaga kamme korraliku puhastuseta. Püsiva sügeluse, valulikkuse või peanahakahjustuse korral pöördu spetsialisti poole.",
+      "Valmista ette isiklik juuksehoolduskomplekt. Võrdle tootejuhiste abil kahe erineva juuksetüübi hooldusvajadusi ja planeeri, kuidas säilitada võttel loomulik tekstuur.",
+      "Mis määrab juuste pesemise sageduse?",
+      [
+        "Peanaha ja juuste vajadused ning inimese elustiil",
+        "Üks üldkehtiv reegel kõigile modellidele",
+        "Ainult juuste pikkus"
+      ],
+      0
+    ],
+    [
+      "Soeng, kuumakaitse ja koostöö stilistiga",
+      "Enne soengu tegemist kooskõlasta soovitud tulemus, juuste seisund ja lubatud protseduurid. Fööni, sirgendaja või lokitangi kasutamisel vali juuksetüübile sobiv mõõdukas temperatuur ning järgi seadme ja kuumakaitsevahendi juhiseid. Ära puuduta kuumade vahenditega nahka ega kasuta tavalist sirgendajat märgadel juustel. Väldi liiga pingul soenguid ja pikaajalist valulikku pinget. Juuste lõikamine, värvimine ja muud olulised muutused nõuavad modelli eelnevat vabatahtlikku nõusolekut.",
+      "Koosta paberil kaks soenguplaani: neutraalne casting'u välimus ja väljendusrikas moelavavälimus. Määra vajalikud tarvikud, ohutud alternatiivid kuumadele vahenditele ja kooskõlastamist vajavad protseduurid.",
+      "Mida on vaja enne modelli soengu olulist muutmist?",
+      [
+        "Ainult ükskõik millise töötaja suulist juhist",
+        "Modelli eelnevat vabatahtlikku nõusolekut",
+        "Mitte midagi, kui võte on juba alanud"
+      ],
+      1
+    ],
+    [
+      "Käte, küünte ja jalgade hooldus",
+      "Puhtad käed ja hoolitsetud küüned on eriti olulised reklaami lähivõtetel. Kooskõlasta küünte pikkus ja kujundus lähteülesande järgi; sobivad ka loomulikud lakkimata küüned. Ära lõika küünenahka sügavalt ega kasuta ebapiisavalt puhtaid vahendeid. Ära varja valulikke või kahtlasi küünemuutusi lakiga, vaid pöördu spetsialisti poole. Moelavatööks kontrolli jalgade hõõrdumiskohti ja jalatsite mugavust ning valmista ette puhtad sokid ja varujalatsid.",
+      "Vaata üle käed, küüned ja jalatsid. Valmista ohutu hoolduskomplekt ja kavanda kaks küünte kujundust erinevate reklaamiülesannete jaoks. Ära tee vigastusi põhjustada võivaid protseduure.",
+      "Mida teha, kui jalatsid hõõruvad enne etendust?",
+      [
+        "Eira valu ürituse lõpuni",
+        "Vali veel kitsamad jalatsid",
+        "Teavita vastutavat isikut ning vaheta või kohanda jalatseid ohutult"
+      ],
+      2
+    ],
+    [
+      "Suuhügieen ja värske hingeõhk",
+      "Pese hambaid regulaarselt kaks korda päevas fluoriidi sisaldava hambapastaga ning puhasta hambavahesid sobiva meetodiga. Pikkadeks tööpäevadeks võta kaasa joogivesi ja säilita tavapärane toitumisrütm. Hingeõhu värskendajad ei asenda igapäevast hügieeni ega hambaprobleemide ravi. Ära kasuta kiire võtte eel agressiivseid koduseid valgendussegusid. Püsiva halva hingeõhu, veritsuse või valu korral pöördu hambaarsti poole. Hammaste seisund ei õigusta kellegi alandamist.",
+      "Koosta pikaks tööpäevaks väike isiklik komplekt ning pane kirja hommikune ja õhtune hügieenirutiin. Mõtle, kus saad kasutada isiklikke tarvikuid töökoha puhtust ohustamata.",
+      "Mis on püsiva hea suuhügieeni alus?",
+      [
+        "Regulaarne hammaste ja hambavahede puhastamine ning vajalik hambaravi",
+        "Ainult närimiskumm",
+        "Igapäevased agressiivsed valgendusprotseduurid"
+      ],
+      0
+    ],
+    [
+      "Lõhnad, kehahooldus ja piiride austamine",
+      "Vali kehahooldustooted taluvuse ja töötingimuste järgi. Lõhn peab olema mõõdukas või puuduma, kui töökoht nõuab lõhnavaba keskkonda. Kehakarvade eemaldamine on isiklik valik; välimuse konkreetsed nõuded tuleb eelnevalt läbi arutada ilma sunnita. Ära tee vahetult enne võtet tundmatuid, võimalikke vigastusi põhjustavaid protseduure. Korralda riietumine ja kehahooldustoodete pealekandmine privaatselt ning modelli nõusolekul. Iga soovimatu puudutuse võib peatada.",
+      "Vaatle kaht olukorda: võte väikeses lõhnavabas stuudios ning rõivaproov, mis vajab privaatset ruumi. Koosta lugupidavad väljendid tingimuste arutamiseks ja soovimatutest protseduuridest keeldumiseks.",
+      "Kuidas kooskõlastada isiklikke piire mõjutavat hooldusprotseduuri?",
+      [
+        "Eelda nõusolekut vaikimisi",
+        "Aruta tingimusi eelnevalt ja saa vabatahtlik nõusolek",
+        "Nõua protseduuri läbiviimist ebamugavusest hoolimata"
+      ],
+      1
+    ],
+    [
+      "Uni, taastumine ja toitumine tööpäeval",
+      "Piisav uni, regulaarsed tavapärased söögikorrad, joogivesi ja puhkepausid on kvaliteetse töö jaoks olulised. Pikk päev jalgadel nõuab puhkamisvõimalusi, kuuma ilmaga ka jahutust ja vett. Ära kasuta casting'u nimel nälgimist, vedelikupuuduse tekitamist, lahtisteid, diureetikume ega äärmuslikke kehakaalu muutmise meetodeid. Aruta korraldajaga söögi- ja puhkekorraldust; tugeva nõrkuse, pearingluse või muude murettekitavate sümptomite korral katkesta töö ja otsi abi. Tervist ei tohi välimuse nimel ohverdada.",
+      "Koosta realistlik võttepäeva plaan, mis sisaldab tavapäraseid söögikordi, vett, puhkepause ja liikumismarsruuti. Määra, keda halva enesetunde korral teavitada. Ära sea harjutuses kaalulangetamise eesmärke.",
+      "Kuidas valmistuda pikaks tööpäevaks?",
+      [
+        "Piira teadlikult joomist",
+        "Jäta kõik söögikorrad vahele",
+        "Taga piisav uni, söögikorrad, vesi ja puhkepausid"
+      ],
+      2
+    ],
+    [
+      "Modelli isiklik komplekt ja lõplik ettevalmistus",
+      "Jaga ettevalmistus kolmeks etapiks: eelmisel päeval kinnita lähteülesanne, ajastus, tingimused ja vajalikud esemed; hommikul järgi tuttavat hooldusrutiini ning kontrolli rõivaid ja isiklikku komplekti; võtteplatsil kooskõlasta soeng, jumestus, riietumisruum ja puhkepausid. Isiklik komplekt võib sisaldada puhast kammi, hügieenivahendeid, vett, varurõivaid ja -jalatseid, salvrätte ning isiklikke tarvikuid. Ära kasuta ravimeid ega teiste inimeste tooteid vajaduse ja asjakohaste juhisteta. Pärast tööd eemalda jumestus, puhasta vahendid, täienda komplekti ja puhka.",
+      "Koosta kontrollnimekiri kataloogivõtte ja välitingimustes toimuva moeetenduse jaoks. Jaga see koduseks ettevalmistuseks, koti sisuks, kohapealseteks tegevusteks ja tööjärgseks hoolduseks. Kontrolli, et privaatsus, ohutus, hügieen ja taastumine oleksid kaetud.",
+      "Kuidas hinnata modelli üldist valmisolekut?",
+      [
+        "Kokkulepitud ülesande täitmise, hügieeni, mugavuse ja ohutuse järgi",
+        "Ainult välimuse ja kehakaalu järgi",
+        "Omandatud kalli kosmeetika hulga järgi"
+      ],
+      0
+    ]
+  ],
+  "productionLessons": [
+    [
+      "Võtete liigid ja modelli roll",
+      "Kataloogifotod näitavad rõivaid ja nende istuvust, reklaam edastab kaubamärgi lubadust, moetoimetuse fotod jutustavad visuaalset lugu ning ilufotod keskenduvad näole, jumestusele või tootele. Video nõuab lisaks korratavaid liigutusi ja täpset ajastust. Need eesmärgid võivad kattuda. Enne alustamist selgita välja, mida reklaamitakse, kus materjali kasutatakse ja milliseid kaadreid oodatakse. Ära eelda, et üks efektne poos sobib igale formaadile.",
+      "Vali garderoobist üks rõivas. Kirjelda kolme erinevat pilti kataloogi, reklaamikampaania ja moetoimetuse loo jaoks. Määra igaühe eesmärk, modelli asend ja rõiva nähtavus.",
+      "Millest lähtuda eelkõige poosi valimisel?",
+      [
+        "Võtte eesmärgist ja kokkulepitud lähteülesandest",
+        "Modelli jälgijate arvust",
+        "Samast poosist iga projekti jaoks"
+      ],
+      0
+    ],
+    [
+      "Lähteülesanne, meeleolutahvel ja projekti ettevalmistus",
+      "Lähteülesanne kirjeldab projekti eesmärki, sihtrühma, formaati, nõudeid ja piiranguid. Meeleolutahvel annab visuaalse suuna värvipaleti, valgustuse, meeleolu ja kompositsiooni näidete kaudu. Näidised ei tähenda automaatset nõusolekut mis tahes poosi, rõivakomplekti või füüsilise kontakti jaoks. Kinnita asukoht, saabumisaeg, vastutav kontaktisik, rõivad, rõivaproovi korraldus, piltide kasutus ja tööpiirid. Ära avalda konfidentsiaalseid projektimaterjale loata.",
+      "Kirjuta väljamõeldud mantlireklaami lähteülesanne: sihtrühm, kolm nõutavat kaadrit, stiil, asukoht, ajastus, piirangud ja küsimused kliendile. Koosta väike kirjalik meeleolutahvel, mis kirjeldab paletti ja valgustust.",
+      "Mida teha, kui mõni lähteülesande nõue on ebaselge?",
+      [
+        "Täpsusta seda enne jätkamist vastutava isikuga",
+        "Luba iseseisvalt ükskõik millist tulemust",
+        "Pea näidist loaks mis tahes tegevuseks"
+      ],
+      0
+    ],
+    [
+      "Võttemeeskond ja rollide jaotus",
+      "Fotograaf vastutab visuaalsete otsuste ja pildistamise eest, režissöör lavastab video, stilist tegeleb rõivaste ja aksessuaaridega ning jumestus- ja juuksespetsialistid valmistavad kokkulepitud välimuse. Produtsent või koordinaator korraldab protsessi ja assistendid aitavad varustusega. Väikestes projektides võib ühel inimesel olla mitu rolli. Modell peab teadma, kes annab loomingulisi juhiseid ja kes vastutab ohutuse eest. Vastuoluliste juhiste korral palu rahulikult kooskõlastatud otsust, selle asemel et ise tehnilist varustust käsitseda.",
+      "Joonista viieliikmelise reklaamivõtte meeskonnakaart. Määra, kelle poole pöörduda rõivaprobleemi, stsenaariumimuutuse, ohtliku rekvisiidi ja ajakava küsimusega.",
+      "Kelle poole pöörduda vastuoluliste juhiste korral?",
+      [
+        "Juhusliku pealtvaataja poole",
+        "Lavastuse eest vastutava isiku või koordinaatori poole, et leppida kokku lahendus",
+        "Mitte kellegi poole; järgi kõiki juhiseid korraga"
+      ],
+      1
+    ],
+    [
+      "Ajastus, võttepäeva ajakava ja distsipliin võtteplatsil",
+      "Call sheet ehk võttepäeva töögraafik sisaldab ajakava, aadressi, kontakte, osalejate saabumisaegu ja korralduslikku teavet; sisu sõltub projektist. Modelli saabumisaeg võib olla võtte algusest varasem, sest ettevalmistus võtab aega. Varu sõiduks lisaaega, teata hilinemisest võimalikult vara ning uuri, kus riietuda ja esemeid hoida. Ära jaga isiklikke kontakte sisaldavat dokumenti loata. Ajakava järgimine ei nõua kokkulepitud pausidest, veest ega ohututest tingimustest loobumist.",
+      "Koosta harjutuslik töögraafik tegelike isikuandmeteta: saabumine, rõivaproov, jumestus, kolm võtteplokki, lõunasöök, pausid ja lõpetamine. Arvuta väljasõiduaeg, arvestades teekonda.",
+      "Mida tähendab töögraafikul call time?",
+      [
+        "Alati võtte lõppemise aega",
+        "Aega, mil modell peab foto avaldama",
+        "Projektis määratud osaleja saabumis- või valmisolekuaega"
+      ],
+      2
+    ],
+    [
+      "Kataloogifotod ja rõivaste esitlemine",
+      "Kataloogifotod nõuavad rõivaste täpset esitlust, ühtlast kompositsiooni ja selgelt nähtavaid detaile. Kooskõlasta standardasendid: otse-, taga-, külg- ja kolmveerandvaade, kui klient neid vajab. Ära varja kätega taskuid, kinnitusi ega trükiseid ilma lähteülesandes toodud põhjuseta. Pärast rõivavahetust oota stilisti kontrolli. Säilita märgisel sama asend, et seeriad oleksid võrreldavad. Kui rõivas istub halvasti või piirab liikumist, teavita stilisti, mitte ära varja probleemi iga hinna eest.",
+      "Tee ühest jakist või särgist neli fotot ühesuguse kauguse ja valgusega. Kontrolli varrukate, krae, kinnituste ja silueti nähtavust; korda kaadrit, kus käsi varjab detaili.",
+      "Mis on kataloogiseeria puhul eriti oluline?",
+      [
+        "Rõivaste selge esitlus ja korratavad kaadrid",
+        "Võimalikult keeruline poos igal pildil",
+        "Kõigi kinnituste varjamine"
+      ],
+      0
+    ],
+    [
+      "Reklaami- ja moetoimetuse fotod: lugu ja emotsioon",
+      "Reklaamivälimus edastab tavaliselt kaubamärgi sõnumit, moetoimetuse välimus võib aga olla eksperimentaalne ja meeleolukas. Esmalt selgita välja, millist emotsiooni, tegevust või olukorda pilt peab väljendama. Muuda veidi pilku, žeste ja kehaasendit; ära kopeeri näidiseid sõna-sõnalt, kui need on vastuolus ülesande või sinu piiridega. Tootega töötades täpsusta selle asend ja suund, eriti kui logo või pakend peab olema nähtav. Ära omista tootele omadusi, mida kinnitatud stsenaarium ei sisalda.",
+      "Pildista väljamõeldud kotireklaami kaks varianti: rahulik ärivälimus ja dünaamiline linnavälimus. Muuda žesti, pilku ja koti asendit, säilitades koti nähtavuse. Selgita kummagi variandi sõnumit.",
+      "Kuidas valida reklaami emotsionaalset välimust?",
+      [
+        "Kinnitatud kaubamärgisõnumi ja kaadri eesmärgi järgi",
+        "Alati internetis populaarseima poosi järgi",
+        "Ainult stuudioseina värvi järgi"
+      ],
+      0
+    ],
+    [
+      "Videovõtted, märgised ja järjepidevus",
+      "Video nõuab tähelepanu liigutuste algusele ja lõpule, asendile kaamera suhtes, tempole ning duublite korratavusele. Põrandamärgis aitab naasta määratud asendisse; järjepidevus võimaldab kaadreid monteerida ilma märgatavate hüpeteta, näiteks võttes koti alati sama käega ja pöörates samas suunas. Kuula algus- ja lõpusignaale. Täpsusta, kas pead vaatama kaamerasse. Ära ületa varustuse liikumisteid ega paiguta kaableid ümber.",
+      "Salvesta kolm lühikest duublit: lähene märgisele, võta ese sama käega, pööra ja peatu. Võrdle tempot ja liigutuste järjekorda. Korda duublit, kui tegevused oluliselt erinevad.",
+      "Miks on järjepidevus vajalik?",
+      [
+        "Et modell kunagi ei liiguks",
+        "Et eri duublite materjali saaks ühtlaselt kokku monteerida",
+        "Et kaamera salvestaks ainult üks kord"
+      ],
+      1
+    ],
+    [
+      "Töö partneritega, grupikompositsioon ja nõusolek",
+      "Grupivõtteks kooskõlasta vahekaugused, pilkude suunad, tegevuste järjekord ja iga osaleja asend. Ära varja partnerit ega reklaamitavat toodet ilma lavastusliku nõudeta. Puudutused, füüsiline toetamine, lähestikku poosid ja rõivaste kohendamine tuleb kõigi osalejatega eelnevalt läbi arutada; nõusoleku võib tagasi võtta. Kui keegi keeldub, paku kontaktivaba alternatiivi. Ära improviseeri tõsteid, trikke ega potentsiaalselt ohtlikke tegevusi.",
+      "Kavanda nõusoleva partneriga või joonisel kolm ohutut grupikompositsiooni: kaks inimest kõrvuti, kolm figuuri diagonaalis ja esemega tegutsemine ilma füüsilise kontaktita. Kirjelda vahekaugusi ja pilkude suundi.",
+      "Mida teha, kui partner ei nõustu puudutusega?",
+      [
+        "Veena teda pärast duubli algust",
+        "Pea režissööri heakskiitu tema nõusolekuks",
+        "Austa keeldumist ja lepi kokku alternatiivne paigutus"
+      ],
+      2
+    ],
+    [
+      "Võtted väljaspool stuudiot, varustus ja ootamatud olukorrad",
+      "Enne asukohavõtet selgita välja eeldatavad tingimused, transport, tualettide, vee ja varjualuse olemasolu ning ohutuse eest vastutav isik. Ära seisa kaadri nimel sõidurajal, ebastabiilsel dekoratsioonil, katusel ega libedal pinnal ilma asjakohaste riskimaandamismeetmeteta; ohtlik lavastus nõuab väljaõppinud spetsialiste ja luba ning modell võib keelduda. Hoidu kaitsmata kaablitest ja kuumast varustusest. Ilma või enesetunde halvenemisel või ohu tekkimisel katkesta töö ja teavita koordinaatorit. Võttekoht peab võimaldama privaatselt riietuda.",
+      "Vaatle väljamõeldud välivõtet tugeva tuulega. Loetle riskid, ohutud alternatiivid, puhkekohad ja töö katkestamise kriteeriumid. Ära taasta ohtlikku olukorda praktikas.",
+      "Mida teha võtteplatsil ohtu avastades?",
+      [
+        "Peatu, teavita vastutavat isikut ja vali ohutu alternatiiv",
+        "Jätka ajakava nimel",
+        "Liiguta tundmatut varustust ise"
+      ],
+      0
+    ],
+    [
+      "Projekti lõpetamine, materjalide valik ja professionaalne tagasiside",
+      "Pärast võtet kinnita, et kõik kokkulepitud kaadrid on saadud, tagasta rõivad ja rekvisiidid vastutavale isikule, kontrolli oma esemeid ning kinnita tasumise korraldus. Lepi kokku, millal ja millisel kujul materjalid saad, kas neid tohib kasutada portfoolios ja kellele avaldamisel viidata. Ära avalda töötlemata ega konfidentsiaalset materjali loata. Tagasiside peab käsitlema lähteülesande täitmist, liigutuste korratavust, suhtlust ja ohutust. Pane kirja tagasiside ja üks konkreetne oskus järgmise harjutuskorra jaoks.",
+      "Korralda ühe rõiva harjutuslik minivõte: lähteülesanne, ajakava, neli fotot ja lühike videoduubel. Seejärel täida esemete tagastamise, avaldamisõiguste ja kolme professionaalse enesehindamiskriteeriumi kontrollnimekiri. Teiste osalemisel saa eelnevalt nende nõusolek.",
+      "Mida täpsustada enne piltide avaldamist portfoolios?",
+      [
+        "Ainult meeldimiste arvu",
+        "Materjali lubatud kasutust ja kokkulepitud avaldamistingimusi",
+        "Ainult faili nime"
+      ],
+      1
+    ]
+  ],
+  "portfolioLessons": [
+    [
+      "Professionaalne portfoolio: eesmärk ja ülesehitus",
+      "Portfoolio näitab ülesandeid, mida modell suudab täita, mitte pelgalt atraktiivsete fotode kogumit. Vali ajakohane portree, täispikkuses pilt, mitu erinevat näoilmet ja poosi, rõivafotod ning soovitud tööliikide näited. Algajale piisab väikesest kvaliteetsest valikust; täpne arv sõltub agentuuri ja kliendi nõuetest. Eemalda vananenud, korduvad ja liigselt retušeeritud pildid. Kasuta ainult materjali, mille avaldamiseks on sul luba.",
+      "Planeeri oma lubatud fotode või tulevaste kaadrite nimekirja põhjal kaheksast pildist portfoolio. Pane kirja, millist oskust iga pilt näitab. Määra kaks puuduvat formaati, mida saab pildistada kalli varustuseta.",
+      "Millistest kriteeriumidest lähtuda portfoolio valikul?",
+      [
+        "Ajakohasus, kvaliteet ja näidatav oskus",
+        "Ainult fotode arv",
+        "Ainult fotosessiooni maksumus"
+      ],
+      0
+    ],
+    [
+      "Digitals: modelli loomulikud fotod",
+      "Digitals ehk modellinduses ka polaroidideks nimetatud fotod näitavad praegust välimust ilma tugeva töötluse või keeruka lavastuseta. Sageli nõutakse otsevaates portreed, profiili, kolmveerandvaadet ja täispikkuses vaadet neutraalsel taustal. Pildista ühtlases valguses, mugavates kokkulepitud nõuetele vastavates rõivastes, ilma näojooni või proportsioone muutvate filtriteta. Kinnita täpsed formaadid saajaga. Ära saada intiimseid fotosid ega piire rikkuvat materjali; alaealiste puhul on vaja erikaitset ja seadusliku esindaja kaasamist.",
+      "Loo turvaline neljast naturaalfotost komplekt tavalistes läbipaistmatutes rõivastes ühevärvilise seina taustal. Kasuta stabiilset kaameraalust ja ühtlast valgust. Kontrolli teravust, ajakohasust ja välimust muutvate filtrite puudumist.",
+      "Mis on naturaalfotode peamine eesmärk?",
+      [
+        "Luua tugevalt muudetud ja retušeeritud pilt",
+        "Näidata praegust välimust ja põhilisi võttenurki",
+        "Näidata rõivaste hindu"
+      ],
+      1
+    ],
+    [
+      "Modelli visiitkaart ja lühike professionaalne profiil",
+      "Comp card on kompaktne modelli esitluskaart, mis sisaldab tavaliselt nime, mitut pilti ja tööks vajalikku teavet. Sõltuvalt valdkonnast võib see sisaldada pikkust, rõivamõõte, jalatsinumbrit, töölinna ja professionaalseid kontaktandmeid. Esita ajakohane teave seda tahtlikult moonutamata. Ära avalda kodust aadressi, dokumendi numbrit ega ebavajalikke isikuandmeid. Avalikul kaardil kasuta töökontakti või kontrollitud esindaja kontakti. Vorminõuded erinevad.",
+      "Visanda paberil kaart: nimi või professionaalne nimi, ruum neljale pildile, väljamõeldud mõõdud ja töökontakt. Kasuta harjutuses väljamõeldud kontaktandmeid. Otsusta, mida klient vajab ja mis peab jääma privaatseks.",
+      "Mida ei tohiks avalikule modelli visiitkaardile lisada?",
+      [
+        "Professionaalset nime",
+        "Lubatud töökontakti",
+        "Kodust aadressi ja isikut tõendava dokumendi numbrit"
+      ],
+      2
+    ],
+    [
+      "Modelli eneseesitlus ja self-tape-videod",
+      "Self-tape on casting'u juhiste järgi ise salvestatud video. Esmalt loe nõudeid: kestus, kadreering, võttenurgad, tekst ja esitamisviis. Valmista ette vaikne ruum, stabiilne kaamera, piisav valgus ja neutraalne taust. Tutvusta end selgelt, ilma liigsete efektide või küsimata teabeta. Kui nõutakse kõndi või tegevust, vabasta ruum ja salvesta mitu ohutut duublit. Kontrolli heli, kadreeringut ja faili nime.",
+      "Salvesta 30–45 sekundi pikkune harjutusvideo: tutvustus, oskuste lühikirjeldus ja rahulik täispikkuses pööre, kui kadreering seda lubab. Vaata salvestis üle kõne selguse ja kaamera stabiilsuse seisukohalt. Ära avalda seda tarbetult.",
+      "Mida kontrollida enne self-tape'i saatmist?",
+      [
+        "Vastavust juhistele ning heli- ja pildikvaliteeti",
+        "Visuaalefektide arvu",
+        "Konfidentsiaalsete dokumentide olemasolu kaadris"
+      ],
+      0
+    ],
+    [
+      "Modelliagentuuride leidmine ja kontrollimine",
+      "Selgita välja agentuuri spetsialiseerumine: moelava, kommertsreklaam, kataloog, näitlemine või muud projektid. Vaata üle ametlik veebileht, tegelikud kontaktid, ettevõtte andmed, esindatavad modellid ja tehtud projektid. Kontrolli sõnumeid ametlike kanalite kaudu, eriti sotsiaalmeediast saadud kutseid. Ära tugine ainult jälgijate arvule, kuulsuselubadustele ega teiste tööde fotodele. Koostöötingimused ja vahendustasud peavad olema selged enne allkirjastamist; nõuded ja reeglid erinevad riigiti.",
+      "Koosta kolme väljamõeldud agentuuri kontrolltabel: spetsialiseerumine, ametlik kontakt, kontrollitavad projektid, lepingutingimused, maksete läbipaistvus ja casting'u ohutus. Määra sõltumatut kinnitamist vajav teave.",
+      "Kuidas on kõige parem agentuuri kutset kontrollida?",
+      [
+        "Usalda iga atraktiivse logoga kontot",
+        "Kontrolli identiteeti ja tingimusi sõltumatute ametlike kontaktide kaudu",
+        "Saada dokumendid kohe tundmatule inimesele"
+      ],
+      1
+    ],
+    [
+      "Casting'u avaldused ja professionaalne kirjavahetus",
+      "Enne kandideerimist kontrolli projekti kirjeldust, kuupäeva, asukohta, nõutavaid oskusi, tasutingimusi ja piltide kavandatud kasutust. Saada ametliku kanali kaudu ainult küsitud materjalid, lisa ajakohane portfoolio ja tutvusta end lühidalt. Ära väida, et sul on kogemusi, mida tegelikult pole. Ebaselgete tingimuste korral küsi konkreetseid küsimusi. Ära anna tundmatutele saajatele passiandmeid, pangakoode ega muud tundlikku teavet; lepingu jaoks tõesti vajalikke andmeid tuleb edastada kontrollitud turvalise kanali kaudu.",
+      "Kirjuta rõivakataloogi casting'u harjutusavaldus: teema, tutvustus, saadavus, link lubatud portfooliole ja kaks küsimust tingimuste kohta. Kontrolli, et tekst oleks lühike ega sisaldaks ebavajalikke isikuandmeid.",
+      "Mis muudab avalduse professionaalseks?",
+      [
+        "Pikk kontrollimata saavutuste loetelu",
+        "Kõigi isiklike dokumentide kohene saatmine",
+        "Nõuete täitmine, ajakohased materjalid ja selge suhtlus"
+      ],
+      2
+    ],
+    [
+      "Ettevalmistus kohapealseks ja kaugcasting'uks",
+      "Kinnita aeg, aadress või kohtumise link, vastutava isiku nimi ja riietusnõuded. Kohapealseks casting'uks vali mugav komplekt, mis võimaldab vajaduse korral hinnata rõiva istuvust ja liikumist; võta kaasa ainult kokkulepitud esemed. Kaugcasting'u jaoks kontrolli internetiühendust, heli, valgust ja varukontaktiviisi. Planeeri turvaline teekond ja teavita usaldusväärset inimest tundmatust asukohast. Alaealised osalevad kehtivate nõuete järgi ja seadusliku esindaja saatel. Ohtlikust ülesandest keeldumine on lubatud.",
+      "Koosta kaks kontrollnimekirja: kohapealseks casting'uks ja videokohtumiseks. Lisa korraldaja kontroll, teekond või tehniline ettevalmistus, riided, dokumendid ainult põhjendatud vajaduse korral, kontaktid ja tegevus hilinemisel.",
+      "Mida tuleb kinnitada enne kohapealset casting'ut?",
+      [
+        "Korraldaja, asukoht, aeg ja osalemistingimused",
+        "Ainult seinte värv",
+        "Ainult kandidaatide arv"
+      ],
+      0
+    ],
+    [
+      "Eneseesitlus ja casting'u ülesande täitmine",
+      "Tervita meeskonda, tutvusta end ja kuula lähteülesannet tähelepanelikult. Vasta oskuste, saadavuse ja kogemuse kohta konkreetselt; ebaselgete juhiste korral palu täpsustust. Näita kõndi, poose või lühikest tegevust kokkulepitud formaadis ilma ohtlike trikkideta ja ohutuse seisukohalt olulisi piiranguid varjamata. Võta parandused rahulikult vastu. Casting hindab sobivust konkreetsele projektile, mistõttu tagasilükkamine ei ole üldine hinnang sinu välimusele ega kutsealasele potentsiaalile.",
+      "Tee usaldusväärse partneri või kaameraga viieminutiline harjutuscasting: tutvustus, kaks poosi, kõnd ja vastus saadavuse kohta. Küsi või pane kirja tagasiside kõne selguse, ülesande täitmise ja rahulikkuse kohta.",
+      "Mida teha, kui casting'u juhis on ebaselge?",
+      [
+        "Teeskle, et kõik on selge",
+        "Palu viisakalt täpsustust ja täida seejärel kokkulepitud ülesanne",
+        "Nõustu mis tahes tegevusega, et osutuda valituks"
+      ],
+      1
+    ],
+    [
+      "Riskantsed pakkumised, maksed ja isiklik turvalisus",
+      "Ole ettevaatlik, kui kuulsust või tööd garanteeritakse kohese makse eest, survestatakse lugemata lepinguid allkirjastama, nõutakse saladusi lähedaste ees või intiimset materjali või kutsutakse kontrollimata privaatsesse kohta. Üksikud teenused, näiteks fotograafia ja koolitus, võivad olla tasulised, kuid nende hind, vabatahtlikkus, osutaja ja tingimused peavad olema läbipaistvad; tasu üksi ei tõenda seaduslikkust ega pettust. Kontrolli lepinguid ja sõltumatuid kontakte, ära maksa surve all ega jaga kinnituskoodi. Ähvarduse korral lahku ja otsi abi. Alaealiste kaitsemeetmed on eriti ranged.",
+      "Vaata üle kolm väljamõeldud sõnumit: lubatud leping pärast kiiret ülekannet, kutse kontrollitava avaliku aadressiga ja palve salajaseks kohtumiseks. Tuvasta ohumärgid ning kirjuta ohutu vastus, milles küsid kontrollitavaid üksikasju või keeldud.",
+      "Mida teha, kui garanteeritud töö eest nõutakse kohest ülekannet?",
+      [
+        "Kanna raha üle, et võimalust mitte kaotada",
+        "Saada pangarakenduse parool",
+        "Ära maksa surve all; kontrolli organisatsiooni ja tingimusi"
+      ],
+      2
+    ],
+    [
+      "Arengustrateegia, casting'u tulemused ja portfoolio uuendamine",
+      "Pea tööpäevikut: avalduse kuupäev, projekt, nõuded, vastus, kokkulepitud tingimused ja järgmine samm. Hoia teavet turvaliselt ning kustuta tundlike materjalide ebavajalikud koopiad. Tagasilükkamise järel võid sobivas olukorras viisakalt küsida konkreetset tagasisidet, kuid ära nõua selgitusi ega korduvaid vastuseid. Uuenda naturaalfotosid ja tööteavet pärast olulisi muutusi; lisa uusi fotosid, kui need laiendavad näidatavate oskuste valikut. Planeeri arengut regulaarse praktika, mitmekesiste ülesannete ja ohutute tingimuste, mitte äärmuslike kehamuutuste kaudu.",
+      "Koosta neljanädalane arenguplaan: uuenda fotosid, harjuta self-tape'i, valmista visiitkaart ja saada mitu sihipärast avaldust kontrollitud saajatele. Sea mõõdetavad kvaliteedikriteeriumid, mis ei sõltu kehakaalust ega garanteeritud töökohast.",
+      "Kuidas hinnata algaja modelli arengut?",
+      [
+        "Oskuste kvaliteedi, ajakohaste materjalide ja realistliku plaani täitmise järgi",
+        "Iga lepingu saamise järgi",
+        "Igapäevaste kehamõõtude muutuste järgi"
+      ],
+      0
+    ]
+  ],
+  "etiquetteLessons": [
+    [
+      "Kutse-etikett ja modelli roll",
+      "Kutse-etikett tähendab etteaimatavat, lugupidavat ja vastutustundlikku käitumist, mis aitab meeskonnal kokkulepitud tööd teha. Modell esindab lepingu raames lisaks endale ka kliendi loomingulist kontseptsiooni. Tervita kolleege, selgita välja vastutav isik, järgi kokkulepitud kohapealseid reegleid ja austa igaühe tööd ametikohast sõltumata. Viisakus ei tähenda tingimusteta kuuletumist: modell võib keelduda ohtlikest, alandavatest või kokkuleppimata ülesannetest. Parem on tunnistada viga ja pakkuda konkreetset parandust kui seda varjata.",
+      "Kirjuta viis professionaalse käitumise reeglit esimeseks tööpäevaks. Mängi läbi kohtumine koordinaatoriga, ülesande täpsustamine ja rahulik teatamine oma veast.",
+      "Mis on kutse-etiketi alus?",
+      [
+        "Vastutus, lugupidamine ja kokkulepitud tingimuste järgimine",
+        "Tingimusteta kuuletumine igale nõudmisele",
+        "Teistest kolleegidest üleoleku näitamine"
+      ],
+      0
+    ],
+    [
+      "Suhtlemine, tervitamine ja tutvustamine",
+      "Räägi selgelt, kasuta olukorrale sobivat tooni ning inimese eelistatud pöördumisvormi. Tutvumisel tutvusta ennast ja vajaduse korral oma rolli. Ära sega vahele ega pilka teise inimese aktsenti või vigu. Väldi liigset familiaarsust ja küsimata kommentaare välimuse kohta. Käepigistused, põsesuudlused ja muud füüsilised tervitused sõltuvad kultuurist ja isiklikust nõusolekust; kui eelistusi ei teata, sobib neutraalne suuline tervitus. Võõras keeles suheldes palu vajaduse korral korrata või tõlkida.",
+      "Salvesta kolm tutvustust: kliendile, uuele võttemeeskonnale ja rahvusvahelisel üritusel. Kontrolli selgust, pikkust ja lugupidavat tooni.",
+      "Kuidas tervitada inimest, kelle eelistused pole teada?",
+      [
+        "Kallista teda kohe",
+        "Alusta neutraalse ja viisaka tervitusega",
+        "Nõua, et ta järgiks sinu kombeid"
+      ],
+      1
+    ],
+    [
+      "Ärikirjavahetus ja kokkulepete kinnitamine",
+      "Kirjuta selge teemaga sõnumeid, milles on lühike taust ja konkreetne palve. Kinnita kuupäev, kaugtöö puhul ajavöönd, aadress, koordinaatori kontakt, kokkulepitud ülesanded ja saadavus. Dokumenteeri olulised muudatused kirjalikult kokkulepitud kanalis. Ära saada iga minuti järel korduvaid sõnumeid; kiireloomulistel juhtudel kasuta määratud kontaktiviisi. Ära avalda kolleegide isiklikke kontakte ega konfidentsiaalset projektiteavet. Kui ei saa kutset vastu võtta, keeldu viisakalt ilma väljamõeldud vabandusteta.",
+      "Kirjuta kolm lühikest sõnumit: osalemise kinnitus, ebaselge nõude täpsustamine ja hilinemisest teatamine. Lisa vajalikud üksikasjad erateavet avaldamata.",
+      "Kuidas dokumenteerida olulisi tingimuste muudatusi?",
+      [
+        "Ainult kolleegide kuulujuttude kaudu",
+        "Neid ei tule üldse dokumenteerida",
+        "Kirjalikult kokkulepitud töökanalis"
+      ],
+      2
+    ],
+    [
+      "Täpsus ja tööaja juhtimine",
+      "Täpsus tähendab valmisolekut kokkulepitud ajal, mitte ainult hoonesse saabumist. Kinnita, millal pead kohal olema ning kui palju aega on ette nähtud rõivaprooviks või ettevalmistuseks. Varu teekonnaks lisaaega ja teata hilinemisest varakult. Ära võta vastu kaht omavahel sobimatut projekti; arvesta sõidu, rõivavahetuse ja puhkusega. Ajakava muutumisel täpsusta uued tingimused, kestus ja puhkepauside võimalus. Meeskonna ajakava austamine ei kõrvalda vajadust ohutu puhkuse ja söögikordade järele.",
+      "Koosta kahe väljamõeldud projekti ühe päeva ajakava, arvestades teekonda ja ettevalmistust. Tuvasta ajakava konflikt ja kirjuta sobiv sõnum muudetud graafiku kokkuleppimiseks.",
+      "Mida teha, kui eeldad hilinemist?",
+      [
+        "Teavita vastutavat isikut võimalikult vara ja anna realistlik ajahinnang",
+        "Ära vasta enne kohalejõudmist",
+        "Süüdista kolleege asjaolusid selgitamata"
+      ],
+      0
+    ],
+    [
+      "Suhtlemine klientide, disainerite ja fotograafidega",
+      "Selgita esmalt välja inimese roll ja töö kokkulepitud eesmärk. Klient määrab soovitud tulemuse, disainer ja stilist rõiva esitlemise viisi ning fotograaf või režissöör juhib lavastust projekti raames. Vastuoluliste juhiste korral palu vastutaval isikul lahendus kooskõlastada. Anna faktilist tagasisidet: näiteks piirab alläär sammu või varjab konkreetne nurk rõivast. Ära luba tulemusi teiste spetsialistide nimel. Suhtle lugupidavalt, säilitades õiguse täpsustada ülesande piire ja keelduda kokkuleppimata tegevustest.",
+      "Mängi läbi olukord, kus disainer palub pikka sammu, fotograaf aga staatilist poosi. Sõnasta koordinaatorile täpsustav küsimus ja paku kahe ülesande järjestikust täitmist.",
+      "Kuidas toimida spetsialistide vastuoluliste juhiste korral?",
+      [
+        "Järgi kõige kuulsama inimese juhist",
+        "Palu neil kokku leppida ühises lahenduses",
+        "Eira mõlemat ülesannet"
+      ],
+      1
+    ],
+    [
+      "Konstruktiivne tagasiside ja konfliktide lahendamine",
+      "Erista jälgitavaid tegevusi hinnangutest inimesele. «Järgmises duublis tuleb aeglasemalt peatuda» on kasulikum kui solvangud. Kuula tagasisidet, täpsusta oodatav tulemus ja korda vajaduse korral ülesannet. Vaidluse korral kirjelda konkreetset probleemi, selle tagajärgi ja võimalikku lahendust. Ära vasta ähvarduste ega avaliku alandamisega. Ahistamise, ähvarduste või diskrimineerimise korral on ohutus leppimisest tähtsam: katkesta suhtlus, pöördu vastutava isiku või välise abi poole ning säilita asjakohane teave, kui see on ohutu.",
+      "Sõnasta kolm teravat ütlust ümber konkreetseks tagasisideks ülesande täitmise kohta. Valmista ette rahulik vastus konstruktiivsele kriitikale ja eraldi väljend vastuvõetamatu käitumise peatamiseks.",
+      "Milline on konstruktiivne tagasiside?",
+      [
+        "Solvang kellegi välimuse kohta",
+        "Ähvardus kaotada töö iga küsimuse esitamise eest",
+        "Konkreetne tähelepanek tegevuse kohta ja selge parenduskriteerium"
+      ],
+      2
+    ],
+    [
+      "Seltskonnaüritused, esitlused ja kontaktide loomine",
+      "Enne üritust kontrolli formaati, riietumisreegleid, sissepääsutingimusi ja pildistamiskorda. Tutvumisel tutvusta ennast ja tunne huvi inimese töö vastu, muutmata iga vestlust pealetükkivaks töösooviks. Ära hõiva külaliste kogu tähelepanu; lõpeta vestlus viisakalt. Kontaktandmete vahetamine peab olema vabatahtlik. Esitlustel austa programmi, esinejaid ja pildistamisreegleid. Alkoholi tarvitamine ei ole kutsealane kohustus; võid keelduda selgitusteta. Ära levita kuulujutte ega erateavet.",
+      "Valmista ette lühike tutvustus moeesitluseks, kaks neutraalset kutsealast küsimust ja viisakas viis vestluse lõpetamiseks. Harjuta kontaktandmete vahetamist nõusolekul.",
+      "Kuidas vahetada professionaalseid kontaktandmeid?",
+      [
+        "Küsi, kas kontaktide vahetamine sobib, ja austa keeldumist",
+        "Pildista kellegi telefoni loata",
+        "Nõua iga külalise isiklikku telefoninumbrit"
+      ],
+      0
+    ],
+    [
+      "Kultuuridevaheline suhtlus ja kaasamine",
+      "Pöördumisvormid, isiklik vahekaugus, žestid, rõivad ja külalislahkuse tavad võivad riikide, kogukondade ja inimeste vahel erineda. Ära eelda inimese eelistusi tema päritolu, usu ega välimuse põhjal. Tutvu konkreetse töökoha reeglitega, täpsusta nime hääldust ja kasuta lugupidavat pöördumisvormi. Keelebarjääri korral räägi selgelt, kontrolli arusaamist ja kasuta vajaduse korral tõlki. Arvesta ligipääsetavust ja kolleegide kokkulepitud vajadusi, tegemata avalikke oletusi nende tervise kohta.",
+      "Vaatle väljamõeldud rahvusvahelist võtet, mille osalejad räägivad eri keeli ja eelistavad erinevaid tervitusi. Paku neutraalne sissejuhatus, juhiste tõlkimise meetod ja viis arusaamise kinnitamiseks.",
+      "Kuidas teada saada inimese eelistatud pöördumisvormi?",
+      [
+        "Arva tema rahvuse järgi",
+        "Küsi viisakalt inimeselt endalt",
+        "Kasuta alandavat hüüdnime"
+      ],
+      1
+    ],
+    [
+      "Sotsiaalmeedia, konfidentsiaalsus ja maine",
+      "Eralda isiklik ja professionaalne sisu nii palju, kui on praktiline ja ohutu. Enne lavataguste fotode, kollektsioonimaterjalide, kolleegide nägude või kommertstoodete avaldamist kontrolli lubasid ja võimalikke ajapiiranguid. Märgi autorid kokkulepitud tingimuste järgi. Ära avalda töödokumente, kontakte ega privaatse võttekoha asukohta loata. Ära osta võltsarvustusi ega väida, et toimus olematu koostöö. Paranda ekslikud postitused ja teavita vajaduse korral mõjutatud osalejaid; postituse kustutamine ei taga kõigi koopiate kadumist.",
+      "Koosta kolm harjutuspostitust: lubatud projektiteade, tänu meeskonnale ja portfoolio uuendus. Määra igaühe puhul, kelle luba on vaja, milline teave välja jätta ja millal võib avaldada.",
+      "Mida teha enne konfidentsiaalsete lavataguste piltide avaldamist?",
+      [
+        "Avalda need enne konkurente",
+        "Varja fotograafi nimi ja avalda pildid",
+        "Kontrolli lubasid, ajastust ja projekti piiranguid"
+      ],
+      2
+    ],
+    [
+      "Lõpupraktika: professionaalne tööpäev",
+      "Professionaalne maine kujuneb järjepideva ettevalmistuse, selge suhtluse, kokkulepitud ülesannete täitmise, piiride austamise, materjalide hoidmise ja projekti korrektse lõpetamise kaudu. Enne tööpäeva kontrolli lähteülesannet, ajakava, kontakte ja komplekti terviklikkust; võtteplatsil täpsusta muudatusi ja järgi ohutusreegleid; pärast tööd tagasta rekvisiidid, kinnita tasumise korraldus ja kontrolli avaldamislubasid. Ära luba garanteeritud casting'u ega reklaamikampaania tulemusi. Hinda oma tööd jälgitavate oskuste, mitte populaarsuse või välimuse järgi.",
+      "Simuleeri tervet tööpäeva: kinnita broneering, tutvusta ennast, saa ülesanne, lepi kokku muudatus, võta vastu tagasiside ja lõpeta projekt. Koosta kümne tegevuse kontrollnimekiri ning hinda suhtluse selgust, usaldusväärsust ja piiride austamist.",
+      "Mis näitab püsivat professionaalset mainet?",
+      [
+        "Kokkulepete usaldusväärne täitmine, lugupidamine ja vastutustundlik suhtlus",
+        "Jälgijate arv käitumisest sõltumata",
+        "Valmisolek nõustuda iga nõudmisega"
+      ],
+      0
+    ]
+  ],
+  "safetyLessons": [
+    [
+      "Klientide kontrollimine ja ohutus enne tööd",
+      "Enne projekti vastuvõtmist selgita välja klient, vahendaja ja kohapeal vastutav isik. Kontrolli kontakte sõltumatu ametliku kanali kaudu ning kinnita aadress, töö laad, tasu, meeskonnaliikmed ja riietumise korraldus. Ära tugine garanteeritud karjääri lubadusele ega atraktiivsele kontole. Tundmatusse kohta minnes planeeri transport, iseseisva lahkumise võimalus ja side usaldusväärse inimesega. Ära saada paroole, pangakoode ega dokumente kontrollimata saajale. Kui korraldaja keeldub olulisi tingimusi selgitamast, on mõistlik pakkumisest loobuda.",
+      "Vaata üle väljamõeldud võtte kutse tundmatult kontolt. Loetle kuus kontrolli, küsimused korraldajale ja tingimused, mille puhul kohtumisest loobuksid.",
+      "Mida teha enne tundmatu kliendi pakkumise vastuvõtmist?",
+      [
+        "Kontrolli sõltumatult organisatsiooni, kontakte ja töötingimusi",
+        "Kanna raha üle pühendumuse tõendamiseks",
+        "Saada kõik dokumendid enne tingimuste väljaselgitamist"
+      ],
+      0
+    ],
+    [
+      "Modellileping: pooled, ulatus ja kohustused",
+      "Lepingus peab olema selge, kes sõlmivad kokkuleppe, milliseid teenuseid ja tulemusi oodatakse, millal ja kus töö toimub, poolte kohustused, tasu ning lõpetamise tingimused. Erista agentuurilepingut konkreetse projekti lepingust; modelli õiguslik seisund ja dokumentide nõuded sõltuvad riigist ning tegelikust suhtest. Loe kõiki lisasid, ära allkirjasta tühje välju ega nõustu surve all ebaselgete sätetega. Küsi lõpliku teksti koopiat ja aega selle läbivaatamiseks. Oluliste kohustuste või ebaselge lepingu puhul konsulteeri sõltumatu kohaliku juristiga. Õppetund õpetab lepingut lugema ega asenda õigusnõustamist.",
+      "Leia väljamõeldud lepingust kaheksa elementi: pooled, ulatus, asukoht, kuupäevad, tasu, piltide kasutusõigused, tühistamine ja vaidluste lahendamine. Tuvasta puuduv teave ja valmista ette küsimused.",
+      "Mida teha, kui lepingutingimused on ebaselged?",
+      [
+        "Allkirjasta lisasid lugemata",
+        "Küsi enne allkirjastamist selgitusi ja läbivaatamiseks aega",
+        "Tugine ainult suulistele lubadustele"
+      ],
+      1
+    ],
+    [
+      "Tasud, vahendustasud ja töökulud",
+      "Täpsusta summa, valuuta, tasuühik (tund, vahetus või projekt), maksekuupäev ja -viis, ületundide korraldus, sõidukulud ja muud kokkulepitud kulud. Agentuuri vahendustasu peab olema läbipaistev: protsent, arvutusalus ja kinnipidaja. Selgita välja võimalikud maksud ja kohustuslikud maksed; reeglid sõltuvad jurisdiktsioonist ja töötaja staatusest. Erista võtte tasu materjali kasutamise võimalikust eraldi tasust. Ära pea lubatud summat netosissetulekuks enne mahaarvamiste väljaselgitamist. Kohese ettemaksu nõue garanteeritud töö eest on tõsine põhjus pakkumist sõltumatult kontrollida.",
+      "Arvuta harjutusnäide: tasu 500 ühikut, vahendustasu 20% kogu summast ning kokkulepitud hüvitamata kulud 30. Enne makse ja muid mahaarvamisi jääb 370. Määra täiendavad tingimused lõpliku summa väljaselgitamiseks.",
+      "Millist teavet on vaja tasu hindamiseks?",
+      [
+        "Ainult reklaamitud summat",
+        "Agentuuri jälgijate arvu",
+        "Tasu, vahendustasu, kulusid, maksekuupäevi ja kohaldatavaid mahaarvamisi"
+      ],
+      2
+    ],
+    [
+      "Foto, video ja isiku kujutise kasutusõigused",
+      "Foto autoriõigus ja modelli kujutise kasutamise luba on eraldi küsimused. Pildi omandiõiguse määravad kohaldatav õigus ja kokkulepped, modelli nõusolek tema kujutise kasutamiseks võib olla dokumenteeritud eraldi. Ära eelda, et võttel osalemine lubab automaatselt avaldada teiste fotosid oma portfoolios või annab kliendile piiramatu õiguse sinu nägu kasutada. Täpsusta lubatud kasutusviisid, meediakanalid, territooriumid, tähtaeg, kommertseesmärk, pildi muutmine ja avaldamisload. Vaidlusaluste või ebaselgete sätete korral küsi sõltumatut õigusnõu.",
+      "Koosta reklaamfoto kasutuse harjutustabel: veebileht, sotsiaalmeedia, trükireklaam, välireklaam ja portfoolio. Määra igaühe puhul kontrollitavad load ja piirangud.",
+      "Kas võttel osalemine annab automaatselt foto autoriõiguse?",
+      [
+        "Ei; omandiõigus ja lubatud kasutus tuleb eraldi kindlaks teha",
+        "Jah, iga fotosessiooni puhul",
+        "Jah, kui modell on kaadri keskel"
+      ],
+      0
+    ],
+    [
+      "Litsentsimine, eksklusiivsus ja digitaalsed koopiad",
+      "Litsents määratleb materjali lubatud kasutusviisid, eksklusiivsus võib aga piirata koostööd konkurentidega. Kontrolli tootekategooriaid, kestust, territooriumi, erandeid ja piirangute hüvitamist. Aruta eraldi retušeerimist, digitaalseid koopiaid, sünteetilisi pilte, hääle kloonimist, tehisintellektisüsteemide treenimist materjaliga ning failide edastamist kolmandatele isikutele. Ära pea tavalise reklaamfoto luba automaatselt nõusolekuks nende kasutusviisidega. Küsi selgeid tingimusi uute eesmärkide, säilitamise ja tulevase kasutuse lõpetamise võimaluse kohta; õiguslikud tagajärjed sõltuvad kokkuleppest ja kohaldatavast õigusest.",
+      "Võrdle kaht väljamõeldud pakkumist: piiratud kolmekuuline reklaamikampaania ja digitaalse kujutise tähtajatu kasutusluba. Pane kirja riskide erinevused ning küsimused territooriumi, eesmärkide, edastamise, hüvitamise ja lõpetamise kohta.",
+      "Mida täpsustada enne digitaalse koopia loomisega nõustumist?",
+      [
+        "Ainult ekraani lahutusvõimet",
+        "Eesmärke, kestust, lubatud kasutust, edastamist ja tasu",
+        "Ainult originaalfotol olevate rõivaste värvi"
+      ],
+      1
+    ],
+    [
+      "Tühistamine, aja muutmine ja tehtud töö dokumenteerimine",
+      "Lepi eelnevalt kokku tühistamise ja aja muutmise tagajärjed: etteteatamistähtajad, võimalik hüvitis, kulude hüvitamine, reserveeritud kuupäevad ja ajakava muutmise kord. Ära eelda, et igas riigis või lepingus kehtib sama hüvitamiskord. Pea arvestust tegelikult töötatud tundide, kokkulepitud muudatuste ja kulude üle ning säilita tõendid turvaliselt. Tasuvaidluse korral saada rahulik kirjalik päring, viidates kokkulepitud tingimustele. Ära allkirjasta saamata raha kättesaamise kinnitust. Kui vaidlus jääb lahendamata, uuri seaduslikke kohalikke õiguskaitsevõimalusi.",
+      "Vaatle olukorda, kus klient lükkab võtte pärast sinu piletiostu edasi. Loetle dokumendid ja täpsustavad küsimused ning kirjuta lühike neutraalne sõnum aja muutmise ja hüvitamise kohta.",
+      "Mis aitab tõendada tehtud tööd ja kokkulepitud muudatusi?",
+      [
+        "Ainult suulised kuulujutud",
+        "Kogu kirjavahetuse kustutamine",
+        "Kokkulepped, tööajaarvestus ja asjakohased projektitõendid"
+      ],
+      2
+    ],
+    [
+      "Nõusolek, isiklikud piirid ja vastuvõetamatu käitumine",
+      "Enne töö alustamist lepi kokku rõivad, poosid, füüsiline kontakt, riietumise korraldus ja piltide sisu. Nõusolek üheks tegevuseks ei tähenda nõusolekut teiseks; aruta muudatusi eelnevalt. Soovimatute puudutuste, ähvarduste, sundimise või ahistamise korral katkesta suhtlus ja liigu võimaluse korral ohutusse kohta. Võta ühendust koordinaatori, usaldusväärse inimese või pädeva kohaliku teenistusega; vahetu ohu korral helista kohalikule hädaabinumbrile. Ära nõua kannatanult iseseisvat vastandumist rikkujale. Töö lõpetamise tagajärgi ja juba loodud materjali õigusi tuleb käsitleda eraldi kohaldatavate reeglite alusel.",
+      "Valmista ette kolm väljendit tööolukordadeks: piiride täpsustamiseks, kokkuleppimata poosist keeldumiseks ja soovimatu puudutuse peatamiseks. Kirjelda ohutut lahkumisplaani füüsilist vastasseisu läbi mängimata.",
+      "Mida teha, kui modelli püütakse sundida kokkuleppimata tegevuseks?",
+      [
+        "Katkesta suhtlus, liigu ohutusse kohta ja otsi abi",
+        "Talu seda lepingu säilitamiseks",
+        "Eelda, et nõusolek anti automaatselt"
+      ],
+      0
+    ],
+    [
+      "Alaealiste modellide kaitse",
+      "Alaealiste osalemine nõuab erikaitset. Vanusepiirangud, load, lubatud tööaeg, saatmine, puhkepausid ja muud kohustused sõltuvad riigi õigusest. Korraldaja ja seaduslik esindaja peavad eelnevalt kontrollima projekti seaduslikkust ja ohutust ning veenduma, et laps mõistab tingimusi. Ära saada intiimset materjali, nõustu salajaste kohtumistega ilma usaldusväärse täiskasvanuta ega varja tema eest korraldaja nõudmisi. Osaleja võib teatada ebamugavusest ja saada abi; täiskasvanu nõusolek ei muuda ohtlikku ega ärakasutavat tegevust vastuvõetavaks.",
+      "Koosta seadusliku esindaja harjutuslik kontrollnimekiri: kliendi kontroll, kohalikud õigusnõuded, projekti sisu, saatmine, privaatne riietumine, puhkus, suhtlus ja avaldamisload.",
+      "Mida on vaja alaealise modelli töö korraldamisel?",
+      [
+        "Salajast kohtumist ilma saatjata",
+        "Kohalike nõuete kontrolli ja tugevdatud kaitsemeetmeid seadusliku esindaja kaasamisel",
+        "Puhkepausidest loobumist ajakava nimel"
+      ],
+      1
+    ],
+    [
+      "Pettused, isikuandmed ja digitaalne turvalisus",
+      "Petturlik pakkumine võib matkida tegelikku agentuuri, lubada lepingut kiire makse eest, küsida kinnituskoodi või suunata võltslehele. Kontrolli veebilehe ja saatja aadresse edastatud linkidest sõltumatult; lülita töökontodel sisse mitmeastmeline autentimine ja kasuta kordumatuid paroole. Anna ainult vajalikku teavet kontrollitud kanalite kaudu ning ära pane dokumente avalikku portfooliosse. Pettuse kahtlusel lõpeta raha ülekandmine, võta pangaga või platvormiga ühendust ametlike kontaktide kaudu ning teata vajaduse korral pädevale asutusele. Säilita asjakohased sõnumid, kui see on ohutu.",
+      "Analüüsi väljamõeldud e-kirja, milles lubatakse pärast makset lepingut ja küsitakse SMS-koodi. Tuvasta ohumärgid, pane kirja sõltumatu kontrolli sammud ja selgita, mida teha, kui raha on juba saadetud. Ära ava kahtlasi linke.",
+      "Mida teha, kui tundmatu värbaja küsib pangalt SMS-iga saadud koodi?",
+      [
+        "Anna see pärast töö lubamist",
+        "Avalda kood avalikus grupis",
+        "Ära anna koodi; kontrolli pakkumist ametliku kanali kaudu"
+      ],
+      2
+    ],
+    [
+      "Lepingu lõppkontroll ja kutsealaste huvide kaitse plaan",
+      "Enne projekti vastuvõtmist kontrolli poolte identiteeti, töö kirjeldust, piire, asukohta, ajakava, tasu, kulusid, materjali õigusi, eksklusiivsust, tühistamist ja vaidluste lahendamise korda. Hinda eraldi tervise, privaatsuse ja digitaalse kujutise riske. Tee kindlaks, milliseid tingimusi reguleerib kohalik õigus ja milles lepivad pooled kokku; ära tee kontrollimata üldkehtivaid järeldusi. Oluliste muudatuste korral küsi kirjalikku kokkulepet. Vahetus ohus on ohutus läbirääkimistest tähtsam. Säilita dokumendid ja abikontaktid ning pöördu oluliste õigusküsimuste puhul kvalifitseeritud spetsialisti poole.",
+      "Vaata läbi harjutuslik reklaamvõtte leping: üks tööpäev, kindel tasu, määramata piltide kasutustähtaeg ja eksklusiivsus määratlemata konkurentidega. Tuvasta puudused, valmista ette kuus küsimust ja määra, millised tingimused tuleb enne allkirjastamist täpsustada.",
+      "Milline on kõige professionaalsem lähenemine enne lepingu allkirjastamist?",
+      [
+        "Kontrolli olulisi tingimusi, riske ja kohaldatavaid reegleid ning täpsusta puudusi",
+        "Nõustu kõigega esimese projekti saamiseks",
+        "Arvesta ainult lubatud summat"
+      ],
+      0
+    ]
+  ],
+  "showLessons": [
+    [
+      "Moeetenduste formaadid ja modelli kohustused",
+      "Kollektsiooni võib esitleda traditsioonilise moelavaetendusena, paiksete modellidega esitlusena, koreograafiliste liikumistega etendusena või digitaalse ülekandena. Moenädalal võib üks meeskond töötada mitmel etendusel, kuid igal toimumiskohal on oma ajakava ja reeglid. Modelli ülesanne on esitleda kokkulepitud välimust, järgida lavastust, hoida rõivaid ja säilitada ohutud töötingimused. Kinnita formaat, publik, etteastete arv, kestus ja lavastuse eest vastutav isik. Ära kanna eelmise etenduse reegleid automaatselt üle uuele etendusele.",
+      "Kavanda väljamõeldud kollektsioonile kolm esitlusformaati: traditsiooniline moelava, staatiline esitlus ja videoesitlus. Kirjelda iga formaadi modelli rolli, liikumispiiranguid ja vajalikke proove.",
+      "Mis määrab modelli kohustused konkreetsel etendusel?",
+      [
+        "Ürituse kokkulepitud formaat, lähteülesanne ja lavastus",
+        "Ainult disaineri kuulsus",
+        "Üks stsenaarium kõigile moenädalatele"
+      ],
+      0
+    ],
+    [
+      "Etenduse korraldus: ajakava ja vastutavad isikud",
+      "Enne tööd kinnita saabumisaeg, akrediteerimine, rõivaproov, jumestus, proov, etteastete järjekord ja ligikaudne lõppaeg. Etenduse lavastaja määrab lavastuse, modellide koordinaator juhib etteastete järjekorda, stilistid ja riietajad hoolitsevad komplektide eest ning tehniline meeskond vastutab valguse, heli ja toimumiskoha konstruktsioonide eest. Ametinimetused võivad erineda. Selgita välja, kes annab loa lavale minekuks ning keda teavitada ohust, hilinemisest või rõivaprobleemidest. Ära lahku tööalalt kokkuleppeta, välja arvatud juhul, kui ohutuse tagamiseks on vaja viivitamatult tegutseda.",
+      "Koosta väljamõeldud etenduse ajakava: saabumine, rõivaproov, ettevalmistus, tehniline proov, paus, etendus ja lõpetamine. Määra iga etapi vastutav isik ning varu muudatusteks aega.",
+      "Kes peab kinnitama valmisolekut järgmiseks etteasteks?",
+      [
+        "Ükskõik milline ürituse külaline",
+        "Määratud koordinaator või muu lavale mineku eest vastutav isik",
+        "Modell oma oletuse põhjal muusika kohta"
+      ],
+      1
+    ],
+    [
+      "Kollektsiooni rõivaproov ja koostöö disaineriga",
+      "Rõivaproovis kontrollitakse istuvust, pikkust, kinnitusi, sobivust jalatsitega ja rõiva käitumist liikumisel. Pane komplekt selga juhiste järgi ning teata hingamist, sammu või nägemist piiravatest asjaoludest ja valust. Kooskõlasta aluskihid ja riietumise privaatsus. Ära muuda näidisrõivast ise: kohandamise, nööpnõeltega kinnitamise ja parandamise teeb volitatud spetsialist. Märgi üles komplekti number ja kokkulepitud riietumisviis. Täpsusta, kas rõivaproovi võib pildistada, sest kollektsioon võib enne etendust olla konfidentsiaalne.",
+      "Kontrolli oma rõivakomplekti seistes, tavalist sammu tehes, peatudes ja pöörates. Pane kirja viis tähelepanekut istuvuse ja liikumise kohta. Valmista riietajale ette küsimused allääre pikkuse, kinnituste, jalatsite ja aksessuaaride kohta.",
+      "Mida teha, kui rõivas piirab ohutut liikumist?",
+      [
+        "Lõika kangast ise",
+        "Varja probleemi kuni lavale minekuni",
+        "Teavita riietajat ja lepi kokku ohutu lahendus"
+      ],
+      2
+    ],
+    [
+      "Tehniline proov ja moelava paigutus",
+      "Tutvu tehnilisel proovil marsruudi, pinna, astmete, kallakute, pöörete, ootealade ja lava taha viiva väljapääsuga. Kooskõlasta algusmärguanne, märgised, poosi kestus ja liikumisreeglid, kui modellid liiguvad vastassuundades. Kontrolli, kuidas valguse muutumine mõjutab takistuste nähtavust; ära tugine ainult muusika rütmile. Tee esimene proov stabiilsetes jalatsites ning kasuta näidisrõivast ja etenduse jalatseid alles pärast tingimuste kontrollimist. Kui pind on libe või konstruktsioon tundub kahtlane, teavita tehniliselt vastutavat isikut.",
+      "Märgi tasasele põrandale ohutu harjutusmarsruut: algus, kaks kontrollpunkti, pööre ja väljapääs. Kõnni see aeglaselt läbi, seejärel kokkulepitud märguande järgi. Määra alad, kus tuleb hoida vahekaugust.",
+      "Mida kontrollida enne etenduse jalatsites harjutamist?",
+      [
+        "Pinda, marsruuti, jalatsite stabiilsust ja märguandeid",
+        "Ainult muusika helitugevust",
+        "Ainult pealtvaatajate arvu"
+      ],
+      0
+    ],
+    [
+      "Etteastete järjekord ja töö koordinaatoriga",
+      "Igal komplektil võib olla number, modelli nimi, koht etteastete järjekorras ja erijuhised liikumiseks. Järjekord võib muutuda vahetult enne etendust; järgi kehtivat nimekirja ja koordinaatori juhiseid. Ära mine lavale enne kinnitust isegi siis, kui kuuled varasemast proovist tuttavat muusikat. Kui jääd märguandest ilma, ära jookse grupile järele: jää ohutusse kohta ja täpsusta edasist tegevust. Kui side koordinaatoriga katkeb, kasuta eelnevalt kokkulepitud varuplaani. Ära tekita sissepääsu juures ummikut.",
+      "Koosta kuue väljamõeldud etteaste tabel koos komplektinumbrite ja märguannetega. Vaheta kahe numbri järjekord ja harjuta muudetud juhise vastuvõtmist ilma enne kinnitust marsruudile minemata.",
+      "Mida teha, kui jääd lavale mineku märguandest ilma?",
+      [
+        "Jookse kohe moelavale",
+        "Täpsusta koordinaatoriga järgmised sammud ohtu tekitamata",
+        "Möödu teistest modellidest kitsas lõigus"
+      ],
+      1
+    ],
+    [
+      "Lava taga: rõivaste hoidmine, privaatsus ja distsipliin",
+      "Lava taga on sageli vähe ruumi ja korraga töötab mitu spetsialisti. Hoia esemeid ettenähtud kohtades, ära blokeeri läbikäike, liiguta teiste rõivaid ega puuduta varustust. Kasuta ettenähtud privaatset riietumisala; juurdepääs ja riietajate abi peavad olema modelliga kooskõlastatud. Ära pildista inimesi riietumise ajal ega konfidentsiaalseid komplekte loata. Täpsusta külaliste ja pressi juurdepääsureegleid. Hoia ala korras, kuid ära korista ise ohtlikke tehnilisi esemeid: teavita vastutavat isikut.",
+      "Joonista väljamõeldud lavatagune plaan: rõivastanged, puhas ala, privaatne riietumisruum, ooteala, moelavale pääs ja väljapääs. Märgi alad, mis peavad jääma vabaks ja kus pildistamine on keelatud.",
+      "Mida tuleb riietumisalal austada?",
+      [
+        "Iga külalise piiramatut filmimist",
+        "Isiklike esemete hoidmist evakuatsiooniteedel",
+        "Privaatsust, nõusolekut ja juurdepääsureegleid"
+      ],
+      2
+    ],
+    [
+      "Kiired rõivavahetused ja komplekti terviklikkuse kontroll",
+      "Kiire rõivavahetus nõuab ettevalmistust, mitte ohtlikku kiirustamist. Paiguta järgmine komplekt kokkulepitud järjekorda ning kontrolli komplekti numbrit, jalatseid, aksessuaare ja kinnitusi. Täpsusta, millist abi riietaja osutab, ja kooskõlasta lubatud füüsiline kontakt eelnevalt. Võta rõivad seljast ja pane selga kangast kahjustamata, tasakaalu kaotamata ning end nööpnõelte või kinnitustega vigastamata. Enne lavale minekut kontrollib vastutav isik komplekti terviklikkust. Kui vahetus on lõpetamata või rõivas pole kindlalt kinnitatud, teavita koordinaatorit, selle asemel et minna lavale ohtlikus seisundis.",
+      "Valmista tavalistest rõivastest kaks komplekti ja tee kolm rahulikku vahetust. Kasuta kuuepunktilist kontrollnimekirja, püüdlemata kiirusrekordi poole. Vähenda tarbetuid samme parema korralduse, mitte järskude liigutuste abil.",
+      "Kuidas kõige paremini vähendada rõivavahetuse aega?",
+      [
+        "Korralda rõivad ja tegevuste järjekord eelnevalt",
+        "Jookse kinnitamata jalatsites",
+        "Jäta kinnitused kontrollimata"
+      ],
+      0
+    ],
+    [
+      "Grupietteasted, finaal ja suhtlus moelaval",
+      "Grupietteasted nõuavad kokkulepitud intervalle, positsioone ja üldist tempot. Ära lähene eespool olevale modellile nii palju, et astud tema rõiva alläärele või piirad tema pööret. Ristuvatel marsruutidel järgi määratud suunda. Finaal võib hõlmata grupikõndi, formatsiooni, disaineri kummardust või staatilist esitlust; formaadi määrab lavastus. Ära improviseeri füüsilist kontakti ega varja põhirõivast ilma lähteülesandeta. Kui teine osaleja aeglustab, säilita ohutu vahe ja järgi meeskonna juhiseid.",
+      "Harjuta vabatahtlike partneritega või põrandale märgitud positsioonidega kolme osaleja järjestikuseid etteasteid, ohutuid vahekaugusi ja finaalformatsioone. Kontrolli, et marsruudid ootamatult ei ristuks.",
+      "Mida teha, kui eespool olev modell aeglustab?",
+      [
+        "Möödu marsruuti arvestamata",
+        "Hoia vahekaugust ja kohanda tempot kokkulepitud reeglite järgi",
+        "Lükka teda, et ta kiiremini kõnniks"
+      ],
+      1
+    ],
+    [
+      "Ootamatud olukorrad etenduse ajal",
+      "Jalatsite, kinnituste, muusika, valguse või takistustega seotud probleemid nõuavad ohutuse hindamist. Tehnilise pausi ajal järgi eelnevalt kokkulepitud märguannet; kui edasi liikuda pole ohutu, peatu ja pöördu töötaja poole. Kukkumisel ära tõuse automaatselt: hinda oma seisundit ja kutsu abi; tõsise vigastuse tunnuste korral ära jätka etteastet. Tulekahju, konstruktsiooni varisemise ohu või muu vahetu ohu korral järgi ohutuse eest vastutavate töötajate juhiseid ja kehtestatud evakuatsioonikorda. Ära naase ohtlikule alale esemete järele. Ära simuleeri hädaolukordi tegelikus toimumiskohas.",
+      "Vaatle paberil nelja stsenaariumi: purunenud kinnitus, valgusrike, puuduv muusikamärguanne ja kukkunud modell, kes teatab tugevast valust. Määra igaühe puhul esimene ohutu tegevus, vastutav isik ja töö jätkamise tingimus.",
+      "Mis on ootamatu ohu korral esmatähtis?",
+      [
+        "Moeetenduse jätkamine iga hinna eest",
+        "Efektse poosi säilitamine",
+        "Inimeste ohutus ja õigeaegne abi otsimine"
+      ],
+      2
+    ],
+    [
+      "Etenduse lõpetamine ja lõpp-proov",
+      "Pärast viimast etteastet kinnita koordinaatoriga, kas töö on lõppenud. Võta rõivad, jalatsid ja aksessuaarid ära ning tagasta need kokkulepitud järjekorras; teata märgatud kahjustustest, mitte ära püüa neid varjata. Kontrolli oma esemeid, dokumenteeri kokkulepitud tööaeg ning täpsusta tasumise korraldus ja piltide avaldamisload. Täna meeskonda ja pane kirja konkreetsed tähelepanekud ajastuse, marsruudi, rõiva esitlemise ja rõivavahetuse kohta. Professionaalse tulemuse määravad lähteülesande täitmine ja ohutus, mitte valu talumine või etenduse populaarsus.",
+      "Korralda kahe komplektiga harjutusproov: registreerimine, rõivaproov, marsruut, kokkulepitud märguanne, kaks etteastet, rõivavahetus, finaal ja esemete tagastamine. Hinda iga etappi skaalal 1–5 kolme kriteeriumi järgi: ettevalmistus, täpsus ja ohutus. Määra kaks konkreetset parendust.",
+      "Mida teha pärast viimast etteastet?",
+      [
+        "Kinnita töö lõpetamine, tagasta esemed ja täpsusta korralduslikud küsimused",
+        "Lahku kokkuleppeta teiste aksessuaaridega",
+        "Avalda konfidentsiaalne materjal loata"
+      ],
+      0
+    ]
+  ],
+  "finalLessons": [
+    [
+      "Individuaalne kutseoskuste kaart",
+      "Lõpupraktika ühendab õpitud oskused tööülesannete järjestuseks. Koosta pädevuskaart, mis hõlmab moelavakõndi, poseerimist, stilistikat, välimuse ettevalmistamist, suhtlust, lähteülesande täitmist, portfooliot ja ohutust. Määra igale valdkonnale jälgitav kriteerium, näiteks stabiilne peatus märgisel, rõiva nähtavus või tingimuste täpne kinnitamine. Märgi tulemus kui «iseseisvalt täidetud», «vajab edasist harjutamist» või «hindamata». Enesehindamine ei asenda kvalifitseeritud juhendaja hindamist ega tohi sõltuda pikkuse, kaalu või välimuse võrdlemisest teistega.",
+      "Koosta kaheksa pädevusega tabel. Lisa igaühele üks harjutus, soorituskriteerium ja praegune enesekindluse tase. Vali kaks pädevust, mida enne lõpueksamit edasi harjutada.",
+      "Milline kriteerium sobib moelavakõnni hindamiseks?",
+      [
+        "Stabiilne kõnd ja kontrollitud peatus märgisel",
+        "Keha vastavus meelevaldsele ideaalile",
+        "Sotsiaalmeedia jälgijate arv"
+      ],
+      0
+    ],
+    [
+      "Praktiline projekt: täielik moelavaetteaste",
+      "Valmista ette tasane mittelibisev pind, mugavad jalatsid, vaba marsruut ja alguse, poosi ning väljapääsu märgised. Lepi kokku simuleeritud muusikamärguanne, tempo ja peatuse kestus. Tee kogu kõnd loomuliku hingamise, kindla jalgealuse ja kontrollitud pöördega. Seejärel vaata võimaluse korral salvestis üle ning võrdle marsruuti plaaniga. Hinda korratavust, rõiva esitlemist ja ohutust. Ära harjuta tahtlikke kukkumisi ega kasuta raskusastme tõstmiseks ebastabiilseid jalatseid. Valu või pearingluse korral lõpeta.",
+      "Kõnni kolm korda sama ohutut marsruuti. Märgi iga korra järel, kas algus, tempo, vahekaugus, peatus, pööre ja lahkumine olid õiged. Muuda järgmisel korral ainult üht tehnilist elementi.",
+      "Mis näitab valmisolekut täielikuks moelavaetteasteks?",
+      [
+        "Maksimaalne kiirus tingimustest sõltumata",
+        "Marsruudi korratavus, ülesande täitmine ja stabiilsus",
+        "Võime jätkata liikumist valust hoolimata"
+      ],
+      1
+    ],
+    [
+      "Praktiline projekt: kataloogiportfoolio",
+      "Vali rõivas ja kirjuta lühike lähteülesanne, milles on kirjas näidatavad detailid ja vajalikud võttenurgad. Kinnita kaamera stabiilsele alusele ning hoia kogu seeria vältel ühesugust valgust, kaugust ja tausta. Valmista vastavalt ülesandele ette otsevaade, kolmveerandvaade, profiil või tagantvaade ning rõivadetaili foto. Ära varja olulisi detaile kätega. Piltide valikul kontrolli teravust, kanga nähtavust, võttenurkade täpsust ja moonutavate filtrite puudumist. Kasuta oma materjali või saa eelnevalt luba.",
+      "Tee olemasolevate rõivastega neli kataloogifotot ja üks detailifoto. Koosta tulemuste ja lähteülesande võrdlustabel; vali kaks õnnestunud kaadrit ja üks, mis tuleks uuesti teha. Ära avalda teiste pilte loata.",
+      "Kuidas kontrollida kataloogiseeria kvaliteeti?",
+      [
+        "Rõiva hinna järgi",
+        "Töötlusefektide arvu järgi",
+        "Rõiva nähtavuse, teravuse ja lähteülesandele vastavuse järgi"
+      ],
+      2
+    ],
+    [
+      "Praktiline projekt: kolme välimuse stilistika",
+      "Koosta kolm erinevat lähteülesannet: neutraalne casting, äriesitlus ja väljendusrikas moetoimetuse võte. Vali rõivad otstarbe, liikumisvabaduse, istuvuse, valgustingimuste ja temperatuuri järgi. Loo palett, kontrolli kanga tekstuure ja lisa ülesannet mittesegavad aksessuaarid. Uute esemete ostmine ei ole vajalik: kasuta olemasolevaid rõivaid või visandeid. Kontrolli komplekte liikudes ja istudes; ebatavalise välimuse puhul hinda eraldi kinnitusi ja jalatseid. Põhjenda oma valikuid professionaalsete kriteeriumidega.",
+      "Valmista kolm komplekti või kolm üksikasjalikku välimuseskeemi. Määra igaühele otstarve, põhirõivas, palett, jalatsid, aksessuaar ja mugavuse kontroll. Võrdle lahenduste vastavust nende lähteülesannetele.",
+      "Mida hinnatakse lõplikus stilistikas?",
+      [
+        "Sobivust ülesandega, detailide kooskõla, istuvust ja ohutust",
+        "Ainult kaubamärgi hinda",
+        "Kohustuslikku ühe moetrendi järgimist"
+      ],
+      0
+    ],
+    [
+      "Praktiline projekt: jumestus ja välimuse ettevalmistamine",
+      "Vali päevane portree või väljamõeldud lavavälimus ning kooskõlasta soovitud tulemus, valgus, palett ja katvus. Planeeri naha ettevalmistamise, töövahendite hügieeni, toodete pealekandmise ja kinnitamise, välimuse kontrolli ning kosmeetika eemaldamise järjekord. Kasuta paberist näoskeemi või enda peal tuttavaid ja hästi talutavaid tooteid. Ära katseta tugevaid tooteid vahetult enne võtet ega jaga isiklikke aplikaatoreid. Ebamugavuse tekkimisel lõpeta pealekandmine. Hinda tehnikat, puhtust ja ülesandele sobivust, mitte näo atraktiivsust.",
+      "Valmista skeemid kahele välimusele: päevane ja moelava jaoks. Määra vajalikud töövahendid, tööjärjekord, värviaktsendid ja valguses kontrollimise meetodid. Pane kirja tarvikute puhastus- ja hoiureeglid.",
+      "Kuidas hinnata harjutusjumestuse tulemust?",
+      [
+        "Pealekantud toodete arvu järgi",
+        "Hügieeni, tehnika, mugavuse ja välimuse ülesandele vastavuse järgi",
+        "Teise inimese välimusega sarnasuse järgi"
+      ],
+      1
+    ],
+    [
+      "Praktiline projekt: videoduubel ja töö lähteülesande järgi",
+      "Koosta igapäevasele esemele lühike reklaamistsenaarium: algasend, tegevus, toote esitlus ja peatus. Täpsusta kadreering, kaamera asukoht, kestus ja pilgu suund. Säilita igas duublis tegevuste järjekord, kasutatav käsi ja eseme asend, et kaadreid saaks järjepidevalt kokku monteerida. Ära lisa ohtlikke liigutusi ega põhjendamata väiteid toote kohta. Partneri osalemisel kooskõlasta eelnevalt suhtlus ja filmimine. Pärast salvestamist hinda heli, rütmi ja tegevuse selgust.",
+      "Salvesta kolm ohutut 10–20 sekundi pikkust videoduublit ühe lihtsa tegevusega. Võrdle algust, lõppu, eseme asendit ja tempot. Vali sobivaim duubel ja põhjenda valikut.",
+      "Miks peab duublite vahel säilitama tegevuste järjekorra?",
+      [
+        "Kõigi loominguliste otsuste kõrvaldamiseks",
+        "Failide arvu suurendamiseks",
+        "Montaaži järjepidevuse tagamiseks"
+      ],
+      2
+    ],
+    [
+      "Praktiline projekt: casting'uks valmistumine ja osalemine",
+      "Valmista harjutusavaldus ajakohaste naturaalfotode või kavandatud fotode nimekirjaga, lühitutvustuse, saadavuse ja vajaliku professionaalse teabega ilma liigsete isikuandmeteta. Uuri väljamõeldud lähteülesannet, kontrolli oletatavat korraldajat ja valmista ette küsimused tasu, asukoha, kuupäevade ja pildiõiguste kohta. Harjuta tutvustust, rahulikku kõndi ja kahe lihtsa juhise täitmist. Kui ülesanne ületab kokkulepitud piire, paku viisakalt alternatiivi või keeldu. Hinda ettevalmistuse kvaliteeti, mitte lepingu saamist.",
+      "Loo väljamõeldud kontaktandmetega avalduse näidis ja salvesta lühike harjutus-self-tape. Tee proovi-casting usaldusväärse osalejaga või iseseisvalt kaamera ees. Hinda tutvustuse selgust, salvestise kvaliteeti ja vastavust ülesandele.",
+      "Milline on harjutuscasting'u professionaalne tulemus?",
+      [
+        "Ettevalmistatud avaldus, selge suhtlus ja ohutu ülesande täitmine",
+        "Tegeliku lepingu garanteeritud saamine",
+        "Nõustumine korraldaja iga nõudmisega"
+      ],
+      0
+    ],
+    [
+      "Olukorraharjutused: ohutus, piirid ja lepingud",
+      "Professionaalne valmisolek hõlmab oskust otsustada muutuvates tingimustes. Tundmatu kliendi puhul kontrolli esmalt identiteeti ja kontakte; ebaselge lepingu korral küsi enne allkirjastamist selgitusi; soovimatu puudutuse korral katkesta suhtlus ja otsi abi; vigastuse või ohu korral sea esikohale ohutus. Erista materjali autoriõigust isiku kujutise kasutamise loast. Ära nõustu fotode laiendatud kasutuse ega digitaalse koopia loomisega tingimusi mõistmata. Konkreetsete õigusküsimuste korral tuleb kontrollida kohaldatavat õigust ja vajaduse korral pöörduda spetsialisti poole.",
+      "Analüüsi kirjalikult nelja olukorda: kiire ettemaks garanteeritud töö eest, leping ilma piltide kasutustähtajata, võtte piiride ootamatu muutmine ja tugeva valuga kukkumine. Määra igaühe puhul esimene ohutu tegevus, vastutav isik ja vajalik täpsustus. Ära taasta ohtlikke olukordi füüsiliselt.",
+      "Mida teha, kui leping ei määra kujutise kasutustähtaega?",
+      [
+        "Allkirjasta, eeldades vaikimisi tähtajatut kasutust",
+        "Täpsusta ja lepi tähtaeg kokku enne allkirjastamist, küsides vajaduse korral õigusnõu",
+        "Kustuta oma lepingukoopia ja tugine lubadustele"
+      ],
+      1
+    ],
+    [
+      "Terviklik professionaalse tööpäeva proov",
+      "Ühenda õpitu harjutuslikuks tööpäevaks: vaata üle lähteülesanne ja ajakava, vali rõivad, valmista komplekt, kooskõlasta piirid, harjuta etteastet, tee kataloogifotod või salvesta video ning lõpeta projekt korrektselt. Varu eelnevalt aega ettevalmistuseks ja puhkuseks. Teiste osalemisel lepi kokku rollid ja vabatahtlik osalemine. Kontrolli koha ohutust, privaatsust ja filmimisluba. Seejärel tagasta rekvisiidid, korrasta töökoht ja koosta kirjalik tagasiside jälgitavate tegevuste kohta.",
+      "Planeeri kuni 90-minutiline harjutuskord koos puhkepausiga. Täida kättesaadavad ohutud etapid või analüüsi kättesaamatuid kirjalikult. Hinda ettevalmistust, lähteülesande täitmist, suhtlust ja ohutust; märgi, mida tegelikult tegid ja mida ainult õppisid.",
+      "Mida teha, kui praktiliseks tööks vajalik varustus puudub?",
+      [
+        "Väida, et praktiline hindamine on täielikult läbitud",
+        "Improviseeri ohtliku asendusvahendiga",
+        "Analüüsi ohutut alternatiivi ja märgi ausalt hindamata oskused"
+      ],
+      2
+    ],
+    [
+      "Lõplik enesehindamine ja eksamiks valmistumine",
+      "Korda kõigi kaheteistkümne mooduli materjali. Kontrolli, kas oskad selgitada stabiilset kõndi, poseerimise põhimõtteid, rõivaste ja värvide valikut, kosmeetikahügieeni, lähteülesande järgi töötamist, portfoolio loomist, kutse-etiketti, lepingutingimusi ja ohutut käitumist moeetendusel. Vaata uuesti teemasid, kus eksisid, ning selgita õiget lähenemist oma sõnadega. Teoreetiline lõpueksam kontrollib teadmisi, selle veebikursuse praktiliste ülesannete täitmise märgib õppija ise. Kursuse läbimise tunnistus ei ole riiklikult tunnustatud kvalifikatsioon, töökoha garantii ega tõend kohapealsest praktilisest hindamisest. Jätka oskuste arendamist ohututes tingimustes ka pärast kursuse lõpetamist.",
+      "Naase selle mooduli esimese õppetunni oskuste kaardi juurde ja uuenda hinnanguid. Määra kolm tugevust, kolm kordamist vajavat teemat ja järgmise kuu harjutusplaan. Veendu enne lõpueksamit, et kõik õppetunnid on tegelikult läbi õpitud.",
+      "Mida kinnitab veebiakadeemia tunnistus pärast nõuete täitmist?",
+      [
+        "Õppekava läbimist ja ettenähtud teadmiste kontrolli sooritamist",
+        "Garanteeritud professionaalset lepingut",
+        "Riiklikult tunnustatud kvalifikatsiooni ja iga praktilise oskuse sõltumatut hindamist"
+      ],
+      0
+    ]
+  ]
+}
