@@ -990,5 +990,249 @@
       ],
       0
     ]
+  ],
+  "etiquetteLessons": [
+    [
+      "Ammatillinen etiketti ja mallin rooli",
+      "Ammatillinen etiketti tarkoittaa ennakoitavaa, kunnioittavaa ja vastuullista käyttäytymistä, joka auttaa työryhmää toteuttamaan sovitun työn. Malli edustaa itsensä lisäksi asiakkaan luovaa konseptia sopimuksen rajoissa. Tervehdi kollegoita, selvitä vastuuhenkilö, noudata tapahtumapaikan sovittuja sääntöjä ja kunnioita kaikkien työtä asemasta riippumatta. Kohteliaisuus ei tarkoita ehdotonta tottelevaisuutta: malli voi kieltäytyä turvattomista, alentavista tai sopimattomista tehtävistä, joista ei ole sovittu. Virheen myöntäminen ja konkreettisen korjauksen ehdottaminen on parempi kuin sen salaaminen.",
+      "Kirjoita viisi ammatillisen käyttäytymisen sääntöä ensimmäiselle työpäivällesi. Harjoittele roolipelissä koordinaattorin tapaamista, tehtävän selventämistä ja omasta virheestä ilmoittamista rauhallisesti.",
+      "Mikä on ammatillisen etiketin perusta?",
+      [
+        "Vastuullisuus, kunnioitus ja sovittujen ehtojen noudattaminen",
+        "Ehdoton tottelevaisuus kaikissa vaatimuksissa",
+        "Oman paremmuuden osoittaminen kollegoille"
+      ],
+      0
+    ],
+    [
+      "Viestintä, tervehtiminen ja esittäytyminen",
+      "Puhu selkeästi, käytä tilanteeseen sopivaa äänensävyä ja henkilön suosimaa puhuttelutapaa. Esittele tavatessasi itsesi ja tarvittaessa roolisi. Älä keskeytä muita tai pilkkaa heidän korostustaan tai virheitään. Vältä liiallista tuttavallisuutta ja pyytämättömiä ulkonäkökommentteja. Kättely, poskisuudelmat ja muut fyysiset tervehdykset riippuvat kulttuurista ja henkilökohtaisesta suostumuksesta; neutraali sanallinen tervehdys sopii, kun mieltymyksiä ei tunneta. Jos viestintä tapahtuu vieraalla kielellä, pyydä toistamaan tai kääntämään asia.",
+      "Tallenna kolme esittelyä: asiakkaalle, uudelle tuotantoryhmälle ja kansainvälisessä tapahtumassa. Tarkista selkeys, pituus ja kunnioittava äänensävy.",
+      "Miten tulee tervehtiä henkilöä, jonka mieltymyksiä et tunne?",
+      [
+        "Halata häntä heti",
+        "Aloittaa neutraalilla, kohteliaalla tervehdyksellä",
+        "Vaatia häntä noudattamaan omia tapojasi"
+      ],
+      1
+    ],
+    [
+      "Ammatillinen kirjeenvaihto ja sopimusten vahvistaminen",
+      "Kirjoita viesteihin selkeä aihe, lyhyt tausta ja konkreettinen pyyntö. Vahvista päivämäärä, etätyön aikavyöhyke, osoite, koordinaattorin yhteystiedot, sovitut tehtävät ja käytettävyys. Dokumentoi merkittävät muutokset kirjallisesti sovitun kanavan kautta. Älä lähetä toistuvia viestejä minuutin välein; käytä kiireellisissä asioissa sovittua yhteydenottotapaa. Älä luovuta kollegoiden yksityisiä yhteystietoja tai luottamuksellisia projektitietoja. Jos et voi hyväksyä kutsua, kieltäydy kohteliaasti keksimättä tekosyitä.",
+      "Kirjoita kolme lyhyttä viestiä: osallistumisen vahvistaminen, epäselvän vaatimuksen selventäminen ja viivästyksestä ilmoittaminen. Sisällytä tarvittavat tiedot paljastamatta yksityisiä tietoja.",
+      "Miten merkittävät ehtomuutokset tulee dokumentoida?",
+      [
+        "Vain kollegoilta kuultujen huhujen kautta",
+        "Niitä ei tule dokumentoida lainkaan",
+        "Kirjallisesti sovitun työviestintäkanavan kautta"
+      ],
+      2
+    ],
+    [
+      "Täsmällisyys ja työajan hallinta",
+      "Täsmällisyys tarkoittaa valmiina olemista sovittuna aikana, ei vain rakennukseen saapumista. Vahvista, milloin sinun tulee olla paikalla ja kuinka paljon aikaa sovitukseen tai valmisteluun on varattu. Varaa ylimääräistä matka-aikaa ja ilmoita viivästyksistä ajoissa. Älä sitoudu kahteen yhteensopimattomaan projektiin; huomioi matkat, asunvaihdot ja lepo. Jos aikataulu muuttuu, selvitä uudet ehdot, kesto ja taukomahdollisuudet. Työryhmän aikataulun kunnioittaminen ei poista turvallisen levon ja aterioiden tarvetta.",
+      "Laadi kahdelle samana päivänä toteutettavalle kuvitteelliselle projektille aikataulu, jossa huomioidaan matkat ja valmistelut. Tunnista aikatauluristiriita ja kirjoita asianmukainen viesti uuden aikataulun sopimiseksi.",
+      "Mitä tulee tehdä, jos arvioit myöhästyväsi?",
+      [
+        "Ilmoittaa vastuuhenkilölle mahdollisimman aikaisin ja antaa realistinen aika-arvio",
+        "Olla vastaamatta saapumiseen asti",
+        "Syyttää kollegoita selittämättä olosuhteita"
+      ],
+      0
+    ],
+    [
+      "Viestintä asiakkaiden, suunnittelijoiden ja valokuvaajien kanssa",
+      "Selvitä ensin henkilön rooli ja työn sovittu tarkoitus. Asiakas määrittelee halutun tuloksen, suunnittelija ja stylisti vaatteen esittelytavan ja kuvaaja tai ohjaaja johtaa projektin toteutusta. Jos ohjeet ovat ristiriidassa, pyydä vastuuhenkilöä koordinoimaan ratkaisu. Anna tosiasioihin perustuvaa palautetta: esimerkiksi helma rajoittaa askelpituutta tai tietty kuvakulma peittää vaatteen. Älä lupaa tuloksia muiden ammattilaisten puolesta. Viesti kunnioittavasti säilyttäen oikeutesi selvittää tehtävän rajat ja kieltäytyä toimista, joista ei ole sovittu.",
+      "Harjoittele tilannetta, jossa suunnittelija pyytää pitkää askelta ja kuvaaja paikallaan pysyvää poseerausta. Muotoile koordinaattorille selventävä kysymys ja ehdota tehtävien suorittamista peräkkäin.",
+      "Miten ammattilaisten ristiriitaiset ohjeet tulisi käsitellä?",
+      [
+        "Noudattaa tunnetuimman henkilön ohjetta",
+        "Pyytää heitä sopimaan yhteisestä ratkaisusta",
+        "Jättää molemmat tehtävät huomiotta"
+      ],
+      1
+    ],
+    [
+      "Rakentava palaute ja ristiriitojen ratkaiseminen",
+      "Erota havaittavat toimet henkilöön kohdistuvista arvioista. Seuraavassa otoksessa tarvitaan hitaampi pysähtyminen on hyödyllisempi huomio kuin loukkaus. Kuuntele palaute, selvitä odotettu tulos ja toista tehtävä tarvittaessa. Kuvaa kiistatilanteessa konkreettinen ongelma, sen seuraukset ja mahdollinen ratkaisu. Älä vastaa uhkauksilla tai julkisella nöyryyttämisellä. Häirinnän, uhkailun tai syrjinnän yhteydessä turvallisuus on sovittelua tärkeämpää: keskeytä vuorovaikutus, ota yhteys vastuuhenkilöön tai ulkopuoliseen tukeen ja säilytä asiaankuuluvat tiedot, jos se on turvallista.",
+      "Muotoile kolme ankaraa lausetta uudelleen konkreettiseksi palautteeksi tehtävän suorittamisesta. Valmistele rauhallinen vastaus rakentavaan kritiikkiin ja erillinen ilmaisu epäasiallisen käyttäytymisen pysäyttämiseksi.",
+      "Millaista rakentava palaute on?",
+      [
+        "Henkilön ulkonäköä koskeva loukkaus",
+        "Uhkaus työn menettämisestä kysymysten esittämisen vuoksi",
+        "Konkreettinen havainto toiminnasta ja selkeä parannuskriteeri"
+      ],
+      2
+    ],
+    [
+      "Sosiaaliset tilaisuudet, esittelyt ja verkostoituminen",
+      "Tarkista ennen tilaisuutta sen muoto, pukukoodi, pääsysäännöt ja kuvauskäytännöt. Esittele itsesi tavatessasi henkilön ja osoita kiinnostusta hänen ammatilliseen työhönsä muuttamatta jokaista keskustelua jatkuvaksi työnpyynnöksi. Älä omi vieraiden huomiota; päätä keskustelut kohteliaasti. Yhteystietojen vaihtamisen tulee olla vapaaehtoista. Kunnioita esittelyissä ohjelmaa, puhujia ja kuvaussääntöjä. Alkoholin juominen ei ole ammatillinen velvollisuus; voit kieltäytyä perustelematta. Älä levitä juoruja tai yksityisiä tietoja.",
+      "Valmistele lyhyt esittely muotitilaisuuteen, kaksi neutraalia ammatillista kysymystä ja kohtelias tapa päättää keskustelu. Harjoittele yhteystietojen vaihtamista suostumuksella.",
+      "Miten ammatillisia yhteystietoja tulisi vaihtaa?",
+      [
+        "Kysyä, sopiiko yhteystietojen vaihtaminen, ja kunnioittaa kieltäytymistä",
+        "Kuvata toisen puhelin ilman lupaa",
+        "Vaatia jokaisen vieraan yksityistä numeroa"
+      ],
+      0
+    ],
+    [
+      "Kulttuurienvälinen viestintä ja osallisuus",
+      "Puhuttelutavat, henkilökohtainen etäisyys, eleet, vaatetus ja vieraanvaraisuuden käytännöt voivat vaihdella maiden, yhteisöjen ja yksilöiden välillä. Älä oleta henkilön mieltymyksiä alkuperän, uskonnon tai ulkonäön perusteella. Tutustu kyseisen paikan sääntöihin, selvitä nimien ääntäminen ja käytä kunnioittavia puhuttelutapoja. Kielimuurin yhteydessä puhu selkeästi, tarkista ymmärrys ja käytä tarvittaessa tulkkia. Huomioi esteettömyys ja kollegoiden sovitut tarpeet tekemättä julkisia oletuksia heidän terveydestään.",
+      "Tarkastele kuvitteellista kansainvälistä kuvausta, jossa osallistujat puhuvat eri kieliä ja suosivat erilaisia tervehdyksiä. Ehdota neutraalia aloitusta, ohjeiden kääntämismenetelmää ja tapaa vahvistaa ymmärrys.",
+      "Miten voit selvittää henkilön suosiman puhuttelutavan?",
+      [
+        "Arvata kansallisuuden perusteella",
+        "Kysyä henkilöltä itseltään kohteliaasti",
+        "Käyttää alentavaa lempinimeä"
+      ],
+      1
+    ],
+    [
+      "Sosiaalinen media, luottamuksellisuus ja maine",
+      "Erota henkilökohtainen ja ammatillinen sisältö siinä määrin kuin se on käytännöllistä ja turvallista. Tarkista ennen kulissikuvien, mallistomateriaalien, kollegoiden kasvojen tai kaupallisten tuotteiden julkaisemista luvat ja mahdolliset aikarajoitukset. Mainitse tekijät sovittujen ehtojen mukaan. Älä julkaise työasiakirjoja, yhteystietoja tai yksityisen tapahtumapaikan sijaintia ilman lupaa. Älä osta tekaistuja arvosteluja tai väitä toteutumatonta yhteistyötä tapahtuneeksi. Korjaa virheelliset julkaisut ja ilmoita tarvittaessa asianomaisille; julkaisun poistaminen ei takaa kaikkien kopioiden häviämistä.",
+      "Laadi kolme harjoitusjulkaisua: hyväksytty projektitiedote, kiitos työryhmälle ja portfolion päivitys. Selvitä kunkin osalta, kenen lupa tarvitaan, mitkä tiedot jätetään pois ja milloin julkaiseminen on sallittua.",
+      "Mitä tulee tehdä ennen luottamuksellisten kulissikuvien julkaisemista?",
+      [
+        "Julkaista ne ennen kilpailijoita",
+        "Piilottaa kuvaajan nimi ja julkaista kuvat",
+        "Tarkistaa luvat, ajoitus ja projektin rajoitukset"
+      ],
+      2
+    ],
+    [
+      "Loppuharjoitus: ammatillinen työpäivä",
+      "Ammatillinen maine rakentuu johdonmukaisesta valmistautumisesta, selkeästä viestinnästä, sovittujen tehtävien suorittamisesta, rajojen kunnioittamisesta, materiaalien huolellisesta käsittelystä ja projektin asianmukaisesta päättämisestä. Tarkista ennen työpäivää tehtävänanto, aikataulu, yhteystiedot ja tarvikkeiden kattavuus; selvitä kuvauspaikalla muutokset ja noudata turvallisuussääntöjä; palauta lopuksi rekvisiitta, vahvista maksujärjestelyt ja tarkista julkaisuluvat. Älä lupaa varmoja tuloksia castingista tai mainoskampanjasta. Arvioi työtäsi havaittavien taitojen eikä suosion tai ulkonäön perusteella.",
+      "Simuloi kokonainen työpäivä: vahvista varaus, esittele itsesi, vastaanota tehtävä, sovi muutoksesta, ota vastaan palaute ja päätä projekti. Laadi kymmenen toimen tarkistuslista ja arvioi viestinnän selkeyttä, luotettavuutta ja rajojen kunnioittamista.",
+      "Mikä osoittaa kestävää ammatillista mainetta?",
+      [
+        "Sopimusten luotettava täyttäminen, kunnioitus ja vastuullinen viestintä",
+        "Seuraajien määrä käyttäytymisestä riippumatta",
+        "Halukkuus hyväksyä kaikki vaatimukset"
+      ],
+      0
+    ]
+  ],
+  "safetyLessons": [
+    [
+      "Asiakkaiden varmentaminen ja turvallisuus ennen työtä",
+      "Selvitä ennen projektin hyväksymistä, keitä asiakas, välittäjä ja paikan päällä toimiva vastuuhenkilö ovat. Varmenna yhteystiedot riippumattoman virallisen kanavan kautta ja vahvista osoite, työn luonne, maksu, työryhmän jäsenet ja vaatteidenvaihtojärjestelyt. Älä luota lupauksiin taatusta urasta tai houkuttelevaan käyttäjätiliin. Suunnittele tuntemattomaan paikkaan kuljetus, mahdollisuus poistua itsenäisesti ja yhteydenpito luotettavaan henkilöön. Älä lähetä salasanoja, pankkikoodeja tai asiakirjoja varmentamattomalle vastaanottajalle. Jos järjestäjä kieltäytyy selittämästä olennaisia ehtoja, tarjouksesta kieltäytyminen on perusteltua.",
+      "Tarkastele tuntemattomalta tililtä saatua kuvitteellista kuvauskutsua. Luettele kuusi tarkistusta, kysymykset järjestäjälle ja ehdot, joiden täyttyessä kieltäytyisit tapaamisesta.",
+      "Mitä tulee tehdä ennen tuntemattoman asiakkaan tarjouksen hyväksymistä?",
+      [
+        "Varmistaa organisaatio, yhteystiedot ja työolosuhteet riippumattomasti",
+        "Siirtää rahaa sitoutumisen osoittamiseksi",
+        "Lähettää kaikki asiakirjat ennen ehtojen selvittämistä"
+      ],
+      0
+    ],
+    [
+      "Mallin sopimus: osapuolet, laajuus ja velvollisuudet",
+      "Sopimuksesta tulee käydä ilmi, ketkä tekevät sopimuksen, mitä palveluja ja tuloksia odotetaan, milloin ja missä työ tapahtuu, osapuolten velvollisuudet, maksu ja päättämisehdot. Erota mallitoimistosopimus yksittäistä projektia koskevasta sopimuksesta; mallin oikeudellinen asema ja asiakirjavaatimukset riippuvat maasta ja tosiasiallisesta suhteesta. Lue kaikki liitteet, älä allekirjoita tyhjiä kenttiä äläkä hyväksy epäselviä määräyksiä painostettuna. Pyydä kopio lopullisesta tekstistä ja aikaa sen tarkastamiseen. Merkittävien sitoumusten tai epäselvien sopimusten yhteydessä käänny riippumattoman paikallisen juristin puoleen. Oppitunti opettaa sopimusten lukemista eikä korvaa oikeudellista neuvontaa.",
+      "Etsi kuvitteellisesta sopimuksesta kahdeksan osaa: osapuolet, laajuus, paikka, päivämäärät, maksu, kuvien käyttöoikeudet, peruutus ja riitojen ratkaisu. Tunnista puuttuvat tiedot ja valmistele kysymykset.",
+      "Mitä tulee tehdä, jos sopimusehdot ovat epäselvät?",
+      [
+        "Allekirjoittaa lukematta liitteitä",
+        "Pyytää selvennystä ja tarkastusaikaa ennen allekirjoittamista",
+        "Luottaa vain suullisiin lupauksiin"
+      ],
+      1
+    ],
+    [
+      "Palkkiot, provisiot ja työkulut",
+      "Selvitä määrä, valuutta, maksuyksikkö (tunti, työvuoro tai projekti), maksupäivä ja -tapa, ylityöehdot, matkat ja muut sovitut kulut. Toimiston provision tulee olla läpinäkyvä: prosenttiosuus, laskentaperuste ja vähennyksen tekijä. Selvitä sovellettavat verot ja pakolliset maksut; säännöt vaihtelevat oikeudenkäyttöalueen ja työntekijän aseman mukaan. Erota kuvauspalkkio materiaalin käytöstä mahdollisesti maksettavasta erillisestä palkkiosta. Älä pidä luvattua määrää nettotulona ennen vähennysten selvittämistä. Välittömän ennakkomaksun vaatiminen taattua työtä vastaan on vakava syy varmentaa tarjous riippumattomasti.",
+      "Laske harjoitusesimerkki: palkkio 500 yksikköä, provisio 20 % koko summasta ja sovitut korvaamattomat kulut 30. Ennen veroja ja muita vähennyksiä jäljelle jää 370. Selvitä, mitä lisäehtoja tarvitaan lopullisen summan määrittämiseen.",
+      "Mitä tietoja tarvitaan korvauksen arviointiin?",
+      [
+        "Vain ilmoitettu summa",
+        "Toimiston seuraajien määrä",
+        "Palkkio, provisio, kulut, maksupäivät ja sovellettavat vähennykset"
+      ],
+      2
+    ],
+    [
+      "Valokuvien, videoiden ja mallin tunnistettavan kuvan käyttöoikeudet",
+      "Valokuvan tekijänoikeus ja lupa käyttää mallin tunnistettavaa kuvaa ovat eri asioita. Kuvan oikeudenhaltija määräytyy sovellettavan lain ja sopimusten mukaan, kun taas mallin suostumus oman kuvansa käyttämiseen voidaan dokumentoida erikseen. Älä oleta, että kuvaukseen osallistuminen antaa automaattisesti luvan julkaista toisen valokuvia portfoliossasi tai asiakkaalle rajattoman oikeuden käyttää kasvojasi. Selvitä sallitut käyttötavat, mediat, alueet, käyttöaika, kaupallinen tarkoitus, kuvamuutokset ja julkaisuluvat. Hanki riippumatonta oikeudellista neuvontaa kiistanalaisten tai epäselvien määräysten osalta.",
+      "Valmistele mainoskuvaa koskeva harjoitustaulukko: verkkosivusto, sosiaalinen media, painettu mainonta, ulkomainonta ja portfoliokäyttö. Tunnista jokaiselle tarkistettavat luvat ja rajoitukset.",
+      "Antaako kuvaukseen osallistuminen automaattisesti valokuvan tekijänoikeuden?",
+      [
+        "Ei; oikeudenhaltija ja sallittu käyttö tulee selvittää erikseen",
+        "Kyllä, jokaisessa kuvauksessa",
+        "Kyllä, jos malli on kuvan keskellä"
+      ],
+      0
+    ],
+    [
+      "Lisenssit, yksinoikeus ja digitaaliset jäljennökset",
+      "Lisenssi määrittää materiaalin sallitut käyttötavat, kun taas yksinoikeusehto voi rajoittaa työskentelyä kilpailijoiden kanssa. Tarkista tuoteryhmät, kesto, alue, poikkeukset ja rajoituksista saatava korvaus. Keskustele erikseen retusoinnista, digitaalisista jäljennöksistä, synteettisistä kuvista, äänen kloonaamisesta, tekoälyjärjestelmien kouluttamisesta materiaalilla ja tiedostojen siirroista kolmansille osapuolille. Älä rinnasta tavalliseen mainoskuvaukseen annettua lupaa automaattisesti suostumukseen näihin käyttötapoihin. Pyydä selkeät ehdot uusista tarkoituksista, säilytyksestä ja tulevan käytön lopettamismahdollisuudesta; oikeudelliset seuraukset riippuvat sopimuksesta ja sovellettavasta laista.",
+      "Vertaa kahta kuvitteellista tarjousta: rajattu kolmen kuukauden mainoskampanja ja lupa digitaalisen jäljennöksen määräämättömään käyttöön. Kirjaa erot riskeissä sekä alueeseen, tarkoituksiin, siirtoon, korvaukseen ja päättämiseen liittyvät kysymykset.",
+      "Mitä tulee selvittää ennen digitaalisen jäljennöksen luomiseen suostumista?",
+      [
+        "Vain näytön tarkkuus",
+        "Tarkoitukset, kesto, sallitut käyttötavat, siirto ja korvaus",
+        "Vain alkuperäisen valokuvan vaatteen väri"
+      ],
+      1
+    ],
+    [
+      "Peruutukset, aikataulumuutokset ja suoritetun työn dokumentointi",
+      "Sovi etukäteen peruutusten ja aikataulumuutosten seurauksista: ilmoitusajat, mahdollinen korvaus, kulujen hyvitys, varatut päivät ja aikataulun muuttamismenettely. Älä oleta saman korvausjärjestelyn pätevän kaikissa maissa tai sopimuksissa. Pidä kirjaa toteutuneista työtunneista, sovituista muutoksista ja kuluista sekä säilytä todisteet turvallisesti. Maksukiistassa lähetä rauhallinen kirjallinen tiedustelu, jossa viittaat sovittuihin ehtoihin. Älä allekirjoita vahvistusta rahojen vastaanottamisesta, jos et ole saanut niitä. Jos kiista ei ratkea, selvitä lailliset paikalliset oikeussuojakeinot.",
+      "Tarkastele tilannetta, jossa asiakas siirtää kuvausta ostettuasi matkalipun. Luettele asiakirjat ja selventävät kysymykset, ja kirjoita lyhyt neutraali viesti uudesta ajankohdasta ja kulujen hyvittämisestä.",
+      "Mikä auttaa osoittamaan tehdyn työn ja sovitut muutokset?",
+      [
+        "Vain suulliset huhut",
+        "Kaiken kirjeenvaihdon poistaminen",
+        "Sopimukset, työaikakirjanpito ja asiaankuuluva projektidokumentaatio"
+      ],
+      2
+    ],
+    [
+      "Suostumus, henkilökohtaiset rajat ja epäasiallinen toiminta",
+      "Sovi ennen työtä vaatteista, poseerauksista, fyysisestä kosketuksesta, vaihtojärjestelyistä ja kuvien sisällöstä. Suostumus yhteen toimintaan ei merkitse suostumusta toiseen; keskustele muutoksista etukäteen. Jos kohtaat ei-toivottua kosketusta, uhkailua, pakottamista tai häirintää, keskeytä vuorovaikutus ja siirry mahdollisuuksien mukaan turvaan. Ota yhteyttä koordinaattoriin, luotettavaan henkilöön tai toimivaltaisiin paikallisiin palveluihin; välittömässä vaarassa soita paikalliseen hätänumeroon. Älä edellytä, että kohteeksi joutunut henkilö kohtaa tekijän yksin. Työn keskeyttämisen seuraukset ja jo luodun materiaalin oikeudet tulee arvioida erikseen sovellettavien sääntöjen mukaan.",
+      "Valmistele kolme ilmaisua työtilanteisiin: rajojen selventäminen, sopimattomasta ennalta sopimattomasta poseerauksesta kieltäytyminen ja ei-toivotun kosketuksen lopettamispyyntö. Kuvaile turvallinen poistumissuunnitelma näyttelemättä fyysistä yhteenottoa.",
+      "Mitä tulee tehdä, jos joku yrittää pakottaa mallin toimintaan, josta ei ole sovittu?",
+      [
+        "Keskeyttää vuorovaikutus, siirtyä turvaan ja hakea apua",
+        "Sietää tilanne sopimuksen säilyttämiseksi",
+        "Olettaa suostumus automaattisesti annetuksi"
+      ],
+      0
+    ],
+    [
+      "Alaikäisten mallien suojeleminen",
+      "Alaikäisten osallistuminen edellyttää erityistä suojelua. Ikärajat, luvat, sallitut työajat, saattajan tarve, tauot ja muut velvollisuudet riippuvat maan lainsäädännöstä. Järjestäjän ja laillisen huoltajan tulee tarkistaa etukäteen projektin laillisuus ja turvallisuus sekä varmistaa, että lapsi ymmärtää ehdot. Älä lähetä intiimiä materiaalia, suostu salaisiin tapaamisiin ilman luotettavaa aikuista tai salaa järjestäjän vaatimuksia häneltä. Osallistuja voi kertoa epämukavuudesta ja saada apua; aikuisen suostumus ei tee vaarallisista tai hyväksikäyttävistä toimista hyväksyttäviä.",
+      "Luo harjoitustarkistuslista lailliselle huoltajalle: asiakkaan varmentaminen, paikalliset lakivaatimukset, projektin sisältö, saattaminen, yksityinen vaihtotila, lepo, viestintä ja julkaisuluvat.",
+      "Mitä alaikäisen mallin työn järjestäminen edellyttää?",
+      [
+        "Salaista tapaamista ilman saattajaa",
+        "Paikallisten vaatimusten tarkistamista ja tehostettuja suojatoimia laillisen huoltajan osallistuessa",
+        "Tauoista luopumista aikataulun vuoksi"
+      ],
+      1
+    ],
+    [
+      "Huijaukset, henkilötiedot ja digitaalinen turvallisuus",
+      "Vilpillinen tarjous voi esiintyä aidon mallitoimiston nimissä, luvata sopimuksen kiireellistä maksua vastaan, pyytää vahvistuskoodeja tai ohjata väärennetylle sivulle. Varmenna verkkosivuston ja lähettäjän osoitteet riippumatta toimitetuista linkeistä; ota työtileillä käyttöön monivaiheinen tunnistautuminen ja käytä yksilöllisiä salasanoja. Toimita vain tarpeelliset tiedot varmennettujen kanavien kautta äläkä laita asiakirjoja julkiseen portfolioon. Jos epäilet huijausta, keskeytä rahansiirrot, ota yhteyttä pankkiin tai alustaan virallisten yhteystietojen kautta ja ilmoita tarvittaessa toimivaltaiselle viranomaiselle. Säilytä asiaankuuluvat viestit, jos se on turvallista.",
+      "Analysoi kuvitteellinen sähköpostiviesti, jossa luvataan sopimus maksun jälkeen ja pyydetään tekstiviestikoodia. Tunnista varoitusmerkit, kirjaa riippumattomat varmentamisvaiheet ja selitä, mitä tehdä, jos maksu on jo lähetetty. Älä seuraa epäilyttäviä linkkejä.",
+      "Mitä tulee tehdä, jos tuntematon rekrytoija pyytää pankin tekstiviestikoodia?",
+      [
+        "Antaa koodi työlupauksen saatuaan",
+        "Julkaista koodi julkisessa ryhmässä",
+        "Olla antamatta koodia ja varmentaa tarjous virallisen kanavan kautta"
+      ],
+      2
+    ],
+    [
+      "Sopimuksen lopputarkistus ja ammatillisten etujen suojaamissuunnitelma",
+      "Varmenna ennen projektin hyväksymistä osapuolten henkilöllisyys, työn kuvaus, rajat, tapahtumapaikka, aikataulu, maksu, kulut, materiaalioikeudet, yksinoikeus, peruutusehdot ja riitojen ratkaisumenettely. Arvioi erikseen terveyteen, yksityisyyteen ja digitaaliseen jäljennökseen liittyvät riskit. Selvitä, mitä ehtoja paikallinen laki määrää ja mistä osapuolet sopivat; älä tee yleispäteviä päätelmiä tarkistamatta. Pyydä kirjallista sopimusta, jos ehdot muuttuvat merkittävästi. Välittömässä vaarassa turvallisuus on neuvottelua tärkeämpää. Säilytä asiakirjat ja tukipalvelujen yhteystiedot ja hae pätevää asiantuntija-apua merkittäviin oikeudellisiin kysymyksiin.",
+      "Tarkastele harjoitussopimusta mainoskuvaukseen: yksi työpäivä, kiinteä palkkio, määrittelemätön kuvien käyttöaika ja yksinoikeus ilman määriteltyjä kilpailijoita. Tunnista puutteet, valmistele kuusi kysymystä ja määritä ennen allekirjoitusta selvitettävät ehdot.",
+      "Mikä on ammatillisin toimintatapa ennen sopimuksen allekirjoittamista?",
+      [
+        "Tarkistaa olennaiset ehdot, riskit ja sovellettavat säännöt sekä selvittää puutteet",
+        "Hyväksyä kaikki saadakseen ensimmäisen projektin",
+        "Huomioida vain luvattu summa"
+      ],
+      0
+    ]
   ]
 }
