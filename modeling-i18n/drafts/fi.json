@@ -502,5 +502,249 @@
       ],
       0
     ]
+  ],
+  "makeupLessons": [
+    [
+      "Ihon valmistelu ennen meikkausta",
+      "Sovi ennen aloittamista halutusta tyylistä, tuotteiden ainesosista, tunnetuista kosmetiikkareaktioista ja mallin rajoista. Pese kädet, puhdista iho hellävaraisesti tutulla tuotteella, levitä sopivaa kosteusvoidetta ja anna sen imeytyä. Käytä pohjustusvoidetta tarvittaessa: se ei korvaa ihonhoitoa eikä ole välttämätön kaikissa meikeissä. Älä kokeile uusia voimakkaita ihonhoitotuotteita juuri ennen kuvausta. Älä levitä meikkituotteita vaurioituneille tai ärtyneille ihoalueille ilman asianmukaista ammattilaisen neuvoa. Lopeta tuotteen käyttö, jos se aiheuttaa polttavaa tunnetta.",
+      "Suunnittele päiväkuvauksen valmistelut omille kasvoillesi tai harjoituskasvopohjaan. Tarkista tuotteiden merkinnät ja käyttöajat; määritä, mitkä vaiheet ovat tarpeellisia ja mitkä voi jättää pois.",
+      "Miten iho tulisi valmistella ennen meikkausta?",
+      [
+        "Hellävarainen puhdistus, sopiva kosteutus ja puhtaat kädet",
+        "Pakollinen voimakas kuorinta ennen näytöstä",
+        "Kaikkien uusien tuotteiden levittäminen kerralla"
+      ],
+      0
+    ],
+    [
+      "Välineet, työtila ja hygienia",
+      "Jaa työtaso puhtaaseen alueeseen ja käytettyjen tarvikkeiden alueeseen. Puhdista siveltimet ja uudelleenkäytettävät välineet mallien välillä valmistajan ohjeiden ja ammatillisten hygieniakäytäntöjen mukaisesti. Käytä ripsivärille ja huulituotteille kertakäyttöisiä levittimiä kastamatta käytettyä levitintä uudelleen yhteiseen pakkaukseen. Siirrä voidemaiset tuotteet erilliselle paletille puhtaalla lastalla. Älä jaa henkilökohtaisia silmätuotteita tai käytä kosmetiikkaa, jonka haju tai koostumus on muuttunut. Työskentele mallin suostumuksella.",
+      "Valmistele puhdas työtaso, varaa käytetyille välineille oma paikka ja järjestä siveltimet käyttötarkoituksen mukaan. Näytä harjoituspaletilla, miten voidemaista tuotetta annostellaan turvallisesti koskematta uudelleen alkuperäiseen pakkaukseen käytetyllä välineellä.",
+      "Mikä on turvallisempi tapa käyttää yhteistä ripsiväriä useille malleille?",
+      [
+        "Yksi harja kaikille",
+        "Uusi kertakäyttöinen levitin, jota ei kasteta uudelleen",
+        "Käytetyn levittimen pyyhkiminen paperiin ja palauttaminen pakkaukseen"
+      ],
+      1
+    ],
+    [
+      "Meikkivoide ja sopivan sävyn valinta",
+      "Meikkivoide tasoittaa ihon värin visuaalista vaikutelmaa, mutta sen ei tarvitse peittää ihon luonnollista pintarakennetta kokonaan. Valitse sävy kasvojen, kaulan ja näkyvän ihon perusteella ja tarkista rajakohta neutraalissa valaistuksessa. Pohjasävy ja vaaleus ovat eri ominaisuuksia. Levitä pieni määrä ohuina kerroksina kasvojen keskeltä ulospäin ja häivytä reunat. Peittävyys riippuu tehtävänannosta ja mallin mieltymyksistä. Vältä näkyvää rajaa leukalinjassa.",
+      "Vertaa kahta samankaltaista sävyä omalla ihollasi, jos tuote on ennestään hyvin siedetty, tai harjoituskasvopohjalla. Levitä ohuet värinäytteet ja arvioi ne samassa valaistuksessa. Harjoittele reunojen häivyttämistä pohjalla.",
+      "Missä meikkivoiteen rajakohta kannattaa tarkistaa?",
+      [
+        "Vain pullon korkissa",
+        "Vain kämmenselässä",
+        "Kasvojen ja kaulan rajalla sopivassa valaistuksessa"
+      ],
+      2
+    ],
+    [
+      "Peitevoide, värinkorjaus ja kiinnitys",
+      "Käytä peitevoidetta paikallisesti, kun tehtävä edellyttää lisäpeittävyyttä. Levitä värinkorjaajaa säästeliäästi vain tarvittaviin kohtiin ja valitse sävy ihon sävyn tummuusasteen ja kyseisen värieron mukaan. Älä peitä koko kasvoja tarpeettomasti paksulla kerroksella. Levitä ohut kerros puuteria kohtiin, joissa kiiltoa tulee vähentää tai voidemaisia tuotteita kiinnittää. Tarkista vaikutelma kuvauksessa koekuvan avulla: liika tuote voi korostaa pintarakennetta ja juonteita.",
+      "Levitä pieni määrä peitevoidetta rajatulle alueelle harjoituspohjalla, häivytä reunat ja vertaa ohutta puuterikerrosta paksuun. Kuvaile eroja suorassa valossa ja sivuvalossa.",
+      "Miten peitevoidetta tulisi käyttää?",
+      [
+        "Paikallisesti tarvittava määrä ja reunat häivyttäen",
+        "Pakollisena paksuna kerroksena koko kasvoille",
+        "Vain kaikkien ihonhoitotuotteiden korvikkeena"
+      ],
+      0
+    ],
+    [
+      "Poskipuna, varjostus ja korostusväri",
+      "Varjostus hyödyntää vaaleuseroja visuaalisen syvyyden luomiseksi, korostusväri tuo alueita esiin heijastuvan valon avulla ja poskipuna lisää väritehosteen. Sijoittelu riippuu kasvojen muodosta, valaistuksesta, luovasta konseptista ja mieltymyksistä. Kaikille sopivaa yhtä oikeaa sijoittelua ei ole. Ota tuotetta vähän kerrallaan, häivytä reunat ja tarkista kasvot edestä ja sivulta. Kimaltavat tuotteet voivat lisätä häikäisyä catwalkilla tai salamavalossa, joten testaa ne etukäteen.",
+      "Merkitse paperiselle kasvopohjalle kolme aluetta: havainnollinen varjo, väritehoste ja valokorostus. Tee kaksi versiota, pehmeä päivämeikki ja ilmeikkäämpi lavameikki. Selitä, miksi sijoittelu eroaa.",
+      "Mikä määrittää varjostuksen sijoittelun?",
+      [
+        "Pakollinen sama sijoittelu kaikille kasvoille",
+        "Taiteellinen tavoite, kasvonpiirteet ja valaistus",
+        "Vain tuotteen hinta"
+      ],
+      1
+    ],
+    [
+      "Silmämeikki ja kulmakarvojen muotoilu",
+      "Aloita sovitusta muodosta ja puhtaista välineistä. Käytä pehmeään meikkiin neutraalia sävyä silmäluomella ja syvempää sävyä ulkonurkan suunnassa häivyttäen siirtymä tasaiseksi. Muotoile kulmakarvat karvojen luonnollisen kasvusuunnan ja tehtävänannon mukaan. Käytä vain silmänympärysalueelle tarkoitettuja tuotteita. Älä levitä kosmetiikkaa ärtyneisiin silmiin tai käytä toisen henkilökohtaisia tuotteita. Tekoripset ovat vapaaehtoiset: liiman käytössä ja kiinnityksessä on noudatettava ohjeita, ja käsittely on keskeytettävä epämiellyttävän reaktion ilmetessä.",
+      "Piirrä silmäpohjaan pehmeä siirtymä kahden sävyn välillä sekä karvojen kasvusuuntaa seuraava kulmakarvan muoto. Vertaa neutraalia ja voimakkaamman kontrastin versiota; selitä, kumpi sopii paremmin päivämuotokuvaan.",
+      "Mitä tuotteita silmien lähellä saa käyttää?",
+      [
+        "Mitä tahansa vartalomaalia",
+        "Mitä tahansa askartelukimalletta",
+        "Kyseiselle alueelle tarkoitettuja tuotteita"
+      ],
+      2
+    ],
+    [
+      "Huulimeikki ja kokonaisuuden tasapaino",
+      "Arvioi ensin, miten huuliväri sopii muuhun palettiin. Levitä tarvittaessa tuttua kosteuttavaa huulituotetta ja painele ylimääräinen tuote varovasti pois. Käytä huultenrajauskynää ääriviivan määrittämiseen ja värin pysyvyyden tukemiseen, jos tyyli sitä vaatii. Levitä huulipuna tai kiilto puhtaalla välineellä ja annostele tuote erilliselle paletille työskennellessäsi useiden mallien kanssa. Kirkas sävy voi toimia itsenäisenä tehosteena, mutta ilmeikkäät silmät ja huulet voidaan myös yhdistää luovan tehtävänannon sitä edellyttäessä.",
+      "Tee huulipohjalle kolme versiota: neutraali, kylläinen matta ja kohtalaisen kiiltävä. Yhdistä kuhunkin havainnollinen silmämeikki ja määritä sopiva kuvaustilanne.",
+      "Miten huulivärin voimakkuus tulisi valita?",
+      [
+        "Kokonaiskonseptin, paletin ja mallin mieltymysten mukaan",
+        "Aina laukun värin mukaan",
+        "Valitsemalla aina täysin väritön tuote"
+      ],
+      0
+    ],
+    [
+      "Päivämeikki, liikemeikki ja luonnollinen miesten meikki",
+      "Päivä- ja liikemeikissä käytetään usein vähän tuotteita, säilytetään luonnollinen pintarakenne ja hallitaan ei-toivottua kiiltoa. Luonnolliseen miesten kamerameikkiin voidaan mallin suostumuksella käyttää paikallista sävynkorjausta, kevyttä puuteria ja siistittyjä kulmakarvoja. Tekniikat sopivat kaikille sukupuolille; meikin voimakkuuden määrää tehtävänanto, ei sukupuoli. Parran alueella vältä näkyvää meikkivoiteen kertymistä karvoihin ja tarkista siirtymä kaulaan. Meikki ei ole huolitellun ulkoasun edellytys.",
+      "Luo kaksi meikkipohjaa: päiväsaikaan kuvattava liikemuotokuva ja luonnollinen miesten katalogikuvaus. Valitse mahdollisimman vähän tarvittavia tuotteita, korjattavat alueet ja luonnollisen lopputuloksen kriteerit.",
+      "Mikä on tärkeintä luonnollisessa kamerameikissä?",
+      [
+        "Pakollinen ihon täydellinen peittäminen",
+        "Sopivuus tehtävään ja saumattomat siirtymät",
+        "Mahdollisimman kirkkaat tehosteet kaikille"
+      ],
+      1
+    ],
+    [
+      "Ilta-, catwalk- ja kamerameikki",
+      "Iltameikissä voi olla voimakkaampia kontrasteja tai ilmeikkäitä tehosteita. Sovita catwalk-meikki yhteen suunnittelijan kanssa huomioiden katseluetäisyys, valaistus ja taiteellinen konsepti. Lähikuvat vaativat huolellista häivytystä; lavavalaistus voi muuttaa värien ja valokorostusten vaikutelmaa. Älä automaattisesti lisää meikin voimakkuutta: tarkista se ensin koekuvassa todellisissa olosuhteissa. Valmistele henkilökohtaiset korjausmeikkituotteet ennen esiintymistä; älä levitä tuotteita silmien lähelle kiireessä tai liikkuessasi.",
+      "Tee paperiselle kasvopohjalle kolme meikkiä: ilta, catwalk ja lähikuva. Määritä kunkin päätehoste, peittävyys ja suunnitelma tarkistamista varten sopivassa valaistuksessa.",
+      "Miten catwalk-meikin voimakkuus tulisi määrittää?",
+      [
+        "Aina kaksinkertaistamalla kosmetiikan määrä",
+        "Luottamalla yksinomaan päivänvaloon",
+        "Huomioimalla konsepti, valaistus ja koekuvat"
+      ],
+      2
+    ],
+    [
+      "Meikin viimeistely, poistaminen ja loppuharjoitus",
+      "Tarkista ennen kuvausta meikki määritellyssä valaistuksessa, meikkivoiteen rajat, ripsirajan siisteys, huulten kunto ja yksityiskohtien näkyvyys. Kysy mallilta mukavuudesta. Korjaa näytöksen aikana vain tarvittavia alueita puhtailla välineillä. Poista työn jälkeen kosmetiikka sopivalla tuotteella sen ohjeiden mukaan hankaamatta herkkiä alueita; puhdista välineet, hävitä kertakäyttötarvikkeet ja jätä työtila siistiksi. Jos reaktio on voimakas tai jatkuva, lopeta tuotteen käyttö ja hakeudu tarvittaessa hoitoon. Arvioi tekniikkaa, hygieniaa ja sopivuutta tyyliin, älä henkilön ulkonäköä.",
+      "Valmistele kattava meikkisuunnitelma kuvastoon tai muotinäytökseen: tehtävänanto, puhtaat välineet, viisi peräkkäistä vaihetta, valaistuksen tarkistus, korjaukset, poistaminen ja siivous. Toteuta se kasvopohjalla tai itselläsi tutuilla tuotteilla. Tunnista kaksi parannusta.",
+      "Mitä ammatilliseen työn päättämiseen kuuluu?",
+      [
+        "Meikin ja mallin mukavuuden tarkistus, turvallinen poistaminen ja hygienia",
+        "Vain lopputuloksen kuvaaminen",
+        "Käytettyjen välineiden jättäminen seuraavalle mallille"
+      ],
+      0
+    ]
+  ],
+  "groomingLessons": [
+    [
+      "Päivittäinen hygienia ja ammatillinen valmistautuminen",
+      "Henkilökohtainen hygienia tukee mallin ja työryhmän mukavuutta läheisessä työskentelyssä. Käy säännöllisesti suihkussa, vaihda alusvaatteet ja vaatteet niiden likaannuttua tai raskaan liikunnan jälkeen ja pese kädet ennen kasvojen hoitoa ja WC-käynnin jälkeen. Valitse deodorantti sietokyvyn ja työpaikan vaatimusten perusteella; voimakkaat tuoksut voivat haitata tuoksuherkkiä kollegoita. Älä peitä likaa hajuvedellä. Jos saat tarttuvan sairauden oireita, ilmoita järjestäjälle ja sovi uudesta ajankohdasta sen sijaan, että salaisit työryhmään kohdistuvan riskin.",
+      "Tee henkilökohtainen kuvausvalmistelujen tarkistuslista: puhtaat vaatteet, vara-alusvaatteet, hoitotuotteet, nenäliinat ja puhdas kampa. Päätä, mitä tehdään kotona ja mitä juuri ennen lähtöä.",
+      "Mikä on tärkeintä valmistauduttaessa työskentelemään ryhmässä?",
+      [
+        "Puhtaus, mukavuus ja muiden kunnioittaminen",
+        "Mahdollisimman voimakas hajuvesi",
+        "Henkilökohtaisten hoitotarvikkeiden jakaminen"
+      ],
+      0
+    ],
+    [
+      "Kasvojen ihonhoidon perusteet",
+      "Ihonhoidon perusrutiiniin kuuluvat hellävarainen puhdistus, kosteutus tarpeen mukaan ja aurinkosuoja UV-säteilylle altistuessa. Valitse tuotteet sietokyvyn, ei vain mainosväitteiden perusteella. Älä hankaa ihoa punoittavaksi tai ota useita uusia aktiivisia tuotteita käyttöön juuri ennen tärkeää kuvausta. Ota yhteyttä ihotautilääkäriin jatkuvan ärsytyksen, ihottuman tai kivuliaiden ihomuutosten vuoksi. Normaali pintarakenne, ihohuokoset ja yksilölliset piirteet eivät ole mallin ammatillisia puutteita.",
+      "Kirjaa tavalliset aamu- ja iltarutiinisi. Tarkista tuotteiden käyttöajat ja merkitse muistiin epämukavuutta aiheuttavat tuotteet. Tee yksinkertainen kuvauspäivän suunnitelma ilman tuntemattomia hoitotoimenpiteitä.",
+      "Mitä tulee tehdä, jos kosmetiikka aiheuttaa jatkuvaa ärsytystä?",
+      [
+        "Levittää tuotetta useammin",
+        "Lopettaa epäillyn tuotteen käyttö ja ottaa tarvittaessa yhteyttä lääkäriin",
+        "Peittää ärsytys paksulla meikillä ja jatkaa"
+      ],
+      1
+    ],
+    [
+      "Aurinkosuoja ja ulkotyö",
+      "Huomioi ulkokuvauksissa UV-säteily, kuumuus, kylmyys, tuuli ja työn kesto. Hyödynnä varjoa, sopivaa vaatetusta ja laajakirjoista vähintään SPF 30 -aurinkovoidetta paljaalla iholla ohjeiden mukaisesti. Pitkässä auringolle altistumisessa voidetta on yleensä lisättävä noin kahden tunnin välein sekä runsaan hikoilun tai uimisen jälkeen pakkauksen ohjeiden mukaan. Sovi tauoista ja suojausvaihtoehdoista stylistin kanssa. Älä tavoittele auringonpolttamaa tai rusketusta ulkonäön vuoksi.",
+      "Suunnittele kolmituntinen ulkokuvaus: varjoon pääsy, juomavesi, taukovaatteet ja aurinkovoiteen lisääminen. Laadi vaihtoehto äärimmäisten sääolojen varalle.",
+      "Miten suojautuminen tulisi järjestää pitkässä auringossa tapahtuvassa kuvauksessa?",
+      [
+        "Levittää aurinkovoidetta kerran koko päiväksi",
+        "Välttää varjoa ruskettumisen vuoksi",
+        "Yhdistää aurinkovoide, varjo, vaatetus ja voiteen lisääminen"
+      ],
+      2
+    ],
+    [
+      "Hiusten ja hiuspohjan hoito",
+      "Hiusten pesuväli riippuu hiuspohjan kunnosta, hiustyypistä, aktiivisuudesta ja käytetyistä tuotteista. Levitä shampoo pääasiassa hiuspohjaan ja hoitoaine ohjeiden sekä hiusten tarpeiden mukaan. Selvitä takut varovasti aloittaen kohdista, joissa hiuksiin kohdistuva veto on vähäisin, ja huomioi hiusten rakenne. Kiharat hiukset voivat hyötyä erilaisista tekniikoista kuin suorat. Älä jaa kampoja ilman asianmukaista puhdistusta. Käänny asiantuntijan puoleen jatkuvan kutinan, arkuuden tai hiuspohjan vaurioiden vuoksi.",
+      "Valmistele henkilökohtainen hiustenhoitosetti. Vertaa kahden hiustyypin hoitotarpeita tuoteohjeiden avulla ja suunnittele, miten luonnollinen rakenne säilytetään kuvauksessa.",
+      "Mikä määrittää hiusten pesuvälin?",
+      [
+        "Hiuspohjan ja hiusten tarpeet sekä henkilön elämäntapa",
+        "Yksi yleissääntö kaikille malleille",
+        "Pelkästään hiusten pituus"
+      ],
+      0
+    ],
+    [
+      "Hiusten muotoilu, lämpösuoja ja yhteistyö stylistin kanssa",
+      "Sovi ennen muotoilua halutusta tuloksesta, hiusten kunnosta ja sallituista käsittelyistä. Valitse hiustenkuivaajaa, suoristusrautaa tai kiharrinta käyttäessäsi hiustyypille sopiva kohtuullinen lämpötila ja noudata välineen sekä lämpösuojatuotteen ohjeita. Älä kosketa ihoa kuumilla välineillä tai käytä tavallista suoristusrautaa märkiin hiuksiin. Vältä liian tiukkoja kampauksia ja pitkittynyttä kivuliasta vetoa. Hiusten leikkaus, värjäys ja muut merkittävät muutokset edellyttävät mallin etukäteen antamaa vapaaehtoista suostumusta.",
+      "Laadi paperille kaksi muotoilusuunnitelmaa: neutraali casting-tyyli ja ilmeikäs catwalk-tyyli. Tunnista tarvittavat tarvikkeet, turvalliset vaihtoehdot kuumille välineille ja erikseen sovittavat käsittelyt.",
+      "Mitä edellytetään ennen mallin kampauksen merkittävää muuttamista?",
+      [
+        "Vain kenen tahansa työntekijän suullinen ohje",
+        "Mallin etukäteen antama vapaaehtoinen suostumus",
+        "Ei mitään, jos kuvaus on jo alkanut"
+      ],
+      1
+    ],
+    [
+      "Käsien, kynsien ja jalkojen hoito",
+      "Puhtaat kädet ja siistit kynnet ovat erityisen tärkeitä mainosten lähikuvissa. Sovi kynsien pituudesta ja tyylistä tehtävänannon mukaan; luonnolliset lakkaamattomat kynnet ovat myös hyväksyttäviä. Älä leikkaa kynsinauhoja syvältä tai käytä puutteellisesti puhdistettuja välineitä. Älä peitä kivuliaita tai epäilyttäviä kynsimuutoksia lakalla asiantuntijan puoleen kääntymisen sijaan. Tarkista catwalk-työtä varten jalkojen hiertymät ja kenkien mukavuus sekä varaa puhtaat sukat ja varakengät.",
+      "Tarkista kädet, kynnet ja jalkineet. Valmistele turvallinen hoitosetti ja suunnittele kaksi kynsityyliä eri mainostehtäviin. Älä suorita vammoja mahdollisesti aiheuttavia toimenpiteitä.",
+      "Mitä tulee tehdä, jos kengät hiertävät ennen näytöstä?",
+      [
+        "Jättää kipu huomiotta tapahtuman loppuun asti",
+        "Valita vielä tiukemmat kengät",
+        "Ilmoittaa vastuuhenkilölle ja vaihtaa tai säätää kengät turvallisesti"
+      ],
+      2
+    ],
+    [
+      "Suuhygienia ja raikas hengitys",
+      "Harjaa hampaat säännöllisesti kahdesti päivässä fluorihammastahnalla ja puhdista hammasvälit sopivalla menetelmällä. Ota pitkään työpäivään juomavettä ja säilytä tavalliset ruokailutottumuksesi. Hengityksenraikastajat eivät korvaa päivittäistä hygieniaa tai hammasongelmien hoitoa. Älä käytä voimakkaita kotitekoisia valkaisuseoksia kiireellisen kuvauksen vuoksi. Ota yhteyttä hammaslääkäriin jatkuvan pahanhajuisen hengityksen, verenvuodon tai kivun vuoksi. Hampaiden kunto ei oikeuta kenenkään nöyryyttämistä.",
+      "Kokoa kompakti henkilökohtainen tarvikesetti pitkää työpäivää varten ja kirjaa aamu- ja iltahygieniarutiinisi. Mieti, missä voit käyttää henkilökohtaisia tarvikkeitasi työtilan puhtautta vaarantamatta.",
+      "Mikä on kestävän suuhygienian perusta?",
+      [
+        "Säännöllinen hampaiden harjaus, hammasvälien puhdistus ja tarpeellinen hammashoito",
+        "Pelkkä purukumi",
+        "Päivittäiset voimakkaat valkaisukäsittelyt"
+      ],
+      0
+    ],
+    [
+      "Tuoksut, vartalonhoito ja rajojen kunnioittaminen",
+      "Valitse vartalonhoitotuotteet sietokyvyn ja työolojen mukaan. Tuoksun tulee olla mieto tai sitä ei tule käyttää, jos työpaikalla vaaditaan tuoksuttomuutta. Ihokarvojen poisto on henkilökohtainen valinta; tietyn tyylin erityisvaatimuksista on keskusteltava etukäteen ilman painostusta. Älä käy tuntemattomissa mahdollisesti vahingoittavissa käsittelyissä juuri ennen kuvausta. Järjestä vaatteiden vaihto ja vartalotuotteiden levitys yksityisyyttä ja mallin suostumusta kunnioittaen. Ei-toivottu koskettaminen voidaan aina keskeyttää.",
+      "Tarkastele kahta tilannetta: kuvaus pienessä tuoksuttomassa studiossa ja sovitus, joka edellyttää yksityistä tilaa. Muotoile kunnioittavat lauseet ehdoista keskustelemiseen ja ei-toivotuista käsittelyistä kieltäytymiseen.",
+      "Miten henkilökohtaisiin rajoihin vaikuttavasta hoitotoimenpiteestä tulisi sopia?",
+      [
+        "Olettaa suostumus automaattisesti",
+        "Keskustella ehdoista etukäteen ja saada vapaaehtoinen suostumus",
+        "Vaatia toimenpiteen loppuun viemistä epämukavuudesta riippumatta"
+      ],
+      1
+    ],
+    [
+      "Uni, palautuminen ja ravitsemus työpäivän aikana",
+      "Riittävä uni, säännölliset tavalliset ateriat, juomavesi ja tauot ovat laadukkaan työn kannalta tärkeitä. Pitkä päivä jaloillaan edellyttää lepomahdollisuuksia sekä kuumalla säällä viilentymismahdollisuutta ja vettä. Älä käytä paastottamista, kuivattamista, ulostuslääkkeitä, nesteenpoistolääkkeitä tai äärimmäisiä painonmuutoskeinoja castingia varten. Keskustele ruokailu- ja lepotauoista järjestäjän kanssa; jos ilmenee voimakasta heikotusta, huimausta tai muita huolestuttavia oireita, keskeytä työ ja hae apua. Terveyttä ei tule uhrata ulkonäön vuoksi.",
+      "Tee realistinen kuvauspäivän suunnitelma, johon kuuluvat tavalliset ateriat, vesi, lepotauot ja matkareitti. Määritä, kenelle ilmoitat, jos voit huonosti. Älä aseta painonpudotustavoitteita osana harjoitusta.",
+      "Miten pitkään työpäivään tulisi valmistautua?",
+      [
+        "Rajoittaa tarkoituksella juomista",
+        "Jättää kaikki ateriat väliin",
+        "Varmistaa riittävä uni, ateriat, vesi ja tauot"
+      ],
+      2
+    ],
+    [
+      "Mallin henkilökohtainen tarvikesetti ja lopullinen valmistautuminen",
+      "Jaa valmistautuminen kolmeen vaiheeseen: edellisenä päivänä vahvista tehtävänanto, aikataulu, olosuhteet ja tarvittavat tavarat; aamulla noudata tuttua hoitorutiinia ja tarkista vaatteet sekä henkilökohtainen tarvikesetti; kuvauspaikalla sovi hiusten muotoilusta, meikistä, vaihtotilasta ja tauoista. Henkilökohtainen setti voi sisältää puhtaan kamman, hygieniatuotteita, vettä, varavaatteet ja -kengät, nenäliinoja ja henkilökohtaisia tarvikkeita. Älä käytä lääkkeitä tai toisten tuotteita ilman tarvetta ja asianmukaisia ohjeita. Poista työn jälkeen meikki, puhdista välineet, täydennä setti ja lepää.",
+      "Luo tarkistuslista kuvastokuvaukseen ja ulkona järjestettävään muotinäytökseen. Jaa se kotona valmistautumiseen, laukun sisältöön, työpaikan toimiin ja työn jälkeiseen hoitoon. Tarkista yksityisyyden, turvallisuuden, hygienian ja palautumisen huomioiminen.",
+      "Miten mallin kokonaisvalmiutta tulisi arvioida?",
+      [
+        "Sovitun tehtävän toteutumisen, hygienian, mukavuuden ja turvallisuuden perusteella",
+        "Vain ulkonäön ja painon perusteella",
+        "Mallin omistamien kalliiden kosmetiikkatuotteiden määrän perusteella"
+      ],
+      0
+    ]
   ]
 }
