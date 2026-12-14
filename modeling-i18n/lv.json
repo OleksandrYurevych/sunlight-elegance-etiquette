@@ -1,0 +1,1992 @@
+{
+  "version": 1,
+  "language": "lv",
+  "ui": {
+    "Школа подготовки моделей · Подиум · Стиль · Профессиональный этикет": "Modeļu apmācības skola · Modes mēle · Stils · Profesionālā etiķete",
+    "Для мужчин и женщин. Первый выпуск: русский язык. Остальные переводы будут добавлены по мере наполнения.": "Vīriešiem un sievietēm. Tulkojumi tiek pievienoti pakāpeniski.",
+    "Мой прогресс": "Mans progress",
+    "Прогресс сохраняется только в этом браузере. Практические задания отмечаются самостоятельно; это не очная оценка навыков.": "Progress tiek saglabāts tikai šajā pārlūkprogrammā. Praktisko uzdevumu izpildi atzīmē pats dalībnieks; tas nav klātienes prasmju novērtējums.",
+    "Браузер не разрешает сохранение прогресса: результаты будут доступны до закрытия страницы.": "Pārlūkprogramma neļauj saglabāt progresu: rezultāti būs pieejami līdz lapas aizvēršanai.",
+    "Учебная программа": "Mācību programma",
+    "Модуль 1 · Подиум и дефиле": "1. modulis · Modes mēle un defilē",
+    "Цель: освоить устойчивую походку, безопасные повороты, позирование и действия при непредвиденных ситуациях.": "Mērķis: apgūt stabilu gaitu, drošus pagriezienus, pozēšanu un rīcību neparedzētās situācijās.",
+    "Старт": "Sākums",
+    "Проход": "Gājiens",
+    "Поза / поворот": "Poza / pagrieziens",
+    "Возвращение / выход": "Atgriešanās / noiešana",
+    "Модуль 2 · Фотопозирование и мимика": "2. modulis · Pozēšana fotogrāfijās un mīmika",
+    "Цель: освоить работу с камерой, взглядом, выражением лица, светом и демонстрацией одежды.": "Mērķis: apgūt darbu ar kameru, skatienu, sejas izteiksmi, apgaismojumu un apģērba demonstrēšanu.",
+    "Анфас": "Pretskats",
+    "Три четверти": "Trīs ceturtdaļas",
+    "Профиль": "Profils",
+    "Положение модели": "Modeļa novietojums",
+    "Модуль 3 · Стиль и гардероб": "3. modulis · Stils un garderobe",
+    "Цель: научиться подбирать одежду по назначению, посадке, дресс-коду и условиям съёмки, собирать совместимые комплекты без навязанных стандартов внешности.": "Mērķis: izvēlēties apģērbu atbilstoši nolūkam, piegulšanai, ģērbšanās kodam un fotografēšanas apstākļiem, veidojot saderīgus komplektus bez uzspiestiem izskata standartiem.",
+    "Задача": "Nolūks",
+    "Посадка": "Piegulšana",
+    "Комплект": "Komplekts",
+    "Проверка": "Pārbaude",
+    "Модуль 4 · Цвет, ткани и аксессуары": "4. modulis · Krāsas, audumi un aksesuāri",
+    "Цель: создавать согласованные палитры, выбирать материалы по свойствам и назначению, безопасно работать с украшениями и аксессуарами.": "Mērķis: veidot saskaņotas krāsu paletes, izvēlēties materiālus pēc īpašībām un nolūka un droši lietot rotaslietas un aksesuārus.",
+    "Близкие": "Radniecīgas krāsas",
+    "Контраст": "Kontrasts",
+    "Монохром": "Monohroms",
+    "Модуль 5 · Макияж": "5. modulis · Grims",
+    "Цель: освоить подготовку кожи, чистые инструменты, нанесение косметики и адаптацию образа к камере, подиуму и дневному освещению.": "Mērķis: apgūt ādas sagatavošanu, tīru instrumentu lietošanu, kosmētikas uzklāšanu un tēla pielāgošanu kamerai, modes mēlei un dienasgaismai.",
+    "Световой акцент": "Gaismas akcents",
+    "Румяна / цвет": "Vaigu sārtums / krāsa",
+    "Условная тень": "Ēnojums",
+    "Пример, не универсальное правило": "Piemērs, nevis universāls noteikums",
+    "Модуль 6 · Уход и гигиена": "6. modulis · Kopšana un higiēna",
+    "Цель: освоить безопасную ежедневную подготовку, уход за собой и восстановление в условиях профессиональной работы модели.": "Mērķis: apgūt drošu ikdienas sagatavošanos, personīgo kopšanu un atjaunošanos profesionāla modeļa darbā.",
+    "Дома": "Mājās",
+    "Гигиена": "Higiēna",
+    "Личный набор": "Personīgais piederumu komplekts",
+    "На площадке": "Uzņemšanas laukumā",
+    "Согласование": "Saskaņošana",
+    "Вода и отдых": "Ūdens un atpūta",
+    "После работы": "Pēc darba",
+    "Снятие макияжа": "Grima noņemšana",
+    "Восстановление": "Atjaunošanās",
+    "Модуль 7 · Работа на съёмках": "7. modulis · Darbs fotosesijās un filmēšanā",
+    "Цель: понимать задачи фотосъёмок и видео, работать по брифу, взаимодействовать с командой и безопасно выполнять профессиональные задания.": "Mērķis: izprast foto un video uzņemšanas uzdevumus, ievērot darba uzdevuma aprakstu, sadarboties ar komandu un droši veikt profesionālos uzdevumus.",
+    "Бриф": "Darba uzdevuma apraksts",
+    "Цель / границы": "Mērķis / robežas",
+    "Подготовка": "Sagatavošanās",
+    "Образ / время": "Tēls / laiks",
+    "Съёмка": "Uzņemšana",
+    "Кадр / дубль": "Kadrs / dublis",
+    "Завершение": "Noslēgums",
+    "Вещи / права": "Mantas / tiesības",
+    "Модуль 8 · Портфолио и кастинги": "8. modulis · Portfolio un atlases",
+    "Цель: подготовить профессиональные материалы, пройти кастинг, проверить агентство и выстроить безопасную стратегию развития.": "Mērķis: sagatavot profesionālus materiālus, piedalīties atlasēs, pārbaudīt aģentūras un izstrādāt drošu attīstības stratēģiju.",
+    "Портфолио": "Portfolio",
+    "Агентство": "Aģentūra",
+    "Заявка": "Pieteikums",
+    "Кастинг": "Atlase",
+    "Обратная связь": "Atgriezeniskā saite",
+    "Модуль 9 · Профессиональный этикет": "9. modulis · Profesionālā etiķete",
+    "Цель: освоить культуру речи, деловое общение, профессиональное поведение и уважительное взаимодействие с международной командой.": "Mērķis: attīstīt runas kultūru, lietišķo saziņu, profesionālu uzvedību un cieņpilnu sadarbību starptautiskā komandā.",
+    "Выслушать": "Uzklausīt",
+    "Задание": "Uzdevums",
+    "Уточнить": "Precizēt",
+    "Условия": "Nosacījumi",
+    "Согласовать": "Saskaņot",
+    "Границы": "Robežas",
+    "Выполнить": "Izpildīt",
+    "И подтвердить": "Un apstiprināt",
+    "Модуль 10 · Безопасность и договоры": "10. modulis · Drošība un līgumi",
+    "Цель: понимать ключевые условия модельных контрактов, проверять заказчиков, защищать личные границы и осознанно согласовывать права на образ.": "Mērķis: izprast galvenos modeļu līgumu nosacījumus, pārbaudīt pasūtītājus, aizsargāt personīgās robežas un apzināti vienoties par attēla izmantošanas tiesībām.",
+    "Стороны": "Puses",
+    "Работа": "Darbs",
+    "Границы / срок": "Apjoms / termiņš",
+    "Оплата": "Samaksa",
+    "Расходы": "Izdevumi",
+    "Права": "Tiesības",
+    "Лицензия": "Licence",
+    "Дополнительные материалы": "Papildu materiāli",
+    "Общие принципы, не юридическая консультация. Источники о мошенничестве могут описывать правила отдельных стран.": "Vispārīgi principi, nevis juridiska konsultācija. Krāpšanas novēršanas avotos var būt aprakstīti atsevišķu valstu noteikumi.",
+    "FTC (США): признаки мошенничества в модельной индустрии": "FTC (ASV): krāpšanas pazīmes modeļu industrijā",
+    "WIPO: общие сведения об авторском праве": "WIPO: pārskats par autortiesībām",
+    "Ontario (Канада): пример местного регулирования агентств": "Ontārio (Kanāda): vietējā aģentūru regulējuma piemērs",
+    "Модуль 11 · Работа на показах": "11. modulis · Darbs modes skatēs",
+    "Цель: освоить организацию модного показа, взаимодействие с командой, технические репетиции, смену образов и безопасные действия на подиуме и за кулисами.": "Mērķis: apgūt modes skates organizēšanu, sadarbību komandā, tehniskos mēģinājumus, tērpu maiņu un drošu rīcību uz modes mēles un aizkulisēs.",
+    "Примерка": "Pielaikošana",
+    "Репетиция": "Mēģinājums",
+    "Маршрут": "Maršruts",
+    "Выход": "Uznākšana",
+    "Сигнал": "Signāls",
+    "Финал": "Fināls",
+    "Возврат вещей": "Mantu atdošana",
+    "Модуль 12 · Итоговая практика": "12. modulis · Noslēguma prakse",
+    "Цель: объединить навыки всех модулей в безопасные практические проекты, выполнить самооценку и подготовиться к итоговому экзамену.": "Mērķis: apvienot visu moduļu prasmes drošos praktiskos projektos, veikt pašnovērtējumu un sagatavoties noslēguma eksāmenam.",
+    "План": "Plāns",
+    "Критерии": "Kritēriji",
+    "Практика": "Prakse",
+    "Безопасность": "Drošība",
+    "Результат": "Rezultāts",
+    "Повторение": "Atkārtošana",
+    "Экзамен": "Eksāmens",
+    "Итоговый экзамен и сертификат": "Noslēguma eksāmens un sertifikāts",
+    "50 вопросов по всем 12 модулям. Для допуска завершите 120 уроков. Проходной результат — 45 из 50 (90%). Время не ограничено. Порядок вопросов и вариантов перемешивается при каждой попытке. После неудачной попытки можно повторить экзамен.": "50 jautājumi par visiem 12 moduļiem. Lai iegūtu pielaidi, pabeidziet visas 120 nodarbības. Eksāmens nokārtots ar vismaz 45 pareizām atbildēm no 50 (90%). Laika ierobežojuma nav. Katrā mēģinājumā jautājumu un atbilžu secība tiek sajaukta. Pēc neveiksmīga mēģinājuma eksāmenu var kārtot atkārtoti.",
+    "Это проверка теоретических знаний в браузере, а не государственная квалификация или очная практическая аттестация. Результат сохраняется локально; он не является защищённой записью об аттестации.": "Tā ir teorētisko zināšanu pārbaude pārlūkprogrammā, nevis valsts atzīta kvalifikācija vai klātienes praktisko prasmju pārbaude. Rezultāts tiek saglabāts lokāli un nav aizsargāts kvalifikācijas ieraksts.",
+    "Начать экзамен": "Sākt eksāmenu",
+    "🔒 Получить сертификат": "🔒 Saņemt sertifikātu",
+    "Генератор именного сертификата будет добавлен следующим этапом.": "Personalizētu sertifikātu ģenerators tiks pievienots pēc lokalizācijas.",
+    "← Назад": "← Atpakaļ",
+    "Далее →": "Tālāk →",
+    "Завершить экзамен": "Pabeigt eksāmenu",
+    "Отменить попытку": "Atcelt mēģinājumu",
+    "Схема выхода: старт, проход, остановка и поворот, выход": "Modes mēles maršruts: sākums, gājiens, apstāšanās un pagrieziens, noiešana",
+    "Схема трёх направлений съёмки: прямо, три четверти и профиль": "Trīs fotografēšanas leņķi: pretskats, trīs ceturtdaļas un profils",
+    "Схема подбора образа: задача, посадка, комплект, проверка": "Tērpa izvēle: nolūks, piegulšana, komplekts un pārbaude",
+    "Примеры близких, контрастных и монохромных палитр": "Radniecīgu, kontrastējošu un monohromu krāsu palešu piemēri",
+    "Условная карта лица: световые, цветовые и теневые акценты; расположение адаптируется к образу": "Ilustratīva sejas shēma: gaismas, krāsu un ēnu akcenti; to izvietojums atkarīgs no tēla",
+    "Три этапа подготовки модели: дома, на площадке, после работы": "Trīs sagatavošanās posmi: mājās, uzņemšanas laukumā un pēc darba",
+    "Рабочий процесс съёмки: бриф, подготовка, съёмка, завершение": "Uzņemšanas darba gaita: uzdevuma apraksts, sagatavošanās, uzņemšana un noslēgums",
+    "Путь к кастингу: портфолио, проверка агентства, заявка и кастинг": "Ceļš uz atlasi: portfolio, aģentūras pārbaude, pieteikums un atlase",
+    "Профессиональное общение: выслушать, уточнить, согласовать, выполнить": "Profesionālā saziņa: uzklausīt, precizēt, saskaņot un izpildīt",
+    "Проверка договора: стороны, работа, оплата, права": "Līguma pārbaude: puses, darbs, samaksa un tiesības",
+    "Этапы показа: примерка, репетиция, выход и завершение": "Modes skates posmi: pielaikošana, mēģinājums, uznākšana un noslēgums",
+    "Итоговая практика: план, выполнение, проверка, повторение": "Noslēguma prakse: plānot, izpildīt, pārbaudīt un atkārtot",
+    " / 120 уроков курса · ": " / 120 kursa nodarbībām · ",
+    " пройдено": " pabeigts",
+    "В разработке · 10 уроков": "Izstrādes stadijā · 10 nodarbības",
+    "Изучить модуль": "Apgūt moduli",
+    " · ✓ Пройдено": " · ✓ Pabeigts",
+    " Я выполнил(а) практическое задание или разобрал(а) безопасный сценарий.": " Es izpildīju praktisko uzdevumu vai izskatīju drošu situācijas scenāriju.",
+    "Урок пройден": "Nodarbība pabeigta",
+    "Проверить и завершить урок": "Pārbaudīt un pabeigt nodarbību",
+    "Выберите ответ.": "Izvēlieties atbildi.",
+    "Ответ неверный. Перечитайте материал и попробуйте ещё раз.": "Nepareizi. Pārlasiet materiālu un mēģiniet vēlreiz.",
+    "Подтвердите выполнение практического задания.": "Apstipriniet praktiskā uzdevuma izpildi.",
+    "Верно! Урок завершён.": "Pareizi! Nodarbība pabeigta.",
+    "Повторить экзамен": "Kārtot eksāmenu atkārtoti",
+    "До допуска осталось ": "Līdz pielaidei atlikušas nodarbības: ",
+    " уроков.": ".",
+    "Экзамен сдан: ": "Eksāmens nokārtots: ",
+    "Допуск открыт. Можно начинать экзамен.": "Pielaide saņemta. Varat sākt eksāmenu.",
+    "Вопрос ": "Jautājums ",
+    " из 50 · отвечено ": " no 50 · atbildēti ",
+    "Выберите ответ, чтобы продолжить.": "Lai turpinātu, izvēlieties atbildi.",
+    "Отменить текущую попытку? Ответы этой попытки не сохранятся.": "Atcelt pašreizējo mēģinājumu? Šī mēģinājuma atbildes netiks saglabātas.",
+    "Ответьте на все 50 вопросов.": "Atbildiet uz visiem 50 jautājumiem.",
+    "Экзамен сдан!": "Eksāmens nokārtots!",
+    "Экзамен не сдан": "Eksāmens nav nokārtots",
+    "Результат: ": "Rezultāts: ",
+    "% · ошибок: ": "% · kļūdas: ",
+    "Успешный результат сохранён в текущем браузере, если доступно локальное хранилище. Сертификат станет доступен после добавления генератора.": "Sekmīgais rezultāts ir saglabāts šajā pārlūkprogrammā, ja ir pieejama lokālā krātuve. Sertifikāts būs pieejams pēc ģeneratora pievienošanas.",
+    "Для сдачи необходимо не менее 45 верных ответов. Повторите указанные темы и попробуйте снова.": "Nepieciešamas vismaz 45 pareizas atbildes. Atkārtojiet norādītās tēmas un mēģiniet vēlreiz.",
+    "Темы для повторения": "Tēmas atkārtošanai"
+  },
+  "modules": [
+    "Modes mēle un defilē",
+    "Pozēšana fotogrāfijās un mīmika",
+    "Stils un garderobe",
+    "Krāsas, audumi un aksesuāri",
+    "Grims",
+    "Kopšana un higiēna",
+    "Darbs fotosesijās un filmēšanā",
+    "Portfolio un atlases",
+    "Profesionālā etiķete",
+    "Drošība un līgumi",
+    "Darbs modes skatēs",
+    "Noslēguma prakse"
+  ],
+  "lessons": [
+    [
+      "Stāja un neitrāla poza",
+      "Nostājieties stabili, pēdas aptuveni gurnu platumā, ceļgalus pilnībā neiztaisnojot. Viegli stiepieties augšup ar galvas virsu, atslābiniet plecus un turiet zodu paralēli grīdai. Neizlieciet muguras lejasdaļu un neievelciet vēderu līdz diskomfortam. Stājai jāļauj brīvi elpot un kustēties.",
+      "Spoguļa priekšā 20 sekundes saglabājiet neitrālu pozu, tad speriet piecus parastus soļus un atgriezieties pozā. Atkārtojiet trīs reizes. Ja rodas sāpes, pārtrauciet.",
+      "Kas ir stabilas stājas pamats?",
+      [
+        "Atslābināti pleci un stabils atbalsts",
+        "Pārspīlēts muguras lejasdaļas izliekums",
+        "Pilnībā nofiksēti ceļgali"
+      ],
+      0
+    ],
+    [
+      "Pamata gaita uz modes mēles",
+      "Sāciet ērtos apavos uz līdzenas, neslīdošas grīdas. Skatieties uz priekšu, speriet dabīga garuma soļus un vienmērīgi pārnesiet svaru. Pēdas var tuvoties viduslīnijai, bet tām nav jākrustojas: stabilitāte ir svarīgāka par vizuālo efektu. Roku kustības ir atkarīgas no režisora norādījumiem.",
+      "Atzīmējiet taisnu līniju uz grīdas. Trīs reizes noejiet 5–6 metrus ērtā tempā; nofilmējiet sevi no priekšpuses un novērtējiet stabilitāti.",
+      "Kas ir svarīgākais, apgūstot gaitu?",
+      [
+        "Pēc iespējas garāks solis",
+        "Stabilitāte un vienmērīga svara pārnešana",
+        "Vienmēr krustot pēdas"
+      ],
+      1
+    ],
+    [
+      "Ritms un temps",
+      "Skates tempu nosaka mūzika, režisors un attālums starp dalībniekiem. Vispirms trenējieties bez mūzikas, pēc tam vienmērīgā ritmā. Nepaātriniet gaitu, lai panāktu citu dalībnieku: saglabājiet drošu attālumu un mainiet tempu pakāpeniski.",
+      "Noejiet vienu un to pašu attālumu divos ērtos tempos. Atzīmējiet, kurā tempā gaita ir visvienmērīgākā.",
+      "Kā skates laikā jāpielāgo temps?",
+      [
+        "Strauji paātrinoties",
+        "Skatoties tikai uz pēdām",
+        "Pakāpeniski, saglabājot drošu attālumu"
+      ],
+      2
+    ],
+    [
+      "Rokas, pleci un skatiens",
+      "Ļaujiet rokām kustēties dabiski vai turiet tās tēlam nepieciešamajā pozīcijā. Izvairieties no sasprindzinātām plaukstu locītavām un sakļautām dūrēm, ja vien tās nav mākslinieciskā uzdevuma daļa. Skatieties uz izvēlētu punktu, perifērajā redzē saglabājot uzmanību pret šķēršļiem.",
+      "Nofilmējiet divus gājienus: ar dabiskām roku kustībām un ar atslābinātām rokām gar sāniem. Salīdziniet plecu sasprindzinājumu.",
+      "Kur jāvirza skatiens?",
+      [
+        "Uz priekšu, vienlaikus pārraugot apkārtni",
+        "Pastāvīgi uz grīdu",
+        "Tikai uz skatītājiem sānos"
+      ],
+      0
+    ],
+    [
+      "Apstāšanās un noslēguma poza",
+      "Pirms atzīmes pakāpeniski saīsiniet soli, pārnesiet svaru uz stabilu atbalstu un ieņemiet norādīto pozu. Nefiksējiet ceļgalus un neaizturiet elpu. Pozai jādemonstrē apģērbs, neprasot sāpīgu muguras izliekumu. Saskaņojiet pozas ilgumu ar režisoru.",
+      "Atzīmējiet gājiena beigas. Noejiet maršrutu, apstājieties uz divām sekundēm un izejiet no pozas. Atkārtojiet piecas reizes ērtos apavos.",
+      "Kas nosaka noslēguma pozu?",
+      [
+        "Obligāts dziļš muguras izliekums",
+        "Skates uzdevums, apģērbs un stabilitāte",
+        "Pēc iespējas ilgāka apstāšanās"
+      ],
+      1
+    ],
+    [
+      "Pagriezieni un virziena maiņa",
+      "Pirms pagrieziena samaziniet tempu, nodrošiniet stabilu atbalstu un speriet soli jaunajā virzienā. Nesagrieziet ceļgalu virs nekustīgas pēdas. Pagriezienus augstpapēžu apavos apgūstiet tikai tad, kad pārliecinoši tos veicat apavos ar plakanu zoli.",
+      "Katrā virzienā veiciet trīs lēnus 90 un 180 grādu pagriezienus, nodrošinot pietiekami daudz brīvas vietas.",
+      "Kā drošāk apgūt pagriezienu?",
+      [
+        "Maksimālā ātrumā",
+        "Ar strauju ceļgala pagriešanu",
+        "Lēni, sperot soli un kontrolējot atbalstu"
+      ],
+      2
+    ],
+    [
+      "Apavi un papēži",
+      "Apaviem jābūt piemērota izmēra, droši jānotur pēda un jābūt ar nebojātām zolēm. Sāciet ar plakaniem vai zemiem, stabiliem apaviem. Papēža augstuma palielināšana nav obligāta. Pārbaudiet virsmu un šķēršļus; ja rodas sāpes vai nestabilitāte, apstājieties un nomainiet apavus.",
+      "Pārbaudiet zoles un aizdares un speriet dažus soļus pie stabila atbalsta. Ja zaudējat līdzsvaru, nepārejiet uz sarežģītākiem apaviem.",
+      "Kad drīkst palielināt uzdevuma sarežģītību?",
+      [
+        "Kad pamata gaita ir stabila un nesāpīga",
+        "Pat tad, ja apavi slīd",
+        "Uzreiz, izmantojot visaugstākos papēžus"
+      ],
+      0
+    ],
+    [
+      "Kritiens uz modes mēles",
+      "Ja nokrītat, drošība ir svarīgāka par skates turpināšanu. Necelieties automātiski kājās. Novērtējiet savu stāvokli; pēc sitiena pa galvu, stiprām sāpēm, reiboņa, aizdomām par kakla traumu vai nespējas balstīties uz kājas nemēģiniet turpināt un sauciet palīdzību. Ja nav traumas pazīmju un jūtaties stabili, mierīgi piecelieties, vajadzības gadījumā ar personāla palīdzību, un ievērojiet norādījumus. Nepraktizējiet apzinātus kritienus.",
+      "Nekrītot, izspēlējiet mutisku scenāriju: apstāties, novērtēt stāvokli, lūgt palīdzību un informēt atbildīgo personu. Pārrunājiet, kur atrodas norises vietas personāls.",
+      "Kas vispirms jādara pēc kritiena?",
+      [
+        "Nekavējoties pielēkt kājās",
+        "Novērtēt savu stāvokli un vajadzības gadījumā saukt palīdzību",
+        "Slēpt sāpes un pabeigt skati"
+      ],
+      1
+    ],
+    [
+      "Problēmas ar apģērbu un rekvizītiem",
+      "Pirms uznākšanas pārbaudiet aizdares, apakšmalas garumu un kustību brīvību. Ja apģērbs aizķeras, nevelciet to ar spēku: apstājieties un uzmanīgi atbrīvojiet to vai lūdziet personāla palīdzību. Ja pastāv kritiena vai nevēlamas atkailināšanās risks, pārtrauciet gājienu un izmantojiet norunāto signālu.",
+      "Parastā, drošā apģērbā vingrinieties apstāties un signalizēt, ka vajadzīga palīdzība. Ar partneri pārrunājiet, kā noiet no modes mēles, ja saplīst apavs.",
+      "Kas jādara, ja aizķeras apakšmala?",
+      [
+        "Ar spēku turpināt gājienu",
+        "Ignorēt šķērsli",
+        "Apstāties un droši novērst šķērsli vai lūgt palīdzību"
+      ],
+      2
+    ],
+    [
+      "Pilns modes mēles mēģinājums",
+      "Saskaņojiet maršrutu, atzīmes, intervālus, tempu, pozu un noiešanu aizkulisēs. Vispirms veiciet maršrutu bez skatītājiem. Pēc filmēšanas novērtējiet stāju, ritmu, stabilitāti, pagriezienus un apģērba demonstrēšanu. Nevērtējiet ķermeni pēc svara vai auguma; vērtējiet apgūtās prasmes.",
+      "Ērtos apavos izpildiet pilnu gājienu: sākums, gaita, apstāšanās, poza, pagrieziens un noiešana. Pierakstiet rezultātu un nosakiet divas uzlabojamas prasmes.",
+      "Ko vērtē noslēguma mēģinājumā?",
+      [
+        "Kustību kontroli, drošību un uzdevuma izpildi",
+        "Dalībnieka svaru un augumu",
+        "Tikai iešanas ātrumu"
+      ],
+      0
+    ]
+  ],
+  "exam": [
+    [
+      1,
+      "Pirms uznākšanas pamanāt, ka apavu zoles uz virsmas slīd. Kā jārīkojas?",
+      "Informēt koordinatoru un pirms uznākšanas atrast drošu risinājumu",
+      "Palielināt ātrumu, lai samazinātu saskari ar grīdu",
+      "Turpināt, ja skatītāji jau gaida"
+    ],
+    [
+      1,
+      "Kā droši veikt 180 grādu pagriezienu?",
+      "Samazināt tempu un spert soli jaunajā virzienā, kontrolējot atbalstu",
+      "Strauji pagriezt ķermeni uz nekustīgas pēdas",
+      "Pārnest visu svaru uz pirkstgaliem un sagriezt ceļgalu"
+    ],
+    [
+      1,
+      "Modes skates laikā priekšā esošais modelis pēkšņi palēnina gaitu. Kā jārīkojas?",
+      "Vienmērīgi pielāgot tempu un saglabāt attālumu",
+      "Paātrināt gaitu un apdzīt šaurā posmā",
+      "Saglabāt iepriekšējo ātrumu neatkarīgi no attāluma"
+    ],
+    [
+      1,
+      "Pēc kritiena uz modes mēles jūtat stipras sāpes un reiboni. Kā jārīkojas?",
+      "Pārtraukt uzstāšanos un saukt palīdzību",
+      "Ātri piecelties un pabeigt uznācienu",
+      "Sagaidīt mūzikas beigas, pirms ziņot par sāpēm"
+    ],
+    [
+      2,
+      "Pārāk tuvā portretā sejai tuvākās daļas izskatās lielākas. Kas jāmaina vispirms?",
+      "Palielināt attālumu līdz kamerai, pēc tam pielāgot kadrējumu",
+      "Izmantot tumšāku fonu",
+      "Palielināt kontrastu pēcapstrādē"
+    ],
+    [
+      2,
+      "Fotogrāfs fotografē žaketi katalogam. Modeļa roka aizsedz aizdari. Kā labot kadru?",
+      "Mainīt rokas novietojumu, lai aizdare būtu redzama",
+      "Piespiest roku ciešāk pie aizdares",
+      "Mainīt tikai sejas izteiksmi"
+    ],
+    [
+      2,
+      "Fotogrāfiju sērijā jāatspoguļo trīs dažādas noskaņas. Kā strādāt ar mīmiku?",
+      "Vienmērīgi mainīt izteiksmes un starp kadriem atslābināties",
+      "Visas uzņemšanas laikā saglabāt saspringtu izteiksmi",
+      "Vienmēr saglabāt vienu skatienu"
+    ],
+    [
+      2,
+      "Režisors iesaka apsēsties uz nepazīstamas dekoratīvas konstrukcijas. Kas jādara vispirms?",
+      "Pārbaudīt, vai tās izmantošana ir atļauta un vai tā ir stabila",
+      "Uzmanīgi apsēsties bez pārbaudes",
+      "Lūgt fotogrāfam ātrāk uzņemt kadru"
+    ],
+    [
+      3,
+      "Žaketes izmērs atbilst jūsu parastajam izmēram, taču tā ierobežo plecu un roku kustības. Pēc kā vadīties izvēlē?",
+      "Pēc piegulšanas, kustību brīvības un zīmola izmēru tabulas",
+      "Saglabāt šo izmēru, jo skaitlis ir svarīgāks par piegulšanu",
+      "Izvēlēties vēl mazāku izmēru izteiktam siluetam"
+    ],
+    [
+      3,
+      "Kā praktiski sākt veidot kapsulas garderobi?",
+      "Izvēlēties savstarpēji saderīgus apģērbus reālām situācijām un pārbaudīt kombinācijas",
+      "Pirkt tikai jaunākās kolekcijas apģērbus",
+      "Izvēlēties daudz atsevišķu, savstarpēji nesaderīgu apģērbu"
+    ],
+    [
+      3,
+      "Ielūgumā norādīts black tie, taču atļautie apģērba varianti nav skaidri. Kā rīkoties?",
+      "Precizēt prasības pie organizatora",
+      "Pieņemt, ka pietiek ar jebkādu melnu apģērbu",
+      "Izvēlēties apģērbu atbilstoši parastam biroja ģērbšanās kodam"
+    ],
+    [
+      3,
+      "Kataloga fotosesijā tērpam galvenokārt jāizceļ pasūtītāja apģērbs. Kā to izvēlēties?",
+      "Ņemt vērā darba uzdevumu, piegulšanu un galvenā apģērba redzamību",
+      "Pievienot pēc iespējas vairāk spilgtu aksesuāru",
+      "Izvēlēties tikai visdārgākās lietas"
+    ],
+    [
+      4,
+      "Kā izveidot monohromu tērpu, saglabājot vizuālu daudzveidību?",
+      "Izmantot vienu krāsas toni ar dažādām gaišuma pakāpēm un tekstūrām",
+      "Izmantot trīs vienādā attālumā izvietotus toņus krāsu aplī",
+      "Kombinēt tikai komplementāras krāsas"
+    ],
+    [
+      4,
+      "Kur visdrošāk pārbaudīt apģērba šķiedru sastāvu?",
+      "Apģērba šķiedru sastāva etiķetē",
+      "Pēc cenas un veikala nosaukuma",
+      "Pēc auduma spīduma pakāpes"
+    ],
+    [
+      4,
+      "Smalks atkārtojošs raksts pārbaudes foto rada muarē efektu. Kā rīkoties?",
+      "Saskaņot ar fotogrāfu apstākļu maiņu un pārbaudīt jaunu kadru",
+      "Turpināt fotografēšanu, nepārbaudot rezultātu",
+      "Samitrināt audumu, lai novērstu efektu"
+    ],
+    [
+      4,
+      "Kā izvēlēties rotaslietas kleitas reklāmai, ja galvenais objekts ir kleita?",
+      "Izvēlēties rotaslietas atbilstoši uzdevumam un pārliecināties, ka tās neaizsedz detaļas",
+      "Izvēlēties lielāko rotu neatkarīgi no uzdevuma",
+      "Uzvilkt visas pieejamās rotaslietas"
+    ],
+    [
+      5,
+      "Kā sagatavot ādu pirms svarīgas fotosesijas?",
+      "Lietot pazīstamu, saudzīgu tīrīšanas līdzekli un piemērotus ādas kopšanas līdzekļus",
+      "Vienlaikus izmēģināt vairākus jaunus aktīvos līdzekļus",
+      "Vienmēr veikt intensīvu pīlingu"
+    ],
+    [
+      5,
+      "Kā vizāžists var drošāk lietot kopīgu skropstu tušu?",
+      "Izmantot jaunu vienreizlietojamu aplikatoru, atkārtoti neiemērcot izmantoto aplikatoru",
+      "Izmantot vienu aplikatoru visai komandai",
+      "Pēc noslaucīšanas ar salveti ievietot izmantoto aplikatoru atpakaļ"
+    ],
+    [
+      5,
+      "Tonālā krēma tonis ievērojami atšķiras no kakla ādas toņa. Kā rīkoties?",
+      "Pārbaudīt toni piemērotā apgaismojumā un izlīdzināt vai koriģēt pāreju",
+      "Uzklāt biezāku tā paša toņa kārtu",
+      "Ignorēt kaklu, ja tiek fotografēts tikai portrets"
+    ],
+    [
+      5,
+      "Kā noteikt modes skates grima intensitāti?",
+      "Ņemt vērā apgaismojumu, koncepciju un pārbaudes kadru",
+      "Vienmēr uzklāt pēc iespējas biezāku kārtu",
+      "Izmantot vienu shēmu visām sejām un skatēm"
+    ],
+    [
+      6,
+      "Ilgstošā fotosesijā ārā gaidāma spoža saule. Kā sagatavoties?",
+      "Ieplānot ēnu, aizsargapģērbu, saules aizsarglīdzekli ar SPF 30+ un atkārtotu uzklāšanu saskaņā ar norādījumiem",
+      "Uzklāt saules aizsarglīdzekli tikai vienreiz visai dienai",
+      "Izvairīties no pārtraukumiem ēnā"
+    ],
+    [
+      6,
+      "Stilists ierosina matu krāsošanu, kas nebija paredzēta darba uzdevumā. Kā rīkoties?",
+      "Iepriekš apspriest procedūru un brīvi izlemt, vai tai piekrist",
+      "Automātiski piekrist, jo darbs jau sācies",
+      "Atlikt sarunu līdz krāsošanas beigām"
+    ],
+    [
+      6,
+      "Kā sagatavoties ilgai darba dienai, stāvot kājās?",
+      "Ieplānot regulāras maltītes, ūdeni, atpūtu un ērtus apavus",
+      "Ierobežot dzeršanu, lai retāk atstātu uzņemšanas laukumu",
+      "Izlaist maltītes izskata dēļ"
+    ],
+    [
+      6,
+      "Kolēģis uzņemšanas laukumā vēlas lietot jūsu personīgo ķemmi. Kā ievērot higiēnu?",
+      "Nedalīties ar to bez pienācīgas tīrīšanas un piedāvāt tīru piederumu",
+      "Iedot ķemmi bez tīrīšanas",
+      "Notīrīt tikai pēc tam, kad to lietojusi visa komanda"
+    ],
+    [
+      7,
+      "Darba grafikā norādīts, ka modelim jāierodas pirms fotografēšanas sākuma. Kāpēc?",
+      "Plānotajai sagatavošanai, pielaikošanai vai grimam",
+      "Tāpēc, ka ierašanās laiks vienmēr nozīmē maiņas beigas",
+      "Tāpēc, ka modelim jāsāk filmēties bez norādījumiem"
+    ],
+    [
+      7,
+      "Divos video dubļos modelis paņem produktu ar atšķirīgām rokām. Kāda ir problēma?",
+      "Montāžā var tikt traucēta kadru nepārtrauktība",
+      "Kadrs automātiski kļūst izplūdis",
+      "Apgaismojums automātiski mainās"
+    ],
+    [
+      7,
+      "Partneris nepiekrīt kadrā paredzētajam pieskārienam. Kā rīkoties?",
+      "Vienoties par ainas variantu bez fiziska kontakta",
+      "Izpildīt darbību, jo režisors to apstiprinājis",
+      "Sākt dubli un piekrišanu apspriest pēc tam"
+    ],
+    [
+      7,
+      "Uzņemot ārpus studijas, maršrutā atklāj bīstamu aprīkojumu. Kā rīkoties?",
+      "Apstāties, informēt atbildīgo personu un saskaņot drošu maršrutu",
+      "Patstāvīgi pārvietot nepazīstamu aprīkojumu",
+      "Ātrāk šķērsot bīstamo posmu"
+    ],
+    [
+      8,
+      "Kādas fotogrāfijas vislabāk piemērotas modeļa digitālajiem testa foto?",
+      "Aktuāli, dabiski attēli bez izskatu mainošiem filtriem",
+      "Stipri retušēti attēli ar efektiem",
+      "Tikai senas modes redakciju fotogrāfijas"
+    ],
+    [
+      8,
+      "Kādu informāciju drīkst iekļaut publiskā modeļa vizītkartē (comp card)?",
+      "Profesionālo vārdu, aktuālus materiālus un apstiprinātu profesionālo kontaktinformāciju",
+      "Mājas adresi un pases skenējumu",
+      "Portfolio piekļuves paroles"
+    ],
+    [
+      8,
+      "Kas jāpārbauda pirms pašfilmēta atlases video nosūtīšanas?",
+      "Atbilstība norādījumiem, kadrējums, skaņa un faila formāts",
+      "Pēc iespējas lielāks efektu skaits",
+      "Visu dubļu publiska pieejamība"
+    ],
+    [
+      8,
+      "Nepazīstams aģents sola garantētu līgumu pēc tūlītēja naudas pārskaitījuma. Kā rīkoties?",
+      "Nemaksāt spiediena ietekmē un neatkarīgi pārbaudīt organizāciju",
+      "Pārskaitīt naudu, kamēr piedāvājums ir spēkā",
+      "Nosūtīt bankas kodu apstiprināšanai"
+    ],
+    [
+      9,
+      "Saprotat, ka kavēsiet pielaikošanu. Kāda ir profesionāla rīcība?",
+      "Iepriekš informēt atbildīgo personu un norādīt reālistisku ierašanās laiku",
+      "Ziņot tikai pēc pielaikošanas",
+      "Nosūtīt ziņu, nepieminot iespējamo kavēšanos"
+    ],
+    [
+      9,
+      "Fotogrāfs un dizainers sniedz pretrunīgus norādījumus. Kā labāk rīkoties?",
+      "Lūgt atbildīgajai personai saskaņot vienotu risinājumu",
+      "Vienlaikus izpildīt abus nesaderīgos uzdevumus",
+      "Pēc savas iniciatīvas pārtraukt saziņu ar visu komandu"
+    ],
+    [
+      9,
+      "Starptautiskā prezentācijā nezināt, kādu sasveicināšanos cilvēks dod priekšroku. Kā sākt?",
+      "Ar neitrālu, pieklājīgu sveicienu",
+      "Ar obligātu fizisku kontaktu",
+      "Ar joku par cilvēka izcelsmi"
+    ],
+    [
+      9,
+      "Vai drīkst nekavējoties publicēt jaunās kolekcijas aizkulišu foto?",
+      "Tikai pēc atļauju un publicēšanas laika pārbaudes",
+      "Jā, ja foto uzņemts ar paša tālruni",
+      "Jā, ja neatzīmē dizaineru"
+    ],
+    [
+      10,
+      "Honorārs ir 500, komisija ir 20% no šīs summas, bet neatlīdzināmie izdevumi ir 30. Cik paliek pirms nodokļiem?",
+      "370",
+      "400",
+      "470"
+    ],
+    [
+      10,
+      "Līgumā nav norādīts reklāmas attēla izmantošanas termiņš. Kā rīkoties?",
+      "Precizēt termiņu un vienoties par to pirms parakstīšanas",
+      "Pieņemt, ka termiņš automātiski ir viens mēnesis",
+      "Pieņemt, ka pasūtītājs attēlu vispār nedrīkst izmantot"
+    ],
+    [
+      10,
+      "Vai piekrišana parastai fotosesijai ietver digitālas kopijas izveidošanu?",
+      "Ne automātiski: šādas izmantošanas nolūki un nosacījumi jāprecizē atsevišķi",
+      "Vienmēr, ja fotogrāfija ir digitāla",
+      "Vienmēr, ja pasūtītājs par darbu ir samaksājis"
+    ],
+    [
+      10,
+      "Kas jāņem vērā, strādājot ar nepilngadīgu modeli?",
+      "Vietējās tiesību aktu prasības, likumiskā pārstāvja iesaiste un pastiprināti aizsardzības pasākumi",
+      "Tikai fotogrāfa piekrišana",
+      "Tikai modeļu aģentūras piekrišana"
+    ],
+    [
+      11,
+      "Pielaikošanas laikā garā apakšmala aizķeras aiz apaviem. Kā rīkoties?",
+      "Informēt ģērbēju un vienoties par drošu pielāgojumu",
+      "Pašam nogriezt paraugtērpu",
+      "Pārbaudīt problēmu tikai publiskās skates laikā"
+    ],
+    [
+      11,
+      "Kā organizēt ātru tērpa maiņu bez nevajadzīga riska?",
+      "Iepriekš izkārtot tērpus un pirms uznākšanas pārbaudīt aizdares",
+      "Aizstāt sagatavošanos ar maksimālu ātrumu",
+      "Izlaist apavu un aksesuāru pārbaudi"
+    ],
+    [
+      11,
+      "Nokavējāt koordinatora signālu uznākšanai. Kā rīkoties?",
+      "Palikt drošā zonā un precizēt turpmāko rīcību",
+      "Izskriet un panākt grupu",
+      "Pēc savas iniciatīvas sākt jaunu gājienu"
+    ],
+    [
+      11,
+      "Vai uzreiz pēc pēdējā uznāciena drīkst atstāt norises vietu?",
+      "Vispirms apstiprināt darba beigas un atdot norunātās mantas",
+      "Jā, pat ja vēl mugurā pasūtītāja apģērbs",
+      "Jā, ja nav saņemti norādījumi par atdošanu"
+    ],
+    [
+      12,
+      "Kā vērtēt pilna modes mēles gājiena mācību mēģinājumu?",
+      "Pēc stabilitātes, maršruta atkārtojamības un atbilstības uzdevumam",
+      "Pēc dalībnieka ķermeņa svara",
+      "Pēc ātruma neatkarīgi no tehnikas"
+    ],
+    [
+      12,
+      "Mācību portfolio trūkst praktiska foto. Kā fiksēt rezultātu?",
+      "Godīgi norādīt, ka prasme nav novērtēta, un ieplānot vingrināšanos",
+      "Atzīmēt prasmi kā pilnībā apstiprinātu",
+      "Bez atļaujas izmantot cita cilvēka foto"
+    ],
+    [
+      12,
+      "Kā pārbaudīt noslēguma tēla kvalitāti?",
+      "Pēc piegulšanas, detaļu saskaņotības, komforta un atbilstības uzdevumam",
+      "Pēc nopirkto lietu skaita",
+      "Pēc līdzības citam modelim"
+    ],
+    [
+      12,
+      "Ko apliecina šīs tiešsaistes akadēmijas sertifikāts?",
+      "Mācību kursa pabeigšanu un paredzētās zināšanu pārbaudes nokārtošanu",
+      "Valsts atzītu profesionālo kvalifikāciju",
+      "Garantētu nodarbinātību modeļu aģentūrā"
+    ],
+    [
+      1,
+      "Pēc apstāšanās uz modes mēles jāieņem poza. Kā saglabāt stabilitāti?",
+      "Vienmērīgi pārnest svaru uz stabilu atbalstu, nefiksējot ceļgalus",
+      "Strauji apstāties un aizturēt elpu",
+      "Vizuāla efekta dēļ ieņemt sāpīgi izliektu pozu"
+    ],
+    [
+      10,
+      "Uzņemšanas laikā tiek piedāvāta darbība ārpus saskaņotajiem nosacījumiem. Kā rīkoties?",
+      "Apstāties, precizēt jaunos nosacījumus un brīvi izlemt, vai piekrist",
+      "Turpināt, uzskatot iepriekšējo piekrišanu par vispārēju",
+      "Piekrist, lai izvairītos no sarunas ar komandu"
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Kamera, leņķis un attālums",
+      "Kameras leņķis nosaka, kuras sejas un apģērba virsmas ir redzamas, bet attālums ietekmē perspektīvu. Fotografējot ļoti tuvu, deguns un tuvākās ķermeņa daļas var šķist lielākas. Neitrālam portretam sāciet ar kameru aptuveni acu augstumā un pietiekamā attālumā; kadrējumu pielāgojiet pēc attāluma izvēles. Augstus un zemus leņķus izmantojiet apzināti atbilstoši uzdevumam, nevis kā universālu izskata maiņas metodi.",
+      "Novietojiet tālruni uz stabila balsta. Uzņemiet trīs portretus ar vienādu izteiksmi: acu augstumā, nedaudz augstāk un zemāk. Salīdziniet divus kameras attālumus, nevērtējot izskatu kā labu vai sliktu. Atzīmējiet perspektīvas un apģērba redzamības izmaiņas.",
+      "Kas galvenokārt maina sejas perspektīvu?",
+      [
+        "Attālums starp kameru un modeli",
+        "Fona krāsa",
+        "Faila nosaukums"
+      ],
+      0
+    ],
+    [
+      "Pamatpozas pilnā augumā",
+      "Sāciet ar stabilu stāju, nenofiksētiem ceļgaliem un brīvu elpošanu. Pārnesiet daļu svara uz vienu kāju, otru atstājot brīvu nelielam solim vai dabiskam pagriezienam. Ķermeņa augšdaļas novietojums atkarīgs no apģērba: pretskats parāda simetriju, bet trīs ceturtdaļu pagrieziens atklāj apjomu. Neieņemiet sāpīgas pozas fotogrāfijas dēļ.",
+      "Uzņemiet trīs foto pilnā augumā: pretskatā, ar ķermeņa augšdaļu pagrieztu trīs ceturtdaļās un ar nelielu soli uz priekšu. Salīdziniet apģērba silueta redzamību un līdzsvaru.",
+      "Kā izvēlēties pozu apģērbu katalogam?",
+      [
+        "Vienmēr izliekt muguru pēc iespējas vairāk",
+        "Ņemt vērā apģērba redzamību, uzdevumu un stabilitāti",
+        "Vienmēr stāvēt uz vienas kājas"
+      ],
+      1
+    ],
+    [
+      "Rokas, plaukstas un mijiedarbība ar apģērbu",
+      "Rokām jāpapildina kompozīcija: viegli pieskarieties kabatai, atlokam vai jostai vai ļaujiet rokām dabiski atrasties gar sāniem. Izvairieties no ādas saspiešanas, pārmērīga pirkstu sasprindzinājuma un svarīgu apģērba detaļu aizsegšanas. Saskaņojiet roku novietojumu ar fotogrāfu un stilistu; nevelciet smalku audumu bez atļaujas.",
+      "Vienā pozā izmēģiniet trīs roku novietojumus: brīvi gar sāniem, viegli pieskaroties atlokam un ar vienu roku pie kabatas. Salīdziniet aksesuāru, roku un būtisko apģērba detaļu redzamību.",
+      "Kas jāpārbauda, pozējot ar rokām?",
+      [
+        "Tikai kadrā redzamo pirkstu skaits",
+        "Vai rokas vienmēr pilnīgi paslēptas",
+        "Vai rokas ir atslābinātas un neaizsedz svarīgas detaļas"
+      ],
+      2
+    ],
+    [
+      "Galvas, kakla un zoda novietojums",
+      "Turiet kaklu ērtā stāvoklī. Neliela galvas leņķa maiņa ietekmē žokļa līniju un gaismas sadalījumu. Vispirms skatieties pret kameru, tad nedaudz pagriezieties pret gaismas avotu. Pārmērīgi neizstiepiet kaklu un ilgstoši neatlieciet galvu. Ņemiet vērā apkakli, rotaslietas un kadra noskaņu.",
+      "Uzņemiet piecus portretus: taisni, nedaudz pa labi, nedaudz pa kreisi, ar zodu nedaudz augstāk un zemāk. Salīdziniet gaismu un apkakles redzamību; izslēdziet pozas, kas rada diskomfortu.",
+      "Kā droši mainīt galvas stāvokli?",
+      [
+        "Ar nelielām, ērtām kustībām bez sasprindzinājuma",
+        "Strauji atliecot galvu atpakaļ",
+        "Izstiepjot kaklu pēc iespējas tālāk"
+      ],
+      0
+    ],
+    [
+      "Skatiens un acu virziens",
+      "Skatienu var vērst tieši objektīvā, uz izvēlētu punktu ārpus kadra vai uz priekšmetu, ar kuru mijiedarbojaties. Tiešs acu kontakts veido saikni ar skatītāju, bet skatiens sāņus var palīdzēt stāstīt stāstu. Pirms uzņemšanas saskaņojiet skatiena punktu; neskatieties tieši spēcīgā gaismas avotā un atpūtieties, ja acis nogurst.",
+      "Izvēlieties trīs punktus: objektīvu, priekšmetu tā tuvumā un punktu sānos. Uzņemiet trīs attēlus vienā pozā, mainot tikai skatienu. Aprakstiet katra noskaņu.",
+      "Kā izvēlēties skatiena virzienu?",
+      [
+        "Vienmēr skatīties objektīvā",
+        "Atbilstoši kadra uzdevumam un fotogrāfa norādījumiem",
+        "Vienmēr skatīties tieši lampā"
+      ],
+      1
+    ],
+    [
+      "Mīmika un emocionāli tēli",
+      "Neitrāla izteiksme sākas ar atslābinātu žokli un pieri. Smaidam izmantojiet dabisku emocionālu impulsu, neturot smaidu līdz nogurumam. Modes redakciju fotogrāfijās var būt vajadzīgs miers, apņēmība, prieks vai pārdomas. Starp izteiksmēm pārejiet pakāpeniski un nepārspīlējiet, ja vien to neprasa mākslinieciskais uzdevums.",
+      "Uzņemiet četrus portretus: neitrālu, ar vieglu smaidu, pārliecinošu un domīgu. Starp kadriem atslābiniet seju. Katram izvēlieties noskaņu raksturojošu parakstu.",
+      "Kā pāriet no vienas sejas izteiksmes uz citu?",
+      [
+        "Spēcīgi sasprindzinot sejas muskuļus",
+        "Nekad neatslābinoties starp kadriem",
+        "Pakāpeniski, atslābinoties starp dubļiem"
+      ],
+      2
+    ],
+    [
+      "Sēdus pozas un atbalsta priekšmeti",
+      "Pārliecinieties, ka krēsls, sols vai cits priekšmets ir stabils un paredzēts svara noturēšanai. Apsēdieties kontrolēti, atbalstiet pēdas un saglabājiet ērtu muguras stāvokli. Mainiet ķermeņa augšdaļas pagriezienu un roku novietojumu, pārbaudot krokas un apģērba redzamību. Neatbalstieties pret trauslām dekorācijām un nekāpiet uz mēbelēm bez atļaujas.",
+      "Uz stabila krēsla izmēģiniet trīs variantus: taisni, nedaudz pagriežoties un ar apakšdelmu uz augšstilba. Pārbaudiet, kā kāju un roku stāvoklis ietekmē apģērba redzamību.",
+      "Kas jādara pirms rekvizīta izmantošanas?",
+      [
+        "Pārbaudīt stabilitāti un saskaņot izmantošanu",
+        "Uzkāpt uz tā iespaidīgas pozas dēļ",
+        "Pieņemt, ka katrs priekšmets ir drošs"
+      ],
+      0
+    ],
+    [
+      "Dinamiskā pozēšana",
+      "Dinamisku attēlu var iegūt ar nelielu soli, vienmērīgu pagriezienu, rokas vai auduma kustību. Saskaņojiet uzņemšanas brīdi un kustību robežas. Sāciet lēni; neskrieniet uz slidenas grīdas un neleciet bez sagatavošanās. Atkārtojama kustība palīdz fotogrāfam uztvert vajadzīgo brīdi.",
+      "Brīvā vietā speriet piecus lēnus soļus, apstājoties vienā punktā. Uzņemiet īsu video vai attēlu sēriju. Nosakiet posmu, kurā apģērbs ir vislabāk redzams un kustība joprojām kontrolēta.",
+      "Kas palīdz iegūt atkārtojamu dinamisku kadru?",
+      [
+        "Neparedzamas, straujas kustības",
+        "Saskaņots maršruts un kontrolēts temps",
+        "Kustēšanās, neņemot vērā telpu"
+      ],
+      1
+    ],
+    [
+      "Apgaismojums, ēnas un apģērba demonstrēšana",
+      "Maiga, izkliedēta gaisma mazina asas ēnas, bet virzīta gaisma izceļ formu un tekstūru. Ķermeņa vai sejas pagriešana attiecībā pret gaismu var atklāt vai paslēpt apģērba detaļu. Pārrunājiet vēlamo efektu ar fotogrāfu; patstāvīgi neregulējiet aprīkojumu. Uzmanieties no kabeļiem, statīviem un karsta aprīkojuma.",
+      "Izkliedētā dienasgaismā pie loga uzņemiet trīs foto: pret logu, sāniski un leņķī. Salīdziniet ēnas un auduma redzamību. Neskatieties tieši saulē.",
+      "Kas nosaka modeļa stāvokli attiecībā pret gaismu?",
+      [
+        "Tikai apavu krāsa",
+        "Noteikums vienmēr novērsties no loga",
+        "Uzņemšanas uzdevums, ēnas un detaļu redzamība"
+      ],
+      2
+    ],
+    [
+      "Izmēģinājuma fotosesija un profesionāla atgriezeniskā saite",
+      "Pirms uzņemšanas saskaņojiet attēlu nolūku, apģērbu, pieļaujamās pozas, publicēšanu un mijiedarbības robežas. Mainiet vienu pozas detaļu reizē, lai varētu salīdzināt rezultātus. Pēc tam vērtējiet tehniskos kritērijus: asumu, kompozīciju, atbilstību uzdevumam, apģērba redzamību un kustību dabiskumu. Atsakieties no uzdevumiem, kas pārkāpj saskaņotās robežas.",
+      "Sagatavojiet sešu attēlu minisēriju: portretu, trīs ceturtdaļu skatu, pilnu augumu, sēdus pozu, dinamisku kadru un apģērba detaļu. Izvēlieties trīs pēc tehniskajiem kritērijiem un pierakstiet divus konkrētus nākamā treniņa mērķus. Nepublicējiet citu cilvēku attēlus bez piekrišanas.",
+      "Kas ir konstruktīva atgriezeniskā saite?",
+      [
+        "Konkrētas piezīmes par pozu, apgaismojumu un uzdevumu",
+        "Aizskaroši spriedumi par ķermeni",
+        "Prasība pārkāpt saskaņotās robežas"
+      ],
+      0
+    ]
+  ],
+  "styleLessons": [
+    [
+      "Personīgais stils un tērpa nolūks",
+      "Stils ir izvēļu sistēma, nevis pienākums sekot tendencēm. Sāciet ar nolūku: ikdienas apģērbs, atlase, lietišķa tikšanās, modes skate vai svinības. Ņemiet vērā ģērbšanās kodu, klimatu, kustības, personīgās vēlmes un budžetu. Modeļa darbā priekšroka ir saskaņotajai radošajai koncepcijai, taču tā neatceļ drošību un personīgās robežas.",
+      "Izvēlieties trīs situācijas: atlasi, tikšanos ar klientu un vakara pasākumu. Katrai uzskaitiet apģērba, apavu un komforta prasības un divus piemērotus komplektus no jau pieejamām lietām.",
+      "Ar ko sākas tērpa izvēle?",
+      [
+        "Ar nolūka un apstākļu noteikšanu",
+        "Ar dārgākā zīmola iegādi",
+        "Ar jebkura moderna tēla kopēšanu"
+      ],
+      0
+    ],
+    [
+      "Apģērba piegulšana un izmēri",
+      "Laba piegulšana nozīmē, ka piegriezums atbilst ķermenim un apģērba nolūkam. Veiciet mērījumus ar elastīgu mērlenti, to nesavelkot, un izmantojiet konkrētā ražotāja izmēru tabulu. Pārbaudiet plecu šuves, kustību brīvību krūšu un gurnu zonā, jostasvietu un piedurkņu garumu. Dažādu zīmolu izmēri nav līdzvērtīgi; izvēlieties pēc piegulšanas, nevis etiķetes skaitļa.",
+      "Virs plāna apģērba izmēriet piedurknes garumu, krūšu, vidukļa un gurnu apkārtmēru vai izmantojiet labi pieguloša apģērba mērījumus. Salīdziniet tos ar viena zīmola tabulu. Pārbaudiet, vai varat ērti sēdēt, pacelt rokas un staigāt.",
+      "Kas ir svarīgākais izmēra izvēlē?",
+      [
+        "Vienmēr izvēlēties mazāku izmēru",
+        "Piegulšana, kustību brīvība un ražotāja izmēru tabula",
+        "Izmantot cita zīmola izmēru bez pielaikošanas"
+      ],
+      1
+    ],
+    [
+      "Siluets un vizuālās proporcijas",
+      "Siluets ir tērpa ārējā kontūra. Taisns, piegulošs, apjomīgs un A veida piegriezums rada atšķirīgu iespaidu. Virsdrēbju garums, vidukļa līnija, kabatu izvietojums un kontrastējošās robežas maina uztvertās tērpa proporcijas. Nav obligāta ideāla ķermeņa tipa: izvēlieties uzdevumam piemērotu efektu, nevērtējot cilvēka vērtību pēc ķermeņa uzbūves.",
+      "Salīdziniet divus tērpus ar dažādu ārējās kārtas garumu un vidukļa līnijas novietojumu. Fotografējiet vienādā attālumā. Aprakstiet kontūras izmaiņas, neizsakot spriedumus par ķermeni.",
+      "Kas ir siluets?",
+      [
+        "Apģērba izmēra nosaukums",
+        "Auduma cena",
+        "Tērpa ārējā kontūra"
+      ],
+      2
+    ],
+    [
+      "Garderobes pamatelementi un kapsulas garderobe",
+      "Kapsulas garderobe ir savstarpēji saderīgu apģērbu kopums konkrētām vajadzībām. Sāciet ar neitrālām vai iecienītām saderīgām krāsām, piemērotiem augšdaļas un apakšdaļas apģērbiem, vienu papildu kārtu un ērtiem apaviem. Lietu skaits atkarīgs no dzīvesveida, sezonas un veļas mazgāšanas iespējām. Nav jāpērk viss no jauna: vispirms pārskatiet esošo garderobi.",
+      "No esošajiem apģērbiem izvēlieties divas apakšdaļas, trīs augšdaļas un vienu papildu kārtu. Izveidojiet vismaz piecus patiešām valkājamus komplektus un atzīmējiet, kā īsti trūkst.",
+      "Kāds ir kapsulas garderobes nolūks?",
+      [
+        "Veidot saderīgus tērpus vajadzīgajām situācijām",
+        "Pirkt vienādas lietas no viena zīmola",
+        "Izslēgt visas spilgtās krāsas"
+      ],
+      0
+    ],
+    [
+      "Ikdienas stils un smart casual",
+      "Casual apģērbs ir brīvs un neformāls, savukārt smart casual apvieno komfortu ar koptu, pārdomātu izskatu. Piemēri ir tīras bikses vai piemēroti džinsi, krekls, trikotāža, žakete un pasākumam atbilstoši apavi. Konkrētie standarti atkarīgi no organizatora un kultūras; šaubu gadījumā iepriekš precizējiet gaidas. Pievērsiet uzmanību auduma, apavu un aizdaru stāvoklim.",
+      "Izveidojiet casual tērpu un pārveidojiet to par smart casual, nomainot vienu vai divus elementus. Paskaidrojiet, kā un kāpēc mainījusies formalitātes pakāpe.",
+      "Kas raksturo smart casual?",
+      [
+        "Obligāts smokings",
+        "Brīva komforta apvienojums ar koptu, atbilstošu izskatu",
+        "Pilnīgs noteikumu trūkums"
+      ],
+      1
+    ],
+    [
+      "Lietišķais un formālais ģērbšanās kods",
+      "Business formal parasti prasa strukturētāku, saskaņotāku tērpu nekā business casual. Black tie un white tie apzīmē atšķirīgas vakara formalitātes pakāpes, nevis vienkārši melnu vai baltu apģērbu. Vienmēr izlasiet ielūgumu un precizējiet saimnieka prasības. Ņemiet vērā kultūras normas un līdzvērtīgas alternatīvas, neuzspiežot dzimumu stereotipus.",
+      "Apskatiet trīs izdomātus ielūgumus: business casual, business formal un black tie. Aprakstiet piemērotu tērpu, apavus un vienu jautājumu organizatoram, kas palīdzētu izvairīties no kļūdas.",
+      "Kur pārbaudīt formālā apģērba prasības?",
+      [
+        "Tikai sociālajos tīklos",
+        "Pēc pasākuma logotipa krāsas",
+        "Ielūgumā un pie organizatora"
+      ],
+      2
+    ],
+    [
+      "Apģērba kārtas un sezonalitāte",
+      "Apģērba kārtas palīdz pielāgoties temperatūrai un mainīt siluetu. Pamata kārta nodrošina komfortu, vidējā var saglabāt siltumu, bet ārējā pēc vajadzības aizsargā no vēja un nokrišņiem. Pārbaudiet, vai kārtas neierobežo kustības un nerada nevēlamas krokas. Karstā laikā izvēlieties piemērotus vieglus materiālus un nepieļaujiet pārkaršanu izskata dēļ.",
+      "Izveidojiet tērpu vēsam rītam un siltākai dienai. Iekļaujiet noņemamu kārtu un pārbaudiet kustību brīvību katrā variantā.",
+      "Kāds ir sezonālās kārtošanas galvenais nolūks?",
+      [
+        "Pielāgoties apstākļiem un saglabāt komfortu",
+        "Vienmēr valkāt trīs biezas kārtas",
+        "Noslēpt jebkuru ķermeņa formu"
+      ],
+      0
+    ],
+    [
+      "Apavi un to saskaņošana ar tērpu",
+      "Apaviem jāatbilst aktivitātei, virsmai, ģērbšanās kodam un pēdas formai. Ilgi stāvot vai staigājot, svarīga stabilitāte un komforts; fotosesijā saskaņojiet vizuālo efektu ar stilistu. Pārbaudiet zoles, aizdares un iespējamās berzes vietas. Necietiet sāpes tērpa dēļ un uz ilgām skatēm ņemiet maiņas apavus.",
+      "Izvēlieties apavus pastaigu maršrutam, lietišķam pasākumam un studijas fotosesijai. Katram variantam pārbaudiet stabilitāti, saskaņu ar tērpu un piemērotību apstākļiem.",
+      "Kā izvēlēties apavus ilgam pasākumam?",
+      [
+        "Tikai pēc papēža augstuma",
+        "Pēc komforta, stabilitātes un pasākuma prasībām",
+        "Pēc cita cilvēka apavu izmēra"
+      ],
+      1
+    ],
+    [
+      "Pielaikošana, sagatavošana un apģērba kopšana",
+      "Pielaikojiet visu tērpu ar paredzētajiem apaviem un piemērotām apakškārtām. Pārbaudiet piegulšanu kustībā, necaurspīdīgumu attiecīgajā apgaismojumā, šuvju stāvokli, traipus un aizdares. Pirms kopšanas izlasiet etiķeti; neizmantojiet vienu universālu mazgāšanas vai gludināšanas temperatūru visiem audumiem. Citu cilvēku apģērbus un dizaineru paraugus pārveidojiet tikai ar atbildīgās personas atļauju.",
+      "Sagatavojiet vienu tērpu fotosesijai: apskatiet šuves, pārbaudiet kustības, notīriet apavus, izlasiet kopšanas etiķeti un izveidojiet rezerves piederumu sarakstu.",
+      "Kas jādara pirms nepazīstama auduma gludināšanas?",
+      [
+        "Vienmēr izmantot augstāko temperatūru",
+        "Ignorēt etiķetes simbolus",
+        "Pārbaudīt kopšanas norādījumus un piemērotu režīmu"
+      ],
+      2
+    ],
+    [
+      "Pilnīga tērpa veidošana un rezultāta vērtēšana",
+      "Veidojiet tērpu no nolūka līdz detaļām: paredzētā izmantošana, siluets, piegulšana, krāsa, apavi, aksesuāri un praktiskums. Viens izteiksmīgs akcents bieži palīdz saglabāt vizuālu skaidrību, taču nav obligāts. Modelim jāizceļ klienta apģērbs, nevis jāaizēno tas ar nesaistītām detaļām. Atgriezenisko saiti balstiet tērpa atbilstībā uzdevumam, nevis cilvēka izskatā.",
+      "Izveidojiet divus tēlus: neitrālu atlasei un izteiksmīgu modes redakcijas fotosesijai. Katram paskaidrojiet piecas izvēles un pārbaudiet piegulšanu, kustību brīvību un atbilstību uzdevumam. Pierakstiet vienu uzlabojumu.",
+      "Pēc kādiem kritērijiem vērtē gatavu profesionālu tērpu?",
+      [
+        "Atbilstības uzdevumam, piegulšanas un detaļu saskaņas",
+        "Tikai apģērba cenas",
+        "Cilvēka svara"
+      ],
+      0
+    ]
+  ],
+  "colorLessons": [
+    [
+      "Krāsu pamati: tonis, gaišums un piesātinājums",
+      "Krāsu raksturo tonis (piemēram, zils), gaišums (cik gaiša vai tumša tā ir) un piesātinājums (krāsas intensitāte). Apģērbā šīs īpašības mijiedarbojas. Divi zili apģērbi var atšķirties pēc gaišuma un piesātinājuma, radot ievērojamu kontrastu. Sāciet ar galveno apģērbu vai fotosesijas uzdevumu; pārējām krāsām jāpapildina iecerētais efekts. Apgaismojums, tekstūra un kamera maina krāsas uztveri.",
+      "Izvēlieties trīs lietas vienā tonī ar atšķirīgu gaišumu vai piesātinājumu. Izlieciet tās izkliedētā dienasgaismā un aprakstiet atšķirības. Tad salīdziniet mākslīgā apgaismojumā.",
+      "Ko raksturo krāsas piesātinājums?",
+      [
+        "Toņa intensitāti",
+        "Apģērba izmēru",
+        "Mazgāšanas temperatūru"
+      ],
+      0
+    ],
+    [
+      "Krāsu aplis un harmoniskas kombinācijas",
+      "Krāsu aplis palīdz plānot toņu attiecības. Tradicionālā mākslas mācību modelī blakus esošās krāsas sauc par radniecīgām, pretējās par komplementārām, bet trīs aptuveni vienādā attālumā esošas krāsas veido triādi. Piemēram, zils un zaļš veido radniecīgu paleti, zils un oranžs — kontrastu. Toņu izvietojums dažādos krāsu modeļos atšķiras, tāpēc vērtējiet reālus paraugus. Harmoniju ietekmē arī katras krāsas laukuma proporcija, gaišums, piesātinājums un radošais nolūks.",
+      "Ar apģērbiem vai krāsu kartītēm izveidojiet trīs paletes: radniecīgu, kontrastējošu un triādes. Katrā izvēlieties dominējošo krāsu un akcentu. Salīdziniet, kura piemērota atturīgam kataloga uzdevumam un kura izteiksmīgai fotosesijai.",
+      "Kā sauc krāsu aplī blakus esošās krāsas?",
+      [
+        "Ahromatiskas neatkarīgi no toņa",
+        "Radniecīgas",
+        "Obligāti komplementāras"
+      ],
+      1
+    ],
+    [
+      "Neitrālas paletes un monohromi tērpi",
+      "Balta, pelēka un melna ir ahromatiskas krāsas; bēšu, tumši zilu un dažus brūnos toņus bieži izmanto kā praktiskas neitrālās krāsas. Monohroms tērps veidots ap vienu toni ar gaišuma un piesātinājuma variācijām. Atšķirīgas tekstūras palīdz nošķirt kārtas. Tīri balti un ļoti tumši materiāli neatbilstošā ekspozīcijā fotogrāfijās var zaudēt detaļas, tādēļ pārbaudiet rezultātu ar fotogrāfu.",
+      "No pieejamām lietām izveidojiet neitrālu un atsevišķu monohromu tērpu. Nofotografējiet vienādā apgaismojumā un pārbaudiet, vai atšķiramas kārtas, šuves un būtiskās detaļas.",
+      "Uz kā balstās monohroms tērps?",
+      [
+        "Uz obligātu trīs kontrastējošu krāsu kombināciju",
+        "Tikai uz baltu apģērbu",
+        "Uz vienu toni ar pieļaujamām variācijām"
+      ],
+      2
+    ],
+    [
+      "Krāsu akcenti un personīgās paletes",
+      "Akcents ir pamanāma detaļa, kas virza uzmanību: šalle, soma, apavi vai apģērba elements. Attiecība 60/30/10 var kalpot par orientieri dominējošajai, sekundārajai un akcenta krāsai, taču nav stingrs noteikums. Krāsa sejas tuvumā ietekmē vizuālo iespaidu atkarībā no apgaismojuma un grima. Salīdzināt audumus pie sejas ir lietderīgāk nekā kategoriski apgalvot, ka kāds tonis cilvēkam ir aizliegts. Izvēlieties paleti atbilstoši vēlmēm un uzdevumam, neuzskatot ādu vai izskatu par trūkumu.",
+      "Vienādā izkliedētā apgaismojumā izmēģiniet divus toņus pie sejas un pievienojiet vienu krāsu akcentu. Pārbaudiet, kurš variants labāk atspoguļo iecerēto noskaņu. Pierakstiet novērojumus, nevērtējot izskatu.",
+      "Kāpēc lieto krāsu akcentu?",
+      [
+        "Lai virzītu uzmanību un papildinātu tērpa koncepciju",
+        "Lai vienmēr paslēptu seju",
+        "Lai visi elementi būtu vienādi spilgti"
+      ],
+      0
+    ],
+    [
+      "Dabiskās šķiedras un audumu īpašības",
+      "Kokvilna parasti labi uzsūc mitrumu un piemērota daudziem ikdienas apģērbiem; linu bieži izvēlas siltam laikam, ņemot vērā tā burzīšanos. Vilnu izmanto dažādas siltumizolācijas apģērbiem, savukārt zīdam var būt raksturīgs spīdums un plūstošs kritums. Īpašības atkarīgas ne tikai no šķiedras, bet arī no pinuma, blīvuma, apdares un maisījuma sastāva. Nenosakiet sastāvu pēc izskata vai bīstamiem mājas testiem: izlasiet etiķeti.",
+      "Atrodiet trīs apģērbus ar dažādiem norādītiem šķiedru sastāviem. Salīdziniet blīvumu, lokanību, tekstūru un kopšanas norādījumus. Atzīmējiet katram piemēroto sezonu un fotosesijas veidu.",
+      "Kas jāpārbauda, lai noteiktu auduma sastāvu?",
+      [
+        "Tikai krāsa",
+        "Apģērba šķiedru sastāva etiķete",
+        "Auduma smarža aizdedzinot"
+      ],
+      1
+    ],
+    [
+      "Reģenerētās un sintētiskās šķiedras",
+      "Viskoze, modāls un liocels ir no pārstrādātas celulozes iegūtas šķiedras; poliesters, poliamīds un elastāns ir izplatītas sintētiskās šķiedras. Elastānu bieži pievieno elastībai, bet poliesters var palīdzēt saglabāt formu un ātri žūt, lai gan īpašības atkarīgas no auduma konstrukcijas. Jauktu šķiedru audumi apvieno dažādas īpašības. Neuzskatiet sintētiskus vai dabiskus materiālus automātiski par labākiem: vērtējiet komfortu, nolūku, izturību un kopšanas norādījumus.",
+      "Salīdziniet divu jauktu šķiedru apģērbu etiķetes. Saudzīgi pārbaudiet elastību, nebojājot audumu, un apsveriet piemērotību kustībām uz modes mēles. Nestiepiet dizaineru paraugus bez atļaujas.",
+      "Kāpēc bieži pievieno elastānu?",
+      [
+        "Lai garantētu ūdensnecaurlaidību",
+        "Lai audums vienmēr būtu smagāks",
+        "Lai palielinātu apģērba elastību"
+      ],
+      2
+    ],
+    [
+      "Tekstūra, auduma kritums un uzvedība kameras priekšā",
+      "Tekstūra ir uztveramā auduma virsma, bet kritums raksturo, kā audums sava svara ietekmē veido krokas. Matētas un spīdīgas virsmas atšķirīgi atstaro gaismu; blīvs audums var saglabāt formu, plūstošs — uzsvērt kustību. Smalki atkārtojošies raksti digitālās fotogrāfijās dažreiz rada muarē. Pārbaudiet audumu kustībā un izmēģinājuma kadrā, īpaši spēcīgā gaismā vai kontrastainu rakstu gadījumā. Nepakļaujiet materiālus mitrumam vai pārmērīgam karstumam bez saskaņošanas.",
+      "Izvēlieties matētu, spīdīgu un maigi krītošu apģērbu. Katru nofotografējiet vienādā apgaismojumā statiskā pozā un ar nelielu kustību. Salīdziniet atspīdumus, krokas un detaļu redzamību.",
+      "Kā atklāt nevēlamu atspīdumu vai muarē?",
+      [
+        "Uzņemt izmēģinājuma kadru fotosesijas apstākļos",
+        "Vērtēt tikai auduma cenu",
+        "Pārbaudīt tikai etiķetes izmēru"
+      ],
+      0
+    ],
+    [
+      "Rotaslietas un mēroga saskaņošana",
+      "Auskariem, gredzeniem, pulksteņiem, aprocēm un kaklarotām jāpapildina kompozīcija, netraucējot kustībām vai apģērba demonstrēšanai. Izvēlieties mērogu un novietojumu atbilstoši uzdevumam: liela rota var būt galvenais objekts, bet minimālistiska — papildināt tērpu. Pārbaudiet aizdares, saskari ar ādu un aizķeršanās risku. Ja rotas pieder klientam, saskaņojiet pielaikošanu, nostiprināšanu, uzskaiti un atdošanu. Noņemiet rotu, ja tā kairina ādu.",
+      "Izveidojiet divus viena tērpa variantus: ar vienu izteiksmīgu rotu un ar vairākām nelielām rotām. Pārbaudiet apkakles un aizdares redzamību un kustību brīvību; nosakiet, kurš variants piemērots apģērbu katalogam un kurš rotaslietu reklāmai.",
+      "Kas svarīgi jāpārbauda pirms rotaslietu valkāšanas uz modes mēles?",
+      [
+        "Tikai to cena",
+        "Aizdares, drošība un atbilstība uzdevumam",
+        "Vai visas rotas ir vienāda izmēra"
+      ],
+      1
+    ],
+    [
+      "Somas, jostas, šalles un galvassegas",
+      "Aksesuāri kalpo praktiskiem vai kompozicionāliem nolūkiem. Josta var izcelt vidukļa līniju, šalle pievienot krāsu un tekstūru, soma papildināt tērpa nolūku, bet galvassega noslēgt siluetu. Skates laikā aksesuāru novietojumam jāļauj skatītājiem saskatīt reklamēto priekšmetu, neierobežojot kustības. Nesavelciet jostas vai šalles līdz diskomfortam; pārbaudiet aizdares un saskaņojiet novietojumu ar stilistu.",
+      "Izvēlieties divus aksesuāru komplektus vienam tērpam: lietišķai tikšanās reizei un modes redakcijas fotosesijai. Veiciet izmēģinājuma gājienu un uzņemiet foto. Nosakiet, kuri aksesuāri patiešām atbilst nolūkam.",
+      "Kā novērtēt aksesuāra piemērotību?",
+      [
+        "Pēc logotipu skaita",
+        "Prasot, lai visi materiāli sakristu",
+        "Pēc funkcijas, drošības un atbilstības tērpam"
+      ],
+      2
+    ],
+    [
+      "Noslēguma stilizācija: palete, tekstūras un aksesuāri",
+      "Strādājiet secīgi: izlasiet uzdevumu, izvēlieties galveno apģērbu, nosakiet paleti, pārbaudiet materiālus, pievienojiet piemērotus aksesuārus un uzņemiet izmēģinājuma kadru. Ņemiet vērā pasākuma apstākļus, kultūras kontekstu, atļautās darbības un budžetu. Pirms skates pārbaudiet tērpa pilnīgumu un aizdares; pēc fotosesijas atdodiet citu mantas saskaņotā stāvoklī. Izvēles paskaidrojiet ar profesionāliem kritērijiem, nevis spriedumiem par modeļa ķermeni.",
+      "No pieejamām lietām izveidojiet divus tērpus: atturīgam katalogam un izteiksmīgam modes attēlam. Katram izveidojiet paleti, pierakstiet divu audumu sastāvu, izvēlieties aksesuāru un paskaidrojiet tā funkciju. Pārbaudiet rezultātu kustībā un fotogrāfijā.",
+      "Kas ietilpst tērpa noslēguma pārbaudē?",
+      [
+        "Atbilstība uzdevumam, krāsa, tekstūra, drošība un izmēģinājuma kadrs",
+        "Tikai aksesuāru skaits",
+        "Tikai zīmolu reputācija"
+      ],
+      0
+    ]
+  ],
+  "makeupLessons": [
+    [
+      "Ādas sagatavošana pirms grima",
+      "Pirms darba sākuma saskaņojiet tēlu, līdzekļu sastāvu, zināmās reakcijas uz kosmētiku un modeļa ierobežojumus. Nomazgājiet rokas, saudzīgi attīriet ādu ar pazīstamu līdzekli, uzklājiet piemērotu mitrinošu krēmu un ļaujiet tam iesūkties. Ja vajadzīgs, lietojiet grima bāzi: tā neaizstāj ādas kopšanu un nav nepieciešama katram tēlam. Tieši pirms fotosesijas neizmēģiniet jaunus agresīvus kopšanas līdzekļus. Bez atbilstoša speciālista padoma neuzklājiet dekoratīvo kosmētiku uz bojātas vai kairinātas ādas. Pārtrauciet līdzekļa lietošanu, ja tas izraisa dedzinošu sajūtu.",
+      "Uz savas sejas vai mācību sejas shēmas izplānojiet sagatavošanu dienas fotosesijai. Pārbaudiet produktu etiķetes un derīguma termiņus; nosakiet, kuri posmi ir nepieciešami un kurus var izlaist.",
+      "Kā sagatavot ādu pirms grima?",
+      [
+        "Saudzīga attīrīšana, piemērota mitrināšana un tīras rokas",
+        "Obligāts intensīvs pīlings pirms skates",
+        "Visu jauno līdzekļu uzklāšana vienlaikus"
+      ],
+      0
+    ],
+    [
+      "Instrumenti, darba vieta un higiēna",
+      "Sadaliet darba virsmu tīrajā zonā un izmantoto piederumu zonā. Starp modeļiem tīriet otas un atkārtoti lietojamos instrumentus saskaņā ar ražotāja norādījumiem un profesionālās higiēnas prasībām. Skropstu tušai un lūpu līdzekļiem izmantojiet vienreizlietojamus aplikatorus, neiemērcot izmantotu aplikatoru atpakaļ kopējā iepakojumā. Krēmveida līdzekļus ar tīru lāpstiņu pārnesiet uz atsevišķu paleti. Nedalieties ar personīgo acu kosmētiku un nelietojiet produktus, kuru smarža vai tekstūra mainījusies. Strādājiet ar modeļa piekrišanu.",
+      "Sagatavojiet tīru darba virsmu, ierādiet vietu izmantotajiem instrumentiem un sakārtojiet otas pēc funkcijas. Uz mācību paletes demonstrējiet drošu krēmveida līdzekļa paņemšanu, atkārtoti nepieskaroties oriģinālajam iepakojumam ar lietotu instrumentu.",
+      "Kā drošāk izmantot kopīgu skropstu tušu vairākiem modeļiem?",
+      [
+        "Viena birstīte visiem",
+        "Jauns vienreizlietojams aplikators bez atkārtotas iemērkšanas",
+        "Lietotu aplikatoru noslaucīt ar salveti un ievietot atpakaļ iepakojumā"
+      ],
+      1
+    ],
+    [
+      "Tonālais krēms un toņa piemeklēšana",
+      "Tonālais krēms vizuāli izlīdzina ādas krāsu, bet tam nav pilnībā jānoslēpj dabiskā tekstūra. Izvēlieties toni, ņemot vērā sejas, kakla un atklātās ādas krāsu, un pārbaudiet pāreju neitrālā apgaismojumā. Ādas apakštonis un gaišums ir atšķirīgas īpašības. Nelielu daudzumu uzklājiet plānās kārtās no sejas centra uz ārmalām, izlīdzinot robežas. Pārklājums atkarīgs no uzdevuma un modeļa vēlmēm. Izvairieties no redzamas līnijas gar žokli.",
+      "Uz savas ādas, ja līdzeklis jau labi panesams, vai mācību sejas shēmā salīdziniet divus līdzīgus toņus. Uzklājiet plānus krāsas paraugus un novērtējiet vienādā apgaismojumā. Vingrinieties izlīdzināt robežu shēmā.",
+      "Kur lietderīgi pārbaudīt tonālā krēma pāreju?",
+      [
+        "Tikai uz pudelītes vāciņa",
+        "Tikai uz plaukstas virspuses",
+        "Sejas un kakla savienojuma vietā piemērotā apgaismojumā"
+      ],
+      2
+    ],
+    [
+      "Konsīleris, krāsu korekcija un fiksēšana",
+      "Lietojiet konsīleri lokāli, ja uzdevumā nepieciešams papildu pārklājums. Krāsu korektoru uzklājiet taupīgi un tikai vajadzīgajās vietās, izvēloties toni atbilstoši ādas toņa dziļumam un konkrētajai krāsas atšķirībai. Bez vajadzības nepārklājiet visu seju ar biezu kārtu. Plānu pūdera kārtu uzklājiet vietās, kur jāmazina spīdums vai jāfiksē krēmveida līdzekļi. Fotosesijai pārbaudiet efektu izmēģinājuma kadrā: pārāk daudz produkta var izcelt tekstūru un rievas.",
+      "Uz neliela mācību shēmas laukuma uzklājiet mazliet konsīlera, izlīdziniet robežas un salīdziniet plānu pūdera kārtu ar biezu. Aprakstiet atšķirības tiešā un sānu apgaismojumā.",
+      "Kā lietot konsīleri?",
+      [
+        "Lokāli, vajadzīgajā daudzumā, izlīdzinot robežas",
+        "Obligāti biezā kārtā uz visas sejas",
+        "Tikai kā visu ādas kopšanas līdzekļu aizstājēju"
+      ],
+      0
+    ],
+    [
+      "Vaigu sārtums, konturēšana un izgaismotājs",
+      "Konturēšanā izmanto gaišuma atšķirības, lai radītu vizuālu dziļumu, izgaismotājs ar atstaroto gaismu izceļ noteiktas vietas, bet vaigu sārtums piešķir krāsas akcentu. Novietojums atkarīgs no sejas formas, apgaismojuma, radošās koncepcijas un personīgajām vēlmēm. Nav vienas pareizas shēmas visiem. Paņemiet mazliet produkta, izlīdziniet robežas un apskatiet seju no priekšpuses un sāniem. Mirdzoši līdzekļi uz modes mēles vai zibspuldzes gaismā var pastiprināt atspīdumus, tāpēc pārbaudiet tos iepriekš.",
+      "Papīra sejas shēmā atzīmējiet trīs zonas: nosacītu ēnu, krāsas akcentu un izgaismojumu. Izveidojiet divus variantus — maigu dienas tēlu un izteiksmīgāku skatuves tēlu. Paskaidrojiet novietojuma atšķirības.",
+      "Kas nosaka konturēšanas zonu novietojumu?",
+      [
+        "Obligāti vienāda shēma katrai sejai",
+        "Mākslinieciskais nolūks, sejas īpatnības un apgaismojums",
+        "Tikai produkta cena"
+      ],
+      1
+    ],
+    [
+      "Acu grims un uzacu veidošana",
+      "Sāciet ar saskaņoto formu un tīriem instrumentiem. Maigam tēlam uz plakstiņa izmantojiet neitrālu toni un ārējā daļā tumšāku, vienmērīgi izlīdzinot pāreju. Veidojiet uzacis atbilstoši dabiskajam matiņu augšanas virzienam un uzdevumam. Lietojiet tikai acu zonai paredzētus līdzekļus. Neuzklājiet kosmētiku uz kairinātām acīm un nelietojiet cita cilvēka personīgos produktus. Mākslīgās skropstas nav obligātas: līme un uzklāšana jāizmanto saskaņā ar norādījumiem, un nepatīkamas reakcijas gadījumā procedūra jāpārtrauc.",
+      "Acu shēmā uzzīmējiet maigu pāreju starp diviem toņiem un uzacu formu atbilstoši matiņu augšanas virzienam. Salīdziniet neitrālu un kontrastaināku variantu; paskaidrojiet, kurš labāk piemērots dienas portretam.",
+      "Kādus līdzekļus drīkst lietot acu tuvumā?",
+      [
+        "Jebkādas ķermeņa krāsas",
+        "Jebkādus rokdarbu spīdumus",
+        "Šai zonai paredzētus produktus"
+      ],
+      2
+    ],
+    [
+      "Lūpu grims un tēla līdzsvars",
+      "Vispirms novērtējiet, kā lūpu krāsa saskan ar pārējo paleti. Ja vajadzīgs, uzklājiet pazīstamu mitrinošu lūpu līdzekli, tad saudzīgi nosusiniet pārpalikumu. Ja tēls to prasa, lietojiet lūpu zīmuli, lai iezīmētu kontūru un palīdzētu saglabāt krāsu. Lūpukrāsu vai spīdumu uzklājiet ar tīru instrumentu; strādājot ar vairākiem modeļiem, līdzekli pārlieciet uz atsevišķas paletes. Spilgts tonis var būt patstāvīgs akcents, bet izteiksmīgas acis un lūpas var arī kombinēt, ja to paredz radošais uzdevums.",
+      "Lūpu shēmā izveidojiet trīs variantus: neitrālu, piesātinātu matētu un mēreni spīdīgu. Katru savienojiet ar ilustratīvu acu grimu un nosakiet piemērotu fotosesijas scenāriju.",
+      "Kā izvēlēties lūpu krāsas intensitāti?",
+      [
+        "Atbilstoši kopējai koncepcijai, paletei un modeļa vēlmēm",
+        "Vienmēr pēc somas krāsas",
+        "Vienmēr izvēloties pilnīgi bezkrāsainu līdzekli"
+      ],
+      0
+    ],
+    [
+      "Dienas, lietišķais un dabiskais vīriešu grims",
+      "Dienas un lietišķajā grimā bieži izmanto nelielu produktu skaitu, saglabā dabisku tekstūru un kontrolē nevēlamu spīdumu. Dabiskam vīriešu tēlam kameras priekšā ar modeļa piekrišanu var izmantot lokālu toņa korekciju, vieglu pūderi un sakoptas uzacis. Šie paņēmieni piemēroti jebkura dzimuma cilvēkiem; intensitāti nosaka uzdevums, nevis dzimums. Ja ir sejas apmatojums, izvairieties no redzama tonālā krēma uzkrājuma matiņos un pārbaudiet pāreju uz kaklu. Grims nav obligāts koptam izskatam.",
+      "Izveidojiet divas tēla shēmas: dienas lietišķam portretam un dabiskai vīriešu kataloga fotosesijai. Izvēlieties minimāli nepieciešamos produktus, korekcijas zonas un dabiskā rezultāta kritērijus.",
+      "Kas dabiskā grimā kameras priekšā ir svarīgākais?",
+      [
+        "Obligāts pilnīgs ādas pārklājums",
+        "Atbilstība uzdevumam un nemanāmas pārejas",
+        "Pēc iespējas spilgtāki akcenti visiem"
+      ],
+      1
+    ],
+    [
+      "Vakara, modes skates un kameras grims",
+      "Vakara tēlā var izmantot izteiktāku kontrastu vai spilgtākus akcentus. Modes skates grimu saskaņojiet ar dizaineru, skatīšanās attālumu, apgaismojumu un māksliniecisko koncepciju. Tuvplānos nepieciešama rūpīga pāreju izlīdzināšana; skatuves gaisma var mainīt krāsu un izgaismojumu izskatu. Automātiski neuzklājiet biezāku grimu: vispirms pārbaudiet to izmēģinājuma kadrā reālos apstākļos. Pirms uznākšanas sagatavojiet individuālus grima labošanas līdzekļus; neuzklājiet līdzekļus acu tuvumā steigā vai kustībā.",
+      "Papīra sejas shēmā izveidojiet trīs tēlus: vakara, modes skatei un tuvplānam. Katram nosakiet galveno akcentu, pārklājuma pakāpi un pārbaudes plānu piemērotā apgaismojumā.",
+      "Kā noteikt modes skates grima intensitāti?",
+      [
+        "Vienmēr dubultot kosmētikas daudzumu",
+        "Paļauties tikai uz dienasgaismu",
+        "Ņemt vērā koncepciju, apgaismojumu un izmēģinājuma kadrus"
+      ],
+      2
+    ],
+    [
+      "Grima pabeigšana, noņemšana un noslēguma prakse",
+      "Pirms fotosesijas pārbaudiet tēlu paredzētajā apgaismojumā, tonālā krēma robežas, skropstu līnijas tīrību, lūpu stāvokli un detaļu redzamību. Pajautājiet modelim par komfortu. Skates laikā labojiet tikai nepieciešamās vietas ar tīriem instrumentiem. Pēc darba noņemiet kosmētiku ar piemērotu līdzekli saskaņā ar norādījumiem, neberzējot jutīgās zonas; notīriet instrumentus, izmetiet vienreizlietojamos piederumus un atstājiet tīru darba vietu. Ja reakcija ir izteikta vai ilgstoša, pārtrauciet produkta lietošanu un pēc vajadzības meklējiet medicīnisku palīdzību. Vērtējiet tehniku, higiēnu un atbilstību tēlam, nevis cilvēka izskatu.",
+      "Sagatavojiet pilnu grima plānu katalogam vai modes skatei: uzdevums, tīri instrumenti, pieci secīgi posmi, apgaismojuma pārbaude, labošana, noņemšana un uzkopšana. Izpildiet to sejas shēmā vai uz sevis ar pazīstamiem līdzekļiem. Nosakiet divus uzlabojumus.",
+      "Kas ietilpst profesionālā darba noslēgumā?",
+      [
+        "Tēla pārbaude, modeļa komforts, droša grima noņemšana un higiēna",
+        "Tikai rezultāta fotografēšana",
+        "Lietotu instrumentu atstāšana nākamajam modelim"
+      ],
+      0
+    ]
+  ],
+  "groomingLessons": [
+    [
+      "Ikdienas higiēna un profesionālā sagatavošanās",
+      "Personīgā higiēna palīdz nodrošināt modeļa un komandas komfortu, strādājot ciešā kontaktā. Regulāri mazgājieties dušā, mainiet apakšveļu un apģērbu pēc nosmērēšanās vai intensīvām aktivitātēm un mazgājiet rokas pirms sejas kopšanas un pēc tualetes apmeklējuma. Dezodorantu izvēlieties pēc panesamības un norises vietas prasībām; spēcīgi aromāti var traucēt kolēģiem ar jutību pret smaržām. Nemaskējiet netīrību ar smaržām. Ja parādās lipīgas slimības simptomi, informējiet organizatoru un vienojieties par pārcelšanu, nevis slēpiet risku komandai.",
+      "Izveidojiet personīgu sagatavošanās kontrolsarakstu: tīrs apģērbs, maiņas apakšveļa, kopšanas līdzekļi, salvetes un tīra ķemme. Nosakiet, kas jādara mājās un kas tieši pirms došanās ceļā.",
+      "Kas ir svarīgākais, gatavojoties darbam komandā?",
+      [
+        "Tīrība, komforts un cieņa pret citiem",
+        "Pēc iespējas spēcīgākas smaržas",
+        "Dalīšanās ar personīgās kopšanas piederumiem"
+      ],
+      0
+    ],
+    [
+      "Sejas ādas kopšanas pamati",
+      "Pamata ādas kopšana ietver saudzīgu attīrīšanu, mitrināšanu pēc vajadzības un aizsardzību pret sauli ultravioletā starojuma iedarbības laikā. Izvēlieties līdzekļus pēc panesamības, ne tikai reklāmas solījumiem. Neberziet ādu līdz apsārtumam un tieši pirms svarīgas fotosesijas neieviesiet vairākus jaunus aktīvos līdzekļus. Ilgstoša kairinājuma, izsitumu vai sāpīgu ādas izmaiņu gadījumā konsultējieties ar dermatologu. Normāla ādas tekstūra, poras un individuālās īpatnības nav modeļa profesionāli trūkumi.",
+      "Pierakstiet savu ierasto rīta un vakara kopšanu. Pārbaudiet līdzekļu derīguma termiņus un atzīmējiet tos, kas izraisa diskomfortu. Izveidojiet vienkāršu fotosesijas dienas plānu bez nepazīstamām procedūrām.",
+      "Kā rīkoties, ja kosmētika izraisa ilgstošu kairinājumu?",
+      [
+        "Lietot produktu biežāk",
+        "Pārtraukt aizdomīgā produkta lietošanu un pēc vajadzības konsultēties ar ārstu",
+        "Pārklāt kairinājumu ar biezu grimu un turpināt"
+      ],
+      1
+    ],
+    [
+      "Aizsardzība pret sauli un darbs ārā",
+      "Fotosesijās ārā ņemiet vērā ultravioleto starojumu, karstumu, aukstumu, vēju un darba ilgumu. Izmantojiet ēnu, piemērotu apģērbu un plaša spektra saules aizsarglīdzekli ar SPF 30 vai augstāku uz atklātās ādas saskaņā ar norādījumiem. Ilgstoši atrodoties saulē, parasti nepieciešama atkārtota uzklāšana aptuveni ik pēc divām stundām un pēc intensīvas svīšanas vai peldēšanās, kā norādīts uz etiķetes. Saskaņojiet pārtraukumus un aizsardzības iespējas ar stilistu. Nemēģiniet iegūt saules apdegumu vai iedegumu tēla dēļ.",
+      "Izplānojiet trīs stundu fotosesiju ārā: pieeju ēnai, dzeramajam ūdenim, apģērbu pārtraukumiem un atkārtotu aizsarglīdzekļa uzklāšanu. Izstrādājiet alternatīvu ekstremāliem laikapstākļiem.",
+      "Kā organizēt aizsardzību ilgā fotosesijā saulē?",
+      [
+        "Uzklāt saules aizsarglīdzekli vienreiz visai dienai",
+        "Izvairīties no ēnas, lai iegūtu iedegumu",
+        "Apvienot aizsarglīdzekli, ēnu, apģērbu un atkārtotu uzklāšanu"
+      ],
+      2
+    ],
+    [
+      "Matu un galvas ādas kopšana",
+      "Matu mazgāšanas biežums atkarīgs no galvas ādas stāvokļa, matu tipa, aktivitātes un izmantotajiem produktiem. Šampūnu galvenokārt uzklājiet uz galvas ādas, kondicionieri lietojiet saskaņā ar norādījumiem un matu vajadzībām. Matus atšķetiniet saudzīgi, sākot vietās, kur spriedze ir vismazākā, un ņemot vērā to tekstūru. Cirtainiem matiem var būt piemēroti citi paņēmieni nekā taisniem. Nedalieties ar ķemmēm bez pienācīgas tīrīšanas. Ilgstošas niezes, sāpīguma vai galvas ādas bojājumu gadījumā konsultējieties ar speciālistu.",
+      "Sagatavojiet personīgo matu kopšanas komplektu. Izmantojot produktu norādījumus, salīdziniet divu atšķirīgu matu tipu kopšanas vajadzības un izplānojiet, kā fotosesijā saglabāt dabisko tekstūru.",
+      "Kas nosaka matu mazgāšanas biežumu?",
+      [
+        "Galvas ādas un matu vajadzības un cilvēka dzīvesveids",
+        "Viens universāls noteikums visiem modeļiem",
+        "Tikai matu garums"
+      ],
+      0
+    ],
+    [
+      "Matu veidošana, aizsardzība pret karstumu un sadarbība ar stilistu",
+      "Pirms veidošanas saskaņojiet vēlamo rezultātu, matu stāvokli un pieļaujamās procedūras. Izmantojot fēnu, taisnotāju vai lokšķēres, izvēlieties matu tipam piemērotu mērenu temperatūru un ievērojiet ierīces un karstuma aizsarglīdzekļa norādījumus. Nepieskarieties ādai ar karstiem instrumentiem un nelietojiet parastu taisnotāju uz mitriem matiem. Izvairieties no pārāk ciešām frizūrām un ilgstoša sāpīga sasprindzinājuma. Matu griešanai, krāsošanai un citām būtiskām pārmaiņām vajadzīga iepriekšēja brīvprātīga modeļa piekrišana.",
+      "Uz papīra izstrādājiet divus frizūras plānus: neitrālu tēlu atlasei un izteiksmīgu tēlu modes skatei. Nosakiet vajadzīgos piederumus, drošas alternatīvas karstiem instrumentiem un procedūras, kurām nepieciešama saskaņošana.",
+      "Kas nepieciešams pirms būtiskām modeļa frizūras izmaiņām?",
+      [
+        "Tikai jebkura darbinieka mutisks norādījums",
+        "Iepriekšēja brīvprātīga modeļa piekrišana",
+        "Nekas, ja fotosesija jau sākusies"
+      ],
+      1
+    ],
+    [
+      "Roku, nagu un pēdu kopšana",
+      "Tīras rokas un kopti nagi ir īpaši svarīgi reklāmas tuvplānos. Saskaņojiet nagu garumu un noformējumu atbilstoši uzdevumam; pieņemami ir arī dabiski, nelakoti nagi. Negrieziet kutikulas dziļi un neizmantojiet nepietiekami tīrus instrumentus. Neslēpiet sāpīgas vai aizdomīgas nagu izmaiņas ar laku, bet konsultējieties ar speciālistu. Darbam uz modes mēles pārbaudiet, vai pēdām nav noberzumu un apavi ir ērti, sagatavojiet tīras zeķes un maiņas apavus.",
+      "Apskatiet rokas, nagus un apavus. Sagatavojiet drošu kopšanas komplektu un izdomājiet divus nagu noformējuma variantus dažādiem reklāmas uzdevumiem. Neveiciet procedūras, kas var radīt traumas.",
+      "Kā rīkoties, ja pirms skates apavi berž pēdas?",
+      [
+        "Ignorēt sāpes līdz pasākuma beigām",
+        "Izvēlēties vēl ciešākus apavus",
+        "Informēt atbildīgo personu un nomainīt vai droši pielāgot apavus"
+      ],
+      2
+    ],
+    [
+      "Mutes dobuma higiēna un svaiga elpa",
+      "Regulāri tīriet zobus divreiz dienā ar fluorīdu saturošu zobu pastu un tīriet zobu starpas ar piemērotu metodi. Ilgām darba dienām paņemiet dzeramo ūdeni un ievērojiet ierasto ēšanas režīmu. Elpas atsvaidzinātāji neaizstāj ikdienas higiēnu vai zobu problēmu ārstēšanu. Steidzamai fotosesijai neizmantojiet agresīvus pašgatavotus balināšanas maisījumus. Ilgstošas sliktas elpas, asiņošanas vai sāpju gadījumā konsultējieties ar zobārstu. Zobu stāvoklis nav pamats kāda pazemošanai.",
+      "Sagatavojiet kompaktu personīgo komplektu ilgai darba dienai un pierakstiet rīta un vakara higiēnas rutīnu. Apsveriet, kur varat lietot personīgos piederumus, neapdraudot darba vietas tīrību.",
+      "Kas ir ilgtspējīgas mutes dobuma higiēnas pamats?",
+      [
+        "Regulāra zobu tīrīšana, zobu starpu tīrīšana un vajadzīgā zobārstniecības aprūpe",
+        "Tikai košļājamā gumija",
+        "Ikdienas agresīvas balināšanas procedūras"
+      ],
+      0
+    ],
+    [
+      "Smaržvielas, ķermeņa kopšana un cieņa pret robežām",
+      "Izvēlieties ķermeņa kopšanas līdzekļus pēc panesamības un darba apstākļiem. Aromātam jābūt mērenam vai tā nedrīkst būt, ja norises vietā prasīta vide bez smaržvielām. Ķermeņa apmatojuma noņemšana ir personīga izvēle; konkrētas tēla prasības iepriekš jāapspriež bez piespiešanas. Tieši pirms fotosesijas neveiciet nepazīstamas, potenciāli traumējošas procedūras. Pārģērbšanos un ķermeņa līdzekļu uzklāšanu organizējiet privāti un ar modeļa piekrišanu. Jebkuru nevēlamu pieskārienu drīkst apturēt.",
+      "Apsveriet divas situācijas: fotosesiju mazā studijā bez smaržvielām un pielaikošanu, kam vajadzīga privāta telpa. Izstrādājiet cieņpilnas frāzes apstākļu apspriešanai un atteikumam no nevēlamām procedūrām.",
+      "Kā saskaņot kopšanas procedūru, kas skar personīgās robežas?",
+      [
+        "Pieņemt piekrišanu pēc noklusējuma",
+        "Iepriekš apspriest nosacījumus un saņemt brīvprātīgu piekrišanu",
+        "Pieprasīt izpildi neatkarīgi no diskomforta"
+      ],
+      1
+    ],
+    [
+      "Miegs, atjaunošanās un uzturs darba dienā",
+      "Pietiekams miegs, regulāras ierastas maltītes, dzeramais ūdens un pārtraukumi ir svarīgi kvalitatīvam darbam. Ilgā dienā uz kājām nepieciešamas atpūtas iespējas, bet karstā laikā — pieeja vēsumam un ūdenim. Atlases dēļ neizmantojiet badošanos, atūdeņošanos, caurejas vai urīndzenošus līdzekļus un ekstrēmas svara maiņas metodes. Pārrunājiet ēšanas un atpūtas kārtību ar organizatoru; izteikta vājuma, reiboņa vai citu satraucošu simptomu gadījumā pārtrauciet darbu un meklējiet palīdzību. Izskata dēļ nedrīkst upurēt veselību.",
+      "Izveidojiet reālistisku fotosesijas dienas plānu, iekļaujot ierastās maltītes, ūdeni, atpūtas periodus un ceļojuma maršrutu. Nosakiet, kam ziņot, ja jūtaties slikti. Uzdevumā neizvirziet svara samazināšanas mērķus.",
+      "Kā sagatavoties ilgai darba dienai?",
+      [
+        "Apzināti ierobežot dzeršanu",
+        "Izlaist visas maltītes",
+        "Nodrošināt pietiekamu miegu, maltītes, ūdeni un pārtraukumus"
+      ],
+      2
+    ],
+    [
+      "Modeļa personīgais komplekts un noslēguma sagatavošanās",
+      "Sadaliet sagatavošanos trīs posmos: iepriekšējā dienā apstipriniet uzdevumu, laikus, nosacījumus un vajadzīgās lietas; no rīta ievērojiet pazīstamo kopšanas rutīnu un pārbaudiet apģērbu un personīgo komplektu; uzņemšanas laukumā saskaņojiet frizūru, grimu, pārģērbšanās telpu un pārtraukumus. Personīgajā komplektā var būt tīra ķemme, higiēnas līdzekļi, ūdens, maiņas apģērbs un apavi, salvetes un individuāli piederumi. Nelietojiet zāles vai citu cilvēku produktus bez vajadzības un atbilstošiem norādījumiem. Pēc darba noņemiet grimu, notīriet piederumus, papildiniet komplektu un atpūtieties.",
+      "Izveidojiet kontrolsarakstu kataloga fotosesijai un modes skatei ārā. Sadaliet to sagatavošanā mājās, somas saturā, darbībās uz vietas un kopšanā pēc darba. Pārbaudiet, vai ietverta privātuma, drošības, higiēnas un atjaunošanās nodrošināšana.",
+      "Kā vērtēt modeļa kopējo gatavību?",
+      [
+        "Pēc saskaņotā uzdevuma izpildes, higiēnas, komforta un drošības",
+        "Tikai pēc izskata un svara",
+        "Pēc īpašumā esošās dārgās kosmētikas daudzuma"
+      ],
+      0
+    ]
+  ],
+  "productionLessons": [
+    [
+      "Uzņemšanas veidi un modeļa loma",
+      "Kataloga fotogrāfijās parāda apģērbu un tā piegulšanu, reklāmā nodod zīmola vēstījumu, redakciju fotogrāfijās stāsta vizuālu stāstu, bet skaistumkopšanas fotogrāfijās uzmanība pievērsta sejai, grimam vai produktam. Video nepieciešamas arī atkārtojamas kustības un precīzs laiks. Šie nolūki var pārklāties. Pirms darba noskaidrojiet, kas tiek reklamēts, kur materiāls tiks izmantots un kādi kadri gaidīti. Neuzskatiet, ka viena iespaidīga poza der visiem formātiem.",
+      "Izvēlieties vienu apģērbu no savas garderobes. Aprakstiet trīs atšķirīgus attēlus katalogam, reklāmas kampaņai un modes redakcijas stāstam. Katram nosakiet nolūku, modeļa novietojumu un apģērba redzamību.",
+      "Kas ir galvenais orientieris pozas izvēlē?",
+      [
+        "Uzņemšanas mērķis un saskaņotais uzdevums",
+        "Modeļa sekotāju skaits",
+        "Viena poza visiem projektiem"
+      ],
+      0
+    ],
+    [
+      "Darba uzdevums, noskaņu kolāža un projekta sagatavošana",
+      "Darba uzdevuma apraksts nosaka projekta nolūku, auditoriju, formātu, prasības un ierobežojumus. Noskaņu kolāža atspoguļo vizuālo virzienu ar paletes, apgaismojuma, noskaņas un kompozīcijas piemēriem. Atsauces attēli nenozīmē automātisku piekrišanu jebkurai pozai, tērpam vai fiziskam kontaktam. Apstipriniet vietu, ierašanās laiku, atbildīgo kontaktpersonu, apģērbu, pielaikošanas kārtību, attēlu izmantošanu un darba robežas. Nepublicējiet konfidenciālus projekta materiālus bez atļaujas.",
+      "Uzrakstiet uzdevuma aprakstu izdomātai mēteļa reklāmai: auditorija, trīs vajadzīgie kadri, stils, vieta, laiki, ierobežojumi un jautājumi klientam. Izveidojiet nelielu rakstisku noskaņu kolāžu, aprakstot paleti un apgaismojumu.",
+      "Kā rīkoties, ja kāda uzdevuma prasība ir neskaidra?",
+      [
+        "Pirms turpināšanas precizēt to pie atbildīgās personas",
+        "Patstāvīgi apsolīt jebkuru rezultātu",
+        "Uzskatīt atsauci par atļauju jebkurai darbībai"
+      ],
+      0
+    ],
+    [
+      "Uzņemšanas komanda un pienākumu sadalījums",
+      "Fotogrāfs atbild par vizuālajiem lēmumiem un attēlu uzņemšanu, režisors iestudē video, stilists rūpējas par apģērbu un aksesuāriem, bet grima un matu speciālisti sagatavo saskaņoto tēlu. Producents vai koordinators organizē procesu, asistenti palīdz ar aprīkojumu. Mazos projektos vienam cilvēkam var būt vairākas lomas. Modelim jāzina, kurš sniedz radošos norādījumus un kurš atbild par drošību. Pretrunīgu norādījumu gadījumā mierīgi lūdziet saskaņotu lēmumu, nevis pats iejaucieties tehniskajā aprīkojumā.",
+      "Uzzīmējiet komandas shēmu piecu cilvēku reklāmas fotosesijai. Norādiet, pie kā vērsties saistībā ar apģērba problēmu, scenārija maiņu, bīstamu rekvizītu un grafika jautājumu.",
+      "Pie kā vērsties, ja norādījumi ir pretrunīgi?",
+      [
+        "Pie nejauša skatītāja",
+        "Pie atbildīgā par iestudējumu vai koordinatora, lai saskaņotu risinājumu",
+        "Ne pie viena; vienlaikus izpildīt visus norādījumus"
+      ],
+      1
+    ],
+    [
+      "Laika plānošana, darba grafiki un disciplīna uzņemšanas laukumā",
+      "Uzņemšanas dienas darba grafiks (call sheet) ir dokuments, kurā norādīts grafiks, adrese, kontakti, dalībnieku ierašanās laiki un organizatoriskā informācija; saturs atkarīgs no projekta. Modeļa ierašanās laiks var būt pirms uzņemšanas sākuma, jo vajadzīga sagatavošanās. Paredziet papildu laiku ceļam, ziņojiet par kavēšanos pēc iespējas agrāk un noskaidrojiet, kur pārģērbties un glabāt mantas. Bez atļaujas neizplatiet dokumentu ar personīgiem kontaktiem. Grafika ievērošana nenozīmē atteikšanos no saskaņotiem pārtraukumiem, ūdens vai drošiem apstākļiem.",
+      "Izveidojiet mācību darba grafiku bez īstiem personas datiem: ierašanās, pielaikošana, grims, trīs uzņemšanas posmi, pusdienas, pārtraukumi un darba noslēgums. Aprēķiniet izbraukšanas laiku, ņemot vērā ceļu.",
+      "Ko darba grafikā nozīmē call time?",
+      [
+        "Vienmēr uzņemšanas beigu laiku",
+        "Laiku, kad modelim jāpublicē fotogrāfija",
+        "Projektā noteikto dalībnieka ierašanās vai gatavības laiku"
+      ],
+      2
+    ],
+    [
+      "Kataloga fotogrāfijas un apģērba demonstrēšana",
+      "Kataloga fotogrāfijās nepieciešama precīza apģērba demonstrēšana, vienota kompozīcija un skaidras detaļas. Saskaņojiet standarta pozas: priekšskatu, mugurskatu, sānskatu un trīs ceturtdaļu skatu, ja klients to prasa. Bez uzdevumā norādīta iemesla neaizsedziet kabatas, aizdares vai apdrukas ar rokām. Pēc tērpa maiņas sagaidiet stilista pārbaudi. Saglabājiet vienādu novietojumu uz atzīmes, lai sērijas būtu salīdzināmas. Ja apģērbs slikti pieguļ vai ierobežo kustības, informējiet stilistu, nevis par katru cenu slēpiet problēmu.",
+      "Uzņemiet četrus vienas žaketes vai krekla kadrus ar vienādu attālumu un apgaismojumu. Pārbaudiet piedurkņu, apkakles, aizdaru un silueta redzamību; atkārtojiet kadru, kur roka aizsedz detaļu.",
+      "Kas īpaši svarīgs kataloga sērijā?",
+      [
+        "Skaidra apģērba demonstrēšana un atkārtojami kadri",
+        "Pēc iespējas sarežģītāka poza katrā attēlā",
+        "Visu aizdaru paslēpšana"
+      ],
+      0
+    ],
+    [
+      "Reklāmas un redakciju fotogrāfijas: stāsts un emocijas",
+      "Reklāmas tēls parasti nodod zīmola vēstījumu, savukārt redakcijas tēls var būt eksperimentāls un atmosfērisks. Vispirms noskaidrojiet, kādas emocijas, darbību vai situāciju attēlam jāpauž. Veiciet nelielas skatiena, žestu un ķermeņa novietojuma izmaiņas; nekopējiet atsauces burtiski, ja tās neatbilst uzdevumam vai jūsu robežām. Strādājot ar produktu, precizējiet tā novietojumu un orientāciju, īpaši ja jāparāda logotips vai iepakojums. Nepiedēvējiet produktam īpašības, kas nav minētas apstiprinātajā scenārijā.",
+      "Uzņemiet divus izdomātas somas reklāmas variantus: mierīgu lietišķu un dinamisku pilsētas tēlu. Mainiet žestu, skatienu un somas novietojumu, saglabājot tās redzamību. Paskaidrojiet katra varianta vēstījumu.",
+      "Kā izvēlas emocionālu tēlu reklāmai?",
+      [
+        "Atbilstoši apstiprinātajam zīmola vēstījumam un kadra nolūkam",
+        "Vienmēr pēc populārākās pozas internetā",
+        "Tikai pēc studijas sienas krāsas"
+      ],
+      0
+    ],
+    [
+      "Video uzņemšana, atzīmes un kadru nepārtrauktība",
+      "Video nepieciešama uzmanība kustību sākumam un beigām, novietojumam attiecībā pret kameru, tempam un atkārtojamībai starp dubļiem. Atzīme uz grīdas palīdz atgriezties paredzētajā pozīcijā, bet kadru nepārtrauktība ļauj tos samontēt bez pamanāmiem lēcieniem, piemēram, katru reizi paņemot somu ar vienu roku un pagriežoties vienā virzienā. Klausieties sākuma un beigu signālus. Precizējiet, vai jāskatās kamerā. Nešķērsojiet aprīkojuma pārvietošanas ceļus un nepārvietojiet kabeļus.",
+      "Ierakstiet trīs īsus dubļus: pieejiet atzīmei, paņemiet priekšmetu ar vienu un to pašu roku, pagriezieties un apstājieties. Salīdziniet tempu un kustību secību. Atkārtojiet dubli, ja darbības būtiski atšķiras.",
+      "Kāpēc vajadzīga kadru nepārtrauktība?",
+      [
+        "Lai modelis nekad nekustētos",
+        "Lai dažādu dubļu materiālu varētu saskaņoti samontēt",
+        "Lai kamera ierakstītu tikai vienreiz"
+      ],
+      1
+    ],
+    [
+      "Darbs ar partneriem, grupas kompozīcija un piekrišana",
+      "Grupas fotosesijā saskaņojiet attālumus, skatiena virzienus, darbību secību un katra dalībnieka novietojumu. Neaizsedziet partneri vai reklamēto produktu, ja vien to neprasa iestudējums. Pieskārieni, fizisks atbalsts, tuvas pozas un apģērba labošana iepriekš jāapspriež ar visiem dalībniekiem; piekrišanu var atsaukt. Ja kāds atsakās, piedāvājiet variantu bez kontakta. Neimprovizējiet pacelšanu, trikus vai potenciāli bīstamas darbības.",
+      "Ar partneri, kurš piekrīt, vai shēmā izveidojiet trīs drošas grupas kompozīcijas: divi cilvēki blakus, trīs figūras pa diagonāli un mijiedarbība ar priekšmetu bez fiziska kontakta. Aprakstiet attālumus un skatiena virzienus.",
+      "Kā rīkoties, ja partneris nepiekrīt pieskārienam?",
+      [
+        "Pierunāt viņu pēc dubļa sākuma",
+        "Uzskatīt režisora atļauju par partnera piekrišanu",
+        "Cienīt atteikumu un saskaņot alternatīvu izvietojumu"
+      ],
+      2
+    ],
+    [
+      "Izbraukuma uzņemšana, aprīkojums un neparedzētas situācijas",
+      "Pirms uzņemšanas ārpus studijas noskaidrojiet gaidāmos apstākļus, transportu, tualešu, ūdens un patvēruma pieejamību un atbildīgo par drošību. Kadra dēļ nestāviet uz satiksmes joslām, nestabilām dekorācijām, jumtiem vai slidenām virsmām bez atbilstošiem riska kontroles pasākumiem; bīstamam iestudējumam vajadzīgi apmācīti speciālisti un atļauja, un modelis var atteikties. Turieties drošā attālumā no neaizsargātiem kabeļiem un karsta aprīkojuma. Ja pasliktinās laikapstākļi vai pašsajūta vai rodas apdraudējums, pārtrauciet darbu un informējiet koordinatoru. Norises vietā jānodrošina privāta pārģērbšanās.",
+      "Apsveriet izdomātu fotosesiju ārā stiprā vējā. Uzskaitiet riskus, drošas alternatīvas, atpūtas zonas un darba pārtraukšanas kritērijus. Praktiski neatkārtojiet bīstamu situāciju.",
+      "Kā rīkoties, atklājot apdraudējumu uzņemšanas laukumā?",
+      [
+        "Apstāties, informēt atbildīgo personu un izvēlēties drošu alternatīvu",
+        "Turpināt grafika dēļ",
+        "Patstāvīgi pārvietot nepazīstamu aprīkojumu"
+      ],
+      0
+    ],
+    [
+      "Projekta noslēgšana, materiālu atlase un profesionāla atgriezeniskā saite",
+      "Pēc uzņemšanas apstipriniet, ka iegūti visi saskaņotie kadri, atdodiet apģērbu un rekvizītus atbildīgajai personai, pārbaudiet savas mantas un apstipriniet samaksas kārtību. Vienojieties, kad un kādā formā varēsiet saņemt materiālus, vai atļauta izmantošana portfolio un kam jānorāda autorība publicējot. Nepublicējiet nemontētus vai konfidenciālus materiālus bez atļaujas. Atgriezeniskajai saitei jāattiecas uz uzdevuma izpildi, kustību atkārtojamību, saziņu un drošību. Pierakstiet atsauksmes un vienu konkrētu prasmi nākamajai praksei.",
+      "Organizējiet mācību minifotosesiju vienam apģērbam: uzdevums, grafiks, četri foto un īss video dublis. Pēc tam aizpildiet kontrolsarakstu par mantu atdošanu, publicēšanas tiesībām un trim profesionālā pašnovērtējuma kritērijiem. Ja piedalās citi, iepriekš saņemiet viņu piekrišanu.",
+      "Kas jāprecizē pirms attēlu publicēšanas portfolio?",
+      [
+        "Tikai atzīmju Patīk skaits",
+        "Atļautā materiālu izmantošana un saskaņotie publicēšanas nosacījumi",
+        "Tikai faila nosaukums"
+      ],
+      1
+    ]
+  ],
+  "portfolioLessons": [
+    [
+      "Profesionālais portfolio: nolūks un struktūra",
+      "Portfolio parāda uzdevumus, ko modelis spēj veikt, nevis tikai pievilcīgu fotogrāfiju kopumu. Izvēlieties aktuālu portretu, foto pilnā augumā, vairākas atšķirīgas izteiksmes un pozas, apģērbu foto un vēlamo darba veidu piemērus. Iesācējam pietiek ar nelielu kvalitatīvu izlasi; precīzs skaits atkarīgs no aģentūras un klienta prasībām. Izņemiet novecojušus, atkārtojošus un pārmērīgi retušētus attēlus. Izmantojiet tikai materiālus, kurus drīkstat publicēt.",
+      "Izmantojot savus atļautos foto vai nākotnē plānoto kadru sarakstu, izplānojiet astoņu attēlu portfolio. Pierakstiet, kādu prasmi demonstrē katrs attēls. Nosakiet divus trūkstošos formātus, kurus var uzņemt bez dārga aprīkojuma.",
+      "Pēc kādiem kritērijiem jāatlasa portfolio materiāli?",
+      [
+        "Aktualitāte, kvalitāte un demonstrētā prasme",
+        "Tikai fotogrāfiju skaits",
+        "Tikai fotosesijas izmaksas"
+      ],
+      0
+    ],
+    [
+      "Digitals: dabiski modeļa foto",
+      "Digitals jeb polaroīdi modeļu praksē parāda aktuālo izskatu bez pārmērīgas pēcapstrādes un sarežģīta iestudējuma. Bieži pieprasa portretu pretskatā, profilā, trīs ceturtdaļās un foto pilnā augumā uz neitrāla fona. Fotografējieties vienmērīgā apgaismojumā, ērtā apģērbā atbilstoši saskaņotajām prasībām, bez filtriem, kas maina sejas vaibstus vai proporcijas. Precīzus formātus saskaņojiet ar saņēmēju. Nesūtiet intīmus foto vai materiālus, kas pārkāpj jūsu robežas; nepilngadīgajiem nepieciešama īpaša aizsardzība un likumiskā pārstāvja iesaiste.",
+      "Izveidojiet drošu četru dabisku foto komplektu parastā, necaurspīdīgā apģērbā pie vienkrāsainas sienas. Izmantojiet stabilu kameras balstu un vienādu apgaismojumu. Pārbaudiet asumu, aktualitāti un to, ka nav izskatu mainošu filtru.",
+      "Kāds ir digitals galvenais nolūks?",
+      [
+        "Radīt stipri pārveidotu, retušētu attēlu",
+        "Parādīt aktuālo izskatu un pamata rakursus",
+        "Demonstrēt apģērba cenas"
+      ],
+      1
+    ],
+    [
+      "Modeļa vizītkarte un īss profesionālais profils",
+      "Comp card ir kompakta modeļa prezentācijas kartīte, kurā parasti ir vārds, vairāki attēli un darbam nepieciešamā informācija. Atkarībā no jomas tajā var norādīt augumu, apģērba izmērus, apavu izmēru, darba pilsētu un profesionālos kontaktus. Sniedziet aktuālu informāciju bez apzinātiem sagrozījumiem. Nepublicējiet mājas adresi, dokumenta numuru vai nevajadzīgus personas datus. Publiskā kartītē izmantojiet profesionālo kontaktu vai pārbaudīta pārstāvja kontaktinformāciju. Formāta prasības atšķiras.",
+      "Uz papīra ieskicējiet kartīti: vārds vai profesionālais vārds, vieta četriem attēliem, izdomāti izmēri un profesionālais kontakts. Uzdevumam izmantojiet izdomātu kontaktinformāciju. Nosakiet, kas vajadzīgs klientam un kam jāpaliek privātam.",
+      "Ko nevajadzētu iekļaut publiskā modeļa vizītkartē?",
+      [
+        "Profesionālo vārdu",
+        "Apstiprinātu profesionālo kontaktu",
+        "Mājas adresi un personu apliecinoša dokumenta numuru"
+      ],
+      2
+    ],
+    [
+      "Modeļa pašprezentācija un pašfilmēti atlases video",
+      "Self-tape ir paša ierakstīts video atbilstoši atlases norādījumiem. Vispirms izlasiet prasības: ilgums, kadrējums, rakursi, teksts un iesniegšanas veids. Sagatavojiet klusu vietu, stabilu kameru, pietiekamu gaismu un neitrālu fonu. Iepazīstiniet ar sevi skaidri, bez pārmērīgiem efektiem un neprasītas informācijas. Ja jādemonstrē gaita vai darbība, atbrīvojiet telpu un ierakstiet vairākus drošus dublus. Pārbaudiet skaņu, kadrējumu un faila nosaukumu.",
+      "Ierakstiet 30–45 sekunžu mācību video: iepazīstināšana ar sevi, īss prasmju apraksts un mierīgs pagrieziens pilnā augumā, ja kadrējums to ļauj. Pārskatiet ierakstu, novērtējot runas skaidrību un kameras stabilitāti. Nepublicējiet to bez vajadzības.",
+      "Kas jāpārbauda pirms self-tape iesniegšanas?",
+      [
+        "Atbilstība norādījumiem, skaņas un attēla kvalitāte",
+        "Vizuālo efektu skaits",
+        "Konfidenciālu dokumentu klātbūtne kadrā"
+      ],
+      0
+    ],
+    [
+      "Modeļu aģentūru meklēšana un pārbaude",
+      "Noskaidrojiet aģentūras specializāciju: modes skates, komercreklāma, katalogi, aktierdarbs vai citi projekti. Pārskatiet oficiālo vietni, īstos kontaktus, uzņēmuma datus, pārstāvētos modeļus un pabeigtos projektus. Pārbaudiet ziņojumus oficiālos kanālos, īpaši sociālajos tīklos saņemtos ielūgumus. Nepaļaujieties tikai uz sekotāju skaitu, slavas solījumiem vai svešu darbu fotogrāfijām. Sadarbības nosacījumiem un komisijām jābūt skaidrām pirms parakstīšanas; prasības un noteikumi dažādās valstīs atšķiras.",
+      "Izveidojiet trīs izdomātu aģentūru pārbaudes tabulu: specializācija, oficiālais kontakts, pārbaudāmi projekti, līguma noteikumi, maksājumu pārredzamība un atlases drošība. Nosakiet informāciju, kas neatkarīgi jāapstiprina.",
+      "Kā vislabāk pārbaudīt aģentūras ielūgumu?",
+      [
+        "Uzticēties jebkuram kontam ar pievilcīgu logotipu",
+        "Pārbaudīt identitāti un nosacījumus neatkarīgos oficiālos kontaktos",
+        "Nekavējoties sūtīt dokumentus nepazīstamai personai"
+      ],
+      1
+    ],
+    [
+      "Pieteikumi atlasēm un profesionālā sarakste",
+      "Pirms pieteikšanās pārbaudiet projekta aprakstu, datumu, vietu, vajadzīgās prasmes, samaksas nosacījumus un paredzēto attēlu izmantošanu. Oficiālā kanālā nosūtiet tikai prasītos materiālus, pievienojiet aktuālu portfolio un īsi iepazīstiniet ar sevi. Neapgalvojiet, ka jums ir pieredze, kuras nav. Ja nosacījumi neskaidri, uzdodiet konkrētus jautājumus. Nesniedziet pases datus, bankas kodus vai citu sensitīvu informāciju nepazīstamiem saņēmējiem; līgumam patiešām nepieciešamie dati jāsniedz pārbaudītā drošā kanālā.",
+      "Uzrakstiet mācību pieteikumu apģērbu kataloga atlasei: temats, iepazīstināšana, pieejamība, saite uz atļautu portfolio un divi jautājumi par nosacījumiem. Pārbaudiet, vai tas ir īss un nesatur nevajadzīgus personas datus.",
+      "Kas raksturo profesionālu pieteikumu?",
+      [
+        "Garš nepārbaudītu sasniegumu saraksts",
+        "Visu personas dokumentu tūlītēja nosūtīšana",
+        "Atbilstība prasībām, aktuāli materiāli un skaidra saziņa"
+      ],
+      2
+    ],
+    [
+      "Sagatavošanās klātienes un attālinātām atlasēm",
+      "Apstipriniet laiku, adresi vai tikšanās saiti, atbildīgās personas vārdu un apģērba prasības. Klātienes atlasei izvēlieties ērtu tērpu, kas vajadzības gadījumā ļauj novērtēt piegulšanu un kustības; ņemiet līdzi tikai saskaņotās lietas. Attālinātai atlasei pārbaudiet internetu, skaņu, gaismu un rezerves saziņas veidu. Izplānojiet drošu maršrutu un informējiet uzticamu personu par nepazīstamu norises vietu. Nepilngadīgie piedalās saskaņā ar piemērojamiem noteikumiem un likumiskā pārstāvja pavadībā. No nedroša uzdevuma drīkst atteikties.",
+      "Izveidojiet divus kontrolsarakstus: klātienes atlasei un video tikšanās reizei. Iekļaujiet organizatora pārbaudi, ceļu vai tehnisko sagatavošanu, apģērbu, dokumentus tikai pierādāmas vajadzības gadījumā, kontaktus un rīcību kavēšanās gadījumā.",
+      "Kas jāapstiprina pirms klātienes atlases?",
+      [
+        "Organizators, vieta, laiks un dalības nosacījumi",
+        "Tikai sienu krāsa",
+        "Tikai pretendentu skaits"
+      ],
+      0
+    ],
+    [
+      "Pašprezentācija un atlases uzdevuma izpilde",
+      "Sveiciniet komandu, iepazīstiniet ar sevi un uzmanīgi uzklausiet uzdevumu. Uz jautājumiem par prasmēm, pieejamību un pieredzi atbildiet konkrēti; neskaidrus norādījumus lūdziet precizēt. Demonstrējiet gaitu, pozas vai īsu darbību saskaņotā formātā bez bīstamiem trikiem un neslēpjot drošībai svarīgus ierobežojumus. Mierīgi pieņemiet labojumus. Atlasē vērtē piemērotību konkrētam projektam, tāpēc atteikums nav vispārējs spriedums par jūsu izskatu vai profesionālo potenciālu.",
+      "Veiciet piecu minūšu mācību atlasi ar uzticamu partneri vai kameru: iepazīstināšana, divas pozas, gaita un atbilde par pieejamību. Lūdziet vai pierakstiet atsauksmes par runas skaidrību, uzdevuma izpildi un savaldību.",
+      "Ko darīt, ja atlases norādījums ir neskaidrs?",
+      [
+        "Izlikties, ka viss ir skaidrs",
+        "Pieklājīgi lūgt precizējumu, pēc tam izpildīt saskaņoto uzdevumu",
+        "Piekrist jebkurai darbībai, lai tiktu izvēlēts"
+      ],
+      1
+    ],
+    [
+      "Riskanti piedāvājumi, maksājumi un personīgā drošība",
+      "Uzmanieties no slavas vai darba garantijām apmaiņā pret tūlītēju maksājumu, spiediena parakstīt neizlasītu līgumu, prasībām slēpt informāciju no tuviniekiem, intīmu materiālu pieprasījumiem vai ielūgumiem uz nepārbaudītu privātu vietu. Atsevišķi pakalpojumi, piemēram, fotografēšana vai apmācība, var būt maksas, bet izmaksām, brīvprātīgumam, pakalpojuma sniedzējam un nosacījumiem jābūt pārredzamiem; maksa pati par sevi nepierāda ne likumību, ne krāpšanu. Pārbaudiet līgumus un neatkarīgus kontaktus, nemaksājiet spiediena ietekmē un neizpaudiet apstiprinājuma kodus. Draudu gadījumā dodieties prom un meklējiet palīdzību. Nepilngadīgo aizsardzības prasības ir īpaši stingras.",
+      "Izskatiet trīs izdomātus ziņojumus: solītu līgumu pēc steidzama pārskaitījuma, ielūgumu ar pārbaudāmu publisku adresi un lūgumu slepeni tikties. Nosakiet brīdinājuma pazīmes un uzrakstiet drošu atbildi ar pārbaudāmas informācijas pieprasījumu vai atteikumu.",
+      "Kā rīkoties, ja apmaiņā pret garantētu darbu prasa tūlītēju pārskaitījumu?",
+      [
+        "Pārskaitīt naudu, lai nepalaistu garām iespēju",
+        "Nosūtīt bankas lietotnes paroli",
+        "Nemaksāt spiediena ietekmē; pārbaudīt organizāciju un nosacījumus"
+      ],
+      2
+    ],
+    [
+      "Attīstības stratēģija, atlases rezultāti un portfolio atjaunošana",
+      "Veidojiet darba žurnālu: pieteikuma datums, projekts, prasības, atbilde, saskaņotie nosacījumi un nākamais solis. Glabājiet informāciju droši un dzēsiet nevajadzīgas sensitīvu materiālu kopijas. Pēc atteikuma piemērotā situācijā varat pieklājīgi lūgt konkrētu atgriezenisko saiti, bet nepieprasiet paskaidrojumus vai atkārtotas atbildes. Pēc būtiskām pārmaiņām atjaunojiet dabiskos foto un darba informāciju; pievienojiet jaunus foto, kad tie paplašina demonstrēto prasmju klāstu. Plānojiet attīstību ar regulāru praksi, dažādiem uzdevumiem un drošiem apstākļiem, nevis ekstrēmām ķermeņa pārmaiņām.",
+      "Izveidojiet četru nedēļu attīstības plānu: atjaunot foto, vingrināties self-tape, sagatavot vizītkarti un nosūtīt vairākus mērķētus pieteikumus pārbaudītiem saņēmējiem. Nosakiet izmērāmus kvalitātes kritērijus, kas nav saistīti ar svaru vai garantētu nodarbinātību.",
+      "Kā vērtēt iesācēja modeļa attīstību?",
+      [
+        "Pēc prasmju kvalitātes, aktuāliem materiāliem un reālistiska plāna izpildes",
+        "Pēc katra līguma iegūšanas",
+        "Pēc ķermeņa izmēru ikdienas izmaiņām"
+      ],
+      0
+    ]
+  ],
+  "etiquetteLessons": [
+    [
+      "Profesionālā etiķete un modeļa loma",
+      "Profesionālā etiķete nozīmē paredzamu, cieņpilnu un atbildīgu uzvedību, kas palīdz komandai veikt saskaņoto darbu. Modelis pārstāv ne tikai sevi, bet arī klienta radošo koncepciju līguma ietvaros. Sveiciniet kolēģus, noskaidrojiet atbildīgo personu, ievērojiet saskaņotos norises vietas noteikumus un cieniet ikviena darbu neatkarīgi no amata. Pieklājība nenozīmē bezierunu paklausību: modelis drīkst atteikties no nedrošiem, pazemojošiem vai nesaskaņotiem uzdevumiem. Labāk atzīt kļūdu un piedāvāt konkrētu labojumu, nevis to slēpt.",
+      "Uzrakstiet piecus profesionālās uzvedības noteikumus pirmajai darba dienai. Izspēlējiet tikšanos ar koordinatoru, uzdevuma precizēšanu un mierīgu ziņošanu par savu kļūdu.",
+      "Kas ir profesionālās etiķetes pamats?",
+      [
+        "Atbildība, cieņa un saskaņoto nosacījumu ievērošana",
+        "Bezierunu paklausība katrai prasībai",
+        "Pārākuma demonstrēšana pār kolēģiem"
+      ],
+      0
+    ],
+    [
+      "Saziņa, sveicināšanās un iepazīstināšana",
+      "Runājiet skaidri, izmantojiet situācijai piemērotu toni un cilvēka vēlamo uzrunas formu. Iepazīstoties nosauciet savu vārdu un vajadzības gadījumā lomu. Nepārtrauciet un neizsmejiet cita cilvēka akcentu vai kļūdas. Izvairieties no pārmērīgas familiaritātes un nelūgtiem komentāriem par izskatu. Rokasspiedieni, skūpsti uz vaiga un citi fiziski sveicieni atkarīgi no kultūras un personīgās piekrišanas; ja vēlmes nav zināmas, piemērots ir neitrāls mutisks sveiciens. Sazinoties nepazīstamā valodā, lūdziet atkārtot vai iztulkot.",
+      "Ierakstiet trīs iepazīstināšanas variantus: klientam, jaunai uzņemšanas komandai un starptautiskā pasākumā. Pārbaudiet skaidrību, ilgumu un cieņpilnu toni.",
+      "Kā sveicināt cilvēku, kura vēlmes nav zināmas?",
+      [
+        "Nekavējoties apskaut",
+        "Sākt ar neitrālu, pieklājīgu sveicienu",
+        "Pieprasīt ievērot jūsu paražas"
+      ],
+      1
+    ],
+    [
+      "Lietišķā sarakste un vienošanos apstiprināšana",
+      "Rakstiet ziņojumus ar skaidru tematu, īsu kontekstu un konkrētu lūgumu. Apstipriniet datumu, attālinātā darba laika joslu, adresi, koordinatora kontaktu, saskaņotos uzdevumus un pieejamību. Būtiskas izmaiņas dokumentējiet rakstiski saskaņotā kanālā. Nesūtiet atkārtotus ziņojumus katru minūti; steidzamiem jautājumiem izmantojiet norādīto saziņas veidu. Neizpaudiet kolēģu personīgos kontaktus vai konfidenciālu projekta informāciju. Ja nevarat pieņemt ielūgumu, pieklājīgi atsakieties, neizdomājot atrunas.",
+      "Uzrakstiet trīs īsus ziņojumus: dalības apstiprinājumu, neskaidras prasības precizējumu un ziņu par kavēšanos. Iekļaujiet nepieciešamo informāciju, neizpaužot privātus datus.",
+      "Kā dokumentēt būtiskas nosacījumu izmaiņas?",
+      [
+        "Tikai ar kolēģu baumām",
+        "Tās vispār nedokumentēt",
+        "Rakstiski saskaņotā darba kanālā"
+      ],
+      2
+    ],
+    [
+      "Punktualitāte un darba laika plānošana",
+      "Punktualitāte nozīmē būt gatavam saskaņotajā laikā, nevis tikai ierasties ēkā. Apstipriniet, kad jāierodas un cik laika paredzēts pielaikošanai vai sagatavošanai. Ieplānojiet papildu laiku ceļam un laikus ziņojiet par kavēšanos. Neuzņemieties divus savstarpēji nesaderīgus projektus; ņemiet vērā ceļu, tērpu maiņu un atpūtu. Ja grafiks mainās, precizējiet jaunos nosacījumus, ilgumu un pārtraukumu pieejamību. Cieņa pret komandas grafiku neatceļ vajadzību pēc drošas atpūtas un maltītēm.",
+      "Izveidojiet grafiku diviem izdomātiem projektiem vienā dienā, ņemot vērā ceļu un sagatavošanos. Nosakiet grafika konfliktu un uzrakstiet piemērotu ziņojumu pārskatīta grafika saskaņošanai.",
+      "Kā rīkoties, ja paredzat kavēšanos?",
+      [
+        "Pēc iespējas agrāk informēt atbildīgo personu un norādīt reālistisku ierašanās laiku",
+        "Neatbildēt līdz ierašanās brīdim",
+        "Vainot kolēģus, nepaskaidrojot apstākļus"
+      ],
+      0
+    ],
+    [
+      "Saziņa ar klientiem, dizaineriem un fotogrāfiem",
+      "Vispirms noskaidrojiet cilvēka lomu un saskaņoto darba nolūku. Klients nosaka vēlamo rezultātu, dizainers un stilists — apģērba demonstrēšanas veidu, bet fotogrāfs vai režisors vada iestudējumu projekta ietvaros. Ja norādījumi ir pretrunīgi, lūdziet atbildīgo personu saskaņot risinājumu. Sniedziet faktisku atgriezenisko saiti: piemēram, apakšmala ierobežo soli vai konkrēts leņķis aizsedz apģērbu. Nesoliet rezultātus citu profesionāļu vārdā. Sazinieties cieņpilni, saglabājot tiesības precizēt uzdevuma robežas un atteikties no nesaskaņotām darbībām.",
+      "Izspēlējiet situāciju, kad dizainers prasa garu soli, bet fotogrāfs — statisku pozu. Formulējiet precizējošu jautājumu koordinatoram un piedāvājiet abus uzdevumus izpildīt secīgi.",
+      "Kā rīkoties ar profesionāļu pretrunīgiem norādījumiem?",
+      [
+        "Ievērot slavenākās personas norādījumu",
+        "Lūgt vienoties par saskaņotu risinājumu",
+        "Ignorēt abus uzdevumus"
+      ],
+      1
+    ],
+    [
+      "Konstruktīva atgriezeniskā saite un konfliktu risināšana",
+      "Nošķiriet novērojamas darbības no spriedumiem par cilvēku. Frāze «Nākamajā dublī jāapstājas lēnāk» ir noderīgāka par apvainojumiem. Uzklausiet atsauksmes, precizējiet gaidāmo rezultātu un vajadzības gadījumā atkārtojiet uzdevumu. Strīda gadījumā aprakstiet konkrēto problēmu, tās sekas un iespējamo risinājumu. Neatbildiet ar draudiem vai publisku pazemošanu. Uzmākšanās, draudu vai diskriminācijas gadījumā drošība ir svarīgāka par izlīgumu: pārtrauciet mijiedarbību, vērsieties pie atbildīgās personas vai ārēja atbalsta un, ja tas ir droši, saglabājiet būtisko informāciju.",
+      "Pārfrāzējiet trīs skarbus izteikumus kā konkrētas atsauksmes par uzdevuma izpildi. Sagatavojiet mierīgu atbildi konstruktīvai kritikai un atsevišķu frāzi nepieņemamas uzvedības apturēšanai.",
+      "Kā izskatās konstruktīva atgriezeniskā saite?",
+      [
+        "Apvainojums par cilvēka izskatu",
+        "Draudi zaudēt darbu par jebkuru jautājumu",
+        "Konkrēts novērojums par darbību un skaidrs uzlabojuma kritērijs"
+      ],
+      2
+    ],
+    [
+      "Sabiedriskie pasākumi, prezentācijas un profesionālie kontakti",
+      "Pirms pasākuma pārbaudiet formātu, ģērbšanās kodu, piekļuves un fotografēšanas noteikumus. Iepazīstoties nosauciet savu vārdu un interesējieties par cilvēka profesionālo darbu, nepārvēršot katru sarunu neatlaidīgā darba lūgumā. Nepiesavinieties viesu uzmanību; pieklājīgi noslēdziet sarunas. Kontaktinformācijas apmaiņai jābūt brīvprātīgai. Prezentācijās cieniet programmu, runātājus un fotografēšanas noteikumus. Alkohola lietošana nav profesionāls pienākums; varat atteikties bez paskaidrojuma. Neizplatiet baumas vai privātu informāciju.",
+      "Sagatavojiet īsu iepazīstināšanu modes prezentācijai, divus neitrālus profesionālus jautājumus un pieklājīgu sarunas noslēgumu. Vingrinieties apmainīties ar kontaktiem, saņemot piekrišanu.",
+      "Kā apmainīties ar profesionālajiem kontaktiem?",
+      [
+        "Pajautāt, vai kontaktu apmaiņa ir ērta, un cienīt atteikumu",
+        "Bez atļaujas fotografēt cilvēka tālruni",
+        "Pieprasīt katra viesa personīgo numuru"
+      ],
+      0
+    ],
+    [
+      "Starpkultūru saziņa un iekļaušana",
+      "Uzrunas formas, personīgā distance, žesti, apģērbs un viesmīlības paražas var atšķirties dažādās valstīs, kopienās un cilvēkiem individuāli. Neizdariet pieņēmumus par cilvēka vēlmēm, balstoties uz izcelsmi, reliģiju vai izskatu. Iepazīstiet konkrētās vietas noteikumus, precizējiet vārda izrunu un lietojiet cieņpilnu uzrunu. Valodas barjeras gadījumā runājiet skaidri, pārbaudiet sapratni un vajadzības gadījumā izmantojiet tulku. Ņemiet vērā piekļūstamību un saskaņotās kolēģu vajadzības, publiski neizdarot pieņēmumus par viņu veselību.",
+      "Apsveriet izdomātu starptautisku fotosesiju, kuras dalībnieki runā dažādās valodās un dod priekšroku atšķirīgiem sveicieniem. Piedāvājiet neitrālu sākumu, norādījumu tulkošanas metodi un sapratnes apstiprināšanas veidu.",
+      "Kā noskaidrot cilvēka vēlamo uzrunas formu?",
+      [
+        "Uzminēt pēc tautības",
+        "Pieklājīgi pajautāt pašam cilvēkam",
+        "Izmantot pazemojošu iesauku"
+      ],
+      1
+    ],
+    [
+      "Sociālie tīkli, konfidencialitāte un reputācija",
+      "Cik praktiski un droši iespējams, nošķiriet personīgo un profesionālo saturu. Pirms aizkulišu foto, kolekcijas materiālu, kolēģu seju vai komerciālu produktu publicēšanas pārbaudiet atļaujas un iespējamos laika ierobežojumus. Norādiet autorību saskaņā ar vienošanos. Bez atļaujas nepublicējiet darba dokumentus, kontaktus vai privātas norises vietas adresi. Nepērciet viltotas atsauksmes un neapgalvojiet, ka notikusi nebijusi sadarbība. Labojiet kļūdainus ierakstus un vajadzības gadījumā informējiet skartos dalībniekus; ieraksta dzēšana negarantē visu kopiju izzušanu.",
+      "Sagatavojiet trīs mācību ierakstus: atļautu projekta paziņojumu, pateicību komandai un portfolio atjauninājumu. Katram nosakiet, kura atļauja nepieciešama, kāda informācija jāizslēdz un kad drīkst publicēt.",
+      "Kas jādara pirms konfidenciālu aizkulišu attēlu publicēšanas?",
+      [
+        "Publicēt tos pirms konkurentiem",
+        "Paslēpt fotogrāfa vārdu un publicēt",
+        "Pārbaudīt atļaujas, laiku un projekta ierobežojumus"
+      ],
+      2
+    ],
+    [
+      "Noslēguma prakse: profesionāla darba diena",
+      "Profesionāla reputācija veidojas ar konsekventu sagatavošanos, skaidru saziņu, saskaņotu uzdevumu izpildi, cieņu pret robežām, rūpēm par materiāliem un pienācīgu projekta noslēgšanu. Pirms darba dienas pārbaudiet uzdevumu, grafiku, kontaktus un komplekta pilnīgumu; uz vietas precizējiet izmaiņas un ievērojiet drošības noteikumus; pēc tam atdodiet rekvizītus, apstipriniet samaksas kārtību un pārbaudiet publicēšanas atļaujas. Nesoliet garantētus atlases vai reklāmas kampaņas rezultātus. Vērtējiet darbu pēc novērojamām prasmēm, nevis popularitātes vai izskata.",
+      "Simulējiet pilnu darba dienu: apstipriniet rezervāciju, iepazīstiniet ar sevi, saņemiet uzdevumu, saskaņojiet izmaiņas, saņemiet atsauksmes un noslēdziet projektu. Izveidojiet desmit darbību kontrolsarakstu un novērtējiet saziņas skaidrību, uzticamību un cieņu pret robežām.",
+      "Kas liecina par noturīgu profesionālu reputāciju?",
+      [
+        "Uzticama vienošanos izpilde, cieņa un atbildīga saziņa",
+        "Sekotāju skaits neatkarīgi no uzvedības",
+        "Gatavība piekrist katrai prasībai"
+      ],
+      0
+    ]
+  ],
+  "safetyLessons": [
+    [
+      "Klientu pārbaude un drošība pirms darba",
+      "Pirms projekta pieņemšanas noskaidrojiet, kas ir klients, starpnieks un atbildīgā persona uz vietas. Pārbaudiet kontaktus neatkarīgā oficiālā kanālā un apstipriniet adresi, darba veidu, samaksu, komandas sastāvu un pārģērbšanās kārtību. Nepaļaujieties uz garantētas karjeras solījumiem vai pievilcīgu kontu. Nepazīstamai vietai izplānojiet transportu, iespēju patstāvīgi doties prom un saziņu ar uzticamu personu. Nesūtiet paroles, bankas kodus vai dokumentus nepārbaudītam saņēmējam. Ja organizators atsakās izskaidrot būtiskus nosacījumus, ir pamatoti noraidīt piedāvājumu.",
+      "Izskatiet izdomātu fotosesijas ielūgumu no nepazīstama konta. Uzskaitiet sešas pārbaudes, jautājumus organizatoram un nosacījumus, kuru dēļ atteiktos no tikšanās.",
+      "Kas jādara pirms nepazīstama klienta piedāvājuma pieņemšanas?",
+      [
+        "Neatkarīgi pārbaudīt organizāciju, kontaktus un darba apstākļus",
+        "Pārskaitīt naudu, lai apliecinātu apņēmību",
+        "Nosūtīt visus dokumentus pirms nosacījumu noskaidrošanas"
+      ],
+      0
+    ],
+    [
+      "Modeļa līgums: puses, apjoms un pienākumi",
+      "Līgumā skaidri jānorāda, kas slēdz vienošanos, kādi pakalpojumi un rezultāti gaidāmi, kad un kur notiek darbs, pušu pienākumi, samaksa un izbeigšanas noteikumi. Nošķiriet aģentūras līgumu no konkrēta projekta līguma; modeļa juridiskais statuss un dokumentu prasības atkarīgas no valsts un faktiskajām attiecībām. Izlasiet visus pielikumus, neparakstiet neaizpildītus laukus un spiediena ietekmē nepieņemiet neskaidrus noteikumus. Lūdziet galīgā teksta kopiju un laiku pārskatīšanai. Būtisku saistību vai neskaidru līgumu gadījumā konsultējieties ar neatkarīgu vietējo juristu. Šī nodarbība māca lasīt līgumu, nevis aizstāj juridisku konsultāciju.",
+      "Izdomātā līgumā atrodiet astoņus elementus: puses, darba apjomu, vietu, datumus, samaksu, attēlu izmantošanas tiesības, atcelšanu un strīdu risināšanu. Nosakiet trūkstošo informāciju un sagatavojiet jautājumus.",
+      "Kas jādara, ja līguma noteikumi nav skaidri?",
+      [
+        "Parakstīt, neizlasot pielikumus",
+        "Pirms parakstīšanas lūgt precizējumu un laiku pārskatīšanai",
+        "Paļauties tikai uz mutiskiem solījumiem"
+      ],
+      1
+    ],
+    [
+      "Honorāri, komisijas un darba izdevumi",
+      "Precizējiet summu, valūtu, samaksas vienību (stunda, maiņa vai projekts), samaksas datumu un veidu, virsstundu kārtību, ceļa un citus saskaņotos izdevumus. Aģentūras komisijai jābūt pārredzamai: procentu likme, aprēķina bāze un persona, kas to ietur. Noskaidrojiet iespējamos nodokļus un obligātos maksājumus; noteikumi atšķiras pēc jurisdikcijas un darbinieka statusa. Nošķiriet honorāru par uzņemšanu no atsevišķas maksas par materiāla izmantošanu. Neuzskatiet solīto summu par neto ienākumu, kamēr nav noskaidroti ieturējumi. Prasība veikt tūlītēju avansa maksājumu par garantētu darbu ir nopietns iemesls neatkarīgi pārbaudīt piedāvājumu.",
+      "Aprēķiniet mācību piemēru: honorārs 500 vienību, komisija 20% no visas summas un saskaņotie neatlīdzināmie izdevumi 30. Pirms nodokļiem un citiem ieturējumiem paliek 370. Nosakiet papildu noteikumus, kas jānoskaidro galīgās summas noteikšanai.",
+      "Kāda informācija nepieciešama atlīdzības novērtēšanai?",
+      [
+        "Tikai reklamētā summa",
+        "Aģentūras sekotāju skaits",
+        "Likme, komisija, izdevumi, samaksas datumi un piemērojamie ieturējumi"
+      ],
+      2
+    ],
+    [
+      "Foto, video un personas tēla izmantošanas tiesības",
+      "Fotogrāfijas autortiesības un atļauja izmantot modeļa tēlu ir atsevišķi jautājumi. Attēla īpašumtiesības nosaka piemērojamie tiesību akti un vienošanās, bet modeļa piekrišanu izmantot viņa tēlu var dokumentēt atsevišķi. Neuzskatiet, ka dalība fotosesijā automātiski ļauj publicēt svešas fotogrāfijas savā portfolio vai klientam neierobežoti izmantot jūsu seju. Precizējiet atļautos izmantošanas veidus, medijus, teritorijas, termiņu, komerciālo nolūku, attēla pārveidojumus un publicēšanas atļaujas. Strīdīgu vai neskaidru noteikumu gadījumā saņemiet neatkarīgu juridisku konsultāciju.",
+      "Sagatavojiet mācību tabulu reklāmas foto izmantošanai: vietne, sociālie tīkli, drukātā reklāma, vides reklāma un portfolio. Katram veidam nosakiet pārbaudāmās atļaujas un ierobežojumus.",
+      "Vai dalība fotosesijā automātiski piešķir fotogrāfijas autortiesības?",
+      [
+        "Nē; īpašumtiesības un atļautā izmantošana jānoskaidro atsevišķi",
+        "Jā, jebkurā fotosesijā",
+        "Jā, ja modelis ir kadra centrā"
+      ],
+      0
+    ],
+    [
+      "Licencēšana, ekskluzivitāte un digitālās kopijas",
+      "Licence nosaka materiāla atļautos izmantošanas veidus, savukārt ekskluzivitāte var ierobežot darbu ar konkurentiem. Pārbaudiet produktu kategorijas, ilgumu, teritoriju, izņēmumus un kompensāciju par ierobežojumiem. Atsevišķi apspriediet retušu, digitālās kopijas, sintētiskus attēlus, balss klonēšanu, mākslīgā intelekta sistēmu apmācīšanu ar materiāliem un failu nodošanu trešajām personām. Neuzskatiet atļauju parastai reklāmas fotografēšanai par automātisku piekrišanu šiem izmantošanas veidiem. Lūdziet skaidrus noteikumus par jauniem nolūkiem, glabāšanu un iespēju izbeigt turpmāku izmantošanu; juridiskās sekas atkarīgas no vienošanās un piemērojamiem tiesību aktiem.",
+      "Salīdziniet divus izdomātus piedāvājumus: ierobežotu trīs mēnešu reklāmas kampaņu un beztermiņa digitālā tēla izmantošanas atļauju. Pierakstiet risku atšķirības un jautājumus par teritoriju, nolūkiem, nodošanu, atlīdzību un izbeigšanu.",
+      "Kas jāprecizē pirms piekrišanas digitālas kopijas izveidei?",
+      [
+        "Tikai ekrāna izšķirtspēja",
+        "Nolūki, ilgums, atļautā izmantošana, nodošana un atlīdzība",
+        "Tikai sākotnējā foto apģērba krāsa"
+      ],
+      1
+    ],
+    [
+      "Atcelšana, pārcelšana un paveiktā darba dokumentēšana",
+      "Iepriekš vienojieties par atcelšanas un pārcelšanas sekām: paziņošanas termiņiem, iespējamo kompensāciju, izdevumu atlīdzināšanu, rezervētajiem datumiem un grafika maiņas kārtību. Neuzskatiet, ka viena kompensācijas kārtība der katrai valstij vai līgumam. Uzskaitiet faktiski nostrādātās stundas, saskaņotās izmaiņas un izdevumus, pierādījumus glabājot droši. Samaksas strīda gadījumā nosūtiet mierīgu rakstisku pieprasījumu, atsaucoties uz vienošanās noteikumiem. Neparakstiet apliecinājumu par nesaņemtas naudas saņemšanu. Ja strīds neatrisinās, noskaidrojiet likumīgos vietējos tiesību aizsardzības līdzekļus.",
+      "Apsveriet situāciju, kad klients pārceļ fotosesiju pēc biļetes iegādes. Uzskaitiet dokumentus un precizējošos jautājumus, tad uzrakstiet īsu neitrālu ziņojumu par pārcelšanu un izdevumu atlīdzināšanu.",
+      "Kas palīdz pierādīt paveikto darbu un saskaņotās izmaiņas?",
+      [
+        "Tikai mutiskas baumas",
+        "Visas sarakstes dzēšana",
+        "Vienošanās, darba laika uzskaite un attiecīgie projekta pierādījumi"
+      ],
+      2
+    ],
+    [
+      "Piekrišana, personīgās robežas un nepieņemama uzvedība",
+      "Pirms darba sākuma vienojieties par apģērbu, pozām, fizisku kontaktu, pārģērbšanās kārtību un attēlu saturu. Piekrišana vienai darbībai nenozīmē piekrišanu citai; izmaiņas apspriediet iepriekš. Nevēlamu pieskārienu, draudu, piespiešanas vai uzmākšanās gadījumā pārtrauciet mijiedarbību un, ja iespējams, dodieties drošībā. Sazinieties ar koordinatoru, uzticamu personu vai kompetentiem vietējiem dienestiem; tūlītēja apdraudējuma gadījumā zvaniet uz vietējo neatliekamās palīdzības numuru. Neprasiet cietušajam patstāvīgi konfrontēt pārkāpēju. Darba pārtraukšanas sekas un tiesības uz jau radīto materiālu jāizskata atsevišķi saskaņā ar piemērojamajiem noteikumiem.",
+      "Sagatavojiet trīs frāzes darba situācijām: robežu precizēšanai, atteikumam no nesaskaņotas pozas un lūgumam pārtraukt nevēlamu pieskārienu. Aprakstiet drošu norises vietas atstāšanas plānu, neizspēlējot fizisku konfliktu.",
+      "Ko darīt, ja kāds mēģina piespiest modeli veikt nesaskaņotu darbību?",
+      [
+        "Pārtraukt mijiedarbību, doties drošībā un meklēt palīdzību",
+        "Pacietīgi izturēt, lai saglabātu līgumu",
+        "Pieņemt, ka piekrišana dota automātiski"
+      ],
+      0
+    ],
+    [
+      "Nepilngadīgo modeļu aizsardzība",
+      "Nepilngadīgo dalībai vajadzīga īpaša aizsardzība. Vecuma ierobežojumi, atļaujas, pieļaujamais darba laiks, pavadība, pārtraukumi un citi pienākumi atkarīgi no valsts tiesību aktiem. Organizatoram un likumiskajam pārstāvim iepriekš jāpārbauda projekta likumība un drošība un jāpārliecinās, ka bērns saprot nosacījumus. Nesūtiet intīmus materiālus, nepiekrītiet slepenām tikšanās reizēm bez uzticama pieaugušā un neslēpiet no viņa organizatora prasības. Dalībnieks drīkst ziņot par diskomfortu un saņemt palīdzību; pieaugušā piekrišana nepadara bīstamas vai ekspluatējošas darbības pieņemamas.",
+      "Izveidojiet mācību kontrolsarakstu likumiskajam pārstāvim: klienta pārbaude, vietējās juridiskās prasības, projekta saturs, pavadība, privāta pārģērbšanās, atpūta, saziņa un publicēšanas atļaujas.",
+      "Kas nepieciešams, organizējot nepilngadīga modeļa darbu?",
+      [
+        "Slepena tikšanās bez pavadības",
+        "Vietējo prasību pārbaude un pastiprināta aizsardzība ar likumiskā pārstāvja iesaisti",
+        "Atteikšanās no pārtraukumiem grafika dēļ"
+      ],
+      1
+    ],
+    [
+      "Krāpšana, personas dati un digitālā drošība",
+      "Krāpniecisks piedāvājums var atdarināt īstu aģentūru, solīt līgumu apmaiņā pret steidzamu maksājumu, pieprasīt apstiprinājuma kodus vai novirzīt uz viltotu lapu. Pārbaudiet vietnes un sūtītāja adreses neatkarīgi no saņemtajām saitēm; darba kontiem ieslēdziet daudzfaktoru autentifikāciju un lietojiet unikālas paroles. Sniedziet tikai nepieciešamo informāciju pārbaudītos kanālos un neievietojiet dokumentus publiskā portfolio. Ja ir aizdomas par krāpšanu, pārtrauciet naudas pārskaitījumus, sazinieties ar banku vai platformu, izmantojot oficiālos kontaktus, un vajadzības gadījumā ziņojiet kompetentajai iestādei. Saglabājiet attiecīgos ziņojumus, ja tas ir droši.",
+      "Izanalizējiet izdomātu e-pastu, kurā sola līgumu pēc maksājuma un pieprasa SMS kodu. Nosakiet brīdinājuma pazīmes, pierakstiet neatkarīgās pārbaudes soļus un paskaidrojiet, kā rīkoties, ja maksājums jau nosūtīts. Neatveriet aizdomīgas saites.",
+      "Ko darīt, ja nepazīstams vervētājs pieprasa bankas SMS kodu?",
+      [
+        "Norādīt to pēc darba solījuma saņemšanas",
+        "Publicēt kodu publiskā grupā",
+        "Nesniegt kodu; pārbaudīt piedāvājumu oficiālā kanālā"
+      ],
+      2
+    ],
+    [
+      "Līguma noslēguma pārbaude un profesionālo interešu aizsardzības plāns",
+      "Pirms projekta pieņemšanas pārbaudiet pušu identitāti, darba aprakstu, robežas, vietu, grafiku, samaksu, izdevumus, materiāla izmantošanas tiesības, ekskluzivitāti, atcelšanu un strīdu risināšanas kārtību. Atsevišķi izvērtējiet veselības, privātuma un digitālā tēla riskus. Noskaidrojiet, kurus nosacījumus regulē vietējie tiesību akti un par kuriem vienojas puses; bez pārbaudes neizdariet universālus secinājumus. Ja nosacījumi būtiski mainās, lūdziet rakstisku vienošanos. Tūlītēja apdraudējuma gadījumā drošība ir svarīgāka par sarunām. Saglabājiet dokumentus un atbalsta kontaktus, būtisku juridisku jautājumu gadījumā vērsieties pie kvalificēta speciālista.",
+      "Izskatiet mācību reklāmas fotosesijas līgumu: viena darba diena, fiksēts honorārs, nenorādīts attēla izmantošanas termiņš un ekskluzivitāte bez konkrētiem konkurentiem. Nosakiet nepilnības, sagatavojiet sešus jautājumus un nosakiet, kuri noteikumi jāprecizē pirms parakstīšanas.",
+      "Kāda ir profesionālākā pieeja pirms līguma parakstīšanas?",
+      [
+        "Pārbaudīt būtiskos noteikumus, riskus un piemērojamos tiesību aktus un precizēt nepilnības",
+        "Piekrist visam, lai iegūtu pirmo projektu",
+        "Ņemt vērā tikai solīto summu"
+      ],
+      0
+    ]
+  ],
+  "showLessons": [
+    [
+      "Modes skašu formāti un modeļa pienākumi",
+      "Kolekciju var demonstrēt tradicionālā modes skatē uz mēles, prezentācijā ar nekustīgiem modeļiem, skatē ar horeogrāfiskām kustībām vai digitālā pārraidē. Modes nedēļas laikā viena komanda var strādāt vairākās skatēs, taču katrai norises vietai ir savs grafiks un noteikumi. Modeļa uzdevums ir demonstrēt saskaņoto tēlu, ievērot iestudējumu, saudzēt apģērbu un uzturēt drošus darba apstākļus. Apstipriniet formātu, auditoriju, uznācienu skaitu, ilgumu un atbildīgo par iestudējumu. Neattieciniet iepriekšējās skates noteikumus automātiski uz jaunu skati.",
+      "Izstrādājiet trīs izdomātas kolekcijas prezentācijas formātus: tradicionālu modes skati, statisku demonstrējumu un video prezentāciju. Aprakstiet modeļa lomu, kustību ierobežojumus un nepieciešamos mēģinājumus katrā formātā.",
+      "Kas nosaka modeļa pienākumus konkrētā skatē?",
+      [
+        "Saskaņotais pasākuma formāts, uzdevums un iestudējums",
+        "Tikai dizainera slava",
+        "Viens scenārijs visām modes nedēļām"
+      ],
+      0
+    ],
+    [
+      "Skates organizēšana: grafiks un atbildīgās personas",
+      "Pirms darba apstipriniet ierašanās laiku, akreditāciju, pielaikošanu, grimu, mēģinājumu, uznācienu secību un aptuveno beigu laiku. Skates režisors nosaka iestudējumu, modeļu koordinators pārvalda uznācienu secību, stilisti un ģērbēji rūpējas par tēliem, bet tehniskā komanda — par apgaismojumu, skaņu un norises vietas konstrukcijām. Amatu nosaukumi var atšķirties. Noskaidrojiet, kas dod atļauju uznākt un kam ziņot par apdraudējumu, kavēšanos vai apģērba problēmām. Neatstājiet darba zonu bez saskaņošanas, izņemot gadījumus, kad drošības dēļ nepieciešama tūlītēja rīcība.",
+      "Izveidojiet izdomātas skates grafiku, iekļaujot ierašanos, pielaikošanu, sagatavošanos, tehnisko mēģinājumu, pārtraukumu, skati un noslēgumu. Nosakiet atbildīgo katrā posmā un paredziet laiku pārmaiņām.",
+      "Kam jāapstiprina gatavība nākamajam uznācienam?",
+      [
+        "Jebkuram pasākuma viesim",
+        "Norīkotajam koordinatoram vai citai par uznācieniem atbildīgai personai",
+        "Modelim, balstoties uz paša pieņēmumu par mūziku"
+      ],
+      1
+    ],
+    [
+      "Kolekcijas pielaikošana un darbs ar dizaineru",
+      "Pielaikošanā pārbauda piegulšanu, garumu, aizdares, saderību ar apaviem un apģērba uzvedību kustībā. Uzvelciet tērpu atbilstoši norādījumiem un ziņojiet par elpošanas, soļa vai redzes ierobežojumiem un sāpēm. Saskaņojiet apakškārtas un pārģērbšanās privātumu. Nepārveidojiet paraugtērpu patstāvīgi: pielāgošanu, saspraušanu un labošanu veic pilnvarots speciālists. Pierakstiet tēla numuru un saskaņoto ģērbšanās paņēmienu. Precizējiet, vai pielaikošanas laikā drīkst fotografēt, jo kolekcija pirms skates var būt konfidenciāla.",
+      "Izmantojot savu apģērbu, pārbaudiet tērpu stāvot, sperot parastu soli, apstājoties un pagriežoties. Pierakstiet piecus novērojumus par piegulšanu un kustībām. Sagatavojiet jautājumus ģērbējam par apakšmalas garumu, aizdarēm, apaviem un aksesuāriem.",
+      "Kā rīkoties, ja apģērbs ierobežo drošas kustības?",
+      [
+        "Pašam nogriezt audumu",
+        "Slēpt problēmu līdz uznācienam",
+        "Informēt ģērbēju un vienoties par drošu risinājumu"
+      ],
+      2
+    ],
+    [
+      "Tehniskais mēģinājums un modes mēles izkārtojums",
+      "Tehniskajā mēģinājumā iepazīstiet maršrutu, virsmu, pakāpienus, slīpumus, pagriezienus, gaidīšanas zonas un izeju aizkulisēs. Saskaņojiet sākuma signālu, atzīmes, pozas ilgumu un kustību noteikumus, modeļiem pārvietojoties pretējos virzienos. Pārbaudiet, kā apgaismojuma maiņa ietekmē šķēršļu redzamību; nepaļaujieties tikai uz mūzikas ritmu. Pirmo mēģinājumu veiciet stabilos apavos, bet paraugtērpu un skates apavus lietojiet tikai pēc apstākļu pārbaudes. Ja virsma ir slidena vai konstrukcija šķiet apšaubāma, informējiet tehniski atbildīgo personu.",
+      "Uz līdzenas grīdas atzīmējiet drošu mācību maršrutu: sākumu, divus kontrolpunktus, pagriezienu un izeju. Noejiet to lēni, pēc tam izmantojot saskaņotu signālu. Nosakiet vietas, kur jāievēro attālums.",
+      "Kas jāpārbauda pirms mēģinājuma skates apavos?",
+      [
+        "Virsma, maršruts, apavu stabilitāte un signāli",
+        "Tikai mūzikas skaļums",
+        "Tikai skatītāju skaits"
+      ],
+      0
+    ],
+    [
+      "Uznācienu secība un darbs ar koordinatoru",
+      "Katram tēlam var būt numurs, modeļa vārds, vieta uznācienu secībā un īpaši kustību norādījumi. Secība reizēm mainās tieši pirms skates; ievērojiet aktuālo sarakstu un koordinatora norādījumus. Neuznāciet pirms apstiprinājuma, pat ja dzirdat mūziku no iepriekšējā mēģinājuma. Ja nokavējat signālu, neskrieniet panākt grupu: palieciet drošā zonā un precizējiet turpmāko rīcību. Ja zūd saziņa ar koordinatoru, izmantojiet iepriekš saskaņoto rezerves kārtību. Neradiet drūzmēšanos pie uznākšanas vietas.",
+      "Izveidojiet sešu izdomātu uznācienu shēmu ar tēlu numuriem un signāliem. Samainiet divus numurus un vingrinieties saņemt mainītu norādījumu, neuzsākot maršrutu pirms apstiprinājuma.",
+      "Kā rīkoties, ja nokavējat uznāciena signālu?",
+      [
+        "Nekavējoties izskriet uz modes mēles",
+        "Precizēt turpmāko rīcību ar koordinatoru, neradot apdraudējumu",
+        "Apdzīt citus modeļus šaurā posmā"
+      ],
+      1
+    ],
+    [
+      "Aizkulises: apģērba glabāšana, privātums un disciplīna",
+      "Aizkulisēs bieži ir maz vietas un vienlaikus strādā vairāki profesionāļi. Glabājiet mantas paredzētajās vietās, neaizšķērsojiet ejas, nepārvietojiet citu tērpus un neaiztieciet aprīkojumu. Izmantojiet paredzēto privāto pārģērbšanās zonu; piekļuve un ģērbēju palīdzība jāsaskaņo ar modeli. Nefotografējiet cilvēkus pārģērbšanās laikā un konfidenciālus tēlus bez atļaujas. Precizējiet viesu un preses piekļuves noteikumus. Uzturiet kārtību, bet patstāvīgi nenovāciet bīstamus tehniskos priekšmetus: informējiet atbildīgo personu.",
+      "Uzzīmējiet izdomātu aizkulišu plānu: apģērbu statīvi, tīrā zona, privāta pārģērbšanās telpa, gaidīšanas zona, piekļuve modes mēlei un izeja. Atzīmējiet vietas, kurām jāpaliek brīvām un kur fotografēt aizliegts.",
+      "Kas jāievēro pārģērbšanās zonā?",
+      [
+        "Jebkura viesa neierobežota filmēšana",
+        "Mantu glabāšana evakuācijas ceļos",
+        "Privātums, piekrišana un piekļuves noteikumi"
+      ],
+      2
+    ],
+    [
+      "Ātra tērpu maiņa un komplektācijas pārbaude",
+      "Ātrai tērpu maiņai vajadzīga sagatavošanās, nevis nedroša steiga. Izkārtojiet nākamo tērpu saskaņotā secībā un pārbaudiet tēla numuru, apavus, aksesuārus un aizdares. Precizējiet ģērbēja palīdzību un iepriekš saskaņojiet pieļaujamo fizisko kontaktu. Novelciet un uzvelciet apģērbu, nebojājot audumu, nezaudējot līdzsvaru un nesavainojoties ar adatām vai aizdarēm. Pirms uznāciena atbildīgā persona pārbauda komplektāciju. Ja maiņa nav pabeigta vai tērps nav droši nostiprināts, informējiet koordinatoru, nevis uznāciet nedrošā stāvoklī.",
+      "Sagatavojiet divus tērpus no parastiem apģērbiem un veiciet trīs mierīgas maiņas. Izmantojiet sešu punktu kontrolsarakstu, nemēģinot sasniegt ātruma rekordu. Samaziniet liekās darbības ar labāku organizāciju, nevis straujām kustībām.",
+      "Kā vislabāk saīsināt pārģērbšanās laiku?",
+      [
+        "Iepriekš sakārtot tērpus un darbību secību",
+        "Skriet neaizsprādzētos apavos",
+        "Izlaist aizdaru pārbaudi"
+      ],
+      0
+    ],
+    [
+      "Grupas uznācieni, fināls un mijiedarbība uz modes mēles",
+      "Grupas uznācieniem nepieciešami saskaņoti intervāli, pozīcijas un kopējais temps. Netuvojieties priekšā esošajam modelim tik cieši, ka uzkāpjat uz apakšmalas vai traucējat pagriezienu. Krustojošos maršrutos ievērojiet norādīto virzienu. Fināls var ietvert grupas gājienu, formāciju, dizainera paklanīšanos vai statisku prezentāciju; formātu nosaka iestudējums. Neimprovizējiet fizisku kontaktu un neaizsedziet galveno apģērbu bez atbilstoša uzdevuma. Ja cits dalībnieks palēnina gaitu, saglabājiet drošu attālumu un ievērojiet komandas norādījumus.",
+      "Ar brīvprātīgiem partneriem vai grīdā atzīmētām pozīcijām vingrinieties trīs dalībnieku secīgos uznācienos, drošā distancē un fināla formācijā. Pārbaudiet, vai maršruti negaidīti nekrustojas.",
+      "Kā rīkoties, ja priekšā esošais modelis palēnina gaitu?",
+      [
+        "Apdzīt, neņemot vērā maršrutu",
+        "Saglabāt attālumu un pielāgot tempu saskaņā ar noteikumiem",
+        "Pastumt, lai viņš ietu ātrāk"
+      ],
+      1
+    ],
+    [
+      "Neparedzētas situācijas skates laikā",
+      "Problēmas ar apaviem, aizdarēm, mūziku, apgaismojumu vai šķēršļiem prasa drošības izvērtējumu. Tehniskā pārtraukumā ievērojiet iepriekš saskaņoto signālu; ja turpināt kustību nav droši, apstājieties un sazinieties ar personālu. Ja nokrītat, necelieties automātiski: novērtējiet stāvokli un sauciet palīdzību; neturpiniet uznācienu, ja ir nopietnas traumas pazīmes. Ugunsgrēka, konstrukcijas sabrukšanas vai cita tūlītēja apdraudējuma gadījumā ievērojiet drošības personāla norādījumus un noteikto evakuācijas kārtību. Neatgriezieties bīstamajā zonā pēc mantām. Neinscenējiet ārkārtas situācijas īstā pasākuma norises vietā.",
+      "Uz papīra apsveriet četrus scenārijus: bojātu aizdari, apgaismojuma atteici, nokavētu mūzikas signālu un modeļa kritienu ar stiprām sāpēm. Katram nosakiet pirmo drošo darbību, atbildīgo personu un darba atsākšanas nosacījumu.",
+      "Kas ir prioritāte neparedzēta apdraudējuma gadījumā?",
+      [
+        "Modes skates turpināšana par katru cenu",
+        "Iespaidīgas pozas saglabāšana",
+        "Cilvēku drošība un savlaicīga palīdzības meklēšana"
+      ],
+      2
+    ],
+    [
+      "Skates noslēgums un noslēguma mēģinājums",
+      "Pēc pēdējā uznāciena apstipriniet pie koordinatora, vai darbs ir pabeigts. Novelciet un atdodiet apģērbu, apavus un aksesuārus saskaņotajā secībā; ziņojiet par pamanītiem bojājumiem, nevis mēģiniet tos slēpt. Pārbaudiet personīgās mantas, dokumentējiet saskaņoto darba laiku un precizējiet samaksas kārtību un attēlu publicēšanas atļaujas. Pateicieties komandai un pierakstiet konkrētus novērojumus par grafiku, maršrutu, apģērba demonstrēšanu un tērpu maiņu. Profesionālos rezultātus nosaka uzdevuma izpilde un drošība, nevis sāpju paciešana vai skates popularitāte.",
+      "Organizējiet mācību mēģinājumu ar diviem tēliem: reģistrācija, pielaikošana, maršruts, saskaņots signāls, divi uznācieni, tērpa maiņa, fināls un mantu atdošana. Katru posmu novērtējiet skalā no 1 līdz 5 pēc trim kritērijiem: sagatavošanās, precizitāte un drošība. Nosakiet divus konkrētus uzlabojumus.",
+      "Kas jādara pēc pēdējā uznāciena?",
+      [
+        "Apstiprināt darba pabeigšanu, atdot mantas un precizēt organizatorisko kārtību",
+        "Bez vienošanās aiziet ar svešiem aksesuāriem",
+        "Publicēt konfidenciālus materiālus bez atļaujas"
+      ],
+      0
+    ]
+  ],
+  "finalLessons": [
+    [
+      "Individuālā profesionālo prasmju karte",
+      "Noslēguma praksē apgūtās prasmes apvieno darba uzdevumu secībā. Izveidojiet kompetenču karti, kurā ietverta gaita uz modes mēles, pozēšana, stilizācija, tēla sagatavošana, saziņa, darbs atbilstoši uzdevumam, portfolio un drošība. Katrai jomai nosakiet novērojamu kritēriju, piemēram, stabilu apstāšanos uz atzīmes, apģērba redzamību vai precīzu nosacījumu apstiprināšanu. Fiksējiet rezultātu kā «izpildīts patstāvīgi», «nepieciešama turpmāka prakse» vai «nav novērtēts». Pašnovērtējums neaizstāj kvalificēta pasniedzēja vērtējumu, un tas nedrīkst būt atkarīgs no auguma, svara vai izskata salīdzinājuma ar citiem.",
+      "Izveidojiet astoņu kompetenču tabulu. Katrai iekļaujiet vienu vingrinājumu, izpildes kritēriju un pašreizējo pārliecības līmeni. Izvēlieties divas kompetences turpmākai praksei pirms noslēguma eksāmena.",
+      "Kurš kritērijs ir piemērots gaitas uz modes mēles vērtēšanai?",
+      [
+        "Stabila gaita un kontrolēta apstāšanās uz atzīmes",
+        "Ķermeņa atbilstība patvaļīgam ideālam",
+        "Sekotāju skaits sociālajos tīklos"
+      ],
+      0
+    ],
+    [
+      "Praktiskais projekts: pilns uznāciens uz modes mēles",
+      "Sagatavojiet līdzenu, neslīdošu virsmu, ērtus apavus, brīvu maršrutu un sākuma, pozas un izejas atzīmes. Saskaņojiet simulētu mūzikas signālu, tempu un apstāšanās ilgumu. Veiciet pilnu gājienu ar dabisku elpošanu, stabilu atbalstu un kontrolētu pagriezienu. Pēc tam, ja ērti, pārskatiet ierakstu un salīdziniet maršrutu ar plānu. Vērtējiet atkārtojamību, apģērba demonstrēšanu un drošību. Nevingrinieties apzināti krist un neizmantojiet nestabilus apavus uzdevuma sarežģīšanai. Pārtrauciet, ja rodas sāpes vai reibonis.",
+      "Trīs reizes noejiet vienu un to pašu drošo maršrutu. Pēc katra gājiena pierakstiet, vai sākums, temps, attālums, apstāšanās, pagrieziens un izeja bija pareizi. Nākamajā gājienā mainiet tikai vienu tehnisko elementu.",
+      "Kas liecina par gatavību pilnam uznācienam?",
+      [
+        "Maksimāls ātrums neatkarīgi no apstākļiem",
+        "Maršruta atkārtojamība, uzdevuma izpilde un stabilitāte",
+        "Spēja turpināt kustību par spīti sāpēm"
+      ],
+      1
+    ],
+    [
+      "Praktiskais projekts: kataloga portfolio",
+      "Izvēlieties apģērbu un uzrakstiet īsu uzdevumu, norādot demonstrējamās detaļas un nepieciešamos rakursus. Nostipriniet kameru uz stabila balsta un visā sērijā saglabājiet vienādu gaismu, attālumu un fonu. Sagatavojiet priekšskatu, trīs ceturtdaļu skatu, profilu vai mugurskatu atbilstoši uzdevumam, kā arī apģērba detaļas foto. Neaizsedziet svarīgas detaļas ar rokām. Atlasot attēlus, pārbaudiet asumu, auduma redzamību, rakursu precizitāti un kropļojošu filtru neesamību. Izmantojiet savus materiālus vai iepriekš saņemiet atļauju.",
+      "Izmantojot pieejamu apģērbu, uzņemiet četrus kataloga foto un vienu detaļas foto. Izveidojiet tabulu, salīdzinot rezultātus ar uzdevumu; nosakiet divus veiksmīgus kadrus un vienu, kas jāuzņem atkārtoti. Nepublicējiet citu cilvēku attēlus bez atļaujas.",
+      "Kā pārbaudīt kataloga sērijas kvalitāti?",
+      [
+        "Pēc apģērba cenas",
+        "Pēc pēcapstrādes efektu skaita",
+        "Pēc apģērba redzamības, asuma un atbilstības uzdevumam"
+      ],
+      2
+    ],
+    [
+      "Praktiskais projekts: trīs tēlu stilizācija",
+      "Izveidojiet trīs atšķirīgus uzdevumus: neitrālu atlasi, lietišķu prezentāciju un izteiksmīgu modes redakcijas fotosesiju. Izvēlieties apģērbu pēc nolūka, kustību brīvības, piegulšanas, apgaismojuma un temperatūras. Izveidojiet paleti, pārbaudiet audumu tekstūras un pievienojiet aksesuārus, kas netraucē uzdevumam. Jaunas lietas nav jāpērk: izmantojiet pieejamu apģērbu vai skices. Pārbaudiet tērpus kustībā un sēžot; neparastam tēlam atsevišķi novērtējiet aizdares un apavus. Paskaidrojiet izvēli ar profesionāliem kritērijiem.",
+      "Sagatavojiet trīs tērpus vai trīs detalizētas tēlu shēmas. Katram norādiet nolūku, galveno apģērbu, paleti, apavus, aksesuāru un komforta pārbaudi. Salīdziniet dažādo risinājumu atbilstību attiecīgajiem uzdevumiem.",
+      "Ko vērtē noslēguma stilizācijā?",
+      [
+        "Atbilstību uzdevumam, detaļu saskaņu, piegulšanu un drošību",
+        "Tikai zīmola cenu",
+        "Obligātu sekošanu vienai modes tendencei"
+      ],
+      0
+    ],
+    [
+      "Praktiskais projekts: grims un izskata sagatavošana",
+      "Izvēlieties dienas portretu vai izdomātu skatuves tēlu un saskaņojiet vēlamo rezultātu, apgaismojumu, paleti un pārklājumu. Izplānojiet ādas sagatavošanas, instrumentu higiēnas, produktu uzklāšanas un fiksēšanas, tēla pārbaudes un kosmētikas noņemšanas secību. Izmantojiet papīra sejas shēmu vai pazīstamus, labi panesamus produktus uz sevis. Tieši pirms fotosesijas neizmēģiniet agresīvus līdzekļus un nedalieties ar personīgajiem aplikatoriem. Pārtrauciet uzklāšanu, ja rodas diskomforts. Vērtējiet tehniku, tīrību un atbilstību uzdevumam, nevis sejas pievilcību.",
+      "Sagatavojiet shēmas diviem tēliem — dienas un modes skates. Nosakiet vajadzīgos instrumentus, darba secību, krāsu akcentus un pārbaudes metodes apgaismojumā. Pierakstiet piederumu tīrīšanas un glabāšanas noteikumus.",
+      "Kā vērtēt mācību grima rezultātu?",
+      [
+        "Pēc uzklāto produktu skaita",
+        "Pēc higiēnas, tehnikas, komforta un atbilstības tēlam",
+        "Pēc līdzības cita cilvēka izskatam"
+      ],
+      1
+    ],
+    [
+      "Praktiskais projekts: video dublis un darbs atbilstoši uzdevumam",
+      "Izveidojiet īsu reklāmas scenāriju ikdienas priekšmetam: sākuma pozīcija, darbība, produkta demonstrēšana un apstāšanās. Precizējiet kadrējumu, kameras novietojumu, ilgumu un skatiena virzienu. Katrā dublī saglabājiet darbību secību, izmantoto roku un priekšmeta novietojumu, lai kadrus varētu saskaņoti samontēt. Neiekļaujiet bīstamas kustības vai nepamatotus apgalvojumus par produktu. Ja piedalās partneris, iepriekš saskaņojiet mijiedarbību un filmēšanu. Pēc ieraksta novērtējiet skaņu, ritmu un darbības skaidrību.",
+      "Ierakstiet trīs drošus 10–20 sekunžu video dublus ar vienu vienkāršu darbību. Salīdziniet sākumu, beigas, priekšmeta novietojumu un tempu. Izvēlieties piemērotāko dubli un paskaidrojiet izvēli.",
+      "Kāpēc starp dubļiem jāsaglabā darbību secība?",
+      [
+        "Lai izslēgtu visus radošos lēmumus",
+        "Lai palielinātu failu skaitu",
+        "Lai montāžā nodrošinātu kadru nepārtrauktību"
+      ],
+      2
+    ],
+    [
+      "Praktiskais projekts: sagatavošanās atlasei un dalība tajā",
+      "Sagatavojiet mācību pieteikumu ar aktuāliem dabiskajiem foto vai plānoto fotogrāfiju sarakstu, īsu iepazīstināšanu, pieejamību un nepieciešamo profesionālo informāciju bez liekiem personas datiem. Izpētiet izdomāto uzdevumu, pārbaudiet iespējamo organizatoru un sagatavojiet jautājumus par samaksu, vietu, datumiem un attēlu tiesībām. Izmēģiniet iepazīstināšanu, mierīgu gājienu un divu vienkāršu norādījumu izpildi. Ja uzdevums pārsniedz saskaņotās robežas, pieklājīgi piedāvājiet alternatīvu vai atsakieties. Vērtējiet sagatavošanās kvalitāti, nevis līguma iegūšanu.",
+      "Izveidojiet pieteikuma maketu ar izdomātiem kontaktiem un ierakstiet īsu mācību self-tape. Veiciet izmēģinājuma atlasi ar uzticamu dalībnieku vai patstāvīgi kameras priekšā. Novērtējiet iepazīstināšanas skaidrību, ieraksta kvalitāti un atbilstību uzdevumam.",
+      "Kāds ir profesionāls mācību atlases rezultāts?",
+      [
+        "Sagatavots pieteikums, skaidra saziņa un droša uzdevuma izpilde",
+        "Garantēta īsta līguma saņemšana",
+        "Piekrišana katrai organizatora prasībai"
+      ],
+      0
+    ],
+    [
+      "Situāciju uzdevumi: drošība, robežas un līgumi",
+      "Profesionālā gatavība ietver spēju pieņemt lēmumus, mainoties apstākļiem. Nepazīstama klienta gadījumā vispirms pārbaudiet identitāti un kontaktus; neskaidra līguma gadījumā lūdziet precizējumu pirms parakstīšanas; nevēlama pieskāriena gadījumā pārtrauciet mijiedarbību un meklējiet palīdzību; traumas vai apdraudējuma gadījumā prioritāte ir drošība. Nošķiriet materiāla autortiesības no atļaujas izmantot personas tēlu. Nepiekrītiet paplašinātai foto vai digitālās kopijas izmantošanai, neizprotot nosacījumus. Konkrētos juridiskos jautājumos jāpārbauda piemērojamie tiesību akti un vajadzības gadījumā jākonsultējas ar speciālistu.",
+      "Rakstiski analizējiet četrus scenārijus: steidzamu avansa maksājumu par garantētu darbu, līgumu bez attēlu izmantošanas termiņa, pēkšņu fotosesijas robežu maiņu un kritienu ar stiprām sāpēm. Katram nosakiet pirmo drošo darbību, atbildīgo personu un nepieciešamo precizējumu. Fiziski neatkārtojiet bīstamas situācijas.",
+      "Kā rīkoties, ja līgumā nav noteikts personas tēla izmantošanas termiņš?",
+      [
+        "Parakstīt, pieņemot, ka termiņš pēc noklusējuma ir neierobežots",
+        "Pirms parakstīšanas precizēt un saskaņot termiņu, vajadzības gadījumā saņemot juridisku konsultāciju",
+        "Dzēst savu līguma kopiju un paļauties uz solījumiem"
+      ],
+      1
+    ],
+    [
+      "Visaptverošs profesionālās darba dienas mēģinājums",
+      "Apvienojiet apgūto mācību darba dienā: pārskatiet uzdevumu un grafiku, izvēlieties apģērbu, sagatavojiet komplektu, saskaņojiet robežas, izmēģiniet uznācienu, uzņemiet kataloga foto vai ierakstiet video un pienācīgi noslēdziet projektu. Iepriekš paredziet laiku sagatavošanai un atpūtai. Ja piedalās citi, vienojieties par lomām un brīvprātīgu dalību. Pārbaudiet vietas drošību, privātumu un filmēšanas atļauju. Pēc tam atdodiet rekvizītus, sakārtojiet darba vietu un sagatavojiet rakstisku atgriezenisko saiti par novērojamām darbībām.",
+      "Izplānojiet līdz 90 minūšu mācību sesiju ar pārtraukumu. Veiciet pieejamos drošos posmus vai rakstiski analizējiet nepieejamos. Vērtējiet sagatavošanos, uzdevuma izpildi, saziņu un drošību; pierakstiet, kas faktiski izpildīts un kas tikai izstudēts.",
+      "Kā rīkoties, ja praktiskais aprīkojums nav pieejams?",
+      [
+        "Apgalvot, ka praktiskā pārbaude pilnībā izpildīta",
+        "Improvizēt ar bīstamu aizstājēju",
+        "Izskatīt drošu alternatīvu un godīgi fiksēt nenovērtētās prasmes"
+      ],
+      2
+    ],
+    [
+      "Noslēguma pašnovērtējums un sagatavošanās eksāmenam",
+      "Atkārtojiet visu divpadsmit moduļu materiālus. Pārbaudiet, vai spējat izskaidrot stabilu gaitu, pozēšanas principus, apģērbu un krāsu izvēli, kosmētikas higiēnu, darbu atbilstoši uzdevumam, portfolio veidošanu, profesionālo etiķeti, līguma noteikumus un drošu uzvedību modes skatēs. Atgriezieties pie tēmām, kurās kļūdījāties, un saviem vārdiem izskaidrojiet pareizo pieeju. Noslēguma teorētiskais eksāmens pārbauda zināšanas, bet šī tiešsaistes kursa praktisko uzdevumu izpildi atzīmē pats dalībnieks. Kursa pabeigšanas sertifikāts nav valsts atzīta kvalifikācija, darba garantija vai pierādījums klātienes praktiskajai pārbaudei. Pēc kursa pabeigšanas turpiniet attīstīt prasmes drošos apstākļos.",
+      "Atgriezieties pie šī moduļa pirmās nodarbības prasmju kartes un atjaunojiet vērtējumus. Nosakiet trīs stiprās puses, trīs atkārtojamās tēmas un prakses plānu nākamajam mēnesim. Pirms noslēguma eksāmena pārliecinieties, ka visas nodarbības patiešām apgūtas.",
+      "Ko apliecina šīs tiešsaistes akadēmijas sertifikāts pēc prasību izpildes?",
+      [
+        "Mācību programmas pabeigšanu un paredzētās zināšanu pārbaudes nokārtošanu",
+        "Garantētu profesionālo līgumu",
+        "Valsts atzītu kvalifikāciju un neatkarīgu visu praktisko prasmju novērtējumu"
+      ],
+      0
+    ]
+  ]
+}
