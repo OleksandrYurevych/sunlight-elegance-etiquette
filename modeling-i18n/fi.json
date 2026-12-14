@@ -1,0 +1,1992 @@
+{
+  "version": 1,
+  "language": "fi",
+  "modules": [
+    "Muotinäytökset ja catwalk-kävely",
+    "Valokuvaposeeraus ja ilmeet",
+    "Tyyli ja vaatekaappi",
+    "Värit, kankaat ja asusteet",
+    "Meikkaus",
+    "Henkilökohtainen hoito ja hygienia",
+    "Työskentely kuvauksissa",
+    "Portfolio ja casting-tilaisuudet",
+    "Ammatillinen etiketti",
+    "Turvallisuus ja sopimukset",
+    "Työskentely muotinäytöksissä",
+    "Loppuvaiheen käytännön harjoittelu"
+  ],
+  "lessons": [
+    [
+      "Ryhti ja neutraali seisoma-asento",
+      "Seiso vakaasti jalat suunnilleen lantion leveydellä ja polvet lukitsematta. Ojenna itseäsi kevyesti ylöspäin päälaen kautta, rentouta hartiat ja pidä leuka lattian suuntaisena. Älä notkista alaselkää tai vedä vatsaa sisään epämukavuuteen asti. Asennon tulee mahdollistaa vapaa hengitys ja liikkuminen.",
+      "Pidä neutraali seisoma-asento peilin edessä 20 sekuntia, ota sitten viisi tavallista askelta ja palaa asentoon. Toista kolme kertaa. Lopeta, jos tunnet kipua.",
+      "Mikä on vakaan seisoma-asennon perusta?",
+      [
+        "Rennot hartiat ja vakaa tuki",
+        "Liiallinen alaselän notkistus",
+        "Täysin lukitut polvet"
+      ],
+      0
+    ],
+    [
+      "Muotinäytöskävelyn perusteet",
+      "Aloita mukavissa kengissä tasaisella, luistamattomalla lattialla. Katso eteenpäin, käytä luonnollista askelpituutta ja siirrä painoa tasaisesti. Jalat voivat lähestyä keskilinjaa, mutta niiden ei tarvitse risteytyä: vakaus on visuaalista vaikutelmaa tärkeämpää. Käsien liike riippuu ohjaajan antamista ohjeista.",
+      "Merkitse lattiaan suora viiva. Kävele sitä pitkin 5–6 metriä kolme kertaa mukavalla nopeudella. Kuvaa kävelysi edestä ja arvioi vakautta.",
+      "Mikä on tärkeintä kävelyä opeteltaessa?",
+      [
+        "Mahdollisimman pitkä askel",
+        "Vakaus ja tasainen painonsiirto",
+        "Jalkojen risteäminen aina"
+      ],
+      1
+    ],
+    [
+      "Rytmi ja kävelynopeus",
+      "Näytöksen tahdin määrittävät musiikki, ohjaaja ja osallistujien väliset etäisyydet. Harjoittele ensin ilman musiikkia ja sitten tasaisen rytmin mukana. Älä kiihdytä saadaksesi toisen osallistujan kiinni: pidä turvallinen välimatka ja säädä nopeutta vähitellen.",
+      "Kävele sama matka kahdella mukavalla nopeudella. Merkitse muistiin, kummalla nopeudella kävelysi pysyy tasaisimpana.",
+      "Miten kävelynopeutta tulisi säätää näytöksessä?",
+      [
+        "Kiihdyttää äkillisesti",
+        "Katsoa vain jalkoja",
+        "Vähitellen turvallinen välimatka säilyttäen"
+      ],
+      2
+    ],
+    [
+      "Kädet, hartiat ja katse",
+      "Anna käsien liikkua luonnollisesti tai pidä ne tyylin edellyttämässä asennossa. Vältä ranteiden jännittämistä ja nyrkkien puristamista, elleivät ne kuulu taiteelliseen tehtävänantoon. Kohdista katse valitsemaasi pisteeseen ja huomioi samalla esteet ääreisnäön avulla.",
+      "Kuvaa kaksi kävelyä: toinen luonnollisin käsiliikkein ja toinen kädet rentoina sivuilla. Vertaa hartioiden jännitystä.",
+      "Mihin katse tulisi suunnata?",
+      [
+        "Eteenpäin ympäristö samalla huomioiden",
+        "Jatkuvasti lattiaan",
+        "Vain sivulla oleviin katsojiin"
+      ],
+      0
+    ],
+    [
+      "Pysähtyminen ja loppuasento",
+      "Lyhennä askelia vähitellen ennen merkkiä, siirrä paino vakaalle alustalle ja ota määrätty poseerausasento. Älä lukitse polvia tai pidätä hengitystä. Asennon tulee esitellä vaatteet ilman kivuliasta selän notkistusta. Sovi asennon kestosta ohjaajan kanssa.",
+      "Merkitse päätepiste. Kävele, pysähdy kahdeksi sekunniksi ja poistu asennosta. Toista viisi kertaa mukavissa kengissä.",
+      "Mikä määrittää loppuasennon?",
+      [
+        "Pakollinen syvä selän notkistus",
+        "Näytöksen ohjeistus, vaatetus ja vakaus",
+        "Mahdollisimman pitkä pysähdys"
+      ],
+      1
+    ],
+    [
+      "Käännökset ja suunnanmuutokset",
+      "Hidasta ennen käännöstä, varmista vakaa jalansija ja astu uuteen suuntaan. Älä kierrä polvea paikallaan olevan jalan varassa. Opettele käännökset korkokengissä vasta, kun osaat tehdä ne varmasti tasapohjaisissa kengissä.",
+      "Tee kolme hidasta 90 ja 180 asteen käännöstä kumpaankin suuntaan. Varaa riittävästi esteetöntä tilaa.",
+      "Mikä on turvallisempi tapa opetella käännös?",
+      [
+        "Mahdollisimman suurella nopeudella",
+        "Polven voimakkaalla kiertoliikkeellä",
+        "Hitaasti askeltaen ja tukea halliten"
+      ],
+      2
+    ],
+    [
+      "Kengät ja korot",
+      "Kenkien tulee istua hyvin, pitää jalka tukevasti paikallaan ja olla pohjiltaan ehjät. Aloita tasapohjaisilla tai matalilla, vakailla kengillä. Koron korkeuden lisääminen on vapaaehtoista. Tarkista alusta ja esteet; jos tunnet kipua tai epävakautta, pysähdy ja vaihda kengät.",
+      "Tarkista pohjat ja kiinnitykset ja ota muutama askel vakaan tuen lähellä. Älä siirry haastavampiin kenkiin, jos menetät tasapainosi.",
+      "Milloin harjoitusta voi vaikeuttaa?",
+      [
+        "Kun peruskävely on vakaata ja kivutonta",
+        "Vaikka kengät luistaisivat",
+        "Heti mahdollisimman korkeilla koroilla"
+      ],
+      0
+    ],
+    [
+      "Kaatuminen muotinäytöksessä",
+      "Jos kaadut, turvallisuus on näytöksen jatkamista tärkeämpää. Älä ponkaise automaattisesti pystyyn. Arvioi vointisi; jos olet lyönyt pääsi, tunnet voimakasta kipua tai huimausta, epäilet niskavammaa tai et pysty varaamaan painoa, älä yritä jatkaa vaan kutsu apua. Jos vamman merkkejä ei ole ja tunnet olosi vakaaksi, nouse rauhallisesti, tarvittaessa henkilökunnan avustamana, ja noudata heidän ohjeitaan. Älä harjoittele tahallisia kaatumisia.",
+      "Harjoittele sanallista tilannetta kaatumatta: pysähdy, arvioi vointisi, pyydä apua ja ilmoita vastuuhenkilölle. Keskustelkaa henkilökunnan sijainnista tapahtumapaikalla.",
+      "Mitä tulee tehdä ensin kaatumisen jälkeen?",
+      [
+        "Nousta välittömästi ylös",
+        "Arvioida vointi ja kutsua tarvittaessa apua",
+        "Peittää kipu ja suorittaa näytös loppuun"
+      ],
+      1
+    ],
+    [
+      "Vaatteisiin ja rekvisiittaan liittyvät ongelmat",
+      "Tarkista ennen esiintymistä kiinnitykset, helman pituus ja liikkumisvapaus. Jos vaate tarttuu kiinni, älä vedä sitä voimakkaasti: pysähdy ja irrota se varovasti tai pyydä henkilökunnalta apua. Jos on kaatumisen tai tahattoman paljastumisen vaara, keskeytä kävely ja noudata sovittua merkkiä.",
+      "Harjoittele tavallisissa turvallisissa vaatteissa pysähtymistä ja avun pyytämistä merkin avulla. Keskustele harjoituskumppanin kanssa siitä, miten poistut lavalta kengän rikkoutuessa.",
+      "Mitä tulee tehdä, jos helma tarttuu kiinni?",
+      [
+        "Jatkaa kävelyä väkisin",
+        "Jättää este huomiotta",
+        "Pysähtyä ja poistaa este turvallisesti tai pyytää apua"
+      ],
+      2
+    ],
+    [
+      "Kokonainen muotinäytösharjoitus",
+      "Sovi reitistä, merkeistä, välimatkoista, tahdista, poseerauksesta ja poistumisesta kulisseihin. Kävele reitti ensin ilman yleisöä. Arvioi tallenteen perusteella ryhtiä, rytmiä, vakautta, käännöksiä ja vaatteen esittelyä. Älä arvioi kehoasi painon tai pituuden perusteella, vaan opittuja taitoja.",
+      "Suorita koko kävely mukavissa kengissä: aloitus, kävely, pysähdys, poseeraus, käännös ja poistuminen. Kirjaa tulos ja valitse kaksi kehitettävää taitoa.",
+      "Mitä loppuharjoituksessa arvioidaan?",
+      [
+        "Liikkeen hallintaa, turvallisuutta ja tehtävän suorittamista",
+        "Osallistujan painoa ja pituutta",
+        "Pelkkää kävelynopeutta"
+      ],
+      0
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Kamera, kuvakulma ja etäisyys",
+      "Kuvakulma määrittää, mitkä kasvojen ja vaatteiden pinnat näkyvät, kun taas etäisyys vaikuttaa perspektiiviin. Hyvin läheltä kuvattaessa nenä ja kameraa lähimpänä olevat kehonosat voivat näyttää suuremmilta. Neutraalissa muotokuvassa aloita kameran ollessa suunnilleen silmien korkeudella ja riittävän kaukana; rajaa kuva vasta etäisyyden valitsemisen jälkeen. Käytä ylä- ja alakulmia harkitusti tehtävänannon mukaan, älä yleispätevänä keinona muuttaa ulkonäköä.",
+      "Aseta puhelin vakaalle tuelle. Ota kolme muotokuvaa samalla ilmeellä: silmien korkeudelta, hieman ylempää ja hieman alempaa. Vertaa kahta kameraetäisyyttä arvottamatta ulkonäköä hyväksi tai huonoksi. Kirjaa perspektiivin ja vaatteen näkyvyyden muutokset.",
+      "Mikä ensisijaisesti muuttaa kasvojen perspektiiviä?",
+      [
+        "Kameran ja mallin välinen etäisyys",
+        "Taustan väri",
+        "Tiedoston nimi"
+      ],
+      0
+    ],
+    [
+      "Kokovartaloposeerauksen perusteet",
+      "Aloita vakaasta seisoma-asennosta, polvet rentoina ja hengitys vapaana. Siirrä osa painosta toiselle jalalle, jolloin toinen jää vapaaksi pieneen askeleeseen tai luonnolliseen käännökseen. Ylävartalon asento riippuu vaatteesta: suoraan edestä näkyy symmetria, kun taas kolmen neljäsosan kulma tuo esiin tilavuuden. Älä ota kivuliasta asentoa valokuvan vuoksi.",
+      "Ota kolme kokovartalokuvaa: suoraan edestä, ylävartalo kolmen neljäsosan kulmaan käännettynä ja pieni askel eteenpäin. Vertaa vaatteen siluetin näkyvyyttä ja tasapainoa.",
+      "Miten poseeraus tulisi valita vaatekuvastoon?",
+      [
+        "Notkistaa selkää aina mahdollisimman paljon",
+        "Huomioida vaatteen näkyvyys, tehtävänanto ja vakaus",
+        "Seistä aina yhdellä jalalla"
+      ],
+      1
+    ],
+    [
+      "Käsivarret, kädet ja vuorovaikutus vaatteen kanssa",
+      "Käsien tulee tukea sommittelua: kosketa kevyesti taskua, kauluskäännettä tai vyötä tai anna käsien levätä luonnollisesti sivuilla. Vältä ihon puristamista, sormien liiallista jännittämistä ja vaatteen tärkeiden yksityiskohtien peittämistä. Sovi käsien sijoittelusta kuvaajan ja stylistin kanssa; älä vedä herkkää kangasta ilman lupaa.",
+      "Kokeile samassa asennossa kolmea käsien sijoittelua: rennosti alhaalla, kevyesti kauluskäännettä koskettaen ja toinen käsi taskun lähellä. Vertaa asusteiden, käsien ja vaatteen tärkeiden yksityiskohtien näkyvyyttä.",
+      "Mitä käsien poseerauksessa tulee tarkistaa?",
+      [
+        "Vain kuvassa olevien sormien lukumäärä",
+        "Että kädet ovat aina kokonaan piilossa",
+        "Että kädet ovat rennot eivätkä peitä tärkeitä yksityiskohtia"
+      ],
+      2
+    ],
+    [
+      "Pään, niskan ja leuan asento",
+      "Pidä niska mukavassa asennossa. Pieni muutos pään kulmassa vaikuttaa leukalinjaan ja valon jakautumiseen. Katso ensin kameraan ja käänny sitten hieman valonlähdettä kohti. Älä ojenna niskaa liikaa tai pidä päätä pitkään taakse kallistettuna. Huomioi kaulus, korut ja kuvan tunnelma.",
+      "Ota viisi muotokuvaa: suoraan eteen, hieman oikealle, hieman vasemmalle, leuka hieman ylempänä ja hieman alempana. Vertaa valoa ja kauluksen näkyvyyttä; jätä epämukavat asennot pois.",
+      "Miten pään asentoa voi muuttaa turvallisesti?",
+      [
+        "Pienin, mukavin liikkein ilman jännitystä",
+        "Kallistamalla päätä jyrkästi taakse",
+        "Ojentamalla niskaa mahdollisimman pitkälle"
+      ],
+      0
+    ],
+    [
+      "Katse ja silmien suunta",
+      "Katse voi suuntautua suoraan objektiiviin, valittuun pisteeseen kuvan ulkopuolella tai esineeseen, jonka kanssa olet vuorovaikutuksessa. Suora katsekontakti luo yhteyden katsojaan, kun taas sivulle katsominen voi auttaa kertomaan tarinaa. Sovi katseen kohteesta ennen kuvausta; älä katso suoraan voimakkaaseen valonlähteeseen ja pidä taukoja, jos silmät väsyvät.",
+      "Valitse kolme pistettä: objektiivi, sen lähellä oleva esine ja sivulla oleva piste. Ota kolme kuvaa samassa asennossa muuttaen vain katseen suuntaa. Kuvaile kunkin tunnelmaa.",
+      "Miten katseen suunta tulisi valita?",
+      [
+        "Katsoa aina objektiiviin",
+        "Kuvaustehtävän ja kuvaajan ohjeiden mukaan",
+        "Katsoa aina suoraan lamppuun"
+      ],
+      1
+    ],
+    [
+      "Ilmeet ja tunnetilojen ilmaiseminen",
+      "Neutraali ilme alkaa leuan ja otsan rentouttamisesta. Hymyä varten hyödynnä luonnollista tunnetta, äläkä ylläpidä hymyä väsymiseen asti. Muotilehtikuvauksessa voidaan tarvita rauhallisuutta, päättäväisyyttä, iloa tai mietteliäisyyttä. Siirry ilmeestä toiseen vähitellen ja vältä liioittelua, ellei taiteellinen tehtävä sitä edellytä.",
+      "Ota neljä muotokuvaa: neutraali, kevyt hymy, itsevarma ja mietteliäs. Rentouta kasvot kuvien välillä. Valitse jokaiseen tunnelmaa kuvaava kuvateksti.",
+      "Miten ilmeestä toiseen tulisi siirtyä?",
+      [
+        "Jännittää kasvolihaksia voimakkaasti",
+        "Olla koskaan rentoutumatta kuvien välillä",
+        "Vähitellen rentoutuen otosten välillä"
+      ],
+      2
+    ],
+    [
+      "Istumaposeeraukset ja tukena käytettävät esineet",
+      "Varmista, että tuoli, penkki tai muu esine on vakaa ja tarkoitettu kantamaan painoa. Istu hallitusti, tue jalkasi ja pidä selkä mukavassa asennossa. Vaihtele ylävartalon kiertoa ja käsien asentoa samalla tarkistaen laskokset ja vaatteen näkyvyyden. Älä nojaa hauraisiin lavasteisiin tai kiipeä huonekaluille ilman lupaa.",
+      "Kokeile vakaalla tuolilla kolmea vaihtoehtoa: suoraan eteen, hieman kääntyneenä ja toinen kyynärvarsi reidellä. Tarkista, miten jalkojen ja käsien asennot vaikuttavat vaatteen näkyvyyteen.",
+      "Mitä tulee tehdä ennen rekvisiitan käyttöä?",
+      [
+        "Tarkistaa vakaus ja sopia käytöstä",
+        "Seistä esineen päällä näyttävän poseerauksen vuoksi",
+        "Olettaa kaikkien esineiden olevan turvallisia"
+      ],
+      0
+    ],
+    [
+      "Dynaaminen poseeraus",
+      "Dynaaminen kuva voidaan toteuttaa pienellä askeleella, tasaisella käännöksellä, käden liikkeellä tai liikkuvalla kankaalla. Sovi kuvaushetkestä ja liikkeen rajoista. Aloita hitaasti; älä juokse liukkaalla lattialla tai hyppää valmistautumatta. Toistettava liike auttaa kuvaajaa tallentamaan oikean hetken.",
+      "Ota esteettömässä tilassa viisi hidasta askelta ja pysähdy samaan kohtaan. Tallenna lyhyt video tai kuvasarja. Tunnista vaihe, jossa vaate näkyy parhaiten liikkeen pysyessä hallittuna.",
+      "Mikä auttaa tekemään toistettavan dynaamisen kuvan?",
+      [
+        "Ennalta arvaamattomat äkilliset liikkeet",
+        "Sovittu reitti ja hallittu nopeus",
+        "Liikkuminen tilasta välittämättä"
+      ],
+      1
+    ],
+    [
+      "Valaistus, varjot ja vaatteen esittely",
+      "Pehmeä, hajautettu valo vähentää jyrkkiä varjoja, kun taas suunnattu valo korostaa muotoa ja pintarakennetta. Kehon tai kasvojen kääntäminen suhteessa valoon voi tuoda vaatteen yksityiskohdan esiin tai peittää sen. Keskustele halutusta vaikutelmasta kuvaajan kanssa; älä säädä laitteita itse. Varo kaapeleita, jalustoja ja kuumia laitteita.",
+      "Ota ikkunan lähellä hajavalossa kolme kuvaa: ikkunaan päin, sivuttain ja viistosti. Vertaa varjoja ja kankaan näkyvyyttä. Älä katso suoraan aurinkoon.",
+      "Mikä määrittää mallin sijoittumisen suhteessa valoon?",
+      [
+        "Vain kenkien väri",
+        "Kiinteä sääntö kääntyä aina poispäin ikkunasta",
+        "Kuvaustehtävä, varjot ja yksityiskohtien näkyvyys"
+      ],
+      2
+    ],
+    [
+      "Koekuvaus ja ammatillinen palaute",
+      "Sovi ennen kuvausta kuvien tarkoituksesta, vaatteista, hyväksyttävistä asennoista, julkaisemisesta ja vuorovaikutuksen rajoista. Muuta poseerauksessa yhtä yksityiskohtaa kerrallaan, jotta voit vertailla tuloksia. Arvioi sen jälkeen teknisiä kriteerejä: terävyyttä, sommittelua, tehtävänannon mukaisuutta, vaatteen näkyvyyttä ja luonnollista liikettä. Kieltäydy tehtävistä, jotka rikkovat sovittuja rajoja.",
+      "Tee kuuden kuvan minisarja: muotokuva, kolmen neljäsosan kulma, kokovartalokuva, istuma-asento, dynaaminen kuva ja vaatteen yksityiskohta. Valitse kolme teknisin perustein ja kirjaa kaksi konkreettista tavoitetta seuraavaan harjoitukseen. Älä julkaise muiden kuvia ilman suostumusta.",
+      "Mikä on rakentavaa palautetta?",
+      [
+        "Konkreettiset huomiot poseerauksesta, valaistuksesta ja tehtävänannosta",
+        "Loukkaavat arviot kehosta",
+        "Vaatimus rikkoa sovittuja rajoja"
+      ],
+      0
+    ]
+  ],
+  "styleLessons": [
+    [
+      "Henkilökohtainen tyyli ja asun käyttötarkoitus",
+      "Tyyli on valintojen kokonaisuus, ei velvollisuus seurata trendejä. Aloita käyttötarkoituksesta: arkivaatetus, casting-tilaisuus, liiketapaaminen, muotinäytös tai juhla. Huomioi pukukoodi, ilmasto, liikkuminen, henkilökohtaiset mieltymykset ja budjetti. Mallin työssä sovittu luova konsepti on etusijalla, mutta se ei ohita turvallisuutta tai henkilökohtaisia rajoja.",
+      "Valitse kolme tilannetta: casting, asiakastapaaminen ja iltatilaisuus. Kirjaa kunkin vaatetus-, jalkine- ja mukavuusvaatimukset sekä kaksi sopivaa asua jo omistamistasi vaatteista.",
+      "Mistä asun valinta alkaa?",
+      [
+        "Käyttötarkoituksen ja olosuhteiden määrittämisestä",
+        "Kalleimman merkin ostamisesta",
+        "Minkä tahansa muodikkaan tyylin kopioimisesta"
+      ],
+      0
+    ],
+    [
+      "Vaatteen istuvuus ja mitat",
+      "Hyvä istuvuus tarkoittaa, että vaatteen leikkaus sopii kehoon ja käyttötarkoitukseen. Ota mitat joustavalla mittanauhalla kiristämättä sitä ja tutustu kyseisen valmistajan kokotaulukkoon. Tarkista olkasaumat, liikkumisvapaus rinnan ja lantion kohdalla, vyötärönauhan sijainti ja hihan pituus. Eri merkkien koot eivät vastaa toisiaan; valitse vaatteet istuvuuden, älä kokomerkinnän perusteella.",
+      "Mittaa hihan pituus sekä rinnan-, vyötärön- ja lantionympärys kevyiden vaatteiden päältä tai käytä hyvin istuvan vaatteen mittoja. Vertaa niitä yhden merkin kokotaulukkoon. Tarkista, pystytkö istumaan, nostamaan kädet ja kävelemään mukavasti.",
+      "Mikä on tärkeintä kokoa valittaessa?",
+      [
+        "Aina pienemmän koon valitseminen",
+        "Istuvuus, liikkumisvapaus ja valmistajan kokotaulukko",
+        "Toisen merkin koon käyttäminen sovittamatta"
+      ],
+      1
+    ],
+    [
+      "Siluetti ja visuaaliset mittasuhteet",
+      "Siluetti on asun ulkoinen ääriviiva. Suorat, istuvat, runsaat ja A-linjaiset leikkaukset luovat erilaisia vaikutelmia. Päällysvaatteen pituus, vyötärölinja, taskujen sijainti ja kontrastirajat muuttavat asun havaittuja mittasuhteita. Pakollista ihannevartalotyyppiä ei ole: valitse tehtävänantoa palveleva vaikutelma arvioimatta ihmisen arvoa ruumiinrakenteen perusteella.",
+      "Vertaa kahta asua, joiden uloimman kerroksen pituudet ja vyötärölinjat eroavat toisistaan. Kuvaa ne samalta etäisyydeltä. Kuvaile ääriviivan muutosta arvottamatta kehoa.",
+      "Mikä on siluetti?",
+      [
+        "Vaatekoon nimi",
+        "Kankaan hinta",
+        "Asun ulkoinen ääriviiva"
+      ],
+      2
+    ],
+    [
+      "Vaatekaapin perusvaatteet ja kapselivaatekaappi",
+      "Kapselivaatekaappi koostuu keskenään yhteensopivista vaatteista, jotka vastaavat tiettyihin tarpeisiin. Aloita neutraaleista tai mieluisista yhteensopivista väreistä, sopivista ala- ja yläosista, yhdestä lisäkerroksesta ja mukavista kengistä. Vaatteiden määrä riippuu elämäntavasta, vuodenajasta ja pyykinpesumahdollisuuksista. Kaikkea ei tarvitse ostaa uutena: käy ensin läpi nykyiset vaatteesi.",
+      "Valitse nykyisistä vaatteistasi kaksi alaosaa, kolme yläosaa ja yksi lisäkerros. Kokoa vähintään viisi käyttökelpoista yhdistelmää ja merkitse muistiin, mitä todella puuttuu.",
+      "Mikä on kapselivaatekaapin tarkoitus?",
+      [
+        "Luoda yhteensopivia asuja tarvittaviin tilanteisiin",
+        "Ostaa samanlaisia vaatteita yhdeltä merkiltä",
+        "Poistaa kaikki kirkkaat värit"
+      ],
+      0
+    ],
+    [
+      "Casual ja smart casual",
+      "Casual on rentoa pukeutumista, kun taas smart casual yhdistää mukavuuden siistiin ja harkittuun ulkoasuun. Esimerkkejä ovat puhtaat housut tai sopivat farkut, paita, neule, bleiseri ja tilaisuuteen sopivat kengät. Tarkat vaatimukset riippuvat järjestäjästä ja kulttuurista; epäselvissä tilanteissa selvitä odotukset etukäteen. Kiinnitä huomiota kankaiden, kenkien ja kiinnitysten kuntoon.",
+      "Kokoa casual-asu ja muuta se smart casual -asuksi vaihtamalla yksi tai kaksi vaatetta. Selitä, miten muodollisuuden aste muuttui ja miksi.",
+      "Mikä erottaa smart casual -tyylin?",
+      [
+        "Pakollinen smokki",
+        "Rennon mukavuuden ja siistin, sopivan ulkoasun yhdistelmä",
+        "Sääntöjen täydellinen puuttuminen"
+      ],
+      1
+    ],
+    [
+      "Liikepukeutuminen ja muodolliset pukukoodit",
+      "Business formal edellyttää yleensä jäsennellympää ja yhtenäisempää asua kuin business casual. Black tie ja white tie tarkoittavat eri tasoisia muodollisia iltapukukoodeja, eivät vain mustia tai valkoisia vaatteita. Tarkista aina kutsu ja selvitä isännän tai järjestäjän vaatimukset. Huomioi kulttuuriset normit ja vastaavat vaihtoehdot pakottamatta sukupuolistereotypioita.",
+      "Tarkastele kolmea kuvitteellista kutsua: business casual, business formal ja black tie. Kuvaile sopiva asu, kengät ja yksi kysymys järjestäjälle, joka voisi ehkäistä virheen.",
+      "Mistä muodollisen pukeutumisen vaatimukset tulisi tarkistaa?",
+      [
+        "Vain sosiaalisesta mediasta",
+        "Tapahtuman logon väristä",
+        "Kutsusta ja järjestäjältä"
+      ],
+      2
+    ],
+    [
+      "Kerrospukeutuminen ja vuodenaikojen mukainen vaatetus",
+      "Kerrokset auttavat mukauttamaan vaatetusta lämpötilaan ja muuttavat siluettia. Aluskerros lisää mukavuutta, välikerros voi säilyttää lämpöä ja ulkokerros suojaa tarvittaessa tuulelta ja sateelta. Tarkista, etteivät kerrokset rajoita liikettä tai aiheuta ei-toivottuja laskoksia. Valitse kuumalla säällä sopivia kevyitä materiaaleja ja vältä ylikuumenemista ulkonäön vuoksi.",
+      "Kokoa asu viileään aamuun ja lämpimämpään päivään. Sisällytä siihen riisuttava kerros ja tarkista liikkumisvapaus kummassakin vaihtoehdossa.",
+      "Mikä on vuodenaikojen mukaisen kerrospukeutumisen päätarkoitus?",
+      [
+        "Sopeutuminen olosuhteisiin ja mukavuuden säilyttäminen",
+        "Aina kolmen paksun kerroksen käyttäminen",
+        "Kaikkien kehonmuotojen peittäminen"
+      ],
+      0
+    ],
+    [
+      "Jalkineet ja asun yhteensovittaminen",
+      "Jalkineiden tulee sopia toimintaan, alustaan, pukukoodiin ja jalan muotoon. Pitkäkestoisessa seisomisessa tai kävelyssä vakaus ja mukavuus ovat tärkeitä; kuvauksissa sovi visuaalisesta vaikutelmasta stylistin kanssa. Tarkista pohjat, kiinnitykset ja mahdollinen hankaus. Älä siedä kipua asun vuoksi ja ota pitkiin näytöksiin varakengät.",
+      "Valitse kengät kävelyreitille, liiketilaisuuteen ja studiokuvaukseen. Tarkista kunkin vaihtoehdon vakaus, yhteensopivuus asun kanssa ja sopivuus olosuhteisiin.",
+      "Miten kengät tulisi valita pitkään tilaisuuteen?",
+      [
+        "Vain koron korkeuden perusteella",
+        "Mukavuuden, vakauden ja tilaisuuden vaatimusten perusteella",
+        "Toisen henkilön kengänkoon perusteella"
+      ],
+      1
+    ],
+    [
+      "Sovitus, valmistelu ja vaatehuolto",
+      "Sovita koko asu suunniteltujen kenkien ja sopivien aluskerrosten kanssa. Tarkista istuvuus liikkeessä, läpinäkymättömyys kyseisessä valaistuksessa, saumojen kunto, tahrat ja kiinnitykset. Lue hoito-ohje ennen vaatteen käsittelyä; älä käytä samaa pesu- tai silityslämpötilaa kaikille kankaille. Muokkaa muiden vaatteita tai suunnittelijan mallikappaleita vain vastuuhenkilön luvalla.",
+      "Valmistele yksi asu kuvaukseen: tarkista saumat, kokeile liikkumista, puhdista kengät, lue hoito-ohje ja tee luettelo varatarvikkeista.",
+      "Mitä tulee tehdä ennen tuntemattoman kankaan silittämistä?",
+      [
+        "Käyttää aina korkeinta lämpötilaa",
+        "Jättää hoitomerkinnät huomiotta",
+        "Tarkistaa hoito-ohjeet ja sopiva asetus"
+      ],
+      2
+    ],
+    [
+      "Kokonaisen asun luominen ja tuloksen arviointi",
+      "Rakenna asu käyttötarkoituksesta yksityiskohtiin: käyttötarkoitus, siluetti, istuvuus, väri, kengät, asusteet ja käytännöllisyys. Yksi ilmeikäs tehoste auttaa usein säilyttämään visuaalisen selkeyden, mutta se ei ole pakollinen. Mallin tulee esitellä asiakkaan vaatetta eikä jättää sitä asiaankuulumattomien yksityiskohtien varjoon. Kohdista palaute asun sopivuuteen tehtävään, älä henkilön ulkonäköön.",
+      "Luo kaksi asua: neutraali casting-asu ja ilmeikäs muotilehtikuvausasu. Perustele viisi valintaa kummassakin ja tarkista istuvuus, liikkumisvapaus ja sopivuus tehtävänantoon. Kirjaa yksi parannus.",
+      "Millä kriteereillä valmista ammatillista asua arvioidaan?",
+      [
+        "Sopivuus tehtävänantoon, istuvuus ja yksityiskohtien yhteensopivuus",
+        "Pelkkä vaatteiden hinta",
+        "Henkilön paino"
+      ],
+      0
+    ]
+  ],
+  "colorLessons": [
+    [
+      "Väriopin perusteet: sävy, vaaleus ja kylläisyys",
+      "Väriä kuvataan sävyllä (esimerkiksi sininen), vaaleudella (kuinka vaalea tai tumma väri on) ja kylläisyydellä (värin voimakkuus). Nämä ominaisuudet vaikuttavat yhdessä vaatetuksessa. Kaksi sinistä vaatetta voivat erota vaaleudeltaan ja kylläisyydeltään, jolloin syntyy huomattava kontrasti. Aloita päävaatteesta tai kuvaustehtävästä; muiden värien tulee tukea haluttua vaikutelmaa. Valaistus, pintarakenteet ja kamera muuttavat värin havaitsemista.",
+      "Valitse kolme saman sävyistä mutta vaaleudeltaan tai kylläisyydeltään erilaista esinettä. Aseta ne hajavaloon päivänvalossa ja kuvaile eroja. Vertaa niitä sitten keinovalaistuksessa.",
+      "Mitä värin kylläisyys kuvaa?",
+      [
+        "Sävyn voimakkuutta",
+        "Vaatteen kokoa",
+        "Pesulämpötilaa"
+      ],
+      0
+    ],
+    [
+      "Väriympyrä ja harmoniset yhdistelmät",
+      "Väriympyrä auttaa suunnittelemaan sävyjen välisiä suhteita. Perinteisessä taiteen opetusmallissa vierekkäisiä värejä kutsutaan lähiväreiksi, vastakkaisia vastaväreiksi ja kolmea suunnilleen tasavälein sijaitsevaa väriä väritriadiksi. Esimerkiksi sininen ja vihreä muodostavat lähiväripaletin, sininen ja oranssi kontrastin. Sävyjen sijainti vaihtelee värimalleittain, joten arvioi todellisia värinäytteitä. Harmoniaan vaikuttavat myös värien suhteelliset pinta-alat, vaaleus, kylläisyys ja luova tavoite.",
+      "Luo vaatteista tai värikorteista kolme palettia: lähivärit, kontrastivärit ja triadi. Valitse jokaiselle hallitseva väri ja tehosteväri. Vertaa, mikä paletti sopii hillittyyn kuvastoon ja mikä ilmeikkääseen kuvaukseen.",
+      "Miksi kutsutaan väriympyrässä vierekkäin sijaitsevia värejä?",
+      [
+        "Akromaattisiksi sävystä riippumatta",
+        "Lähiväreiksi",
+        "Välttämättä vastaväreiksi"
+      ],
+      1
+    ],
+    [
+      "Neutraalit paletit ja yksiväriset asut",
+      "Valkoinen, harmaa ja musta ovat akromaattisia värejä; beigeä, laivastonsinistä ja eräitä ruskeita sävyjä käytetään usein käytännöllisinä neutraaleina väreinä. Monokromaattinen asu rakentuu yhden sävyn vaaleus- ja kylläisyysvaihteluista. Erilaiset pintarakenteet auttavat erottamaan kerrokset toisistaan. Puhtaanvalkoiset ja hyvin tummat materiaalit voivat menettää kuvissa yksityiskohtia, jos valotus ei ole sopiva, joten tarkista tulos kuvaajan kanssa.",
+      "Kokoa käytettävissä olevista vaatteista neutraali asu ja erillinen monokromaattinen asu. Kuvaa ne samassa valaistuksessa ja tarkista, erottuvatko kerrokset, saumat ja tärkeät yksityiskohdat.",
+      "Mihin monokromaattinen asu perustuu?",
+      [
+        "Pakolliseen kolmen kontrastivärin yhdistelmään",
+        "Vain valkoisiin vaatteisiin",
+        "Yhteen sävyyn ja sen sallittuihin vaihteluihin"
+      ],
+      2
+    ],
+    [
+      "Tehostevärit ja henkilökohtaiset väripaletit",
+      "Tehoste on huomiota ohjaava näkyvä yksityiskohta: huivi, laukku, kengät tai vaatteen osa. Suhde 60/30/10 voi toimia ohjeena hallitsevalle värille, toissijaiselle värille ja tehostevärille, mutta se ei ole ehdoton sääntö. Kasvojen lähellä oleva väri vaikuttaa visuaaliseen vaikutelmaan valaistuksen ja meikin mukaan. Kankaiden vertaileminen kasvojen lähellä on hyödyllisempää kuin ehdottomat väitteet siitä, ettei jokin sävy sovi tietylle henkilölle. Valitse paletti mieltymysten ja tehtävänannon mukaan pitämättä ihoa tai ulkonäköä virheenä.",
+      "Kokeile samassa hajavalossa kahta eri sävyä kasvojen lähellä ja lisää yksi tehosteväri. Tarkista, kumpi vaihtoehto välittää halutun tunnelman tehokkaammin. Kirjaa havainnot arvottamatta ulkonäköä.",
+      "Miksi tehosteväriä käytetään?",
+      [
+        "Ohjaamaan huomiota ja tukemaan asun konseptia",
+        "Peittämään kasvot aina",
+        "Tekemään kaikista osista yhtä kirkkaita"
+      ],
+      0
+    ],
+    [
+      "Luonnonkuidut ja kankaiden ominaisuudet",
+      "Puuvilla imee yleensä hyvin kosteutta ja sopii moniin arkivaatteisiin; pellavaa valitaan usein lämpimään säähän sen rypistymistaipumus huomioiden. Villaa käytetään lämmöneristävyydeltään erilaisissa vaatteissa, kun taas silkki voi tarjota tunnusomaista kiiltoa ja laskeutuvuutta. Ominaisuudet riippuvat kuidun lisäksi sidoksesta, tiheydestä, viimeistelystä ja seoksen koostumuksesta. Älä tunnista koostumusta ulkonäön tai vaarallisten kotikokeiden avulla: lue materiaalimerkintä.",
+      "Etsi kolme vaatetta, joiden ilmoitettu kuitukoostumus on erilainen. Vertaa niiden tiheyttä, taipuisuutta, pintarakennetta ja hoito-ohjeita. Kirjaa, mihin vuodenaikaan ja kuvaustyyppiin kukin sopii.",
+      "Mitä tulee tarkistaa kankaan koostumuksen selvittämiseksi?",
+      [
+        "Vain väri",
+        "Vaatteen kuitukoostumusmerkintä",
+        "Palavan kankaan haju"
+      ],
+      1
+    ],
+    [
+      "Muunto- ja tekokuidut",
+      "Viskoosi, modaali ja lyocell ovat jalostetusta selluloosasta valmistettuja kuituja; polyesteri, polyamidi ja elastaani ovat yleisiä synteettisiä kuituja. Elastaani lisää usein joustavuutta, kun taas polyesteri voi edistää muodon säilymistä ja nopeaa kuivumista, vaikka ominaisuudet riippuvat kankaan rakenteesta. Sekoitteet yhdistävät erilaisia ominaisuuksia. Älä oleta synteettisen tai luonnollisen materiaalin olevan automaattisesti parempi: huomioi mukavuus, käyttötarkoitus, kestävyys ja hoito-ohjeet.",
+      "Vertaa kahden sekoitekankaasta valmistetun vaatteen materiaalimerkintöjä. Tarkista joustavuus varovasti kangasta vahingoittamatta ja arvioi, sopivatko vaatteet liikkumiseen catwalkilla. Älä venytä suunnittelijan mallikappaleita ilman lupaa.",
+      "Miksi elastaania usein lisätään?",
+      [
+        "Vedenpitävyyden takaamiseksi",
+        "Kankaan painon lisäämiseksi aina",
+        "Vaatteen joustavuuden lisäämiseksi"
+      ],
+      2
+    ],
+    [
+      "Pintarakenne, laskeutuvuus ja kankaan käyttäytyminen kamerassa",
+      "Pintarakenne on kankaan havaittu pinta, kun taas laskeutuvuus kuvaa sitä, miten kangas muodostaa laskoksia oman painonsa vaikutuksesta. Matat ja kiiltävät pinnat heijastavat valoa eri tavoin; tiiviit kankaat voivat säilyttää muotonsa, kun taas laskeutuvat kankaat voivat korostaa liikettä. Tiheät toistuvat kuviot aiheuttavat joskus moiré-ilmiön digikuvissa. Tarkista kangas liikkeessä ja koekuvasa erityisesti voimakkaassa valossa tai kontrastikuvioiden yhteydessä. Älä altista materiaaleja kosteudelle tai liialliselle kuumuudelle ilman sopimusta.",
+      "Valitse matta, kiiltävä ja pehmeästi laskeutuva vaate. Kuvaa jokainen samassa valaistuksessa sekä paikallaan että pienessä liikkeessä. Vertaa valonheijastuksia, laskoksia ja yksityiskohtien näkyvyyttä.",
+      "Miten voit tunnistaa ei-toivotun häikäisyn tai moiré-ilmiön?",
+      [
+        "Ottamalla koekuvan kuvausolosuhteissa",
+        "Arvioimalla vain kankaan hintaa",
+        "Tarkistamalla vain etiketin koon"
+      ],
+      0
+    ],
+    [
+      "Korut ja mittakaavan yhteensovittaminen",
+      "Korvakorujen, sormusten, kellojen, rannekorujen ja kaulakorujen tulee tukea sommittelua häiritsemättä liikettä tai vaatteen esittelyä. Valitse koko ja sijoittelu tehtävänannon mukaan: suuri koru voi olla pääkohde, kun taas pelkistetty koru voi täydentää asua. Tarkista kiinnitykset, ihokosketus ja kankaaseen takertumisen riski. Jos korut kuuluvat asiakkaalle, sovi sovituksesta, kiinnittämisestä, inventoinnista ja palautuksesta. Poista koru, jos se aiheuttaa ihoärsytystä.",
+      "Luo samasta asusta kaksi versiota: toinen näyttävällä korulla ja toinen usealla pienellä korulla. Tarkista kauluksen ja kiinnitysten näkyvyys sekä liikkumisvapaus; päätä, kumpi sopii vaatekuvastoon ja kumpi korumainokseen.",
+      "Mitä on tärkeää tarkistaa ennen korujen käyttämistä catwalkilla?",
+      [
+        "Vain niiden hinta",
+        "Kiinnitykset, turvallisuus ja sopivuus tehtävään",
+        "Että jokainen koru on samankokoinen"
+      ],
+      1
+    ],
+    [
+      "Laukut, vyöt, huivit ja päähineet",
+      "Asusteilla on käytännöllisiä tai sommittelullisia tehtäviä. Vyö voi määrittää vyötärölinjan, huivi lisätä väriä ja pintarakennetta, laukku tukea asun käyttötarkoitusta ja päähine täydentää siluettia. Näytöksessä asusteiden sijoittelun tulee antaa yleisön nähdä mainostettava tuote liikkumista rajoittamatta. Älä kiristä vöitä tai huiveja epämukavuuteen asti; tarkista kiinnitykset ja sovi asusteiden sijoittelusta stylistin kanssa.",
+      "Valitse yhteen asuun kaksi asustekokonaisuutta: toinen liiketapaamiseen ja toinen muotilehtikuvaukseen. Tee koekävely ja ota valokuva. Selvitä, mitkä asusteet aidosti tukevat käyttötarkoitusta.",
+      "Miten asusteen sopivuutta tulisi arvioida?",
+      [
+        "Logojen määrän perusteella",
+        "Edellyttämällä kaikkien materiaalien vastaavan toisiaan",
+        "Toimivuuden, turvallisuuden ja asuun sopivuuden perusteella"
+      ],
+      2
+    ],
+    [
+      "Viimeistely: väripaletti, pintarakenteet ja asusteet",
+      "Etene järjestyksessä: lue tehtävänanto, valitse päävaate, määritä paletti, tarkista materiaalit, lisää sopivat asusteet ja ota koekuvas. Huomioi tapahtuman olosuhteet, kulttuurinen konteksti, sallitut toimet ja budjetti. Tarkista ennen näytöstä asun täydellisyys ja kiinnitykset; palauta kuvauksen jälkeen muiden omaisuus sovitussa kunnossa. Perustele valinnat ammatillisilla kriteereillä mallin kehon arvottamisen sijaan.",
+      "Luo käytettävissä olevista vaatteista kaksi asua: toinen hillittyyn kuvastoon ja toinen ilmeikkääseen muotikuvaan. Luo kummallekin väripaletti, kirjaa kahden kankaan koostumus, valitse asuste ja selitä sen tehtävä. Tarkista tulos liikkeessä ja valokuvassa.",
+      "Mitä asun lopputarkistukseen kuuluu?",
+      [
+        "Sopivuus tehtävään, värit, pintarakenteet, turvallisuus ja koekuva",
+        "Vain asusteiden määrä",
+        "Vain merkkien maine"
+      ],
+      0
+    ]
+  ],
+  "makeupLessons": [
+    [
+      "Ihon valmistelu ennen meikkausta",
+      "Sovi ennen aloittamista halutusta tyylistä, tuotteiden ainesosista, tunnetuista kosmetiikkareaktioista ja mallin rajoista. Pese kädet, puhdista iho hellävaraisesti tutulla tuotteella, levitä sopivaa kosteusvoidetta ja anna sen imeytyä. Käytä pohjustusvoidetta tarvittaessa: se ei korvaa ihonhoitoa eikä ole välttämätön kaikissa meikeissä. Älä kokeile uusia voimakkaita ihonhoitotuotteita juuri ennen kuvausta. Älä levitä meikkituotteita vaurioituneille tai ärtyneille ihoalueille ilman asianmukaista ammattilaisen neuvoa. Lopeta tuotteen käyttö, jos se aiheuttaa polttavaa tunnetta.",
+      "Suunnittele päiväkuvauksen valmistelut omille kasvoillesi tai harjoituskasvopohjaan. Tarkista tuotteiden merkinnät ja käyttöajat; määritä, mitkä vaiheet ovat tarpeellisia ja mitkä voi jättää pois.",
+      "Miten iho tulisi valmistella ennen meikkausta?",
+      [
+        "Hellävarainen puhdistus, sopiva kosteutus ja puhtaat kädet",
+        "Pakollinen voimakas kuorinta ennen näytöstä",
+        "Kaikkien uusien tuotteiden levittäminen kerralla"
+      ],
+      0
+    ],
+    [
+      "Välineet, työtila ja hygienia",
+      "Jaa työtaso puhtaaseen alueeseen ja käytettyjen tarvikkeiden alueeseen. Puhdista siveltimet ja uudelleenkäytettävät välineet mallien välillä valmistajan ohjeiden ja ammatillisten hygieniakäytäntöjen mukaisesti. Käytä ripsivärille ja huulituotteille kertakäyttöisiä levittimiä kastamatta käytettyä levitintä uudelleen yhteiseen pakkaukseen. Siirrä voidemaiset tuotteet erilliselle paletille puhtaalla lastalla. Älä jaa henkilökohtaisia silmätuotteita tai käytä kosmetiikkaa, jonka haju tai koostumus on muuttunut. Työskentele mallin suostumuksella.",
+      "Valmistele puhdas työtaso, varaa käytetyille välineille oma paikka ja järjestä siveltimet käyttötarkoituksen mukaan. Näytä harjoituspaletilla, miten voidemaista tuotetta annostellaan turvallisesti koskematta uudelleen alkuperäiseen pakkaukseen käytetyllä välineellä.",
+      "Mikä on turvallisempi tapa käyttää yhteistä ripsiväriä useille malleille?",
+      [
+        "Yksi harja kaikille",
+        "Uusi kertakäyttöinen levitin, jota ei kasteta uudelleen",
+        "Käytetyn levittimen pyyhkiminen paperiin ja palauttaminen pakkaukseen"
+      ],
+      1
+    ],
+    [
+      "Meikkivoide ja sopivan sävyn valinta",
+      "Meikkivoide tasoittaa ihon värin visuaalista vaikutelmaa, mutta sen ei tarvitse peittää ihon luonnollista pintarakennetta kokonaan. Valitse sävy kasvojen, kaulan ja näkyvän ihon perusteella ja tarkista rajakohta neutraalissa valaistuksessa. Pohjasävy ja vaaleus ovat eri ominaisuuksia. Levitä pieni määrä ohuina kerroksina kasvojen keskeltä ulospäin ja häivytä reunat. Peittävyys riippuu tehtävänannosta ja mallin mieltymyksistä. Vältä näkyvää rajaa leukalinjassa.",
+      "Vertaa kahta samankaltaista sävyä omalla ihollasi, jos tuote on ennestään hyvin siedetty, tai harjoituskasvopohjalla. Levitä ohuet värinäytteet ja arvioi ne samassa valaistuksessa. Harjoittele reunojen häivyttämistä pohjalla.",
+      "Missä meikkivoiteen rajakohta kannattaa tarkistaa?",
+      [
+        "Vain pullon korkissa",
+        "Vain kämmenselässä",
+        "Kasvojen ja kaulan rajalla sopivassa valaistuksessa"
+      ],
+      2
+    ],
+    [
+      "Peitevoide, värinkorjaus ja kiinnitys",
+      "Käytä peitevoidetta paikallisesti, kun tehtävä edellyttää lisäpeittävyyttä. Levitä värinkorjaajaa säästeliäästi vain tarvittaviin kohtiin ja valitse sävy ihon sävyn tummuusasteen ja kyseisen värieron mukaan. Älä peitä koko kasvoja tarpeettomasti paksulla kerroksella. Levitä ohut kerros puuteria kohtiin, joissa kiiltoa tulee vähentää tai voidemaisia tuotteita kiinnittää. Tarkista vaikutelma kuvauksessa koekuvan avulla: liika tuote voi korostaa pintarakennetta ja juonteita.",
+      "Levitä pieni määrä peitevoidetta rajatulle alueelle harjoituspohjalla, häivytä reunat ja vertaa ohutta puuterikerrosta paksuun. Kuvaile eroja suorassa valossa ja sivuvalossa.",
+      "Miten peitevoidetta tulisi käyttää?",
+      [
+        "Paikallisesti tarvittava määrä ja reunat häivyttäen",
+        "Pakollisena paksuna kerroksena koko kasvoille",
+        "Vain kaikkien ihonhoitotuotteiden korvikkeena"
+      ],
+      0
+    ],
+    [
+      "Poskipuna, varjostus ja korostusväri",
+      "Varjostus hyödyntää vaaleuseroja visuaalisen syvyyden luomiseksi, korostusväri tuo alueita esiin heijastuvan valon avulla ja poskipuna lisää väritehosteen. Sijoittelu riippuu kasvojen muodosta, valaistuksesta, luovasta konseptista ja mieltymyksistä. Kaikille sopivaa yhtä oikeaa sijoittelua ei ole. Ota tuotetta vähän kerrallaan, häivytä reunat ja tarkista kasvot edestä ja sivulta. Kimaltavat tuotteet voivat lisätä häikäisyä catwalkilla tai salamavalossa, joten testaa ne etukäteen.",
+      "Merkitse paperiselle kasvopohjalle kolme aluetta: havainnollinen varjo, väritehoste ja valokorostus. Tee kaksi versiota, pehmeä päivämeikki ja ilmeikkäämpi lavameikki. Selitä, miksi sijoittelu eroaa.",
+      "Mikä määrittää varjostuksen sijoittelun?",
+      [
+        "Pakollinen sama sijoittelu kaikille kasvoille",
+        "Taiteellinen tavoite, kasvonpiirteet ja valaistus",
+        "Vain tuotteen hinta"
+      ],
+      1
+    ],
+    [
+      "Silmämeikki ja kulmakarvojen muotoilu",
+      "Aloita sovitusta muodosta ja puhtaista välineistä. Käytä pehmeään meikkiin neutraalia sävyä silmäluomella ja syvempää sävyä ulkonurkan suunnassa häivyttäen siirtymä tasaiseksi. Muotoile kulmakarvat karvojen luonnollisen kasvusuunnan ja tehtävänannon mukaan. Käytä vain silmänympärysalueelle tarkoitettuja tuotteita. Älä levitä kosmetiikkaa ärtyneisiin silmiin tai käytä toisen henkilökohtaisia tuotteita. Tekoripset ovat vapaaehtoiset: liiman käytössä ja kiinnityksessä on noudatettava ohjeita, ja käsittely on keskeytettävä epämiellyttävän reaktion ilmetessä.",
+      "Piirrä silmäpohjaan pehmeä siirtymä kahden sävyn välillä sekä karvojen kasvusuuntaa seuraava kulmakarvan muoto. Vertaa neutraalia ja voimakkaamman kontrastin versiota; selitä, kumpi sopii paremmin päivämuotokuvaan.",
+      "Mitä tuotteita silmien lähellä saa käyttää?",
+      [
+        "Mitä tahansa vartalomaalia",
+        "Mitä tahansa askartelukimalletta",
+        "Kyseiselle alueelle tarkoitettuja tuotteita"
+      ],
+      2
+    ],
+    [
+      "Huulimeikki ja kokonaisuuden tasapaino",
+      "Arvioi ensin, miten huuliväri sopii muuhun palettiin. Levitä tarvittaessa tuttua kosteuttavaa huulituotetta ja painele ylimääräinen tuote varovasti pois. Käytä huultenrajauskynää ääriviivan määrittämiseen ja värin pysyvyyden tukemiseen, jos tyyli sitä vaatii. Levitä huulipuna tai kiilto puhtaalla välineellä ja annostele tuote erilliselle paletille työskennellessäsi useiden mallien kanssa. Kirkas sävy voi toimia itsenäisenä tehosteena, mutta ilmeikkäät silmät ja huulet voidaan myös yhdistää luovan tehtävänannon sitä edellyttäessä.",
+      "Tee huulipohjalle kolme versiota: neutraali, kylläinen matta ja kohtalaisen kiiltävä. Yhdistä kuhunkin havainnollinen silmämeikki ja määritä sopiva kuvaustilanne.",
+      "Miten huulivärin voimakkuus tulisi valita?",
+      [
+        "Kokonaiskonseptin, paletin ja mallin mieltymysten mukaan",
+        "Aina laukun värin mukaan",
+        "Valitsemalla aina täysin väritön tuote"
+      ],
+      0
+    ],
+    [
+      "Päivämeikki, liikemeikki ja luonnollinen miesten meikki",
+      "Päivä- ja liikemeikissä käytetään usein vähän tuotteita, säilytetään luonnollinen pintarakenne ja hallitaan ei-toivottua kiiltoa. Luonnolliseen miesten kamerameikkiin voidaan mallin suostumuksella käyttää paikallista sävynkorjausta, kevyttä puuteria ja siistittyjä kulmakarvoja. Tekniikat sopivat kaikille sukupuolille; meikin voimakkuuden määrää tehtävänanto, ei sukupuoli. Parran alueella vältä näkyvää meikkivoiteen kertymistä karvoihin ja tarkista siirtymä kaulaan. Meikki ei ole huolitellun ulkoasun edellytys.",
+      "Luo kaksi meikkipohjaa: päiväsaikaan kuvattava liikemuotokuva ja luonnollinen miesten katalogikuvaus. Valitse mahdollisimman vähän tarvittavia tuotteita, korjattavat alueet ja luonnollisen lopputuloksen kriteerit.",
+      "Mikä on tärkeintä luonnollisessa kamerameikissä?",
+      [
+        "Pakollinen ihon täydellinen peittäminen",
+        "Sopivuus tehtävään ja saumattomat siirtymät",
+        "Mahdollisimman kirkkaat tehosteet kaikille"
+      ],
+      1
+    ],
+    [
+      "Ilta-, catwalk- ja kamerameikki",
+      "Iltameikissä voi olla voimakkaampia kontrasteja tai ilmeikkäitä tehosteita. Sovita catwalk-meikki yhteen suunnittelijan kanssa huomioiden katseluetäisyys, valaistus ja taiteellinen konsepti. Lähikuvat vaativat huolellista häivytystä; lavavalaistus voi muuttaa värien ja valokorostusten vaikutelmaa. Älä automaattisesti lisää meikin voimakkuutta: tarkista se ensin koekuvassa todellisissa olosuhteissa. Valmistele henkilökohtaiset korjausmeikkituotteet ennen esiintymistä; älä levitä tuotteita silmien lähelle kiireessä tai liikkuessasi.",
+      "Tee paperiselle kasvopohjalle kolme meikkiä: ilta, catwalk ja lähikuva. Määritä kunkin päätehoste, peittävyys ja suunnitelma tarkistamista varten sopivassa valaistuksessa.",
+      "Miten catwalk-meikin voimakkuus tulisi määrittää?",
+      [
+        "Aina kaksinkertaistamalla kosmetiikan määrä",
+        "Luottamalla yksinomaan päivänvaloon",
+        "Huomioimalla konsepti, valaistus ja koekuvat"
+      ],
+      2
+    ],
+    [
+      "Meikin viimeistely, poistaminen ja loppuharjoitus",
+      "Tarkista ennen kuvausta meikki määritellyssä valaistuksessa, meikkivoiteen rajat, ripsirajan siisteys, huulten kunto ja yksityiskohtien näkyvyys. Kysy mallilta mukavuudesta. Korjaa näytöksen aikana vain tarvittavia alueita puhtailla välineillä. Poista työn jälkeen kosmetiikka sopivalla tuotteella sen ohjeiden mukaan hankaamatta herkkiä alueita; puhdista välineet, hävitä kertakäyttötarvikkeet ja jätä työtila siistiksi. Jos reaktio on voimakas tai jatkuva, lopeta tuotteen käyttö ja hakeudu tarvittaessa hoitoon. Arvioi tekniikkaa, hygieniaa ja sopivuutta tyyliin, älä henkilön ulkonäköä.",
+      "Valmistele kattava meikkisuunnitelma kuvastoon tai muotinäytökseen: tehtävänanto, puhtaat välineet, viisi peräkkäistä vaihetta, valaistuksen tarkistus, korjaukset, poistaminen ja siivous. Toteuta se kasvopohjalla tai itselläsi tutuilla tuotteilla. Tunnista kaksi parannusta.",
+      "Mitä ammatilliseen työn päättämiseen kuuluu?",
+      [
+        "Meikin ja mallin mukavuuden tarkistus, turvallinen poistaminen ja hygienia",
+        "Vain lopputuloksen kuvaaminen",
+        "Käytettyjen välineiden jättäminen seuraavalle mallille"
+      ],
+      0
+    ]
+  ],
+  "groomingLessons": [
+    [
+      "Päivittäinen hygienia ja ammatillinen valmistautuminen",
+      "Henkilökohtainen hygienia tukee mallin ja työryhmän mukavuutta läheisessä työskentelyssä. Käy säännöllisesti suihkussa, vaihda alusvaatteet ja vaatteet niiden likaannuttua tai raskaan liikunnan jälkeen ja pese kädet ennen kasvojen hoitoa ja WC-käynnin jälkeen. Valitse deodorantti sietokyvyn ja työpaikan vaatimusten perusteella; voimakkaat tuoksut voivat haitata tuoksuherkkiä kollegoita. Älä peitä likaa hajuvedellä. Jos saat tarttuvan sairauden oireita, ilmoita järjestäjälle ja sovi uudesta ajankohdasta sen sijaan, että salaisit työryhmään kohdistuvan riskin.",
+      "Tee henkilökohtainen kuvausvalmistelujen tarkistuslista: puhtaat vaatteet, vara-alusvaatteet, hoitotuotteet, nenäliinat ja puhdas kampa. Päätä, mitä tehdään kotona ja mitä juuri ennen lähtöä.",
+      "Mikä on tärkeintä valmistauduttaessa työskentelemään ryhmässä?",
+      [
+        "Puhtaus, mukavuus ja muiden kunnioittaminen",
+        "Mahdollisimman voimakas hajuvesi",
+        "Henkilökohtaisten hoitotarvikkeiden jakaminen"
+      ],
+      0
+    ],
+    [
+      "Kasvojen ihonhoidon perusteet",
+      "Ihonhoidon perusrutiiniin kuuluvat hellävarainen puhdistus, kosteutus tarpeen mukaan ja aurinkosuoja UV-säteilylle altistuessa. Valitse tuotteet sietokyvyn, ei vain mainosväitteiden perusteella. Älä hankaa ihoa punoittavaksi tai ota useita uusia aktiivisia tuotteita käyttöön juuri ennen tärkeää kuvausta. Ota yhteyttä ihotautilääkäriin jatkuvan ärsytyksen, ihottuman tai kivuliaiden ihomuutosten vuoksi. Normaali pintarakenne, ihohuokoset ja yksilölliset piirteet eivät ole mallin ammatillisia puutteita.",
+      "Kirjaa tavalliset aamu- ja iltarutiinisi. Tarkista tuotteiden käyttöajat ja merkitse muistiin epämukavuutta aiheuttavat tuotteet. Tee yksinkertainen kuvauspäivän suunnitelma ilman tuntemattomia hoitotoimenpiteitä.",
+      "Mitä tulee tehdä, jos kosmetiikka aiheuttaa jatkuvaa ärsytystä?",
+      [
+        "Levittää tuotetta useammin",
+        "Lopettaa epäillyn tuotteen käyttö ja ottaa tarvittaessa yhteyttä lääkäriin",
+        "Peittää ärsytys paksulla meikillä ja jatkaa"
+      ],
+      1
+    ],
+    [
+      "Aurinkosuoja ja ulkotyö",
+      "Huomioi ulkokuvauksissa UV-säteily, kuumuus, kylmyys, tuuli ja työn kesto. Hyödynnä varjoa, sopivaa vaatetusta ja laajakirjoista vähintään SPF 30 -aurinkovoidetta paljaalla iholla ohjeiden mukaisesti. Pitkässä auringolle altistumisessa voidetta on yleensä lisättävä noin kahden tunnin välein sekä runsaan hikoilun tai uimisen jälkeen pakkauksen ohjeiden mukaan. Sovi tauoista ja suojausvaihtoehdoista stylistin kanssa. Älä tavoittele auringonpolttamaa tai rusketusta ulkonäön vuoksi.",
+      "Suunnittele kolmituntinen ulkokuvaus: varjoon pääsy, juomavesi, taukovaatteet ja aurinkovoiteen lisääminen. Laadi vaihtoehto äärimmäisten sääolojen varalle.",
+      "Miten suojautuminen tulisi järjestää pitkässä auringossa tapahtuvassa kuvauksessa?",
+      [
+        "Levittää aurinkovoidetta kerran koko päiväksi",
+        "Välttää varjoa ruskettumisen vuoksi",
+        "Yhdistää aurinkovoide, varjo, vaatetus ja voiteen lisääminen"
+      ],
+      2
+    ],
+    [
+      "Hiusten ja hiuspohjan hoito",
+      "Hiusten pesuväli riippuu hiuspohjan kunnosta, hiustyypistä, aktiivisuudesta ja käytetyistä tuotteista. Levitä shampoo pääasiassa hiuspohjaan ja hoitoaine ohjeiden sekä hiusten tarpeiden mukaan. Selvitä takut varovasti aloittaen kohdista, joissa hiuksiin kohdistuva veto on vähäisin, ja huomioi hiusten rakenne. Kiharat hiukset voivat hyötyä erilaisista tekniikoista kuin suorat. Älä jaa kampoja ilman asianmukaista puhdistusta. Käänny asiantuntijan puoleen jatkuvan kutinan, arkuuden tai hiuspohjan vaurioiden vuoksi.",
+      "Valmistele henkilökohtainen hiustenhoitosetti. Vertaa kahden hiustyypin hoitotarpeita tuoteohjeiden avulla ja suunnittele, miten luonnollinen rakenne säilytetään kuvauksessa.",
+      "Mikä määrittää hiusten pesuvälin?",
+      [
+        "Hiuspohjan ja hiusten tarpeet sekä henkilön elämäntapa",
+        "Yksi yleissääntö kaikille malleille",
+        "Pelkästään hiusten pituus"
+      ],
+      0
+    ],
+    [
+      "Hiusten muotoilu, lämpösuoja ja yhteistyö stylistin kanssa",
+      "Sovi ennen muotoilua halutusta tuloksesta, hiusten kunnosta ja sallituista käsittelyistä. Valitse hiustenkuivaajaa, suoristusrautaa tai kiharrinta käyttäessäsi hiustyypille sopiva kohtuullinen lämpötila ja noudata välineen sekä lämpösuojatuotteen ohjeita. Älä kosketa ihoa kuumilla välineillä tai käytä tavallista suoristusrautaa märkiin hiuksiin. Vältä liian tiukkoja kampauksia ja pitkittynyttä kivuliasta vetoa. Hiusten leikkaus, värjäys ja muut merkittävät muutokset edellyttävät mallin etukäteen antamaa vapaaehtoista suostumusta.",
+      "Laadi paperille kaksi muotoilusuunnitelmaa: neutraali casting-tyyli ja ilmeikäs catwalk-tyyli. Tunnista tarvittavat tarvikkeet, turvalliset vaihtoehdot kuumille välineille ja erikseen sovittavat käsittelyt.",
+      "Mitä edellytetään ennen mallin kampauksen merkittävää muuttamista?",
+      [
+        "Vain kenen tahansa työntekijän suullinen ohje",
+        "Mallin etukäteen antama vapaaehtoinen suostumus",
+        "Ei mitään, jos kuvaus on jo alkanut"
+      ],
+      1
+    ],
+    [
+      "Käsien, kynsien ja jalkojen hoito",
+      "Puhtaat kädet ja siistit kynnet ovat erityisen tärkeitä mainosten lähikuvissa. Sovi kynsien pituudesta ja tyylistä tehtävänannon mukaan; luonnolliset lakkaamattomat kynnet ovat myös hyväksyttäviä. Älä leikkaa kynsinauhoja syvältä tai käytä puutteellisesti puhdistettuja välineitä. Älä peitä kivuliaita tai epäilyttäviä kynsimuutoksia lakalla asiantuntijan puoleen kääntymisen sijaan. Tarkista catwalk-työtä varten jalkojen hiertymät ja kenkien mukavuus sekä varaa puhtaat sukat ja varakengät.",
+      "Tarkista kädet, kynnet ja jalkineet. Valmistele turvallinen hoitosetti ja suunnittele kaksi kynsityyliä eri mainostehtäviin. Älä suorita vammoja mahdollisesti aiheuttavia toimenpiteitä.",
+      "Mitä tulee tehdä, jos kengät hiertävät ennen näytöstä?",
+      [
+        "Jättää kipu huomiotta tapahtuman loppuun asti",
+        "Valita vielä tiukemmat kengät",
+        "Ilmoittaa vastuuhenkilölle ja vaihtaa tai säätää kengät turvallisesti"
+      ],
+      2
+    ],
+    [
+      "Suuhygienia ja raikas hengitys",
+      "Harjaa hampaat säännöllisesti kahdesti päivässä fluorihammastahnalla ja puhdista hammasvälit sopivalla menetelmällä. Ota pitkään työpäivään juomavettä ja säilytä tavalliset ruokailutottumuksesi. Hengityksenraikastajat eivät korvaa päivittäistä hygieniaa tai hammasongelmien hoitoa. Älä käytä voimakkaita kotitekoisia valkaisuseoksia kiireellisen kuvauksen vuoksi. Ota yhteyttä hammaslääkäriin jatkuvan pahanhajuisen hengityksen, verenvuodon tai kivun vuoksi. Hampaiden kunto ei oikeuta kenenkään nöyryyttämistä.",
+      "Kokoa kompakti henkilökohtainen tarvikesetti pitkää työpäivää varten ja kirjaa aamu- ja iltahygieniarutiinisi. Mieti, missä voit käyttää henkilökohtaisia tarvikkeitasi työtilan puhtautta vaarantamatta.",
+      "Mikä on kestävän suuhygienian perusta?",
+      [
+        "Säännöllinen hampaiden harjaus, hammasvälien puhdistus ja tarpeellinen hammashoito",
+        "Pelkkä purukumi",
+        "Päivittäiset voimakkaat valkaisukäsittelyt"
+      ],
+      0
+    ],
+    [
+      "Tuoksut, vartalonhoito ja rajojen kunnioittaminen",
+      "Valitse vartalonhoitotuotteet sietokyvyn ja työolojen mukaan. Tuoksun tulee olla mieto tai sitä ei tule käyttää, jos työpaikalla vaaditaan tuoksuttomuutta. Ihokarvojen poisto on henkilökohtainen valinta; tietyn tyylin erityisvaatimuksista on keskusteltava etukäteen ilman painostusta. Älä käy tuntemattomissa mahdollisesti vahingoittavissa käsittelyissä juuri ennen kuvausta. Järjestä vaatteiden vaihto ja vartalotuotteiden levitys yksityisyyttä ja mallin suostumusta kunnioittaen. Ei-toivottu koskettaminen voidaan aina keskeyttää.",
+      "Tarkastele kahta tilannetta: kuvaus pienessä tuoksuttomassa studiossa ja sovitus, joka edellyttää yksityistä tilaa. Muotoile kunnioittavat lauseet ehdoista keskustelemiseen ja ei-toivotuista käsittelyistä kieltäytymiseen.",
+      "Miten henkilökohtaisiin rajoihin vaikuttavasta hoitotoimenpiteestä tulisi sopia?",
+      [
+        "Olettaa suostumus automaattisesti",
+        "Keskustella ehdoista etukäteen ja saada vapaaehtoinen suostumus",
+        "Vaatia toimenpiteen loppuun viemistä epämukavuudesta riippumatta"
+      ],
+      1
+    ],
+    [
+      "Uni, palautuminen ja ravitsemus työpäivän aikana",
+      "Riittävä uni, säännölliset tavalliset ateriat, juomavesi ja tauot ovat laadukkaan työn kannalta tärkeitä. Pitkä päivä jaloillaan edellyttää lepomahdollisuuksia sekä kuumalla säällä viilentymismahdollisuutta ja vettä. Älä käytä paastottamista, kuivattamista, ulostuslääkkeitä, nesteenpoistolääkkeitä tai äärimmäisiä painonmuutoskeinoja castingia varten. Keskustele ruokailu- ja lepotauoista järjestäjän kanssa; jos ilmenee voimakasta heikotusta, huimausta tai muita huolestuttavia oireita, keskeytä työ ja hae apua. Terveyttä ei tule uhrata ulkonäön vuoksi.",
+      "Tee realistinen kuvauspäivän suunnitelma, johon kuuluvat tavalliset ateriat, vesi, lepotauot ja matkareitti. Määritä, kenelle ilmoitat, jos voit huonosti. Älä aseta painonpudotustavoitteita osana harjoitusta.",
+      "Miten pitkään työpäivään tulisi valmistautua?",
+      [
+        "Rajoittaa tarkoituksella juomista",
+        "Jättää kaikki ateriat väliin",
+        "Varmistaa riittävä uni, ateriat, vesi ja tauot"
+      ],
+      2
+    ],
+    [
+      "Mallin henkilökohtainen tarvikesetti ja lopullinen valmistautuminen",
+      "Jaa valmistautuminen kolmeen vaiheeseen: edellisenä päivänä vahvista tehtävänanto, aikataulu, olosuhteet ja tarvittavat tavarat; aamulla noudata tuttua hoitorutiinia ja tarkista vaatteet sekä henkilökohtainen tarvikesetti; kuvauspaikalla sovi hiusten muotoilusta, meikistä, vaihtotilasta ja tauoista. Henkilökohtainen setti voi sisältää puhtaan kamman, hygieniatuotteita, vettä, varavaatteet ja -kengät, nenäliinoja ja henkilökohtaisia tarvikkeita. Älä käytä lääkkeitä tai toisten tuotteita ilman tarvetta ja asianmukaisia ohjeita. Poista työn jälkeen meikki, puhdista välineet, täydennä setti ja lepää.",
+      "Luo tarkistuslista kuvastokuvaukseen ja ulkona järjestettävään muotinäytökseen. Jaa se kotona valmistautumiseen, laukun sisältöön, työpaikan toimiin ja työn jälkeiseen hoitoon. Tarkista yksityisyyden, turvallisuuden, hygienian ja palautumisen huomioiminen.",
+      "Miten mallin kokonaisvalmiutta tulisi arvioida?",
+      [
+        "Sovitun tehtävän toteutumisen, hygienian, mukavuuden ja turvallisuuden perusteella",
+        "Vain ulkonäön ja painon perusteella",
+        "Mallin omistamien kalliiden kosmetiikkatuotteiden määrän perusteella"
+      ],
+      0
+    ]
+  ],
+  "productionLessons": [
+    [
+      "Kuvaustyypit ja mallin rooli",
+      "Kuvastokuvauksessa esitellään vaatteita ja niiden istuvuutta, mainonta välittää brändin lupauksen, toimituksellinen kuvaus kertoo visuaalisen tarinan ja kauneuskuvaus keskittyy kasvoihin, meikkiin tai tuotteeseen. Video edellyttää lisäksi toistettavia liikkeitä ja oikeaa ajoitusta. Nämä tarkoitukset voivat limittyä. Selvitä ennen aloittamista, mitä mainostetaan, missä materiaalia käytetään ja millaisia kuvia odotetaan. Älä oleta yhden näyttävän poseerauksen sopivan kaikkiin formaatteihin.",
+      "Valitse yksi vaate vaatekaapistasi. Kuvaile kolme erilaista kuvaa kuvastoon, mainoskampanjaan ja toimitukselliseen tarinaan. Määritä kunkin tarkoitus, mallin asento ja vaatteen näkyvyys.",
+      "Mikä ohjaa ensisijaisesti poseerauksen valintaa?",
+      [
+        "Kuvauksen tavoite ja sovittu tehtävänanto",
+        "Mallin seuraajien määrä",
+        "Sama poseeraus kaikissa projekteissa"
+      ],
+      0
+    ],
+    [
+      "Tehtävänanto, moodboard ja projektin valmistelu",
+      "Tehtävänanto eli brief kuvaa projektin tarkoituksen, kohderyhmän, formaatin, vaatimukset ja rajoitukset. Moodboard välittää visuaalisen suunnan väripalettia, valaistusta, tunnelmaa ja sommittelua kuvaavien viitteiden avulla. Viitteet eivät merkitse automaattista suostumusta mihinkään poseeraukseen, asuun tai fyysiseen kosketukseen. Vahvista kuvauspaikka, saapumisaika, vastuuhenkilön yhteystiedot, vaatetus, sovitusjärjestelyt, kuvien käyttötarkoitus ja työskentelyn rajat. Älä julkaise luottamuksellista projektimateriaalia ilman lupaa.",
+      "Kirjoita tehtävänanto kuvitteelliseen takkimainokseen: kohderyhmä, kolme tarvittavaa kuvaa, tyyli, paikka, aikataulu, rajoitukset ja kysymykset asiakkaalle. Luo pieni kirjallinen moodboard, jossa kuvaat paletin ja valaistuksen.",
+      "Mitä tulee tehdä, jos tehtävänannon vaatimus on epäselvä?",
+      [
+        "Selvittää asia vastuuhenkilön kanssa ennen jatkamista",
+        "Luvata omin päin mikä tahansa tulos",
+        "Tulkita viite luvaksi mihin tahansa toimintaan"
+      ],
+      0
+    ],
+    [
+      "Tuotantoryhmä ja työnjako",
+      "Valokuvaaja vastaa visuaalisista ratkaisuista ja kuvaamisesta, ohjaaja videon toteutuksesta, stylisti vaatteista ja asusteista sekä meikki- ja hiusammattilaiset sovitun tyylin valmistelusta. Tuottaja tai koordinaattori organisoi prosessin, ja avustajat auttavat välineiden kanssa. Pienissä projekteissa yhdellä henkilöllä voi olla useita rooleja. Mallin tulee tietää, kuka antaa luovat ohjeet ja kuka vastaa turvallisuudesta. Jos ohjeet ovat ristiriidassa, pyydä rauhallisesti yhteistä ratkaisua sen sijaan, että puuttuisit itse teknisiin laitteisiin.",
+      "Piirrä viiden henkilön mainoskuvauksen työnjakokaavio. Määritä, kenen puoleen käännyt vaatteen ongelman, käsikirjoitusmuutoksen, vaarallisen rekvisiitan ja aikataulukysymyksen yhteydessä.",
+      "Kenen puoleen tulee kääntyä ristiriitaisten ohjeiden yhteydessä?",
+      [
+        "Satunnaisen katsojan",
+        "Toteutuksesta vastaavan henkilön tai koordinaattorin yhteisen ratkaisun sopimiseksi",
+        "Ei kenenkään; noudata kaikkia ohjeita samanaikaisesti"
+      ],
+      1
+    ],
+    [
+      "Aikataulu, call sheet ja työskentelykuri kuvauspaikalla",
+      "Call sheet on työasiakirja, joka sisältää aikataulun, osoitteen, yhteystiedot, osallistujien saapumisajat ja järjestelytiedot; sen sisältö riippuu projektista. Mallin saapumisaika voi olla ennen kuvauksen alkua, koska valmistelut vievät aikaa. Varaa ylimääräistä matka-aikaa, ilmoita viivästyksistä mahdollisimman aikaisin ja selvitä, missä voit vaihtaa vaatteet ja säilyttää tavarasi. Älä jaa henkilökohtaisia yhteystietoja sisältävää asiakirjaa ilman lupaa. Aikataulun noudattaminen ei edellytä sovituista tauoista, vedestä tai turvallisista olosuhteista luopumista.",
+      "Laadi harjoitus-call sheet ilman todellisia henkilötietoja: saapuminen, sovitus, meikkaus, kolme kuvausjaksoa, lounas, tauot ja työn päättäminen. Laske lähtöaikasi matka-aika huomioiden.",
+      "Mitä call sheetin saapumisaika tarkoittaa?",
+      [
+        "Aina kuvauksen päättymisaikaa",
+        "Hetkeä, jolloin mallin täytyy julkaista valokuva",
+        "Projektin määrittämää osallistujan saapumis- tai valmiusaikaa"
+      ],
+      2
+    ],
+    [
+      "Kuvastokuvaus ja vaatteen esittely",
+      "Kuvastokuvaus edellyttää vaatteen tarkkaa esittelyä, yhtenäistä sommittelua ja selkeitä yksityiskohtia. Sovi vakioasennoista: edestä, takaa, sivulta ja tarvittaessa kolmen neljäsosan kulmasta asiakkaan vaatimusten mukaan. Älä peitä taskuja, kiinnityksiä tai painatuksia käsillä ilman tehtävänannosta johtuvaa syytä. Odota asunvaihdon jälkeen stylistin tarkistusta. Pysy samassa kohdassa merkinnällä, jotta kuvasarjoja voidaan vertailla. Jos vaate istuu huonosti tai rajoittaa liikkumista, kerro stylistille sen sijaan, että yrittäisit peittää ongelman hinnalla millä hyvänsä.",
+      "Ota neljä kuvaa samasta takista tai paidasta yhtenäisellä etäisyydellä ja valaistuksella. Tarkista hihojen, kauluksen, kiinnitysten ja siluetin näkyvyys; ota uudelleen kuvat, joissa käsi peittää yksityiskohdan.",
+      "Mikä on erityisen tärkeää kuvastokuvasarjassa?",
+      [
+        "Vaatteen selkeä esittely ja toistettavat kuvat",
+        "Mahdollisimman monimutkainen poseeraus jokaisessa kuvassa",
+        "Kaikkien kiinnitysten peittäminen"
+      ],
+      0
+    ],
+    [
+      "Mainos- ja toimituksellinen kuvaus: tarina ja tunne",
+      "Mainoskuvan tyyli välittää yleensä brändin viestin, kun taas toimituksellinen kuva voi olla kokeellinen ja tunnelmallinen. Määritä ensin tunne, toiminta tai tilanne, jonka kuvan tulee välittää. Tee pieniä muutoksia katseeseen, eleisiin ja kehon asentoon; älä kopioi viitteitä kirjaimellisesti, jos ne ovat ristiriidassa tehtävänannon tai rajojesi kanssa. Tuotteen kanssa työskennellessä selvitä sen sijainti ja suunta erityisesti, jos logon tai pakkauksen tulee näkyä. Älä liitä tuotteeseen ominaisuuksia, joita hyväksytty käsikirjoitus ei sisällä.",
+      "Kuvaa kaksi versiota kuvitteellisesta laukkumainoksesta: rauhallinen liiketyyli ja dynaaminen kaupunkityyli. Muuta eleitä, katsetta ja laukun sijaintia pitäen laukku näkyvissä. Selitä kummankin version viesti.",
+      "Miten mainokseen valitaan tunneilmaisu?",
+      [
+        "Hyväksytyn brändiviestin ja kuvan tarkoituksen mukaan",
+        "Aina verkon suosituimman poseerauksen mukaan",
+        "Vain studion seinien värin mukaan"
+      ],
+      0
+    ],
+    [
+      "Videotuotanto, paikkamerkit ja jatkuvuus",
+      "Video edellyttää huomiota liikkeiden alkuun ja loppuun, sijaintiin suhteessa kameraan, tahtiin ja toistettavuuteen otosten välillä. Lattiamerkki auttaa palaamaan määrättyyn paikkaan, kun taas jatkuvuus mahdollistaa otosten yhdistämisen ilman havaittavia hyppäyksiä esimerkiksi nostamalla laukun samalla kädellä ja kääntymällä samaan suuntaan. Kuuntele aloitus- ja lopetusmerkkejä. Selvitä, tuleeko sinun katsoa kameraan. Älä kulje laitteiden liikkumisreiteillä tai siirrä kaapeleita.",
+      "Tallenna kolme lyhyttä otosta: lähesty merkkiä, nosta esine samalla kädellä, käänny ja pysähdy. Vertaa tahtia ja liikkeiden järjestystä. Toista otos, jos toiminta poikkeaa merkittävästi.",
+      "Miksi jatkuvuutta tarvitaan?",
+      [
+        "Jotta malli ei koskaan liikkuisi",
+        "Jotta eri otosten materiaali voidaan leikata yhteen johdonmukaisesti",
+        "Jotta kamera tallentaisi vain kerran"
+      ],
+      1
+    ],
+    [
+      "Yhteistyö muiden mallien kanssa, ryhmäsommittelu ja suostumus",
+      "Sovi ryhmäkuvauksessa välimatkoista, katseiden suunnista, toimintajärjestyksestä ja kunkin osallistujan paikasta. Älä peitä toista mallia tai mainostettavaa tuotetta ilman toteutuksen edellyttämää syytä. Kosketuksesta, fyysisestä tukemisesta, läheisistä asennoista ja vaatteiden säätämisestä on keskusteltava kaikkien osallistujien kanssa etukäteen; suostumuksen voi peruuttaa. Jos joku kieltäytyy, tarjoa kosketukseton vaihtoehto. Älä improvisoi nostoja, stuntteja tai mahdollisesti vaarallisia toimia.",
+      "Suunnittele suostumuksensa antaneen harjoituskumppanin kanssa tai kaaviona kolme turvallista ryhmäsommitelmaa: kaksi henkilöä rinnakkain, kolme hahmoa vinottain ja vuorovaikutus esineen kanssa ilman fyysistä kosketusta. Kuvaile välimatkat ja katseiden suunnat.",
+      "Mitä tulee tehdä, jos toinen osallistuja ei suostu kosketukseen?",
+      [
+        "Suostutella häntä otoksen alettua",
+        "Tulkita ohjaajan hyväksyntä hänen suostumuksekseen",
+        "Kunnioittaa kieltäytymistä ja sopia vaihtoehtoisesta järjestelystä"
+      ],
+      2
+    ],
+    [
+      "Kuvaus studion ulkopuolisessa kohteessa, välineet ja odottamattomat tilanteet",
+      "Selvitä ennen kohdekuvausta odotettavissa olevat olosuhteet, kuljetus, WC-tilojen, veden ja suojan saatavuus sekä turvallisuudesta vastaava henkilö. Älä seiso kuvaa varten ajokaistalla, epävakaalla lavasteella, katolla tai liukkaalla pinnalla ilman asianmukaista riskienhallintaa; vaarallinen toteutus edellyttää koulutettuja asiantuntijoita ja lupaa, ja malli voi kieltäytyä. Pysy kaukana suojaamattomista kaapeleista ja kuumista laitteista. Jos sää tai vointisi heikkenee tai syntyy vaara, keskeytä työ ja ilmoita koordinaattorille. Paikassa tulee olla yksityinen vaatteidenvaihtotila.",
+      "Tarkastele kuvitteellista ulkokuvausta kovassa tuulessa. Luettele riskit, turvalliset vaihtoehdot, lepoalueet ja keskeyttämisen kriteerit. Älä toteuta vaarallista tilannetta käytännössä.",
+      "Mitä tulee tehdä, kun havaitset vaaran kuvauspaikalla?",
+      [
+        "Pysähtyä, ilmoittaa vastuuhenkilölle ja valita turvallinen vaihtoehto",
+        "Jatkaa aikataulun vuoksi",
+        "Siirtää tuntemattomia laitteita itse"
+      ],
+      0
+    ],
+    [
+      "Projektin päättäminen, materiaalin valinta ja ammatillinen palaute",
+      "Vahvista kuvauksen jälkeen, että kaikki sovitut kuvat on saatu, palauta vaatteet ja rekvisiitta vastuuhenkilölle, tarkista tavarasi ja vahvista maksujärjestelyt. Sovi, milloin ja missä muodossa voit saada materiaalin, saako sitä käyttää portfoliossa ja ketkä on mainittava julkaistaessa. Älä julkaise käsittelemätöntä tai luottamuksellista materiaalia ilman lupaa. Palautteen tulee koskea tehtävän toteuttamista, liikkeiden toistettavuutta, viestintää ja turvallisuutta. Kirjaa palaute ja yksi konkreettinen taito seuraavaan harjoitukseen.",
+      "Järjestä yhden vaatteen pienimuotoinen harjoituskuvaus: tehtävänanto, aikataulu, neljä valokuvaa ja lyhyt video-otos. Täytä lopuksi tavaroiden palautuksen ja julkaisuoikeuksien tarkistuslista sekä kolme ammatillista itsearviointikriteeriä. Hanki etukäteen suostumus, jos muita osallistuu.",
+      "Mitä tulee selvittää ennen kuvien julkaisemista portfoliossa?",
+      [
+        "Vain tykkäysten määrä",
+        "Materiaalin sallittu käyttö ja sovitut julkaisuehdot",
+        "Vain tiedoston nimi"
+      ],
+      1
+    ]
+  ],
+  "portfolioLessons": [
+    [
+      "Ammatillinen portfolio: tarkoitus ja rakenne",
+      "Portfolio osoittaa, millaisia tehtäviä malli osaa suorittaa, eikä ole pelkästään kokoelma miellyttäviä valokuvia. Valitse ajantasainen muotokuva, kokovartalokuva, useita erilaisia ilmeitä ja asentoja, vaatekuvia sekä esimerkkejä haluamastasi työstä. Aloittelijalle riittää pieni laadukas valikoima; tarkka määrä riippuu toimiston ja asiakkaan vaatimuksista. Poista vanhentuneet, toistuvat ja liiallisesti retusoidut kuvat. Käytä vain materiaalia, jonka julkaisemiseen sinulla on lupa.",
+      "Suunnittele kahdeksan kuvan portfolio omista luvallisista kuvistasi tai tulevien kuvien luettelosta. Kirjaa, mitä taitoa kukin kuva osoittaa. Tunnista kaksi puuttuvaa kuvatyyppiä, jotka voidaan kuvata ilman kalliita välineitä.",
+      "Mitkä kriteerit ohjaavat portfolion kuvavalintaa?",
+      [
+        "Ajantasaisuus, laatu ja osoitettu taito",
+        "Vain valokuvien määrä",
+        "Vain kuvauksen hinta"
+      ],
+      0
+    ],
+    [
+      "Digitals-kuvat: luonnolliset mallikuvat",
+      "Digitals-kuvat, joita mallialalla kutsutaan myös polaroideiksi, näyttävät nykyisen ulkonäön ilman voimakasta kuvankäsittelyä tai monimutkaista toteutusta. Usein pyydetään neutraalia taustaa vasten kuvattua muotokuvaa edestä, profiilikuvaa, kolmen neljäsosan kuvaa ja kokovartalokuvaa. Kuvaa tasaisessa valossa, mukavissa sovittujen vaatimusten mukaisissa vaatteissa ja ilman kasvonpiirteitä tai mittasuhteita muuttavia suodattimia. Vahvista tarkat kuvatyypit vastaanottajalta. Älä lähetä intiimejä kuvia tai rajojasi rikkovaa materiaalia; alaikäiset tarvitsevat erityisiä suojatoimia ja laillisen huoltajan osallistumista.",
+      "Tee turvallinen neljän digitals-kuvan sarja tavallisissa läpinäkymättömissä vaatteissa yksivärisen seinän edessä. Käytä vakaata kameratukea ja yhtenäistä valaistusta. Tarkista terävyys, ajantasaisuus ja ulkonäköä muuttavien suodattimien puuttuminen.",
+      "Mikä on digitals-kuvien päätarkoitus?",
+      [
+        "Luoda voimakkaasti muokattu ja retusoitu kuva",
+        "Näyttää nykyinen ulkonäkö ja peruskuvakulmat",
+        "Esitellä vaatteiden hintoja"
+      ],
+      1
+    ],
+    [
+      "Comp card ja lyhyt ammatillinen profiili",
+      "Comp card on mallin tiivis esittelykortti, jossa on tavallisesti nimi, useita kuvia ja työssä tarvittavat tiedot. Alasta riippuen siinä voi olla pituus, vaatemitat, kengänkoko, työskentelykaupunki ja ammatilliset yhteystiedot. Anna ajantasaiset tiedot vääristelemättä niitä tietoisesti. Älä julkaise kotiosoitettasi, asiakirjan numeroa tai tarpeettomia henkilötietoja. Käytä julkisessa kortissa ammatillisia tai varmennetun edustajan yhteystietoja. Formaattivaatimukset vaihtelevat.",
+      "Luonnostele kortti paperille: nimi tai ammattinimi, tila neljälle kuvalle, kuvitteelliset mitat ja ammatilliset yhteystiedot. Käytä harjoituksessa keksittyjä yhteystietoja. Päätä, mitä asiakas tarvitsee ja minkä tulee pysyä yksityisenä.",
+      "Mitä julkiseen comp cardiin ei tule sisällyttää?",
+      [
+        "Ammattinimeä",
+        "Luvallisia ammatillisia yhteystietoja",
+        "Kotiosoitetta ja henkilöllisyystodistuksen numeroa"
+      ],
+      2
+    ],
+    [
+      "Mallin esittely ja self-tape-videot",
+      "Self-tape on itse kuvaamasi video casting-ohjeiden mukaan. Lue ensin vaatimukset: kesto, rajaus, kuvakulmat, teksti ja lähettämistapa. Valmistele rauhallinen tila, vakaa kamera, riittävä valaistus ja neutraali tausta. Esittele itsesi selkeästi ilman liiallisia tehosteita tai pyytämättömiä tietoja. Jos edellytetään kävelyä tai toimintaa, raivaa tila ja kuvaa useita turvallisia otoksia. Tarkista ääni, rajaus ja tiedoston nimi.",
+      "Kuvaa 30–45 sekunnin harjoitusvideo: esittely, lyhyt kuvaus taidoista ja rauhallinen kokovartalokäännös, jos rajaus sallii. Tarkista puheen selkeys ja kameran vakaus tallenteesta. Älä julkaise sitä tarpeettomasti.",
+      "Mitä tulee tarkistaa ennen self-tapen lähettämistä?",
+      [
+        "Ohjeiden noudattaminen sekä äänen ja kuvan laatu",
+        "Visuaalisten tehosteiden määrä",
+        "Luottamuksellisten asiakirjojen näkyminen kuvassa"
+      ],
+      0
+    ],
+    [
+      "Mallitoimistojen etsiminen ja arviointi",
+      "Selvitä toimiston erikoistuminen: catwalk, kaupallinen mainonta, kuvastot, näyttelijäntyö tai muut projektit. Tutki sen virallinen verkkosivusto, aidot yhteystiedot, yritystiedot, edustetut mallit ja toteutuneet projektit. Varmista viestit virallisten kanavien kautta, erityisesti sosiaalisessa mediassa saadut kutsut. Älä luota pelkästään seuraajamääriin, kuuluisuuslupauksiin tai muiden töistä otettuihin kuviin. Yhteistyöehdot ja provisiot tulee selvittää ennen allekirjoitusta; vaatimukset ja säännöt vaihtelevat maittain.",
+      "Tee arviointitaulukko kolmelle kuvitteelliselle toimistolle: erikoistuminen, virallinen yhteystieto, varmennettavat projektit, sopimusehdot, maksujen läpinäkyvyys ja castingin turvallisuus. Tunnista riippumatonta vahvistusta tarvitsevat tiedot.",
+      "Mikä on paras tapa varmistaa toimiston lähettämä kutsu?",
+      [
+        "Luottaa mihin tahansa houkuttelevan logon omaavaan tiliin",
+        "Varmistaa henkilöllisyys ja ehdot riippumattomien virallisten yhteystietojen kautta",
+        "Lähettää asiakirjat heti tuntemattomalle henkilölle"
+      ],
+      1
+    ],
+    [
+      "Casting-hakemukset ja ammatillinen kirjeenvaihto",
+      "Tarkista ennen hakemista projektin kuvaus, päivämäärä, paikka, vaadittavat taidot, maksuehdot ja kuvien suunniteltu käyttö. Lähetä vain pyydetty materiaali virallisen kanavan kautta, liitä mukaan ajantasainen portfoliosi ja esittele itsesi lyhyesti. Älä väitä omaavasi kokemusta, jota sinulla ei ole. Jos ehdot ovat epäselvät, esitä täsmällisiä kysymyksiä. Älä anna passitietoja, pankkikoodeja tai muita arkaluonteisia tietoja tuntemattomille vastaanottajille; sopimuksessa aidosti tarvittavat tiedot tulee toimittaa varmennetun turvallisen kanavan kautta.",
+      "Kirjoita harjoitushakemus vaatekuvaston castingiin: aihe, esittely, käytettävyys, linkki luvalliseen portfolioon ja kaksi ehtoja koskevaa kysymystä. Tarkista, että hakemus on ytimekäs eikä sisällä tarpeettomia henkilötietoja.",
+      "Mikä tekee hakemuksesta ammatillisen?",
+      [
+        "Pitkä luettelo varmentamattomista saavutuksista",
+        "Kaikkien henkilökohtaisten asiakirjojen lähettäminen heti",
+        "Vaatimusten täyttäminen, ajantasainen materiaali ja selkeä viestintä"
+      ],
+      2
+    ],
+    [
+      "Valmistautuminen lähi- ja etäcastingiin",
+      "Vahvista aika, osoite tai kokouslinkki, vastuuhenkilön nimi ja vaatetusvaatimukset. Valitse lähicastingiin mukava asu, joka tarvittaessa mahdollistaa vaatteen istuvuuden ja liikkumisen arvioinnin; ota mukaan vain sovitut tavarat. Tarkista etäcastingiin internetyhteys, ääni, valo ja varayhteystapa. Suunnittele turvallinen reitti ja kerro luotettavalle henkilölle tuntemattomasta tapahtumapaikasta. Alaikäiset osallistuvat sovellettavien sääntöjen mukaisesti laillisen huoltajan seurassa. Turvattomasta tehtävästä kieltäytyminen on hyväksyttävää.",
+      "Tee kaksi tarkistuslistaa: lähicastingiin ja videotapaamiseen. Sisällytä järjestäjän varmentaminen, matka tai tekniset valmistelut, vaatteet, asiakirjat vain osoitetusti tarpeellisissa tilanteissa, yhteystiedot ja toiminta myöhästymisen yhteydessä.",
+      "Mitä tulee vahvistaa ennen lähicastingia?",
+      [
+        "Järjestäjä, paikka, aika ja osallistumisehdot",
+        "Vain seinien väri",
+        "Vain hakijoiden määrä"
+      ],
+      0
+    ],
+    [
+      "Itsensä esittely ja casting-tehtävän suorittaminen",
+      "Tervehdi työryhmää, esittele itsesi ja kuuntele tehtävänanto tarkasti. Vastaa taitoja, käytettävyyttä ja kokemusta koskeviin kysymyksiin täsmällisesti; pyydä selvennystä, jos ohjeet ovat epäselvät. Esittele kävely, poseeraukset tai lyhyt toiminta sovitussa muodossa ilman vaarallisia stuntteja tai turvallisuuteen vaikuttavien rajoitteiden salaamista. Ota korjaukset vastaan rauhallisesti. Castingissa arvioidaan soveltuvuutta tiettyyn projektiin, joten hylkäys ei ole yleispätevä arvio ulkonäöstäsi tai ammatillisista mahdollisuuksistasi.",
+      "Toteuta viiden minuutin harjoituscasting luotettavan kumppanin tai kameran kanssa: esittely, kaksi poseerausta, kävely ja vastaus käytettävyyttä koskevaan kysymykseen. Pyydä tai kirjaa palaute puheen selkeydestä, tehtävän suorittamisesta ja rauhallisuudesta.",
+      "Mitä tulee tehdä, jos casting-ohje on epäselvä?",
+      [
+        "Teeskennellä kaiken olevan selvää",
+        "Pyytää kohteliaasti selvennystä ja suorittaa sitten sovittu tehtävä",
+        "Hyväksyä mikä tahansa toiminta tullakseen valituksi"
+      ],
+      1
+    ],
+    [
+      "Riskialttiit tarjoukset, maksut ja henkilökohtainen turvallisuus",
+      "Suhtaudu varovasti kuuluisuuden tai työn takaamiseen välitöntä maksua vastaan, painostukseen allekirjoittaa lukemattomia sopimuksia, vaatimuksiin salata asioita läheisiltä, intiimin materiaalin pyyntöihin ja kutsuihin varmentamattomaan yksityiseen paikkaan. Yksittäiset palvelut, kuten kuvaus tai koulutus, voivat olla maksullisia, mutta kustannusten, vapaaehtoisuuden, palveluntarjoajan ja ehtojen tulee olla läpinäkyviä; maksu ei itsessään osoita aitoutta eikä huijausta. Tarkista sopimukset ja riippumattomat yhteystiedot, älä maksa painostettuna äläkä jaa vahvistuskoodeja. Jos sinua uhataan, poistu ja hae apua. Alaikäisten suojatoimet ovat erityisen tiukkoja.",
+      "Tarkastele kolmea kuvitteellista viestiä: luvattu sopimus kiireellisen rahansiirron jälkeen, kutsu varmennettavaan julkiseen osoitteeseen ja pyyntö salaiseen tapaamiseen. Tunnista varoitusmerkit ja kirjoita turvallinen vastaus, jossa pyydät varmennettavia tietoja tai kieltäydyt.",
+      "Mitä tulee tehdä, jos taattua työtä vastaan pyydetään välitöntä rahansiirtoa?",
+      [
+        "Siirtää rahat, ettei tilaisuus mene ohi",
+        "Lähettää pankkisovelluksen salasana",
+        "Olla maksamatta painostettuna ja varmistaa organisaatio sekä ehdot"
+      ],
+      2
+    ],
+    [
+      "Kehityssuunnitelma, casting-tulokset ja portfolion päivittäminen",
+      "Pidä työpäiväkirjaa: hakemuspäivä, projekti, vaatimukset, vastaus, sovitut ehdot ja seuraava vaihe. Säilytä tiedot turvallisesti ja poista arkaluonteisen materiaalin tarpeettomat kopiot. Hylkäyksen jälkeen voit sopivassa tilanteessa pyytää kohteliaasti konkreettista palautetta, mutta älä vaadi selityksiä tai toistuvia vastauksia. Päivitä digitals-kuvat ja työtiedot merkittävien muutosten jälkeen; lisää uusia valokuvia, kun ne laajentavat osoitettuja taitoja. Suunnittele kehitystä säännöllisen harjoittelun, monipuolisten tehtävien ja turvallisten olosuhteiden avulla, älä äärimmäisten kehonmuutosten kautta.",
+      "Laadi neljän viikon kehityssuunnitelma: päivitä valokuvat, harjoittele self-tapea, valmistele comp card ja lähetä useita kohdennettuja hakemuksia varmennetuille vastaanottajille. Aseta mitattavat laatukriteerit, jotka eivät liity painoon tai taattuun työllistymiseen.",
+      "Miten aloittelevan mallin kehitystä tulisi arvioida?",
+      [
+        "Taitojen laadun, ajantasaisen materiaalin ja realistisen suunnitelman toteutumisen perusteella",
+        "Kaikkien sopimusten saamisen perusteella",
+        "Kehon mittojen päivittäisten muutosten perusteella"
+      ],
+      0
+    ]
+  ],
+  "etiquetteLessons": [
+    [
+      "Ammatillinen etiketti ja mallin rooli",
+      "Ammatillinen etiketti tarkoittaa ennakoitavaa, kunnioittavaa ja vastuullista käyttäytymistä, joka auttaa työryhmää toteuttamaan sovitun työn. Malli edustaa itsensä lisäksi asiakkaan luovaa konseptia sopimuksen rajoissa. Tervehdi kollegoita, selvitä vastuuhenkilö, noudata tapahtumapaikan sovittuja sääntöjä ja kunnioita kaikkien työtä asemasta riippumatta. Kohteliaisuus ei tarkoita ehdotonta tottelevaisuutta: malli voi kieltäytyä turvattomista, alentavista tai sopimattomista tehtävistä, joista ei ole sovittu. Virheen myöntäminen ja konkreettisen korjauksen ehdottaminen on parempi kuin sen salaaminen.",
+      "Kirjoita viisi ammatillisen käyttäytymisen sääntöä ensimmäiselle työpäivällesi. Harjoittele roolipelissä koordinaattorin tapaamista, tehtävän selventämistä ja omasta virheestä ilmoittamista rauhallisesti.",
+      "Mikä on ammatillisen etiketin perusta?",
+      [
+        "Vastuullisuus, kunnioitus ja sovittujen ehtojen noudattaminen",
+        "Ehdoton tottelevaisuus kaikissa vaatimuksissa",
+        "Oman paremmuuden osoittaminen kollegoille"
+      ],
+      0
+    ],
+    [
+      "Viestintä, tervehtiminen ja esittäytyminen",
+      "Puhu selkeästi, käytä tilanteeseen sopivaa äänensävyä ja henkilön suosimaa puhuttelutapaa. Esittele tavatessasi itsesi ja tarvittaessa roolisi. Älä keskeytä muita tai pilkkaa heidän korostustaan tai virheitään. Vältä liiallista tuttavallisuutta ja pyytämättömiä ulkonäkökommentteja. Kättely, poskisuudelmat ja muut fyysiset tervehdykset riippuvat kulttuurista ja henkilökohtaisesta suostumuksesta; neutraali sanallinen tervehdys sopii, kun mieltymyksiä ei tunneta. Jos viestintä tapahtuu vieraalla kielellä, pyydä toistamaan tai kääntämään asia.",
+      "Tallenna kolme esittelyä: asiakkaalle, uudelle tuotantoryhmälle ja kansainvälisessä tapahtumassa. Tarkista selkeys, pituus ja kunnioittava äänensävy.",
+      "Miten tulee tervehtiä henkilöä, jonka mieltymyksiä et tunne?",
+      [
+        "Halata häntä heti",
+        "Aloittaa neutraalilla, kohteliaalla tervehdyksellä",
+        "Vaatia häntä noudattamaan omia tapojasi"
+      ],
+      1
+    ],
+    [
+      "Ammatillinen kirjeenvaihto ja sopimusten vahvistaminen",
+      "Kirjoita viesteihin selkeä aihe, lyhyt tausta ja konkreettinen pyyntö. Vahvista päivämäärä, etätyön aikavyöhyke, osoite, koordinaattorin yhteystiedot, sovitut tehtävät ja käytettävyys. Dokumentoi merkittävät muutokset kirjallisesti sovitun kanavan kautta. Älä lähetä toistuvia viestejä minuutin välein; käytä kiireellisissä asioissa sovittua yhteydenottotapaa. Älä luovuta kollegoiden yksityisiä yhteystietoja tai luottamuksellisia projektitietoja. Jos et voi hyväksyä kutsua, kieltäydy kohteliaasti keksimättä tekosyitä.",
+      "Kirjoita kolme lyhyttä viestiä: osallistumisen vahvistaminen, epäselvän vaatimuksen selventäminen ja viivästyksestä ilmoittaminen. Sisällytä tarvittavat tiedot paljastamatta yksityisiä tietoja.",
+      "Miten merkittävät ehtomuutokset tulee dokumentoida?",
+      [
+        "Vain kollegoilta kuultujen huhujen kautta",
+        "Niitä ei tule dokumentoida lainkaan",
+        "Kirjallisesti sovitun työviestintäkanavan kautta"
+      ],
+      2
+    ],
+    [
+      "Täsmällisyys ja työajan hallinta",
+      "Täsmällisyys tarkoittaa valmiina olemista sovittuna aikana, ei vain rakennukseen saapumista. Vahvista, milloin sinun tulee olla paikalla ja kuinka paljon aikaa sovitukseen tai valmisteluun on varattu. Varaa ylimääräistä matka-aikaa ja ilmoita viivästyksistä ajoissa. Älä sitoudu kahteen yhteensopimattomaan projektiin; huomioi matkat, asunvaihdot ja lepo. Jos aikataulu muuttuu, selvitä uudet ehdot, kesto ja taukomahdollisuudet. Työryhmän aikataulun kunnioittaminen ei poista turvallisen levon ja aterioiden tarvetta.",
+      "Laadi kahdelle samana päivänä toteutettavalle kuvitteelliselle projektille aikataulu, jossa huomioidaan matkat ja valmistelut. Tunnista aikatauluristiriita ja kirjoita asianmukainen viesti uuden aikataulun sopimiseksi.",
+      "Mitä tulee tehdä, jos arvioit myöhästyväsi?",
+      [
+        "Ilmoittaa vastuuhenkilölle mahdollisimman aikaisin ja antaa realistinen aika-arvio",
+        "Olla vastaamatta saapumiseen asti",
+        "Syyttää kollegoita selittämättä olosuhteita"
+      ],
+      0
+    ],
+    [
+      "Viestintä asiakkaiden, suunnittelijoiden ja valokuvaajien kanssa",
+      "Selvitä ensin henkilön rooli ja työn sovittu tarkoitus. Asiakas määrittelee halutun tuloksen, suunnittelija ja stylisti vaatteen esittelytavan ja kuvaaja tai ohjaaja johtaa projektin toteutusta. Jos ohjeet ovat ristiriidassa, pyydä vastuuhenkilöä koordinoimaan ratkaisu. Anna tosiasioihin perustuvaa palautetta: esimerkiksi helma rajoittaa askelpituutta tai tietty kuvakulma peittää vaatteen. Älä lupaa tuloksia muiden ammattilaisten puolesta. Viesti kunnioittavasti säilyttäen oikeutesi selvittää tehtävän rajat ja kieltäytyä toimista, joista ei ole sovittu.",
+      "Harjoittele tilannetta, jossa suunnittelija pyytää pitkää askelta ja kuvaaja paikallaan pysyvää poseerausta. Muotoile koordinaattorille selventävä kysymys ja ehdota tehtävien suorittamista peräkkäin.",
+      "Miten ammattilaisten ristiriitaiset ohjeet tulisi käsitellä?",
+      [
+        "Noudattaa tunnetuimman henkilön ohjetta",
+        "Pyytää heitä sopimaan yhteisestä ratkaisusta",
+        "Jättää molemmat tehtävät huomiotta"
+      ],
+      1
+    ],
+    [
+      "Rakentava palaute ja ristiriitojen ratkaiseminen",
+      "Erota havaittavat toimet henkilöön kohdistuvista arvioista. Seuraavassa otoksessa tarvitaan hitaampi pysähtyminen on hyödyllisempi huomio kuin loukkaus. Kuuntele palaute, selvitä odotettu tulos ja toista tehtävä tarvittaessa. Kuvaa kiistatilanteessa konkreettinen ongelma, sen seuraukset ja mahdollinen ratkaisu. Älä vastaa uhkauksilla tai julkisella nöyryyttämisellä. Häirinnän, uhkailun tai syrjinnän yhteydessä turvallisuus on sovittelua tärkeämpää: keskeytä vuorovaikutus, ota yhteys vastuuhenkilöön tai ulkopuoliseen tukeen ja säilytä asiaankuuluvat tiedot, jos se on turvallista.",
+      "Muotoile kolme ankaraa lausetta uudelleen konkreettiseksi palautteeksi tehtävän suorittamisesta. Valmistele rauhallinen vastaus rakentavaan kritiikkiin ja erillinen ilmaisu epäasiallisen käyttäytymisen pysäyttämiseksi.",
+      "Millaista rakentava palaute on?",
+      [
+        "Henkilön ulkonäköä koskeva loukkaus",
+        "Uhkaus työn menettämisestä kysymysten esittämisen vuoksi",
+        "Konkreettinen havainto toiminnasta ja selkeä parannuskriteeri"
+      ],
+      2
+    ],
+    [
+      "Sosiaaliset tilaisuudet, esittelyt ja verkostoituminen",
+      "Tarkista ennen tilaisuutta sen muoto, pukukoodi, pääsysäännöt ja kuvauskäytännöt. Esittele itsesi tavatessasi henkilön ja osoita kiinnostusta hänen ammatilliseen työhönsä muuttamatta jokaista keskustelua jatkuvaksi työnpyynnöksi. Älä omi vieraiden huomiota; päätä keskustelut kohteliaasti. Yhteystietojen vaihtamisen tulee olla vapaaehtoista. Kunnioita esittelyissä ohjelmaa, puhujia ja kuvaussääntöjä. Alkoholin juominen ei ole ammatillinen velvollisuus; voit kieltäytyä perustelematta. Älä levitä juoruja tai yksityisiä tietoja.",
+      "Valmistele lyhyt esittely muotitilaisuuteen, kaksi neutraalia ammatillista kysymystä ja kohtelias tapa päättää keskustelu. Harjoittele yhteystietojen vaihtamista suostumuksella.",
+      "Miten ammatillisia yhteystietoja tulisi vaihtaa?",
+      [
+        "Kysyä, sopiiko yhteystietojen vaihtaminen, ja kunnioittaa kieltäytymistä",
+        "Kuvata toisen puhelin ilman lupaa",
+        "Vaatia jokaisen vieraan yksityistä numeroa"
+      ],
+      0
+    ],
+    [
+      "Kulttuurienvälinen viestintä ja osallisuus",
+      "Puhuttelutavat, henkilökohtainen etäisyys, eleet, vaatetus ja vieraanvaraisuuden käytännöt voivat vaihdella maiden, yhteisöjen ja yksilöiden välillä. Älä oleta henkilön mieltymyksiä alkuperän, uskonnon tai ulkonäön perusteella. Tutustu kyseisen paikan sääntöihin, selvitä nimien ääntäminen ja käytä kunnioittavia puhuttelutapoja. Kielimuurin yhteydessä puhu selkeästi, tarkista ymmärrys ja käytä tarvittaessa tulkkia. Huomioi esteettömyys ja kollegoiden sovitut tarpeet tekemättä julkisia oletuksia heidän terveydestään.",
+      "Tarkastele kuvitteellista kansainvälistä kuvausta, jossa osallistujat puhuvat eri kieliä ja suosivat erilaisia tervehdyksiä. Ehdota neutraalia aloitusta, ohjeiden kääntämismenetelmää ja tapaa vahvistaa ymmärrys.",
+      "Miten voit selvittää henkilön suosiman puhuttelutavan?",
+      [
+        "Arvata kansallisuuden perusteella",
+        "Kysyä henkilöltä itseltään kohteliaasti",
+        "Käyttää alentavaa lempinimeä"
+      ],
+      1
+    ],
+    [
+      "Sosiaalinen media, luottamuksellisuus ja maine",
+      "Erota henkilökohtainen ja ammatillinen sisältö siinä määrin kuin se on käytännöllistä ja turvallista. Tarkista ennen kulissikuvien, mallistomateriaalien, kollegoiden kasvojen tai kaupallisten tuotteiden julkaisemista luvat ja mahdolliset aikarajoitukset. Mainitse tekijät sovittujen ehtojen mukaan. Älä julkaise työasiakirjoja, yhteystietoja tai yksityisen tapahtumapaikan sijaintia ilman lupaa. Älä osta tekaistuja arvosteluja tai väitä toteutumatonta yhteistyötä tapahtuneeksi. Korjaa virheelliset julkaisut ja ilmoita tarvittaessa asianomaisille; julkaisun poistaminen ei takaa kaikkien kopioiden häviämistä.",
+      "Laadi kolme harjoitusjulkaisua: hyväksytty projektitiedote, kiitos työryhmälle ja portfolion päivitys. Selvitä kunkin osalta, kenen lupa tarvitaan, mitkä tiedot jätetään pois ja milloin julkaiseminen on sallittua.",
+      "Mitä tulee tehdä ennen luottamuksellisten kulissikuvien julkaisemista?",
+      [
+        "Julkaista ne ennen kilpailijoita",
+        "Piilottaa kuvaajan nimi ja julkaista kuvat",
+        "Tarkistaa luvat, ajoitus ja projektin rajoitukset"
+      ],
+      2
+    ],
+    [
+      "Loppuharjoitus: ammatillinen työpäivä",
+      "Ammatillinen maine rakentuu johdonmukaisesta valmistautumisesta, selkeästä viestinnästä, sovittujen tehtävien suorittamisesta, rajojen kunnioittamisesta, materiaalien huolellisesta käsittelystä ja projektin asianmukaisesta päättämisestä. Tarkista ennen työpäivää tehtävänanto, aikataulu, yhteystiedot ja tarvikkeiden kattavuus; selvitä kuvauspaikalla muutokset ja noudata turvallisuussääntöjä; palauta lopuksi rekvisiitta, vahvista maksujärjestelyt ja tarkista julkaisuluvat. Älä lupaa varmoja tuloksia castingista tai mainoskampanjasta. Arvioi työtäsi havaittavien taitojen eikä suosion tai ulkonäön perusteella.",
+      "Simuloi kokonainen työpäivä: vahvista varaus, esittele itsesi, vastaanota tehtävä, sovi muutoksesta, ota vastaan palaute ja päätä projekti. Laadi kymmenen toimen tarkistuslista ja arvioi viestinnän selkeyttä, luotettavuutta ja rajojen kunnioittamista.",
+      "Mikä osoittaa kestävää ammatillista mainetta?",
+      [
+        "Sopimusten luotettava täyttäminen, kunnioitus ja vastuullinen viestintä",
+        "Seuraajien määrä käyttäytymisestä riippumatta",
+        "Halukkuus hyväksyä kaikki vaatimukset"
+      ],
+      0
+    ]
+  ],
+  "safetyLessons": [
+    [
+      "Asiakkaiden varmentaminen ja turvallisuus ennen työtä",
+      "Selvitä ennen projektin hyväksymistä, keitä asiakas, välittäjä ja paikan päällä toimiva vastuuhenkilö ovat. Varmenna yhteystiedot riippumattoman virallisen kanavan kautta ja vahvista osoite, työn luonne, maksu, työryhmän jäsenet ja vaatteidenvaihtojärjestelyt. Älä luota lupauksiin taatusta urasta tai houkuttelevaan käyttäjätiliin. Suunnittele tuntemattomaan paikkaan kuljetus, mahdollisuus poistua itsenäisesti ja yhteydenpito luotettavaan henkilöön. Älä lähetä salasanoja, pankkikoodeja tai asiakirjoja varmentamattomalle vastaanottajalle. Jos järjestäjä kieltäytyy selittämästä olennaisia ehtoja, tarjouksesta kieltäytyminen on perusteltua.",
+      "Tarkastele tuntemattomalta tililtä saatua kuvitteellista kuvauskutsua. Luettele kuusi tarkistusta, kysymykset järjestäjälle ja ehdot, joiden täyttyessä kieltäytyisit tapaamisesta.",
+      "Mitä tulee tehdä ennen tuntemattoman asiakkaan tarjouksen hyväksymistä?",
+      [
+        "Varmistaa organisaatio, yhteystiedot ja työolosuhteet riippumattomasti",
+        "Siirtää rahaa sitoutumisen osoittamiseksi",
+        "Lähettää kaikki asiakirjat ennen ehtojen selvittämistä"
+      ],
+      0
+    ],
+    [
+      "Mallin sopimus: osapuolet, laajuus ja velvollisuudet",
+      "Sopimuksesta tulee käydä ilmi, ketkä tekevät sopimuksen, mitä palveluja ja tuloksia odotetaan, milloin ja missä työ tapahtuu, osapuolten velvollisuudet, maksu ja päättämisehdot. Erota mallitoimistosopimus yksittäistä projektia koskevasta sopimuksesta; mallin oikeudellinen asema ja asiakirjavaatimukset riippuvat maasta ja tosiasiallisesta suhteesta. Lue kaikki liitteet, älä allekirjoita tyhjiä kenttiä äläkä hyväksy epäselviä määräyksiä painostettuna. Pyydä kopio lopullisesta tekstistä ja aikaa sen tarkastamiseen. Merkittävien sitoumusten tai epäselvien sopimusten yhteydessä käänny riippumattoman paikallisen juristin puoleen. Oppitunti opettaa sopimusten lukemista eikä korvaa oikeudellista neuvontaa.",
+      "Etsi kuvitteellisesta sopimuksesta kahdeksan osaa: osapuolet, laajuus, paikka, päivämäärät, maksu, kuvien käyttöoikeudet, peruutus ja riitojen ratkaisu. Tunnista puuttuvat tiedot ja valmistele kysymykset.",
+      "Mitä tulee tehdä, jos sopimusehdot ovat epäselvät?",
+      [
+        "Allekirjoittaa lukematta liitteitä",
+        "Pyytää selvennystä ja tarkastusaikaa ennen allekirjoittamista",
+        "Luottaa vain suullisiin lupauksiin"
+      ],
+      1
+    ],
+    [
+      "Palkkiot, provisiot ja työkulut",
+      "Selvitä määrä, valuutta, maksuyksikkö (tunti, työvuoro tai projekti), maksupäivä ja -tapa, ylityöehdot, matkat ja muut sovitut kulut. Toimiston provision tulee olla läpinäkyvä: prosenttiosuus, laskentaperuste ja vähennyksen tekijä. Selvitä sovellettavat verot ja pakolliset maksut; säännöt vaihtelevat oikeudenkäyttöalueen ja työntekijän aseman mukaan. Erota kuvauspalkkio materiaalin käytöstä mahdollisesti maksettavasta erillisestä palkkiosta. Älä pidä luvattua määrää nettotulona ennen vähennysten selvittämistä. Välittömän ennakkomaksun vaatiminen taattua työtä vastaan on vakava syy varmentaa tarjous riippumattomasti.",
+      "Laske harjoitusesimerkki: palkkio 500 yksikköä, provisio 20 % koko summasta ja sovitut korvaamattomat kulut 30. Ennen veroja ja muita vähennyksiä jäljelle jää 370. Selvitä, mitä lisäehtoja tarvitaan lopullisen summan määrittämiseen.",
+      "Mitä tietoja tarvitaan korvauksen arviointiin?",
+      [
+        "Vain ilmoitettu summa",
+        "Toimiston seuraajien määrä",
+        "Palkkio, provisio, kulut, maksupäivät ja sovellettavat vähennykset"
+      ],
+      2
+    ],
+    [
+      "Valokuvien, videoiden ja mallin tunnistettavan kuvan käyttöoikeudet",
+      "Valokuvan tekijänoikeus ja lupa käyttää mallin tunnistettavaa kuvaa ovat eri asioita. Kuvan oikeudenhaltija määräytyy sovellettavan lain ja sopimusten mukaan, kun taas mallin suostumus oman kuvansa käyttämiseen voidaan dokumentoida erikseen. Älä oleta, että kuvaukseen osallistuminen antaa automaattisesti luvan julkaista toisen valokuvia portfoliossasi tai asiakkaalle rajattoman oikeuden käyttää kasvojasi. Selvitä sallitut käyttötavat, mediat, alueet, käyttöaika, kaupallinen tarkoitus, kuvamuutokset ja julkaisuluvat. Hanki riippumatonta oikeudellista neuvontaa kiistanalaisten tai epäselvien määräysten osalta.",
+      "Valmistele mainoskuvaa koskeva harjoitustaulukko: verkkosivusto, sosiaalinen media, painettu mainonta, ulkomainonta ja portfoliokäyttö. Tunnista jokaiselle tarkistettavat luvat ja rajoitukset.",
+      "Antaako kuvaukseen osallistuminen automaattisesti valokuvan tekijänoikeuden?",
+      [
+        "Ei; oikeudenhaltija ja sallittu käyttö tulee selvittää erikseen",
+        "Kyllä, jokaisessa kuvauksessa",
+        "Kyllä, jos malli on kuvan keskellä"
+      ],
+      0
+    ],
+    [
+      "Lisenssit, yksinoikeus ja digitaaliset jäljennökset",
+      "Lisenssi määrittää materiaalin sallitut käyttötavat, kun taas yksinoikeusehto voi rajoittaa työskentelyä kilpailijoiden kanssa. Tarkista tuoteryhmät, kesto, alue, poikkeukset ja rajoituksista saatava korvaus. Keskustele erikseen retusoinnista, digitaalisista jäljennöksistä, synteettisistä kuvista, äänen kloonaamisesta, tekoälyjärjestelmien kouluttamisesta materiaalilla ja tiedostojen siirroista kolmansille osapuolille. Älä rinnasta tavalliseen mainoskuvaukseen annettua lupaa automaattisesti suostumukseen näihin käyttötapoihin. Pyydä selkeät ehdot uusista tarkoituksista, säilytyksestä ja tulevan käytön lopettamismahdollisuudesta; oikeudelliset seuraukset riippuvat sopimuksesta ja sovellettavasta laista.",
+      "Vertaa kahta kuvitteellista tarjousta: rajattu kolmen kuukauden mainoskampanja ja lupa digitaalisen jäljennöksen määräämättömään käyttöön. Kirjaa erot riskeissä sekä alueeseen, tarkoituksiin, siirtoon, korvaukseen ja päättämiseen liittyvät kysymykset.",
+      "Mitä tulee selvittää ennen digitaalisen jäljennöksen luomiseen suostumista?",
+      [
+        "Vain näytön tarkkuus",
+        "Tarkoitukset, kesto, sallitut käyttötavat, siirto ja korvaus",
+        "Vain alkuperäisen valokuvan vaatteen väri"
+      ],
+      1
+    ],
+    [
+      "Peruutukset, aikataulumuutokset ja suoritetun työn dokumentointi",
+      "Sovi etukäteen peruutusten ja aikataulumuutosten seurauksista: ilmoitusajat, mahdollinen korvaus, kulujen hyvitys, varatut päivät ja aikataulun muuttamismenettely. Älä oleta saman korvausjärjestelyn pätevän kaikissa maissa tai sopimuksissa. Pidä kirjaa toteutuneista työtunneista, sovituista muutoksista ja kuluista sekä säilytä todisteet turvallisesti. Maksukiistassa lähetä rauhallinen kirjallinen tiedustelu, jossa viittaat sovittuihin ehtoihin. Älä allekirjoita vahvistusta rahojen vastaanottamisesta, jos et ole saanut niitä. Jos kiista ei ratkea, selvitä lailliset paikalliset oikeussuojakeinot.",
+      "Tarkastele tilannetta, jossa asiakas siirtää kuvausta ostettuasi matkalipun. Luettele asiakirjat ja selventävät kysymykset, ja kirjoita lyhyt neutraali viesti uudesta ajankohdasta ja kulujen hyvittämisestä.",
+      "Mikä auttaa osoittamaan tehdyn työn ja sovitut muutokset?",
+      [
+        "Vain suulliset huhut",
+        "Kaiken kirjeenvaihdon poistaminen",
+        "Sopimukset, työaikakirjanpito ja asiaankuuluva projektidokumentaatio"
+      ],
+      2
+    ],
+    [
+      "Suostumus, henkilökohtaiset rajat ja epäasiallinen toiminta",
+      "Sovi ennen työtä vaatteista, poseerauksista, fyysisestä kosketuksesta, vaihtojärjestelyistä ja kuvien sisällöstä. Suostumus yhteen toimintaan ei merkitse suostumusta toiseen; keskustele muutoksista etukäteen. Jos kohtaat ei-toivottua kosketusta, uhkailua, pakottamista tai häirintää, keskeytä vuorovaikutus ja siirry mahdollisuuksien mukaan turvaan. Ota yhteyttä koordinaattoriin, luotettavaan henkilöön tai toimivaltaisiin paikallisiin palveluihin; välittömässä vaarassa soita paikalliseen hätänumeroon. Älä edellytä, että kohteeksi joutunut henkilö kohtaa tekijän yksin. Työn keskeyttämisen seuraukset ja jo luodun materiaalin oikeudet tulee arvioida erikseen sovellettavien sääntöjen mukaan.",
+      "Valmistele kolme ilmaisua työtilanteisiin: rajojen selventäminen, sopimattomasta ennalta sopimattomasta poseerauksesta kieltäytyminen ja ei-toivotun kosketuksen lopettamispyyntö. Kuvaile turvallinen poistumissuunnitelma näyttelemättä fyysistä yhteenottoa.",
+      "Mitä tulee tehdä, jos joku yrittää pakottaa mallin toimintaan, josta ei ole sovittu?",
+      [
+        "Keskeyttää vuorovaikutus, siirtyä turvaan ja hakea apua",
+        "Sietää tilanne sopimuksen säilyttämiseksi",
+        "Olettaa suostumus automaattisesti annetuksi"
+      ],
+      0
+    ],
+    [
+      "Alaikäisten mallien suojeleminen",
+      "Alaikäisten osallistuminen edellyttää erityistä suojelua. Ikärajat, luvat, sallitut työajat, saattajan tarve, tauot ja muut velvollisuudet riippuvat maan lainsäädännöstä. Järjestäjän ja laillisen huoltajan tulee tarkistaa etukäteen projektin laillisuus ja turvallisuus sekä varmistaa, että lapsi ymmärtää ehdot. Älä lähetä intiimiä materiaalia, suostu salaisiin tapaamisiin ilman luotettavaa aikuista tai salaa järjestäjän vaatimuksia häneltä. Osallistuja voi kertoa epämukavuudesta ja saada apua; aikuisen suostumus ei tee vaarallisista tai hyväksikäyttävistä toimista hyväksyttäviä.",
+      "Luo harjoitustarkistuslista lailliselle huoltajalle: asiakkaan varmentaminen, paikalliset lakivaatimukset, projektin sisältö, saattaminen, yksityinen vaihtotila, lepo, viestintä ja julkaisuluvat.",
+      "Mitä alaikäisen mallin työn järjestäminen edellyttää?",
+      [
+        "Salaista tapaamista ilman saattajaa",
+        "Paikallisten vaatimusten tarkistamista ja tehostettuja suojatoimia laillisen huoltajan osallistuessa",
+        "Tauoista luopumista aikataulun vuoksi"
+      ],
+      1
+    ],
+    [
+      "Huijaukset, henkilötiedot ja digitaalinen turvallisuus",
+      "Vilpillinen tarjous voi esiintyä aidon mallitoimiston nimissä, luvata sopimuksen kiireellistä maksua vastaan, pyytää vahvistuskoodeja tai ohjata väärennetylle sivulle. Varmenna verkkosivuston ja lähettäjän osoitteet riippumatta toimitetuista linkeistä; ota työtileillä käyttöön monivaiheinen tunnistautuminen ja käytä yksilöllisiä salasanoja. Toimita vain tarpeelliset tiedot varmennettujen kanavien kautta äläkä laita asiakirjoja julkiseen portfolioon. Jos epäilet huijausta, keskeytä rahansiirrot, ota yhteyttä pankkiin tai alustaan virallisten yhteystietojen kautta ja ilmoita tarvittaessa toimivaltaiselle viranomaiselle. Säilytä asiaankuuluvat viestit, jos se on turvallista.",
+      "Analysoi kuvitteellinen sähköpostiviesti, jossa luvataan sopimus maksun jälkeen ja pyydetään tekstiviestikoodia. Tunnista varoitusmerkit, kirjaa riippumattomat varmentamisvaiheet ja selitä, mitä tehdä, jos maksu on jo lähetetty. Älä seuraa epäilyttäviä linkkejä.",
+      "Mitä tulee tehdä, jos tuntematon rekrytoija pyytää pankin tekstiviestikoodia?",
+      [
+        "Antaa koodi työlupauksen saatuaan",
+        "Julkaista koodi julkisessa ryhmässä",
+        "Olla antamatta koodia ja varmentaa tarjous virallisen kanavan kautta"
+      ],
+      2
+    ],
+    [
+      "Sopimuksen lopputarkistus ja ammatillisten etujen suojaamissuunnitelma",
+      "Varmenna ennen projektin hyväksymistä osapuolten henkilöllisyys, työn kuvaus, rajat, tapahtumapaikka, aikataulu, maksu, kulut, materiaalioikeudet, yksinoikeus, peruutusehdot ja riitojen ratkaisumenettely. Arvioi erikseen terveyteen, yksityisyyteen ja digitaaliseen jäljennökseen liittyvät riskit. Selvitä, mitä ehtoja paikallinen laki määrää ja mistä osapuolet sopivat; älä tee yleispäteviä päätelmiä tarkistamatta. Pyydä kirjallista sopimusta, jos ehdot muuttuvat merkittävästi. Välittömässä vaarassa turvallisuus on neuvottelua tärkeämpää. Säilytä asiakirjat ja tukipalvelujen yhteystiedot ja hae pätevää asiantuntija-apua merkittäviin oikeudellisiin kysymyksiin.",
+      "Tarkastele harjoitussopimusta mainoskuvaukseen: yksi työpäivä, kiinteä palkkio, määrittelemätön kuvien käyttöaika ja yksinoikeus ilman määriteltyjä kilpailijoita. Tunnista puutteet, valmistele kuusi kysymystä ja määritä ennen allekirjoitusta selvitettävät ehdot.",
+      "Mikä on ammatillisin toimintatapa ennen sopimuksen allekirjoittamista?",
+      [
+        "Tarkistaa olennaiset ehdot, riskit ja sovellettavat säännöt sekä selvittää puutteet",
+        "Hyväksyä kaikki saadakseen ensimmäisen projektin",
+        "Huomioida vain luvattu summa"
+      ],
+      0
+    ]
+  ],
+  "showLessons": [
+    [
+      "Muotinäytösten muodot ja mallin vastuut",
+      "Mallisto voidaan esitellä perinteisenä catwalk-näytöksenä, paikallaan olevien mallien esittelynä, koreografioituja liikkeitä sisältävänä näytöksenä tai digitaalisena lähetyksenä. Muotiviikolla yksi työryhmä voi työskennellä useissa näytöksissä, mutta jokaisella tapahtumapaikalla on oma aikataulunsa ja sääntönsä. Mallin tehtävä on esitellä sovittu asukokonaisuus, noudattaa ohjausta, suojella vaatteita ja ylläpitää turvallisia työoloja. Vahvista formaatti, yleisö, esiintymiskertojen määrä, kesto ja toteutuksesta vastaava henkilö. Älä sovella aiemman näytöksen sääntöjä automaattisesti uuteen näytökseen.",
+      "Suunnittele kuvitteelliselle mallistolle kolme esittelymuotoa: perinteinen catwalk, staattinen esittely ja videoesittely. Kuvaa kussakin mallin rooli, liikkumisrajoitukset ja tarvittavat harjoitukset.",
+      "Mikä määrittää mallin tehtävät tietyssä näytöksessä?",
+      [
+        "Tapahtuman sovittu formaatti, tehtävänanto ja ohjaus",
+        "Vain suunnittelijan kuuluisuus",
+        "Yksi yhteinen käsikirjoitus kaikille muotiviikoille"
+      ],
+      0
+    ],
+    [
+      "Näytöksen järjestäminen: aikataulu ja vastuuhenkilöt",
+      "Vahvista ennen työtä saapumisaika, akkreditointi, sovitus, meikkaus, harjoitus, esiintymisjärjestys ja arvioitu päättymisaika. Näytösohjaaja määrittää toteutuksen, mallikoordinaattori hallitsee esiintymisjärjestystä, stylistit ja pukijat huolehtivat asuista ja tekninen henkilöstö vastaa valaistuksesta, äänestä ja tapahtumapaikan rakenteista. Tehtävänimikkeet voivat vaihdella. Selvitä, kuka antaa luvan esiintymiseen ja kenelle ilmoitetaan vaarasta, viivästyksistä tai vaateongelmista. Älä poistu työalueelta sopimatta, paitsi jos välitön toiminta on tarpeen turvallisuutesi varmistamiseksi.",
+      "Laadi kuvitteellisen näytöksen aikataulu: saapuminen, sovitus, valmistelu, tekninen harjoitus, tauko, näytös ja päättäminen. Määritä jokaisen vaiheen vastuuhenkilö ja varaa aikaa muutoksille.",
+      "Kenen tulee vahvistaa valmius seuraavaan esiintymiseen?",
+      [
+        "Kenen tahansa tapahtumavieraan",
+        "Nimetyn koordinaattorin tai muun esiintymisistä vastaavan henkilön",
+        "Mallin itsensä musiikkia koskevan oletuksensa perusteella"
+      ],
+      1
+    ],
+    [
+      "Malliston sovitus ja yhteistyö suunnittelijan kanssa",
+      "Sovituksessa tarkistetaan istuvuus, pituus, kiinnitykset, jalkineiden yhteensopivuus ja vaatteen käyttäytyminen liikkeessä. Pue asu ohjeiden mukaan ja ilmoita hengityksen, askelpituuden tai näkyvyyden rajoittumisesta sekä kivusta. Sovi aluskerroksista ja vaatteidenvaihdon yksityisyydestä. Älä muuta mallikappaletta itse: sovitusmuutokset, neulaaminen ja korjaukset kuuluvat valtuutetulle ammattilaiselle. Kirjaa asun numero ja sovittu pukemistapa. Selvitä, ovatko sovituskuvat sallittuja, sillä mallisto voi olla luottamuksellinen ennen näytöstä.",
+      "Tarkista omista vaatteistasi koostuva asu seisten, tavallisen askeleen aikana, pysähtyessä ja kääntyessä. Kirjaa viisi havaintoa istuvuudesta ja liikkeestä. Valmistele pukijalle kysymykset helman pituudesta, kiinnityksistä, kengistä ja asusteista.",
+      "Mitä tulee tehdä, jos vaatetus rajoittaa turvallista liikkumista?",
+      [
+        "Leikata kangasta itse",
+        "Salata ongelma esiintymiseen asti",
+        "Ilmoittaa pukijalle ja sopia turvallisesta ratkaisusta"
+      ],
+      2
+    ],
+    [
+      "Tekninen harjoitus ja catwalkin rakenne",
+      "Tutustu teknisessä harjoituksessa reittiin, alustaan, portaisiin, kalteviin pintoihin, käännöksiin, odotusalueisiin ja kulisseihin johtavaan poistumisreittiin. Sovi aloitusmerkistä, paikkamerkeistä, poseerauksen kestosta ja liikkumissäännöistä mallien kulkiessa vastakkaisiin suuntiin. Tarkista, miten valaistusmuutokset vaikuttavat esteiden näkyvyyteen; älä luota pelkästään musiikin rytmiin. Tee ensimmäinen harjoitus vakaissa kengissä ja käytä mallikappaletta sekä näytöskenkiä vasta olosuhteiden tarkistamisen jälkeen. Jos alusta on liukas tai rakenne vaikuttaa epäilyttävältä, ilmoita tekniselle vastuuhenkilölle.",
+      "Merkitse tasaiselle lattialle turvallinen harjoitusreitti: aloitus, kaksi tarkistuspistettä, käännös ja poistuminen. Kävele se hitaasti ja sitten sovitun merkin mukaan. Tunnista kohdat, joissa välimatkaa on ylläpidettävä.",
+      "Mitä tulee tarkistaa ennen harjoittelua näytöskengissä?",
+      [
+        "Alusta, reitti, kenkien vakaus ja merkit",
+        "Vain musiikin äänenvoimakkuus",
+        "Vain katsojien määrä"
+      ],
+      0
+    ],
+    [
+      "Esiintymisjärjestys ja yhteistyö koordinaattorin kanssa",
+      "Jokaisella asulla voi olla numero, mallin nimi, paikka esiintymisjärjestyksessä ja erityiset liikkumisohjeet. Järjestys muuttuu joskus juuri ennen näytöstä; noudata ajantasaista luetteloa ja koordinaattorin ohjeita. Älä astu lavalle ennen vahvistusta, vaikka kuulisit aiemmassa harjoituksessa käytettyä musiikkia. Jos merkki jää huomaamatta, älä juokse saadaksesi ryhmän kiinni: pysy turvallisella alueella ja selvitä seuraava vaihe. Jos yhteys koordinaattoriin katkeaa, käytä etukäteen sovittua varamenettelyä. Älä aiheuta ruuhkaa sisääntulossa.",
+      "Laadi taulukko kuudesta kuvitteellisesta esiintymisestä asunumeroineen ja merkkeineen. Vaihda kahden numeron paikkaa ja harjoittele muuttuneen ohjeen vastaanottamista astumatta reitille ennen vahvistusta.",
+      "Mitä tulee tehdä, jos esiintymismerkki jää huomaamatta?",
+      [
+        "Juosta välittömästi catwalkille",
+        "Selvittää seuraava vaihe koordinaattorin kanssa aiheuttamatta vaaraa",
+        "Ohittaa muita malleja kapealla osuudella"
+      ],
+      1
+    ],
+    [
+      "Kulissit: vaatteiden säilytys, yksityisyys ja järjestys",
+      "Kulissitilat ovat usein rajalliset ja niissä työskentelee samanaikaisesti useita ammattilaisia. Säilytä tavarat osoitetuissa paikoissa, älä tuki kulkureittejä, siirrä muiden asuja tai koske laitteisiin. Käytä osoitettua yksityistä vaihtotilaa; pukijoiden pääsystä ja avusta on sovittava mallin kanssa. Älä kuvaa vaatteita vaihtavia ihmisiä tai luottamuksellisia asuja ilman lupaa. Selvitä vieraiden ja lehdistön pääsysäännöt. Pidä tila siistinä, mutta älä käsittele vaarallisia esineitä teknisen siivouksen yhteydessä itse: ilmoita vastuuhenkilölle.",
+      "Piirrä kuvitteellinen kulissien pohjapiirros: vaaterekit, puhdas alue, yksityinen vaihtotila, odotusalue, pääsy catwalkille ja uloskäynti. Merkitse vapaana pidettävät alueet ja kuvauskiellon kohteet.",
+      "Mitä vaihtotilassa on kunnioitettava?",
+      [
+        "Kaikkien vieraiden rajoittamatonta kuvaamista",
+        "Tavaroiden säilyttämistä poistumisreiteillä",
+        "Yksityisyyttä, suostumusta ja pääsysääntöjä"
+      ],
+      2
+    ],
+    [
+      "Nopeat asunvaihdot ja asukokonaisuuden tarkistus",
+      "Nopeat vaihdot edellyttävät valmistelua, eivät turvatonta kiirehtimistä. Järjestä seuraava asu sovittuun järjestykseen ja tarkista asunumero, kengät, asusteet ja kiinnitykset. Selvitä pukijan tarjoama apu ja sovi sallitusta fyysisestä kosketuksesta etukäteen. Riisu ja pue vaatteet kangasta vahingoittamatta, tasapainoa menettämättä tai itseäsi neuloilla tai kiinnityksillä satuttamatta. Vastuuhenkilö tarkistaa asun täydellisyyden ennen esiintymistä. Jos vaihto on kesken tai asu on turvaton, ilmoita koordinaattorille sen sijaan, että esiintyisit turvattomassa kunnossa.",
+      "Valmistele kaksi asua tavallisista vaatteista ja suorita kolme rauhallista vaihtoa. Käytä kuuden kohdan tarkistuslistaa tavoittelematta nopeusennätystä. Vähennä tarpeettomia vaiheita paremman järjestelyn, ei äkillisten liikkeiden avulla.",
+      "Mikä on paras tapa lyhentää vaatteidenvaihtoaikaa?",
+      [
+        "Järjestää asut ja toimintajärjestys etukäteen",
+        "Juosta kiinnittämättömissä kengissä",
+        "Jättää kiinnitysten tarkistus tekemättä"
+      ],
+      0
+    ],
+    [
+      "Ryhmänä esiintyminen, finaali ja vuorovaikutus catwalkilla",
+      "Ryhmäesiintymisessä tarvitaan sovitut välimatkat, paikat ja yhteinen tahti. Älä lähesty edellä kulkevaa mallia niin paljon, että astut hänen helmalleen tai rajoitat hänen käännöstään. Noudata risteävillä reiteillä määrättyä suuntaa. Finaali voi sisältää ryhmäkävelyn, muodostelman, suunnittelijan kumarruksen tai staattisen esittelyn; toteutus määrittää muodon. Älä improvisoi fyysistä kosketusta tai peitä päävaatetta ilman tehtävänantoa. Jos toinen osallistuja hidastaa, säilytä turvallinen välimatka ja noudata työryhmän ohjeita.",
+      "Harjoittele vapaaehtoisten kumppaneiden tai lattialle merkittyjen paikkojen avulla kolmen osallistujan peräkkäisiä esiintymisiä, turvallisia välimatkoja ja loppumuodostelmaa. Tarkista, etteivät reitit risteä yllättäen.",
+      "Mitä tulee tehdä, jos edellä oleva malli hidastaa?",
+      [
+        "Ohittaa reittiä huomioimatta",
+        "Säilyttää välimatka ja sovittaa tahti sovittujen sääntöjen mukaan",
+        "Työntää häntä nopeamman kävelyn aikaansaamiseksi"
+      ],
+      1
+    ],
+    [
+      "Odottamattomat tilanteet näytöksessä",
+      "Kenkiin, kiinnityksiin, musiikkiin, valaistukseen tai esteisiin liittyvät ongelmat edellyttävät turvallisuusarviota. Noudata teknisen tauon aikana etukäteen sovittua merkkiä; jos liikkumisen jatkaminen on turvatonta, pysähdy ja ota yhteyttä henkilöstöön. Jos kaadut, älä nouse automaattisesti: arvioi vointisi ja kutsu apua; älä jatka esiintymistä, jos on vakavan vamman merkkejä. Tulipalon, rakenteiden sortumisen tai muun välittömän vaaran uhatessa noudata turvallisuushenkilöstön ohjeita ja vahvistettua evakuointimenettelyä. Älä palaa vaaralliselle alueelle hakemaan tavaroita. Älä simuloi hätätilanteita todellisella tapahtumapaikalla.",
+      "Tarkastele paperilla neljää tilannetta: rikkoutunut kiinnitys, valaistusvika, huomaamatta jäänyt musiikkimerkki ja kaatunut malli, joka kertoo voimakkaasta kivusta. Määritä kussakin ensimmäinen turvallinen toimi, vastuuhenkilö ja työn jatkamisen ehto.",
+      "Mikä on etusijalla odottamattomassa vaaratilanteessa?",
+      [
+        "Näytöksen jatkaminen hinnalla millä hyvänsä",
+        "Näyttävän poseerauksen säilyttäminen",
+        "Ihmisten turvallisuus ja nopea avun hakeminen"
+      ],
+      2
+    ],
+    [
+      "Näytöksen päättäminen ja loppuharjoitus",
+      "Vahvista viimeisen esiintymisesi jälkeen koordinaattorilta, onko työsi päättynyt. Riisu ja palauta vaatteet, kengät ja asusteet sovitussa järjestyksessä; ilmoita havaitsemistasi vaurioista niiden salaamisen sijaan. Tarkista henkilökohtaiset tavarasi, dokumentoi sovittu työaika ja selvitä maksujärjestelyt sekä kuvien julkaisuluvat. Kiitä työryhmää ja kirjaa konkreettisia havaintoja ajoituksesta, reitistä, vaatteen esittelystä ja asunvaihdoista. Ammatillinen tulos määräytyy tehtävänannon täyttymisen ja turvallisuuden, ei kivunsiedon tai näytöksen suosion perusteella.",
+      "Järjestä kahden asun harjoitusnäytös: ilmoittautuminen, sovitus, reitti, sovittu merkki, kaksi esiintymistä, asunvaihto, finaali ja tavaroiden palautus. Arvioi jokainen vaihe asteikolla 1–5 kolmen kriteerin mukaan: valmistautuminen, tarkkuus ja turvallisuus. Tunnista kaksi konkreettista parannusta.",
+      "Mitä tulee tehdä viimeisen esiintymisen jälkeen?",
+      [
+        "Vahvistaa työn päättyminen, palauttaa tavarat ja selvittää järjestelyt",
+        "Poistua muiden asusteiden kanssa sopimatta",
+        "Julkaista luottamuksellista materiaalia ilman lupaa"
+      ],
+      0
+    ]
+  ],
+  "finalLessons": [
+    [
+      "Henkilökohtainen ammatillisten taitojen kartta",
+      "Loppuharjoittelu yhdistää opitut taidot työtehtävien sarjaksi. Luo osaamiskartta, joka kattaa catwalk-kävelyn, poseerauksen, stailauksen, ulkoasun valmistelun, viestinnän, tehtävänannon mukaisen työn, portfolion ja turvallisuuden. Määritä jokaiselle alueelle havaittava kriteeri, kuten vakaa pysähdys merkillä, vaatteen näkyvyys tai ehtojen täsmällinen vahvistaminen. Merkitse tulokseksi suoritettu itsenäisesti, tarvitsee lisäharjoittelua tai ei arvioitu. Itsearviointi ei korvaa pätevän kouluttajan arviointia, eikä sen tule perustua pituuteen, painoon tai ulkonäön vertaamiseen muihin.",
+      "Luo kahdeksan osaamisalueen taulukko. Sisällytä kuhunkin yksi harjoitus, suorituskriteeri ja tämänhetkinen varmuustasosi. Valitse kaksi osaamisaluetta harjoiteltavaksi lisää ennen loppukoetta.",
+      "Mikä kriteeri sopii catwalk-kävelyn arviointiin?",
+      [
+        "Vakaa kävely ja hallittu pysähdys merkillä",
+        "Kehon vastaavuus mielivaltaiseen ihanteeseen",
+        "Sosiaalisen median seuraajien määrä"
+      ],
+      0
+    ],
+    [
+      "Käytännön projekti: kokonainen catwalk-esiintyminen",
+      "Valmistele tasainen luistamaton alusta, mukavat kengät, esteetön reitti ja merkit aloitukselle, poseeraukselle ja poistumiselle. Sovi simuloidusta musiikkimerkistä, tahdista ja pysähdyksen kestosta. Suorita koko kävely luonnollisesti hengittäen, vakaalla jalansijalla ja hallitulla käännöksellä. Tarkista sen jälkeen tallenne, jos mahdollista, ja vertaa reittiä suunnitelmaasi. Arvioi toistettavuutta, vaatteen esittelyä ja turvallisuutta. Älä harjoittele tahallisia kaatumisia tai käytä epävakaita kenkiä vaikeustason lisäämiseksi. Lopeta, jos tunnet kipua tai huimausta.",
+      "Kävele sama turvallinen reitti kolme kertaa. Kirjaa jokaisen jälkeen, olivatko aloitus, tahti, välimatka, pysähdys, käännös ja poistuminen oikein. Muuta seuraavalla kerralla vain yhtä teknistä osa-aluetta.",
+      "Mikä osoittaa valmiutta kokonaiseen catwalk-esiintymiseen?",
+      [
+        "Maksimaalinen nopeus olosuhteista riippumatta",
+        "Reitin toistettavuus, tehtävän suorittaminen ja vakaus",
+        "Kyky jatkaa liikkumista kivusta huolimatta"
+      ],
+      1
+    ],
+    [
+      "Käytännön projekti: kuvastoportfolio",
+      "Valitse vaate ja kirjoita lyhyt tehtävänanto, jossa määrität näytettävät yksityiskohdat ja tarvittavat kuvakulmat. Kiinnitä kamera vakaalle tuelle ja säilytä sarjan ajan yhtenäinen valo, etäisyys ja tausta. Valmistele kuva edestä, kolmen neljäsosan kulmasta, sivulta tai takaa tehtävän mukaan sekä vaatteen yksityiskohtakuva. Älä peitä tärkeitä kohtia käsillä. Tarkista kuvavalinnassa terävyys, kankaan näkyvyys, oikeat kulmat ja vääristävien suodattimien puuttuminen. Käytä omaa materiaalia tai hanki lupa etukäteen.",
+      "Ota käytettävissä olevista vaatteista neljä kuvastokuvaa ja yksi yksityiskohtakuva. Luo taulukko, jossa vertaat tuloksia tehtävänantoon; tunnista kaksi onnistunutta kuvaa ja yksi uudelleen kuvattava. Älä julkaise muiden kuvia ilman lupaa.",
+      "Miten kuvastokuvasarjan laatua voidaan tarkistaa?",
+      [
+        "Vaatteiden hinnan perusteella",
+        "Kuvankäsittelytehosteiden määrän perusteella",
+        "Vaatteen näkyvyyden, terävyyden ja tehtävänannon noudattamisen perusteella"
+      ],
+      2
+    ],
+    [
+      "Käytännön projekti: kolmen asukokonaisuuden stailaus",
+      "Luo kolme erilaista tehtävänantoa: neutraali casting, liiketilaisuuden esittely ja ilmeikäs muotilehtikuvaus. Valitse vaatteet käyttötarkoituksen, liikkumisvapauden, istuvuuden, valaistusolosuhteiden ja lämpötilan mukaan. Luo väripaletti, tarkista kankaiden pintarakenteet ja lisää asusteita, jotka eivät häiritse tehtävää. Uusien tavaroiden ostaminen ei ole tarpeen: käytä saatavilla olevia vaatteita tai luonnoksia. Tarkista asut liikkuessa ja istuessa; arvioi epätavallisen asun kiinnitykset ja jalkineet erikseen. Perustele valintasi ammatillisilla kriteereillä.",
+      "Valmistele kolme asua tai kolme yksityiskohtaista asuluonnosta. Määritä kullekin käyttötarkoitus, päävaate, paletti, kengät, asuste ja mukavuuden tarkistus. Vertaa, kuinka hyvin ratkaisut vastaavat tehtävänantojaan.",
+      "Mitä lopullisessa stailauksessa arvioidaan?",
+      [
+        "Sopivuutta tehtävään, yksityiskohtien yhteensopivuutta, istuvuutta ja turvallisuutta",
+        "Vain merkin hintaa",
+        "Yhden muotitrendin pakollista noudattamista"
+      ],
+      0
+    ],
+    [
+      "Käytännön projekti: meikkaus ja ulkoasun valmistelu",
+      "Valitse päivämuotokuva tai kuvitteellinen lavameikki ja sovi halutusta tuloksesta, valaistuksesta, paletista ja peittävyydestä. Suunnittele ihon valmistelun, välinehygienian, tuotteiden levittämisen ja kiinnittämisen, meikin tarkistuksen ja poistamisen järjestys. Käytä paperista kasvopohjaa tai itselläsi tuttuja, hyvin siedettyjä tuotteita. Älä kokeile voimakkaita tuotteita juuri ennen kuvausta tai jaa henkilökohtaisia levittimiä. Lopeta levittäminen, jos ilmenee epämukavuutta. Arvioi tekniikkaa, puhtautta ja sopivuutta tehtävään kasvojen viehättävyyden sijaan.",
+      "Valmistele kaksi meikkipohjaa, päivämeikki ja catwalk-meikki. Tunnista tarvittavat välineet, työjärjestys, väritehosteet ja tarkistusmenetelmät valaistuksessa. Kirjaa tarvikkeiden puhdistus- ja säilytyssäännöt.",
+      "Miten harjoitusmeikin tulosta tulee arvioida?",
+      [
+        "Levitettyjen tuotteiden määrän perusteella",
+        "Hygienian, tekniikan, mukavuuden ja tyyliin sopivuuden perusteella",
+        "Toisen henkilön ulkonäön muistuttamisen perusteella"
+      ],
+      1
+    ],
+    [
+      "Käytännön projekti: video-otos ja tehtävänannon mukainen työ",
+      "Luo lyhyt mainoskäsikirjoitus arkiselle esineelle: aloitusasento, toiminta, tuotteen esittely ja pysähdys. Selvitä kuvarajaus, kameran sijainti, kesto ja katseen suunta. Säilytä jokaisessa otoksessa toimintajärjestys, käytetty käsi ja esineen sijainti, jotta otokset voidaan leikata yhteen johdonmukaisesti. Älä sisällytä vaarallisia liikkeitä tai perusteettomia väitteitä tuotteesta. Jos kumppani osallistuu, sovi vuorovaikutuksesta ja kuvaamisesta etukäteen. Arvioi tallennuksen jälkeen ääni, rytmi ja toiminnan selkeys.",
+      "Tallenna kolme turvallista 10–20 sekunnin video-otosta, joissa on yksi yksinkertainen toiminta. Vertaa aloitusta, lopetusta, esineen paikkaa ja tahtia. Valitse sopivin otos ja perustele valintasi.",
+      "Miksi toimintajärjestys tulee säilyttää otosten välillä?",
+      [
+        "Kaikkien luovien päätösten poistamiseksi",
+        "Tiedostojen määrän lisäämiseksi",
+        "Jatkuvuuden varmistamiseksi leikkauksessa"
+      ],
+      2
+    ],
+    [
+      "Käytännön projekti: castingiin valmistautuminen ja osallistuminen",
+      "Valmistele harjoitushakemus, jossa on ajantasaiset digitals-kuvat tai suunniteltujen valokuvien lista, lyhyt esittely, käytettävyys ja tarpeelliset ammatilliset tiedot ilman liiallisia henkilötietoja. Tutustu kuvitteelliseen tehtävänantoon, varmista oletettu järjestäjä ja valmistele kysymykset palkkiosta, paikasta, päivämääristä ja kuvaoikeuksista. Harjoittele esittelyäsi, rauhallista kävelyä ja kahta yksinkertaista ohjetta. Jos tehtävä ylittää sovitut rajat, tarjoa kohteliaasti vaihtoehto tai kieltäydy. Arvioi valmistautumisen laatua, älä sopimuksen saamista.",
+      "Luo hakemusmalli kuvitteellisilla yhteystiedoilla ja tallenna lyhyt harjoitus-self-tape. Toteuta harjoituscasting luotettavan osallistujan kanssa tai yksin kameran edessä. Arvioi esittelyn selkeys, tallennuksen laatu ja tehtävänannon noudattaminen.",
+      "Mikä on harjoituscastingin ammatillinen tulos?",
+      [
+        "Valmisteltu hakemus, selkeä viestintä ja tehtävän turvallinen suorittaminen",
+        "Todellisen sopimuksen taattu saaminen",
+        "Suostuminen kaikkiin järjestäjän vaatimuksiin"
+      ],
+      0
+    ],
+    [
+      "Tilanneharjoitukset: turvallisuus, rajat ja sopimukset",
+      "Ammatilliseen valmiuteen kuuluu kyky tehdä päätöksiä olosuhteiden muuttuessa. Tuntemattoman asiakkaan kohdalla varmista ensin henkilöllisyys ja yhteystiedot; epäselvän sopimuksen kohdalla pyydä selvennystä ennen allekirjoittamista; ei-toivotun kosketuksen kohdalla keskeytä vuorovaikutus ja hae apua; vamman tai vaaran yhteydessä aseta turvallisuus etusijalle. Erota materiaalin tekijänoikeus luvasta käyttää henkilön tunnistettavaa kuvaa. Älä hyväksy valokuvien laajennettua käyttöä tai digitaalista jäljennöstä ymmärtämättä ehtoja. Yksittäiset oikeudelliset kysymykset edellyttävät sovellettavan lain tarkistamista ja tarvittaessa asiantuntijan neuvoa.",
+      "Analysoi kirjallisesti neljä tilannetta: kiireellinen ennakkomaksu taattua työtä vastaan, sopimus ilman kuvien käyttöaikaa, kuvauksen rajojen äkillinen muuttuminen ja voimakasta kipua aiheuttanut kaatuminen. Määritä kussakin ensimmäinen turvallinen toimi, vastuuhenkilö ja tarpeellinen selvitys. Älä toteuta vaarallisia tilanteita fyysisesti.",
+      "Mitä tulee tehdä, jos sopimus ei määritä henkilön kuvan käyttöaikaa?",
+      [
+        "Allekirjoittaa olettaen käyttöajan olevan oletusarvoisesti rajaton",
+        "Selvittää ja sopia käyttöajasta ennen allekirjoitusta hankkien tarvittaessa oikeudellista neuvontaa",
+        "Poistaa oma sopimuskopio ja luottaa lupauksiin"
+      ],
+      1
+    ],
+    [
+      "Kattava ammatillisen työpäivän harjoitus",
+      "Yhdistä oppimasi harjoitustyöpäivään: käy läpi tehtävänanto ja aikataulu, valitse vaatteet, valmistele tarvikkeet, sovi rajoista, harjoittele esiintyminen, ota kuvastokuvia tai tallenna video ja päätä projekti asianmukaisesti. Varaa etukäteen aikaa valmistautumiseen ja lepoon. Jos muita osallistuu, sovi rooleista ja vapaaehtoisuudesta. Tarkista tapahtumapaikan turvallisuus, yksityisyys ja kuvauslupa. Palauta lopuksi rekvisiitta, siisti työtila ja laadi kirjallinen palaute havaittavista toimista.",
+      "Suunnittele enintään 90 minuutin harjoituskerta taukoineen. Suorita mahdolliset turvalliset vaiheet tai analysoi toteuttamattomat kirjallisesti. Arvioi valmistautumista, tehtävänannon toteutusta, viestintää ja turvallisuutta; kirjaa, mitä todella teit ja mitä vain tarkastelit.",
+      "Mitä tulee tehdä, jos käytännön välineitä ei ole saatavilla?",
+      [
+        "Väittää käytännön arviointi kokonaan suoritetuksi",
+        "Improvisoida vaarallisella korvikkeella",
+        "Tarkastella turvallista vaihtoehtoa ja kirjata rehellisesti arvioimattomat taidot"
+      ],
+      2
+    ],
+    [
+      "Lopullinen itsearviointi ja kokeeseen valmistautuminen",
+      "Kertaa kaikkien kahdentoista moduulin materiaali. Tarkista, osaatko selittää vakaan kävelyn, poseerausperiaatteet, vaatteiden ja värien valinnan, kosmetiikkahygienian, tehtävänannon mukaisen työskentelyn, portfolion luomisen, ammatillisen etiketin, sopimusehdot ja turvallisen toiminnan muotinäytöksissä. Palaa aiheisiin, joissa teit virheitä, ja selitä oikea toimintatapa omin sanoin. Teoreettinen loppukoe mittaa tietoja, kun taas tämän verkkokurssin käytännön tehtävät ovat osallistujien itsensä raportoimia. Kurssitodistus ei ole valtion tunnustama pätevyys, työllistymistakuu tai näyttö paikan päällä tehdystä käytännön arvioinnista. Jatka taitojen kehittämistä turvallisissa olosuhteissa kurssin jälkeen.",
+      "Palaa moduulin ensimmäisen oppitunnin osaamiskarttaan ja päivitä arviosi. Tunnista kolme vahvuutta, kolme kerrattavaa aihetta ja seuraavan kuukauden harjoitussuunnitelma. Varmista, että olet todella opiskellut kaikki oppitunnit ennen loppukokeen aloittamista.",
+      "Mitä tämän verkkoakatemian todistus vahvistaa, kun sen vaatimukset täyttyvät?",
+      [
+        "Koulutusohjelman suorittamisen ja siihen kuuluvan tietojen arvioinnin",
+        "Taatun ammatillisen sopimuksen",
+        "Valtion tunnustaman pätevyyden ja kaikkien käytännön taitojen riippumattoman arvioinnin"
+      ],
+      0
+    ]
+  ],
+  "ui": {
+    "Школа подготовки моделей · Подиум · Стиль · Профессиональный этикет": "Mallikoulu · Catwalk · Tyyli · Ammatillinen etiketti",
+    "Для мужчин и женщин. Первый выпуск: русский язык. Остальные переводы будут добавлены по мере наполнения.": "Miehille ja naisille. Käännöksiä lisätään vaiheittain.",
+    "Мой прогресс": "Edistymiseni",
+    "Прогресс сохраняется только в этом браузере. Практические задания отмечаются самостоятельно; это не очная оценка навыков.": "Edistyminen tallennetaan vain tähän selaimeen. Käytännön tehtävät ovat itse raportoituja; kyseessä ei ole paikan päällä tehtävä taitojen arviointi.",
+    "Браузер не разрешает сохранение прогресса: результаты будут доступны до закрытия страницы.": "Selain ei salli edistymisen tallentamista: tulokset ovat käytettävissä sivun sulkemiseen asti.",
+    "Учебная программа": "Opetussuunnitelma",
+    "Модуль 1 · Подиум и дефиле": "Moduuli 1 · Muotinäytökset ja catwalk-kävely",
+    "Цель: освоить устойчивую походку, безопасные повороты, позирование и действия при непредвиденных ситуациях.": "Tavoite: kehittää vakaata kävelyä, turvallisia käännöksiä, poseerausta ja toimintaa odottamattomissa tilanteissa.",
+    "Старт": "Aloitus",
+    "Проход": "Kävely",
+    "Поза / поворот": "Poseeraus / käännös",
+    "Возвращение / выход": "Paluu / poistuminen",
+    "Модуль 2 · Фотопозирование и мимика": "Moduuli 2 · Valokuvaposeeraus ja ilmeet",
+    "Цель: освоить работу с камерой, взглядом, выражением лица, светом и демонстрацией одежды.": "Tavoite: työskennellä kameran, katseen, ilmeiden, valaistuksen ja vaatteen esittelyn parissa.",
+    "Анфас": "Edestä",
+    "Три четверти": "Kolmen neljäsosan kulma",
+    "Профиль": "Profiili",
+    "Положение модели": "Mallin sijainti",
+    "Модуль 3 · Стиль и гардероб": "Moduuli 3 · Tyyli ja vaatekaappi",
+    "Цель: научиться подбирать одежду по назначению, посадке, дресс-коду и условиям съёмки, собирать совместимые комплекты без навязанных стандартов внешности.": "Tavoite: valita vaatteet käyttötarkoituksen, istuvuuden, pukukoodin ja kuvausolosuhteiden mukaan sekä koota yhteensopivia asuja ilman pakotettuja ulkonäkövaatimuksia.",
+    "Задача": "Käyttötarkoitus",
+    "Посадка": "Istuvuus",
+    "Комплект": "Asu",
+    "Проверка": "Tarkistus",
+    "Модуль 4 · Цвет, ткани и аксессуары": "Moduuli 4 · Värit, kankaat ja asusteet",
+    "Цель: создавать согласованные палитры, выбирать материалы по свойствам и назначению, безопасно работать с украшениями и аксессуарами.": "Tavoite: luoda yhteensopivia väripaletteja, valita materiaalit ominaisuuksien ja käyttötarkoituksen mukaan sekä käsitellä koruja ja asusteita turvallisesti.",
+    "Близкие": "Lähivärit",
+    "Контраст": "Kontrasti",
+    "Монохром": "Monokromaattinen",
+    "Модуль 5 · Макияж": "Moduuli 5 · Meikkaus",
+    "Цель: освоить подготовку кожи, чистые инструменты, нанесение косметики и адаптацию образа к камере, подиуму и дневному освещению.": "Tavoite: oppia ihon valmistelu, puhtaiden välineiden käyttö, meikkaus ja tyylin mukauttaminen kameraan, catwalkille ja päivänvaloon.",
+    "Световой акцент": "Valokorostus",
+    "Румяна / цвет": "Poskipuna / väri",
+    "Условная тень": "Varjo",
+    "Пример, не универсальное правило": "Esimerkki, ei yleispätevä sääntö",
+    "Модуль 6 · Уход и гигиена": "Moduuli 6 · Henkilökohtainen hoito ja hygienia",
+    "Цель: освоить безопасную ежедневную подготовку, уход за собой и восстановление в условиях профессиональной работы модели.": "Tavoite: oppia turvallinen päivittäinen valmistautuminen, henkilökohtainen hoito ja palautuminen ammatillisessa mallintyössä.",
+    "Дома": "Kotona",
+    "Гигиена": "Hygienia",
+    "Личный набор": "Henkilökohtaiset tarvikkeet",
+    "На площадке": "Kuvauspaikalla",
+    "Согласование": "Sopiminen",
+    "Вода и отдых": "Vesi ja lepo",
+    "После работы": "Työn jälkeen",
+    "Снятие макияжа": "Meikin poistaminen",
+    "Восстановление": "Palautuminen",
+    "Модуль 7 · Работа на съёмках": "Moduuli 7 · Työskentely kuvauksissa",
+    "Цель: понимать задачи фотосъёмок и видео, работать по брифу, взаимодействовать с командой и безопасно выполнять профессиональные задания.": "Tavoite: ymmärtää valo- ja videokuvaustehtäviä, noudattaa tehtävänantoa, työskennellä ryhmässä ja suorittaa ammatilliset tehtävät turvallisesti.",
+    "Бриф": "Tehtävänanto",
+    "Цель / границы": "Tavoite / rajat",
+    "Подготовка": "Valmistelu",
+    "Образ / время": "Tyyli / ajoitus",
+    "Съёмка": "Kuvaus",
+    "Кадр / дубль": "Rajaus / otos",
+    "Завершение": "Päättäminen",
+    "Вещи / права": "Tavarat / oikeudet",
+    "Модуль 8 · Портфолио и кастинги": "Moduuli 8 · Portfolio ja casting-tilaisuudet",
+    "Цель: подготовить профессиональные материалы, пройти кастинг, проверить агентство и выстроить безопасную стратегию развития.": "Tavoite: valmistella ammatillista materiaalia, osallistua castingeihin, varmentaa toimistoja ja rakentaa turvallinen kehityssuunnitelma.",
+    "Портфолио": "Portfolio",
+    "Агентство": "Mallitoimisto",
+    "Заявка": "Hakemus",
+    "Кастинг": "Casting",
+    "Обратная связь": "Palaute",
+    "Модуль 9 · Профессиональный этикет": "Moduuli 9 · Ammatillinen etiketti",
+    "Цель: освоить культуру речи, деловое общение, профессиональное поведение и уважительное взаимодействие с международной командой.": "Tavoite: kehittää viestintätaitoja, liike-elämän etikettiä, ammatillista käyttäytymistä ja kunnioittavaa yhteistyötä kansainvälisten ryhmien kanssa.",
+    "Выслушать": "Kuuntele",
+    "Задание": "Tehtävä",
+    "Уточнить": "Selvitä",
+    "Условия": "Ehdot",
+    "Согласовать": "Sovi",
+    "Границы": "Rajat",
+    "Выполнить": "Suorita",
+    "И подтвердить": "Ja vahvista",
+    "Модуль 10 · Безопасность и договоры": "Moduuli 10 · Turvallisuus ja sopimukset",
+    "Цель: понимать ключевые условия модельных контрактов, проверять заказчиков, защищать личные границы и осознанно согласовывать права на образ.": "Tavoite: ymmärtää mallisopimusten keskeiset ehdot, varmentaa asiakkaat, suojella henkilökohtaisia rajoja ja tehdä tietoon perustuvia sopimuksia kuvaoikeuksista.",
+    "Стороны": "Osapuolet",
+    "Работа": "Työ",
+    "Границы / срок": "Laajuus / kesto",
+    "Оплата": "Maksu",
+    "Расходы": "Kulut",
+    "Права": "Oikeudet",
+    "Лицензия": "Lisenssi",
+    "Дополнительные материалы": "Lisälukemista",
+    "Общие принципы, не юридическая консультация. Источники о мошенничестве могут описывать правила отдельных стран.": "Yleisiä periaatteita, ei oikeudellista neuvontaa. Huijausten ehkäisyä koskevat aineistot voivat kuvata tiettyjen maiden sääntöjä.",
+    "FTC (США): признаки мошенничества в модельной индустрии": "FTC (Yhdysvallat): mallialan huijausten merkit",
+    "WIPO: общие сведения об авторском праве": "WIPO: yleiskatsaus tekijänoikeuksiin",
+    "Ontario (Канада): пример местного регулирования агентств": "Ontario (Kanada): esimerkki paikallisesta mallitoimistojen sääntelystä",
+    "Модуль 11 · Работа на показах": "Moduuli 11 · Työskentely muotinäytöksissä",
+    "Цель: освоить организацию модного показа, взаимодействие с командой, технические репетиции, смену образов и безопасные действия на подиуме и за кулисами.": "Tavoite: ymmärtää muotinäytösten järjestäminen, ryhmätyö, tekniset harjoitukset, asunvaihdot ja turvallinen toiminta catwalkilla ja kulisseissa.",
+    "Примерка": "Sovitus",
+    "Репетиция": "Harjoitus",
+    "Маршрут": "Reitti",
+    "Выход": "Esiintyminen",
+    "Сигнал": "Merkki",
+    "Финал": "Finaali",
+    "Возврат вещей": "Tavaroiden palautus",
+    "Модуль 12 · Итоговая практика": "Moduuli 12 · Loppuvaiheen käytännön harjoittelu",
+    "Цель: объединить навыки всех модулей в безопасные практические проекты, выполнить самооценку и подготовиться к итоговому экзамену.": "Tavoite: yhdistää kaikki moduulit turvallisissa käytännön projekteissa, tehdä itsearviointi ja valmistautua loppukokeeseen.",
+    "План": "Suunnitelma",
+    "Критерии": "Kriteerit",
+    "Практика": "Harjoittelu",
+    "Безопасность": "Turvallisuus",
+    "Результат": "Tulos",
+    "Повторение": "Kertaus",
+    "Экзамен": "Koe",
+    "Итоговый экзамен и сертификат": "Loppukoe ja kurssitodistus",
+    "50 вопросов по всем 12 модулям. Для допуска завершите 120 уроков. Проходной результат — 45 из 50 (90%). Время не ограничено. Порядок вопросов и вариантов перемешивается при каждой попытке. После неудачной попытки можно повторить экзамен.": "50 kysymystä kaikista 12 moduulista. Suorita kaikki 120 oppituntia saadaksesi osallistumisoikeuden. Hyväksytty tulos edellyttää 45 oikeaa vastausta 50:stä (90 %). Aikarajaa ei ole. Kysymykset ja vastausvaihtoehdot sekoitetaan jokaisella yrityksellä. Voit uusia kokeen hylätyn yrityksen jälkeen.",
+    "Это проверка теоретических знаний в браузере, а не государственная квалификация или очная практическая аттестация. Результат сохраняется локально; он не является защищённой записью об аттестации.": "Tämä on selaimessa suoritettava teoreettinen tietokoe, ei valtion tunnustama pätevyys tai paikan päällä tehtävä taitojen arviointi. Tulokset tallennetaan paikallisesti, eivätkä ne muodosta suojattua todistusrekisteriä.",
+    "Начать экзамен": "Aloita koe",
+    "🔒 Получить сертификат": "🔒 Hanki todistus",
+    "Генератор именного сертификата будет добавлен следующим этапом.": "Henkilökohtaisen todistuksen luontitoiminto lisätään lokalisoinnin jälkeen.",
+    "← Назад": "← Takaisin",
+    "Далее →": "Seuraava →",
+    "Завершить экзамен": "Päätä koe",
+    "Отменить попытку": "Peruuta yritys",
+    "Схема выхода: старт, проход, остановка и поворот, выход": "Catwalk-reitti: aloitus, kävely, pysähdys ja käännös, poistuminen",
+    "Схема трёх направлений съёмки: прямо, три четверти и профиль": "Kolme kuvauskulmaa: edestä, kolmen neljäsosan kulma ja profiili",
+    "Схема подбора образа: задача, посадка, комплект, проверка": "Asun valinta: käyttötarkoitus, istuvuus, asu ja tarkistus",
+    "Примеры близких, контрастных и монохромных палитр": "Esimerkkejä lähiväri-, kontrasti- ja monokromaattisista paleteista",
+    "Условная карта лица: световые, цветовые и теневые акценты; расположение адаптируется к образу": "Havainnollinen kasvopohja: valokorostukset, väri ja varjot; sijoittelu riippuu tyylistä",
+    "Три этапа подготовки модели: дома, на площадке, после работы": "Kolme valmistautumisvaihetta: kotona, kuvauspaikalla ja työn jälkeen",
+    "Рабочий процесс съёмки: бриф, подготовка, съёмка, завершение": "Kuvauksen työnkulku: tehtävänanto, valmistelu, kuvaus ja päättäminen",
+    "Путь к кастингу: портфолио, проверка агентства, заявка и кастинг": "Tie castingiin: portfolio, toimiston varmentaminen, hakemus ja casting",
+    "Профессиональное общение: выслушать, уточнить, согласовать, выполнить": "Ammatillinen viestintä: kuuntele, selvitä, sovi ja suorita",
+    "Проверка договора: стороны, работа, оплата, права": "Sopimuksen tarkistus: osapuolet, työ, maksu ja oikeudet",
+    "Этапы показа: примерка, репетиция, выход и завершение": "Näytöksen vaiheet: sovitus, harjoitus, esiintyminen ja päättäminen",
+    "Итоговая практика: план, выполнение, проверка, повторение": "Loppuharjoittelu: suunnittele, suorita, arvioi ja toista",
+    " / 120 уроков курса · ": " / 120 oppituntia · ",
+    " пройдено": " suoritettu",
+    "В разработке · 10 уроков": "Kehitteillä · 10 oppituntia",
+    "Изучить модуль": "Opiskele moduuli",
+    " · ✓ Пройдено": " · ✓ Suoritettu",
+    " Я выполнил(а) практическое задание или разобрал(а) безопасный сценарий.": " Olen suorittanut käytännön tehtävän tai tarkastellut turvallista tilannetta.",
+    "Урок пройден": "Oppitunti suoritettu",
+    "Проверить и завершить урок": "Tarkista ja suorita oppitunti",
+    "Выберите ответ.": "Valitse vastaus.",
+    "Ответ неверный. Перечитайте материал и попробуйте ещё раз.": "Väärin. Kertaa materiaali ja yritä uudelleen.",
+    "Подтвердите выполнение практического задания.": "Vahvista käytännön tehtävän suorittaminen.",
+    "Верно! Урок завершён.": "Oikein! Oppitunti suoritettu.",
+    "Повторить экзамен": "Uusi koe",
+    "До допуска осталось ": "Oppitunteja jäljellä ennen osallistumisoikeutta: ",
+    " уроков.": ".",
+    "Экзамен сдан: ": "Koe läpäisty: ",
+    "Допуск открыт. Можно начинать экзамен.": "Sinulla on osallistumisoikeus. Voit aloittaa kokeen.",
+    "Вопрос ": "Kysymys ",
+    " из 50 · отвечено ": " / 50 · vastattu ",
+    "Выберите ответ, чтобы продолжить.": "Valitse vastaus jatkaaksesi.",
+    "Отменить текущую попытку? Ответы этой попытки не сохранятся.": "Peruutetaanko tämä yritys? Tämän yrityksen vastauksia ei tallenneta.",
+    "Ответьте на все 50 вопросов.": "Vastaa kaikkiin 50 kysymykseen.",
+    "Экзамен сдан!": "Koe läpäisty!",
+    "Экзамен не сдан": "Koetta ei läpäisty",
+    "Результат: ": "Tulos: ",
+    "% · ошибок: ": "% · virheitä: ",
+    "Успешный результат сохранён в текущем браузере, если доступно локальное хранилище. Сертификат станет доступен после добавления генератора.": "Hyväksytty tuloksesi on tallennettu tähän selaimeen, jos paikallinen tallennus on käytettävissä. Todistus tulee saataville, kun luontitoiminto lisätään.",
+    "Для сдачи необходимо не менее 45 верных ответов. Повторите указанные темы и попробуйте снова.": "Vähintään 45 oikeaa vastausta vaaditaan. Kertaa luetellut aiheet ja yritä uudelleen.",
+    "Темы для повторения": "Kerrattavat aiheet"
+  },
+  "exam": [
+    [
+      1,
+      "Huomaat ennen esiintymistä, että kenkiesi pohjat luistavat alustalla. Mitä tulee tehdä?",
+      "Ilmoittaa koordinaattorille ja löytää turvallinen ratkaisu ennen esiintymistä",
+      "Lisätä nopeutta lattiakosketuksen vähentämiseksi",
+      "Jatkaa, jos yleisö jo odottaa"
+    ],
+    [
+      1,
+      "Miten 180 asteen käännöksen voi tehdä turvallisesti?",
+      "Hidastaa ja astua uuteen suuntaan jalansijaa halliten",
+      "Kiertää ylävartaloa voimakkaasti paikallaan olevan jalan varassa",
+      "Siirtää koko paino varpaille ja kiertää polvea"
+    ],
+    [
+      1,
+      "Edellä kulkeva malli hidastaa äkillisesti muotinäytöksessä. Mitä tulee tehdä?",
+      "Mukauttaa tahtia tasaisesti ja säilyttää välimatka",
+      "Kiihdyttää ja ohittaa hänet kapealla osuudella",
+      "Säilyttää aiempi nopeus välimatkasta riippumatta"
+    ],
+    [
+      1,
+      "Tunnet kaatumisen jälkeen catwalkilla voimakasta kipua ja huimausta. Mitä tulee tehdä?",
+      "Keskeyttää esiintyminen ja kutsua apua",
+      "Nousta nopeasti ja suorittaa esiintyminen loppuun",
+      "Odottaa musiikin loppumista ennen kivusta ilmoittamista"
+    ],
+    [
+      2,
+      "Liian läheltä otetussa muotokuvassa kasvojen lähimmät osat näyttävät suuremmilta. Mitä tulee muuttaa ensin?",
+      "Lisätä kameran etäisyyttä ja säätää sitten rajausta",
+      "Käyttää tummempaa taustaa",
+      "Lisätä kontrastia kuvankäsittelyssä"
+    ],
+    [
+      2,
+      "Kuvaaja kuvaa takkia kuvastoon. Mallin käsi peittää kiinnityksen. Miten kuvaa korjataan?",
+      "Muuttaa käden asentoa niin, että kiinnitys näkyy",
+      "Painaa kättä voimakkaammin kiinnitystä vasten",
+      "Muuttaa vain ilmettä"
+    ],
+    [
+      2,
+      "Kuvasarjan tulee välittää kolme erilaista tunnelmaa. Miten ilmeitä tulee käyttää?",
+      "Vaihtaa ilmeitä sujuvasti ja rentoutua otosten välillä",
+      "Säilyttää jännittynyt ilme koko kuvauksen ajan",
+      "Pitää aina sama katse"
+    ],
+    [
+      2,
+      "Ohjaaja ehdottaa istumista tuntemattomalle koristeelliselle rakenteelle. Mitä tulee tehdä ensin?",
+      "Tarkistaa, onko käyttö sallittua ja rakenne vakaa",
+      "Istua varovasti tarkistamatta",
+      "Pyytää kuvaajaa ottamaan kuva nopeammin"
+    ],
+    [
+      3,
+      "Takissa on tavallinen kokomerkintäsi, mutta se rajoittaa hartioita ja käsiä. Mikä ohjaa valintaa?",
+      "Istuvuus, liikkumisvapaus ja merkin kokotaulukko",
+      "Pitää koko, koska numero on istuvuutta tärkeämpi",
+      "Valita vielä pienempi koko selkeän siluetin vuoksi"
+    ],
+    [
+      3,
+      "Mikä on käytännöllinen tapa aloittaa kapselivaatekaapin rakentaminen?",
+      "Valita yhteensopivia vaatteita todellisiin tilanteisiin ja kokeilla yhdistelmiä",
+      "Ostaa vain uusimman malliston vaatteita",
+      "Valita paljon erillisiä vaatteita, jotka eivät sovi yhteen"
+    ],
+    [
+      3,
+      "Kutsussa lukee black tie, mutta sallitut pukeutumisvaihtoehdot ovat epäselvät. Mitä tulee tehdä?",
+      "Selvittää vaatimukset järjestäjältä",
+      "Olettaa minkä tahansa mustan vaatetuksen riittävän",
+      "Valita vaatteet tavallisen toimistopukukoodin mukaan"
+    ],
+    [
+      3,
+      "Kuvastokuvauksessa asun tulee ensisijaisesti esitellä asiakkaan vaatetta. Miten asu valitaan?",
+      "Huomioida tehtävänanto, istuvuus ja päävaatteen näkyvyys",
+      "Lisätä mahdollisimman paljon kirkkaita asusteita",
+      "Valita vain kalleimmat tavarat"
+    ],
+    [
+      4,
+      "Miten luodaan monokromaattinen asu, jossa on visuaalista vaihtelua?",
+      "Käyttää yhtä sävyä ja vaihdella vaaleutta sekä pintarakennetta",
+      "Käyttää kolmea tasavälein sijaitsevaa väriympyrän sävyä",
+      "Yhdistää vain vastavärejä"
+    ],
+    [
+      4,
+      "Mistä vaatteen kuitukoostumus tarkistetaan luotettavimmin?",
+      "Vaatteen kuitukoostumusmerkinnästä",
+      "Hinnasta ja liikkeen nimestä",
+      "Kankaan kiiltävyydestä"
+    ],
+    [
+      4,
+      "Tiheä toistuva kuvio aiheuttaa koekuvassa moiré-ilmiön. Mitä tulee tehdä?",
+      "Sopia muutetuista olosuhteista kuvaajan kanssa ja tarkistaa uusi kuva",
+      "Jatkaa kuvausta tulosta tarkistamatta",
+      "Kastella kangas ilmiön poistamiseksi"
+    ],
+    [
+      4,
+      "Miten korut valitaan mekkomainokseen, kun mekko on pääkohde?",
+      "Valita korut tehtävänannon mukaan ja varmistaa, etteivät ne peitä yksityiskohtia",
+      "Valita suurin koru tehtävästä riippumatta",
+      "Käyttää kaikkia saatavilla olevia koruja"
+    ],
+    [
+      5,
+      "Miten iho valmistellaan ennen tärkeää kuvausta?",
+      "Käyttää tuttua hellävaraista puhdistusta ja sopivaa ihonhoitoa",
+      "Kokeilla useita uusia aktiivituotteita kerralla",
+      "Tehdä aina voimakas kuorinta"
+    ],
+    [
+      5,
+      "Miten meikkaaja voi käyttää yhteistä ripsiväriä turvallisemmin?",
+      "Käyttää uutta kertakäyttöistä levitintä kastamatta käytettyä uudelleen",
+      "Käyttää yhtä levitintä koko työryhmälle",
+      "Palauttaa käytetty levitin pakkaukseen paperilla pyyhkimisen jälkeen"
+    ],
+    [
+      5,
+      "Meikkivoiteen väri eroaa näkyvästi kaulan väristä. Mitä tulee tehdä?",
+      "Tarkistaa sävy sopivassa valossa ja häivyttää tai korjata rajakohta",
+      "Levittää paksumpi kerros samaa sävyä",
+      "Jättää kaula huomiotta, jos otetaan vain muotokuva"
+    ],
+    [
+      5,
+      "Miten catwalk-meikin voimakkuus määritetään?",
+      "Huomioida valaistus, konsepti ja koekuva",
+      "Levittää aina mahdollisimman paksu kerros",
+      "Käyttää samaa sijoittelua kaikille kasvoille ja näytöksille"
+    ],
+    [
+      6,
+      "Pitkään ulkokuvaukseen odotetaan voimakasta auringonpaistetta. Miten tulee valmistautua?",
+      "Suunnitella varjo, suojavaatteet, SPF 30+ -aurinkovoide ja sen lisääminen ohjeiden mukaan",
+      "Levittää aurinkovoidetta vain kerran koko päiväksi",
+      "Välttää taukoja varjossa"
+    ],
+    [
+      6,
+      "Stylisti ehdottaa hiusten värjäämistä, josta ei ollut tehtävänannossa sovittu. Mitä tulee tehdä?",
+      "Keskustella käsittelystä etukäteen ja päättää suostumuksesta vapaasti",
+      "Suostua automaattisesti, koska työ on alkanut",
+      "Siirtää keskustelu värjäyksen jälkeiseen aikaan"
+    ],
+    [
+      6,
+      "Miten pitkään jaloillaan vietettävään työpäivään tulee valmistautua?",
+      "Suunnitella säännölliset ateriat, vesi, lepo ja mukavat kengät",
+      "Rajoittaa juomista, jotta kuvauspaikalta poistutaan harvemmin",
+      "Jättää ateriat väliin ulkonäön vuoksi"
+    ],
+    [
+      6,
+      "Kollega pyytää kuvauspaikalla henkilökohtaista kampaasi käyttöön. Miten ylläpidät hygieniaa?",
+      "Olla jakamatta sitä ilman asianmukaista puhdistusta ja tarjota puhdas väline",
+      "Antaa kampa puhdistamatta",
+      "Puhdistaa se vasta koko työryhmän käytettyä sitä"
+    ],
+    [
+      7,
+      "Call sheet määrää mallin saapumaan ennen kuvauksen alkua. Miksi?",
+      "Suunniteltua valmistelua, sovitusta tai meikkausta varten",
+      "Koska saapumisaika tarkoittaa aina työvuoron loppua",
+      "Koska mallin täytyy aloittaa kuvaus ilman ohjeita"
+    ],
+    [
+      7,
+      "Malli nostaa tuotteen eri käsillä kahdessa video-otoksessa. Mikä on ongelma?",
+      "Jatkuvuus voi rikkoutua leikkauksessa",
+      "Kuva muuttuu automaattisesti epäteräväksi",
+      "Valaistus muuttuu automaattisesti"
+    ],
+    [
+      7,
+      "Kumppani ei suostu kuvassa ehdotettuun kosketukseen. Mitä tulee tehdä?",
+      "Sopia toteutuksesta ilman kosketusta",
+      "Suorittaa toiminta, koska ohjaaja hyväksyi sen",
+      "Aloittaa otos ja keskustella suostumuksesta myöhemmin"
+    ],
+    [
+      7,
+      "Kohdekuvauksen reitillä havaitaan vaarallinen laite. Mitä tulee tehdä?",
+      "Pysähtyä, ilmoittaa vastuuhenkilölle ja sopia turvallisesta reitistä",
+      "Siirtää tuntematon laite itse",
+      "Kulkea vaarallisen kohdan läpi nopeammin"
+    ],
+    [
+      8,
+      "Millaiset kuvat sopivat parhaiten digitals-kuviksi?",
+      "Ajantasaiset luonnolliset kuvat ilman ulkonäköä muuttavia suodattimia",
+      "Voimakkaasti retusoidut tehostekuvat",
+      "Vain vanhat muotilehtikuvat"
+    ],
+    [
+      8,
+      "Mitkä tiedot sopivat julkiseen comp cardiin?",
+      "Ammattinimi, ajantasainen materiaali ja luvallinen ammatillinen yhteystieto",
+      "Kotiosoite ja passin kopio",
+      "Portfolion käyttösalasanat"
+    ],
+    [
+      8,
+      "Mitä tulee tarkistaa ennen self-tapen lähettämistä?",
+      "Ohjeiden noudattaminen, rajaus, ääni ja tiedostomuoto",
+      "Mahdollisimman suuri tehosteiden määrä",
+      "Jokaisen otoksen julkinen saatavuus"
+    ],
+    [
+      8,
+      "Tuntematon agentti lupaa taatun sopimuksen välittömän rahansiirron jälkeen. Mitä tulee tehdä?",
+      "Olla maksamatta painostettuna ja varmentaa organisaatio riippumattomasti",
+      "Siirtää rahat tarjouksen ollessa voimassa",
+      "Lähettää pankkikoodi vahvistusta varten"
+    ],
+    [
+      9,
+      "Huomaat myöhästyväsi sovituksesta. Mikä on ammatillinen toimintatapa?",
+      "Ilmoittaa vastuuhenkilölle etukäteen ja antaa realistinen saapumisaika",
+      "Ilmoittaa vasta sovituksen jälkeen",
+      "Lähettää viesti mainitsematta mahdollista myöhästymistä"
+    ],
+    [
+      9,
+      "Kuvaaja ja suunnittelija antavat ristiriitaisia ohjeita. Mikä on paras ratkaisu?",
+      "Pyytää vastuuhenkilöä koordinoimaan yksi yhteinen ratkaisu",
+      "Suorittaa molemmat yhteensopimattomat tehtävät samanaikaisesti",
+      "Lopettaa omin päin viestintä koko työryhmän kanssa"
+    ],
+    [
+      9,
+      "Kansainvälisessä esittelytilaisuudessa et tunne henkilön tervehtimismieltymyksiä. Miten aloitat?",
+      "Neutraalilla, kohteliaalla tervehdyksellä",
+      "Pakollisella fyysisellä kosketuksella",
+      "Henkilön alkuperää koskevalla vitsillä"
+    ],
+    [
+      9,
+      "Voiko uuden malliston kulissikuvan julkaista heti?",
+      "Vain lupien ja julkaisuajankohdan tarkistamisen jälkeen",
+      "Kyllä, jos otit kuvan omalla puhelimellasi",
+      "Kyllä, jos et merkitse suunnittelijaa"
+    ],
+    [
+      10,
+      "Palkkio on 500, provisio 20 % summasta ja korvaamattomat kulut 30. Paljonko jää ennen veroja?",
+      "370",
+      "400",
+      "470"
+    ],
+    [
+      10,
+      "Sopimuksessa ei määritetä mainoskuvan käyttöaikaa. Mitä tulee tehdä?",
+      "Selvittää ja sopia käyttöajasta ennen allekirjoitusta",
+      "Olettaa käyttöajan olevan automaattisesti yksi kuukausi",
+      "Olettaa, ettei asiakas saa käyttää kuvaa lainkaan"
+    ],
+    [
+      10,
+      "Sisältääkö tavalliseen kuvaukseen annettu lupa digitaalisen jäljennöksen luomisen?",
+      "Ei automaattisesti: käyttötarkoitukset ja ehdot tulee selvittää erikseen",
+      "Aina, jos valokuva on digitaalinen",
+      "Aina, jos asiakas on maksanut työstä"
+    ],
+    [
+      10,
+      "Mitä alaikäisen mallin kanssa työskennellessä tulee huomioida?",
+      "Paikalliset lakivaatimukset, laillisen huoltajan osallistuminen ja tehostetut suojatoimet",
+      "Vain kuvaajan suostumus",
+      "Vain mallitoimiston suostumus"
+    ],
+    [
+      11,
+      "Pitkä helma tarttuu kenkiin sovituksessa. Mitä tulee tehdä?",
+      "Ilmoittaa pukijalle ja sopia turvallisesta muutoksesta",
+      "Leikata mallikappaletta itse",
+      "Tarkistaa ongelma vasta julkisessa näytöksessä"
+    ],
+    [
+      11,
+      "Miten nopea asunvaihto järjestetään ilman tarpeetonta riskiä?",
+      "Järjestää asut etukäteen ja tarkistaa kiinnitykset ennen esiintymistä",
+      "Korvata valmistelu suurimmalla mahdollisella nopeudella",
+      "Jättää kengät ja asusteet tarkistamatta"
+    ],
+    [
+      11,
+      "Koordinaattorin esiintymismerkki jäi huomaamatta. Mitä tulee tehdä?",
+      "Pysyä turvallisella alueella ja selvittää seuraavat vaiheet",
+      "Juosta ulos ja ottaa ryhmä kiinni",
+      "Aloittaa uusi kävely omasta aloitteesta"
+    ],
+    [
+      11,
+      "Voiko tapahtumapaikalta poistua heti viimeisen esiintymisen jälkeen?",
+      "Vahvistaa ensin työn päättyminen ja palauttaa sovitut tavarat",
+      "Kyllä, vaikka asiakkaan vaatteet ovat vielä päällä",
+      "Kyllä, jos palautusohjeita ei saatu"
+    ],
+    [
+      12,
+      "Miten kokonaisen catwalk-kävelyn harjoitusta arvioidaan?",
+      "Vakauden, reitin toistettavuuden ja tehtävänannon noudattamisen perusteella",
+      "Osallistujan painon perusteella",
+      "Nopeuden perusteella tekniikasta riippumatta"
+    ],
+    [
+      12,
+      "Harjoitusportfoliosta puuttuu käytännön valokuva. Miten tulos kirjataan?",
+      "Kirjata rehellisesti, ettei taitoa ole arvioitu, ja suunnitella harjoittelua",
+      "Merkitä taito täysin vahvistetuksi",
+      "Käyttää toisen valokuvaa ilman lupaa"
+    ],
+    [
+      12,
+      "Miten lopullisen stailauksen laatua voi tarkistaa?",
+      "Istuvuuden, yksityiskohtien yhteensopivuuden, mukavuuden ja tehtävänannon noudattamisen perusteella",
+      "Ostettujen tavaroiden määrän perusteella",
+      "Toisen mallin muistuttamisen perusteella"
+    ],
+    [
+      12,
+      "Mitä tämän verkkoakatemian kurssitodistus vahvistaa?",
+      "Koulutuskurssin suorittamisen ja siihen kuuluvan tietojen arvioinnin",
+      "Valtion tunnustaman ammatillisen pätevyyden",
+      "Taatun työllistymisen mallitoimistoon"
+    ],
+    [
+      1,
+      "Catwalkilla pysähtymisen jälkeen tulee poseerata. Miten vakaus säilytetään?",
+      "Siirtää paino tasaisesti vakaalle tuelle lukitsematta polvia",
+      "Pysähtyä äkillisesti ja pidättää hengitystä",
+      "Ottaa kivulias notkoasento visuaalisen vaikutuksen vuoksi"
+    ],
+    [
+      10,
+      "Kuvauksessa ehdotetaan sovittujen ehtojen ulkopuolista toimintaa. Mitä tulee tehdä?",
+      "Pysähtyä, selvittää uudet ehdot ja päättää suostumuksesta vapaasti",
+      "Jatkaa pitäen aiempaa suostumusta yleispätevänä",
+      "Suostua välttääkseen keskustelua työryhmän kanssa"
+    ]
+  ]
+}
