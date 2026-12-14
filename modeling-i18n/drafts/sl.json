@@ -990,5 +990,249 @@
       ],
       0
     ]
+  ],
+  "etiquetteLessons": [
+    [
+      "Poklicni bonton in vloga modela",
+      "Poklicni bonton pomeni predvidljivo, spoštljivo in odgovorno vedenje, ki ekipi pomaga opraviti dogovorjeno delo. Model ne predstavlja le sebe, temveč v okviru pogodbe tudi ustvarjalni koncept naročnika. Pozdravite sodelavce, ugotovite, kdo je odgovoren, upoštevajte dogovorjena pravila prizorišča in spoštujte delo vsakogar ne glede na njegov položaj. Vljudnost ne pomeni brezpogojne poslušnosti: model lahko zavrne nevarne, ponižujoče ali nedogovorjene naloge. Bolje je priznati napako in predlagati konkreten popravek, kot jo prikrivati.",
+      "Napišite pet pravil poklicnega vedenja za prvi delovni dan. Odigrajte srečanje s koordinatorjem, razjasnitev naloge in mirno sporočanje lastne napake.",
+      "Kaj je temelj poklicnega bontona?",
+      [
+        "Odgovornost, spoštovanje in upoštevanje dogovorjenih pogojev",
+        "Brezpogojna poslušnost vsaki zahtevi",
+        "Izkazovanje premoči nad sodelavci"
+      ],
+      0
+    ],
+    [
+      "Komunikacija, pozdravljanje in predstavljanje",
+      "Govorite jasno, s tonom, primernim situaciji, in uporabljajte obliko nagovora, ki osebi ustreza. Ob srečanju se predstavite in po potrebi navedite svojo vlogo. Ne prekinjajte sogovornika in se ne posmehujte njegovemu naglasu ali napakam. Izogibajte se pretirani domačnosti in nezaželenim pripombam o videzu. Rokovanje, poljubi na lice in drugi telesni pozdravi so odvisni od kulture in osebnega soglasja; če želja osebe ne poznate, je primeren nevtralen besedni pozdrav. Pri sporazumevanju v neznanem jeziku prosite za ponovitev ali prevod.",
+      "Posnemite tri predstavitve: naročniku, novi produkcijski ekipi in na mednarodnem dogodku. Preverite jasnost, dolžino in spoštljiv ton.",
+      "Kako pozdraviti osebo, katere želja ne poznate?",
+      [
+        "Takoj jo objeti",
+        "Začeti z nevtralnim, vljudnim pozdravom",
+        "Zahtevati, da sledi vašim običajem"
+      ],
+      1
+    ],
+    [
+      "Poslovna korespondenca in potrjevanje dogovorov",
+      "Pišite sporočila z jasno zadevo, kratkim kontekstom in konkretno zahtevo. Potrdite datum, časovni pas za delo na daljavo, naslov, kontakt koordinatorja, dogovorjene naloge in razpoložljivost. Pomembne spremembe pisno dokumentirajte po dogovorjenem kanalu. Ne pošiljajte ponavljajočih se sporočil vsako minuto; za nujne zadeve uporabite določen način stika. Ne razkrivajte osebnih kontaktov sodelavcev ali zaupnih informacij o projektu. Če vabila ne morete sprejeti, ga vljudno zavrnite brez izmišljanja izgovorov.",
+      "Napišite tri kratka sporočila: potrditev sodelovanja, razjasnitev nejasne zahteve in obvestilo o zamudi. Vključite potrebne podrobnosti brez razkrivanja zasebnih informacij.",
+      "Kako dokumentirati pomembne spremembe pogojev?",
+      [
+        "Samo prek govoric sodelavcev",
+        "Sploh jih ne dokumentirati",
+        "Pisno po dogovorjenem delovnem kanalu"
+      ],
+      2
+    ],
+    [
+      "Točnost in upravljanje delovnega časa",
+      "Točnost pomeni biti pripravljen ob dogovorjenem času, ne le prispeti v stavbo. Potrdite, kdaj morate biti prisotni in koliko časa je namenjenega pomerjanju ali pripravi. Predvidite dodaten čas za pot in zgodaj sporočite zamude. Ne sprejemajte dveh nezdružljivih projektov; upoštevajte potovanje, preoblačenje in počitek. Če se urnik spremeni, razjasnite nove pogoje, trajanje in možnosti odmorov. Spoštovanje urnika ekipe ne odpravlja potrebe po varnem počitku in obrokih.",
+      "Sestavite urnik dveh izmišljenih projektov v enem dnevu, vključno s potjo in pripravo. Prepoznajte časovno prekrivanje in napišite primerno sporočilo za dogovor o spremenjenem urniku.",
+      "Kaj storiti, če pričakujete zamudo?",
+      [
+        "Čim prej obvestiti odgovorno osebo in navesti realističen čas prihoda",
+        "Ne odgovoriti do prihoda",
+        "Obtožiti sodelavce brez pojasnila okoliščin"
+      ],
+      0
+    ],
+    [
+      "Komunikacija z naročniki, oblikovalci in fotografi",
+      "Najprej ugotovite vlogo osebe in dogovorjeni namen dela. Naročnik določa želeni rezultat, oblikovalec in stilist način predstavitve oblačila, fotograf ali režiser pa usmerja postavitev v okviru projekta. Če si navodila nasprotujejo, prosite odgovorno osebo za usklajeno rešitev. Podajte stvarne povratne informacije: na primer, rob oblačila omejuje korak ali določen kot zakriva oblačilo. Ne obljubljajte rezultatov v imenu drugih strokovnjakov. Komunicirajte spoštljivo, pri tem pa ohranite pravico razjasniti meje naloge in zavrniti nedogovorjena dejanja.",
+      "Odigrajte situacijo, v kateri oblikovalec zahteva dolg korak, fotograf pa statično pozo. Oblikujte vprašanje za koordinatorja in predlagajte zaporedno izvedbo obeh nalog.",
+      "Kako ravnati z nasprotujočimi si navodili strokovnjakov?",
+      [
+        "Upoštevati navodilo najbolj znane osebe",
+        "Prositi za usklajeno rešitev",
+        "Prezreti obe nalogi"
+      ],
+      1
+    ],
+    [
+      "Konstruktivne povratne informacije in reševanje sporov",
+      "Ločite opazna dejanja od sodb o osebi. »Pri naslednjem posnetku se ustavite počasneje« je koristnejše od žalitev. Prisluhnite povratnim informacijam, razjasnite pričakovani rezultat in po potrebi ponovite nalogo. Ob sporu opišite konkretno težavo, njene posledice in možno rešitev. Ne odgovarjajte z grožnjami ali javnim poniževanjem. Pri nadlegovanju, grožnjah ali diskriminaciji ima varnost prednost pred spravo: prekinite interakcijo, obrnite se na odgovorno osebo ali zunanjo podporo in shranite pomembne informacije, če je to varno.",
+      "Tri grobe izjave preoblikujte v konkretne povratne informacije o izvedbi naloge. Pripravite miren odgovor na konstruktivno kritiko in ločen stavek za ustavitev nesprejemljivega vedenja.",
+      "Kako so videti konstruktivne povratne informacije?",
+      [
+        "Žalitev videza osebe",
+        "Grožnja z izgubo dela zaradi katerega koli vprašanja",
+        "Konkretno opažanje o dejanju in jasno merilo izboljšave"
+      ],
+      2
+    ],
+    [
+      "Družabni dogodki, predstavitve in poklicno mreženje",
+      "Pred dogodkom preverite format, pravila oblačenja, dostopa in fotografiranja. Ob spoznavanju se predstavite in pokažite zanimanje za poklicno delo sogovornika, ne da bi vsak pogovor spremenili v vztrajno prošnjo za delo. Ne monopolizirajte pozornosti gostov; pogovore zaključujte vljudno. Izmenjava kontaktov mora biti prostovoljna. Na predstavitvah spoštujte program, govorce in pravila fotografiranja. Pitje alkohola ni poklicna obveznost; zavrnete ga lahko brez pojasnila. Ne širite govoric ali zasebnih informacij.",
+      "Pripravite kratko predstavitev za modno predstavitev, dve nevtralni poklicni vprašanji in vljuden zaključek pogovora. Vadite izmenjavo kontaktov s soglasjem.",
+      "Kako izmenjevati poklicne kontakte?",
+      [
+        "Vprašati, ali osebi izmenjava ustreza, in spoštovati zavrnitev",
+        "Fotografirati telefon druge osebe brez dovoljenja",
+        "Zahtevati osebno številko vsakega gosta"
+      ],
+      0
+    ],
+    [
+      "Medkulturna komunikacija in vključevanje",
+      "Oblike nagovora, osebna razdalja, kretnje, oblačila in gostoljubni običaji se lahko razlikujejo med državami, skupnostmi in posamezniki. Ne sklepajte o željah osebe na podlagi porekla, vere ali videza. Spoznajte pravila konkretnega prizorišča, razjasnite izgovorjavo imena in uporabljajte spoštljive oblike nagovora. Ob jezikovni oviri govorite jasno, preverite razumevanje in po potrebi uporabite tolmača. Upoštevajte dostopnost in dogovorjene potrebe sodelavcev brez javnega sklepanja o njihovem zdravju.",
+      "Razmislite o izmišljenem mednarodnem snemanju, katerega udeleženci govorijo različne jezike in imajo različne želje glede pozdravov. Predlagajte nevtralen začetek, način prevajanja navodil in preverjanje razumevanja.",
+      "Kako ugotoviti, katera oblika nagovora osebi ustreza?",
+      [
+        "Ugibati po njeni narodnosti",
+        "Vljudno vprašati osebo samo",
+        "Uporabljati ponižujoč vzdevek"
+      ],
+      1
+    ],
+    [
+      "Družbena omrežja, zaupnost in ugled",
+      "Osebno in poklicno vsebino ločite, kolikor je praktično in varno. Pred objavo fotografij iz zaodrja, gradiva kolekcije, obrazov sodelavcev ali komercialnih izdelkov preverite dovoljenja in morebitne časovne omejitve. Navedite avtorje po dogovorjenih pogojih. Brez dovoljenja ne objavljajte delovnih dokumentov, kontaktov ali lokacije zasebnega prizorišča. Ne kupujte lažnih ocen in ne navajajte sodelovanj, ki se niso zgodila. Popravite napačne objave in po potrebi obvestite prizadete udeležence; izbris objave ne zagotavlja izginotja vseh kopij.",
+      "Pripravite tri vadbene objave: odobreno najavo projekta, zahvalo ekipi in posodobitev portfelja. Za vsako določite, čigavo dovoljenje potrebujete, katere podatke izpustiti in kdaj je objava dovoljena.",
+      "Kaj storiti pred objavo zaupnih posnetkov iz zaodrja?",
+      [
+        "Objaviti jih pred konkurenti",
+        "Skriti ime fotografa in jih objaviti",
+        "Preveriti dovoljenja, čas objave in omejitve projekta"
+      ],
+      2
+    ],
+    [
+      "Zaključna vaja: poklicni delovni dan",
+      "Poklicni ugled se gradi z dosledno pripravo, jasno komunikacijo, izpolnjevanjem dogovorjenih nalog, spoštovanjem meja, skrbjo za gradivo in primernim zaključkom projekta. Pred delovnim dnem preverite opis naloge, urnik, kontakte in popolnost svojega kompleta; na prizorišču razjasnite spremembe in upoštevajte varnostna pravila; po delu vrnite rekvizite, potrdite pogoje plačila in preverite dovoljenja za objavo. Ne obljubljajte zagotovljenih rezultatov avdicije ali oglaševalske kampanje. Delo ocenjujte po opaznih veščinah, ne po priljubljenosti ali videzu.",
+      "Simulirajte celoten delovni dan: potrdite angažma, predstavite se, prejmite nalogo, dogovorite se o spremembi, prejmite povratne informacije in zaključite projekt. Pripravite kontrolni seznam desetih dejanj ter ocenite jasnost komunikacije, zanesljivost in spoštovanje meja.",
+      "Kaj kaže na trajen poklicni ugled?",
+      [
+        "Zanesljivo izpolnjevanje dogovorov, spoštovanje in odgovorna komunikacija",
+        "Število sledilcev ne glede na vedenje",
+        "Pripravljenost sprejeti vsako zahtevo"
+      ],
+      0
+    ]
+  ],
+  "safetyLessons": [
+    [
+      "Preverjanje naročnikov in varnost pred delom",
+      "Pred sprejetjem projekta ugotovite, kdo so naročnik, posrednik in odgovorna oseba na prizorišču. Kontakte preverite prek neodvisnega uradnega kanala in potrdite naslov, naravo dela, plačilo, člane ekipe in pogoje preoblačenja. Ne zanašajte se na obljube zagotovljene kariere ali privlačen profil. Za neznano prizorišče načrtujte prevoz, možnost samostojnega odhoda in stik z zaupanja vredno osebo. Ne pošiljajte gesel, bančnih kod ali dokumentov nepreverjenemu prejemniku. Če organizator noče pojasniti bistvenih pogojev, je razumno ponudbo zavrniti.",
+      "Preglejte izmišljeno vabilo na snemanje z neznanega računa. Navedite šest preverjanj, vprašanja za organizatorja in pogoje, pod katerimi bi srečanje zavrnili.",
+      "Kaj storiti pred sprejetjem ponudbe neznanega naročnika?",
+      [
+        "Neodvisno preveriti organizacijo, kontakte in pogoje dela",
+        "Nakazati denar kot dokaz predanosti",
+        "Poslati vse dokumente pred ugotavljanjem pogojev"
+      ],
+      0
+    ],
+    [
+      "Manekenska pogodba: stranke, obseg in obveznosti",
+      "Pogodba mora jasno določiti, kdo jo sklepa, katere storitve in rezultati se pričakujejo, kdaj in kje poteka delo, obveznosti strank, plačilo in pogoje prenehanja. Ločite pogodbo z agencijo od pogodbe za konkreten projekt; pravni položaj modela in zahteve glede dokumentacije so odvisni od države in dejanskega razmerja. Preberite vse priloge, ne podpisujte praznih polj in pod pritiskom ne sprejemajte nejasnih določb. Zahtevajte izvod končnega besedila in čas za pregled. Pri pomembnih obveznostih ali nejasnih pogodbah se posvetujte z neodvisnim lokalnim odvetnikom. Lekcija uči branja pogodb in ne nadomešča pravnega nasveta.",
+      "V izmišljeni pogodbi poiščite osem elementov: stranke, obseg, lokacijo, datume, plačilo, pravice uporabe slik, odpoved in reševanje sporov. Ugotovite manjkajoče informacije in pripravite vprašanja.",
+      "Kaj storiti, če so pogodbeni pogoji nejasni?",
+      [
+        "Podpisati brez branja prilog",
+        "Zahtevati pojasnilo in čas za pregled pred podpisom",
+        "Zanašati se samo na ustne obljube"
+      ],
+      1
+    ],
+    [
+      "Honorarji, provizije in stroški dela",
+      "Razjasnite znesek, valuto, obračunsko enoto (ura, izmena ali projekt), datum in način plačila, nadurno delo, potne in druge dogovorjene stroške. Provizija agencije mora biti pregledna: odstotek, osnova izračuna in kdo jo odtegne. Ugotovite, kateri davki in obvezna plačila lahko veljajo; pravila se razlikujejo glede na jurisdikcijo in status delavca. Ločite honorar za snemanje od morebitne posebne pristojbine za uporabo gradiva. Obljubljenega zneska ne obravnavajte kot neto dohodek, dokler ne ugotovite odbitkov. Zahteva po takojšnjem predplačilu za zagotovljeno delo je resen razlog za neodvisno preverjanje ponudbe.",
+      "Izračunajte vadbeni primer: honorar 500 enot, provizija 20 % celotnega zneska in dogovorjeni nepovratni stroški 30. Pred davki in drugimi odbitki ostane 370. Določite dodatne pogoje, potrebne za ugotovitev končnega zneska.",
+      "Katere informacije so potrebne za oceno plačila?",
+      [
+        "Samo oglaševani znesek",
+        "Število sledilcev agencije",
+        "Plačilna postavka, provizija, stroški, datumi plačila in veljavni odbitki"
+      ],
+      2
+    ],
+    [
+      "Pravice uporabe fotografij, videa in podobe modela",
+      "Avtorska pravica na fotografiji in dovoljenje za uporabo podobe modela sta ločeni vprašanji. Imetništvo pravic na sliki določajo veljavno pravo in dogovori, soglasje modela za uporabo njegove podobe pa je mogoče dokumentirati posebej. Ne predpostavljajte, da vam sodelovanje pri snemanju samodejno dovoljuje objavljanje tujih fotografij v portfelju ali naročniku neomejeno uporabo vašega obraza. Razjasnite dovoljene uporabe, medije, ozemlja, trajanje, komercialni namen, spremembe slik in dovoljenja za objavo. Pri spornih ali nejasnih določbah poiščite neodvisen pravni nasvet.",
+      "Pripravite vadbeno tabelo za oglaševalsko fotografijo: spletna stran, družbena omrežja, tiskano oglaševanje, zunanje oglaševanje in uporaba v portfelju. Za vsako določite dovoljenja in omejitve, ki jih je treba preveriti.",
+      "Ali sodelovanje pri snemanju samodejno podeli avtorsko pravico na fotografiji?",
+      [
+        "Ne; imetništvo pravic in dovoljena uporaba se določita ločeno",
+        "Da, pri vsakem fotografiranju",
+        "Da, če je model na sredini kadra"
+      ],
+      0
+    ],
+    [
+      "Licenciranje, ekskluzivnost in digitalne replike",
+      "Licenca določa dovoljene uporabe gradiva, ekskluzivnost pa lahko omejuje delo s konkurenti. Preverite kategorije izdelkov, trajanje, ozemlje, izjeme in nadomestilo za omejitve. Ločeno se pogovorite o retuširanju, digitalnih replikah, sintetičnih slikah, kloniranju glasu, učenju sistemov umetne inteligence na gradivu in prenosu datotek tretjim osebam. Dovoljenja za običajno oglaševalsko fotografijo ne enačite samodejno s soglasjem k tem uporabam. Zahtevajte jasne pogoje o novih namenih, hrambi in možnosti prenehanja prihodnje uporabe; pravne posledice so odvisne od dogovora in veljavnega prava.",
+      "Primerjajte dve izmišljeni ponudbi: omejeno trimesečno oglaševalsko kampanjo in dovoljenje za časovno neomejeno uporabo digitalne podobe. Zabeležite razlike v tveganjih in vprašanja o ozemlju, namenih, prenosu, nadomestilu in prenehanju uporabe.",
+      "Kaj razjasniti pred soglasjem k izdelavi digitalne replike?",
+      [
+        "Samo ločljivost zaslona",
+        "Namene, trajanje, dovoljene uporabe, prenos in nadomestilo",
+        "Samo barvo oblačil na prvotni fotografiji"
+      ],
+      1
+    ],
+    [
+      "Odpoved, prestavitev termina in dokumentiranje opravljenega dela",
+      "Vnaprej se dogovorite o posledicah odpovedi in prestavitve termina: rokih obveščanja, morebitnem nadomestilu, povračilu stroškov, rezerviranih datumih in postopku spremembe urnika. Ne predpostavljajte, da en način nadomestila velja v vsaki državi ali pogodbi. Vodite evidenco dejansko opravljenih ur, dogovorjenih sprememb in stroškov ter varno hranite dokazila. Če je plačilo sporno, pošljite mirno pisno poizvedbo s sklicem na dogovorjene pogoje. Ne podpisujte potrdila o prejemu denarja, ki ga niste prejeli. Če spor ostane nerešen, preučite zakonita lokalna pravna sredstva.",
+      "Razmislite o situaciji, v kateri naročnik prestavi snemanje, potem ko kupite vozovnico. Navedite dokumente in vprašanja za pojasnilo ter napišite kratko nevtralno sporočilo o novem terminu in povračilu stroškov.",
+      "Kaj pomaga dokazovati opravljeno delo in dogovorjene spremembe?",
+      [
+        "Samo ustne govorice",
+        "Brisanje vse korespondence",
+        "Dogovori, evidence delovnega časa in ustrezna projektna dokazila"
+      ],
+      2
+    ],
+    [
+      "Soglasje, osebne meje in nesprejemljivo vedenje",
+      "Pred začetkom dela se dogovorite o oblačilih, pozah, telesnem stiku, pogojih preoblačenja in vsebini slik. Soglasje k enemu dejanju ne pomeni soglasja k drugemu; o spremembah se pogovorite vnaprej. Ob neželenih dotikih, grožnjah, prisili ali nadlegovanju prekinite interakcijo in se po možnosti umaknite na varno. Obrnite se na koordinatorja, zaupanja vredno osebo ali pristojne lokalne službe; ob neposredni nevarnosti uporabite lokalno številko za klic v sili. Od prizadete osebe ne zahtevajte samostojnega soočanja s storilcem. Posledice prekinitve dela in pravice do že ustvarjenega gradiva je treba obravnavati ločeno po veljavnih pravilih.",
+      "Pripravite tri stavke za delovne situacije: razjasnitev meja, zavrnitev nedogovorjene poze in zahtevo za prenehanje neželenega dotikanja. Opišite varen načrt zapustitve prizorišča brez uprizarjanja telesnega spopada.",
+      "Kaj storiti, če nekdo skuša model prisiliti k nedogovorjenemu dejanju?",
+      [
+        "Prekiniti interakcijo, se umakniti na varno in poiskati pomoč",
+        "Potrpeti zaradi ohranitve pogodbe",
+        "Predpostaviti samodejno soglasje"
+      ],
+      0
+    ],
+    [
+      "Zaščita mladoletnih modelov",
+      "Sodelovanje mladoletnikov zahteva posebno zaščito. Starostne omejitve, dovoljenja, dovoljeni delovni čas, spremstvo, odmori in druge obveznosti so odvisni od zakonodaje države. Organizator in zakoniti zastopnik morata vnaprej preveriti zakonitost in varnost projekta ter zagotoviti, da otrok razume pogoje. Ne pošiljajte intimnega gradiva, ne pristajajte na skrivna srečanja brez zaupanja vredne odrasle osebe in pred njo ne prikrivajte zahtev organizatorja. Udeleženec lahko sporoči nelagodje in prejme pomoč; soglasje odrasle osebe ne naredi nevarnih ali izkoriščevalskih dejanj sprejemljivih.",
+      "Pripravite vadbeni kontrolni seznam za zakonitega zastopnika: preverjanje naročnika, lokalne pravne zahteve, vsebina projekta, spremstvo, zasebni pogoji preoblačenja, počitek, komunikacija in dovoljenja za objavo.",
+      "Kaj je potrebno pri organizaciji dela mladoletnega modela?",
+      [
+        "Skrivno srečanje brez spremstva",
+        "Preverjanje lokalnih zahtev in okrepljeni zaščitni ukrepi ob sodelovanju zakonitega zastopnika",
+        "Odpoved odmorom zaradi urnika"
+      ],
+      1
+    ],
+    [
+      "Prevare, osebni podatki in digitalna varnost",
+      "Goljufiva ponudba se lahko predstavlja kot resnična agencija, obljublja pogodbo v zameno za nujno plačilo, zahteva potrditvene kode ali vas usmeri na lažno stran. Spletne naslove in naslove pošiljateljev preverjajte neodvisno od prejetih povezav; za delovne račune omogočite večfaktorsko avtentikacijo in uporabljajte edinstvena gesla. Po preverjenih kanalih posredujte le potrebne informacije in dokumentov ne dajajte v javni portfelj. Če sumite na prevaro, prenehajte nakazovati denar, obrnite se na banko ali platformo prek uradnih kontaktov in po potrebi prijavite primer pristojnemu organu. Shranite pomembna sporočila, če je to varno.",
+      "Analizirajte izmišljeno elektronsko sporočilo, ki obljublja pogodbo po plačilu in zahteva kodo SMS. Prepoznajte opozorilne znake, zapišite korake neodvisnega preverjanja in pojasnite ravnanje, če je bilo plačilo že poslano. Ne odpirajte sumljivih povezav.",
+      "Kaj storiti, če neznani posrednik zahteva kodo iz bančnega sporočila SMS?",
+      [
+        "Posredovati jo po obljubi dela",
+        "Objaviti jo v javni skupini",
+        "Kode ne posredovati; ponudbo preveriti po uradnem kanalu"
+      ],
+      2
+    ],
+    [
+      "Končni pregled pogodbe in načrt zaščite poklicnih interesov",
+      "Pred sprejetjem projekta preverite identiteto strank, opis dela, meje, prizorišče, urnik, plačilo, stroške, pravice do gradiva, ekskluzivnost, odpoved in postopek reševanja sporov. Ločeno ocenite tveganja za zdravje, zasebnost in digitalno podobo. Ugotovite, katere pogoje ureja lokalno pravo in katere dogovorijo stranke; brez preverjanja ne sprejemajte univerzalnih zaključkov. Ob pomembni spremembi pogojev zahtevajte pisni dogovor. Ob neposredni nevarnosti ima varnost prednost pred pogajanji. Hranite dokumente in kontakte za podporo ter pri pomembnih pravnih vprašanjih poiščite usposobljenega strokovnjaka.",
+      "Preglejte vadbeno pogodbo za oglaševalsko snemanje: en delovni dan, fiksen honorar, nedoločen rok uporabe slik in ekskluzivnost brez opredeljenih konkurentov. Ugotovite pomanjkljivosti, pripravite šest vprašanj in določite pogoje, ki jih je treba razjasniti pred podpisom.",
+      "Kateri pristop je najbolj profesionalen pred podpisom pogodbe?",
+      [
+        "Preveriti bistvene pogoje, tveganja in veljavna pravila ter razjasniti pomanjkljivosti",
+        "Sprejeti vse za pridobitev prvega projekta",
+        "Upoštevati le obljubljeni znesek"
+      ],
+      0
+    ]
   ]
 }
