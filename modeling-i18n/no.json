@@ -1,0 +1,1992 @@
+{
+  "version": 1,
+  "language": "no",
+  "modules": [
+    "Catwalk og modellgang",
+    "Fotoposering og ansiktsuttrykk",
+    "Stil og garderobe",
+    "Farger, tekstiler og tilbehør",
+    "Sminke",
+    "Personlig pleie og hygiene",
+    "Arbeid ved fotografering",
+    "Portefølje og castinger",
+    "Profesjonell etikette",
+    "Sikkerhet og kontrakter",
+    "Arbeid ved motevisninger",
+    "Avsluttende praktisk trening"
+  ],
+  "lessons": [
+    [
+      "Kroppsholdning og nøytral ståstilling",
+      "Stå stødig med føttene omtrent i hoftebreddes avstand og knærne uten å låse dem. Strekk deg forsiktig opp gjennom issen, slapp av i skuldrene og hold haken parallelt med gulvet. Ikke svai overdrevent i korsryggen eller trekk inn magen så mye at det blir ubehagelig. Holdningen skal gjøre det mulig å puste og bevege seg fritt.",
+      "Hold en nøytral ståstilling foran et speil i 20 sekunder, ta deretter fem vanlige skritt og gå tilbake til stillingen. Gjenta tre ganger. Stopp hvis du opplever smerte.",
+      "Hva er grunnlaget for en stabil ståstilling?",
+      [
+        "Avslappede skuldre og stabil støtte",
+        "Overdrevet svai i korsryggen",
+        "Helt låste knær"
+      ],
+      0
+    ],
+    [
+      "Grunnleggende catwalkgang",
+      "Begynn med komfortable sko på et plant, sklisikkert gulv. Se fremover, bruk naturlig skrittlengde og overfør vekten jevnt. Føttene kan nærme seg midtlinjen, men trenger ikke krysse den: stabilitet er viktigere enn den visuelle effekten. Armbevegelsene avhenger av regissørens instruksjoner.",
+      "Marker en rett linje på gulvet. Gå 5–6 meter langs linjen tre ganger i et behagelig tempo. Film deg selv forfra og vurder stabiliteten.",
+      "Hva er viktigst når du lærer catwalkgang?",
+      [
+        "Lengst mulige skritt",
+        "Stabilitet og jevn vektoverføring",
+        "Alltid å krysse føttene"
+      ],
+      1
+    ],
+    [
+      "Rytme og tempo",
+      "Tempoet på visningen bestemmes av musikken, regissøren og avstanden mellom deltakerne. Øv først uten musikk og deretter til en jevn rytme. Ikke øk farten for å ta igjen en annen deltaker: hold trygg avstand og tilpass tempoet gradvis.",
+      "Gå samme strekning i to behagelige hastigheter. Noter hvilket tempo som gir mest jevn gange.",
+      "Hvordan bør du tilpasse tempoet under en visning?",
+      [
+        "Øke farten brått",
+        "Bare se på føttene",
+        "Gradvis, med trygg avstand"
+      ],
+      2
+    ],
+    [
+      "Armer, skuldre og blikk",
+      "La armene bevege seg naturlig eller hold dem i stillingen som uttrykket krever. Unngå spente håndledd og knyttede never med mindre de inngår i den kunstneriske instruksen. Rett blikket mot et valgt punkt samtidig som du er oppmerksom på hindringer i sidesynet.",
+      "Film to gangsekvenser: én med naturlige armbevegelser og én med armene avslappet langs sidene. Sammenlign spenningen i skuldrene.",
+      "Hvor bør du rette blikket?",
+      [
+        "Fremover, samtidig som du er oppmerksom på omgivelsene",
+        "Hele tiden mot gulvet",
+        "Bare mot tilskuerne på siden"
+      ],
+      0
+    ],
+    [
+      "Stopp og avsluttende positur",
+      "Forkort skrittene gradvis før markeringen, overfør vekten til et stabilt underlag og innta den angitte posituren. Ikke lås knærne eller hold pusten. Posituren skal vise klærne uten å kreve smertefull svai. Avtal varigheten med regissøren.",
+      "Marker endepunktet. Gå dit, stopp i to sekunder og gå ut av posituren. Gjenta fem ganger i komfortable sko.",
+      "Hva bestemmer den avsluttende posituren?",
+      [
+        "Obligatorisk dyp svai",
+        "Visningens instruksjoner, klærne og stabiliteten",
+        "Et lengst mulig stopp"
+      ],
+      1
+    ],
+    [
+      "Vendinger og retningsendringer",
+      "Senk farten før vendingen, sørg for stabilt fotfeste og ta et skritt i den nye retningen. Ikke vri kneet over en stillestående fot. Lær vendinger i hæler først når du kan utføre dem sikkert i flate sko.",
+      "Utfør tre langsomme vendinger på 90 og 180 grader i hver retning, med tilstrekkelig fri plass.",
+      "Hva er den sikrere måten å lære en vending på?",
+      [
+        "Med maksimal hastighet",
+        "Med en kraftig vridning av kneet",
+        "Langsomt, ved å ta skritt og kontrollere støtten"
+      ],
+      2
+    ],
+    [
+      "Sko og hæler",
+      "Skoene skal passe, holde foten sikkert og ha hele såler. Begynn med flate eller lave, stabile sko. Høyere hæler er valgfritt. Kontroller underlaget og hindringer; stopp og bytt sko hvis du opplever smerte eller ustabilitet.",
+      "Undersøk såler og lukkinger og ta noen skritt nær en stabil støtte. Ikke gå videre til mer krevende sko hvis du mister balansen.",
+      "Når kan du gjøre øvelsen mer krevende?",
+      [
+        "Når grunnleggende gange er stabil og smertefri",
+        "Selv om skoene glir",
+        "Umiddelbart, med de høyeste hælene"
+      ],
+      0
+    ],
+    [
+      "Fall på catwalken",
+      "Hvis du faller, går sikkerheten foran videre visning. Ikke hopp automatisk opp. Vurder tilstanden din; etter slag mot hodet, sterke smerter, svimmelhet, mistanke om nakkeskade eller manglende evne til å belaste kroppen skal du ikke prøve å fortsette, men tilkalle hjelp. Hvis det ikke er tegn på skade og du føler deg stabil, reis deg rolig, om nødvendig med hjelp fra personalet, og følg instruksjonene deres. Ikke øv på tilsiktede fall.",
+      "Øv uten å falle på et muntlig scenario: stopp, vurder tilstanden din, be om hjelp og informer ansvarlig person. Diskuter hvor personalet på stedet befinner seg.",
+      "Hva bør du gjøre først etter et fall?",
+      [
+        "Hoppe opp umiddelbart",
+        "Vurdere tilstanden og tilkalle hjelp ved behov",
+        "Skjule smerten og fullføre visningen"
+      ],
+      1
+    ],
+    [
+      "Problemer med klær og rekvisitter",
+      "Kontroller lukkinger, faldlengde og bevegelsesfrihet før du går inn. Hvis klærne setter seg fast, ikke trekk hardt i dem: stopp og løsne dem forsiktig eller be personalet om hjelp. Ved fare for fall eller uønsket avdekking av kroppen, stopp gangen og følg avtalt signal.",
+      "Øv i vanlige, trygge klær på å stoppe og signalisere etter hjelp. Diskuter med en partner hvordan du forlater catwalken hvis en sko går i stykker.",
+      "Hva bør du gjøre hvis falden setter seg fast?",
+      [
+        "Fortsette å gå med makt",
+        "Ignorere hindringen",
+        "Stoppe og fjerne hindringen trygt eller be om hjelp"
+      ],
+      2
+    ],
+    [
+      "Fullstendig catwalkprøve",
+      "Avtal rute, markeringer, intervaller, tempo, positur og utgang til backstage. Gå først ruten uten tilskuere. Etter opptaket vurderer du holdning, rytme, stabilitet, vendinger og presentasjon av plagget. Ikke vurder kroppen etter vekt eller høyde, men vurder ferdighetene du har lært.",
+      "Gjennomfør hele gangen i komfortable sko: start, gange, stopp, positur, vending og utgang. Dokumenter resultatet og velg to ferdigheter å forbedre.",
+      "Hva vurderes i den avsluttende prøven?",
+      [
+        "Bevegelseskontroll, sikkerhet og gjennomføring av oppdraget",
+        "Deltakerens vekt og høyde",
+        "Bare ganghastigheten"
+      ],
+      0
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Kamera, vinkel og avstand",
+      "Kameravinkelen bestemmer hvilke flater av ansiktet og klærne som er synlige, mens avstanden påvirker perspektivet. Ved fotografering svært nær kan nesen og kroppsdeler nærmere kameraet virke større. For et nøytralt portrett, begynn med kameraet omtrent i øyehøyde og på tilstrekkelig avstand; beskjær etter at avstanden er valgt. Bruk høye og lave vinkler bevisst etter oppdraget, ikke som en universell metode for å endre utseendet.",
+      "Plasser telefonen på en stabil støtte. Ta tre portretter med samme uttrykk: i øyehøyde, litt høyere og litt lavere. Sammenlign to kameraavstander uten å bedømme utseendet som godt eller dårlig. Noter endringer i perspektiv og synlighet av klær.",
+      "Hva endrer først og fremst ansiktsperspektivet?",
+      [
+        "Avstanden mellom kamera og modell",
+        "Bakgrunnsfargen",
+        "Filnavnet"
+      ],
+      0
+    ],
+    [
+      "Grunnleggende helkroppspositurer",
+      "Begynn med stabil ståstilling, myke knær og fri pust. Overfør noe av vekten til ett ben slik at det andre kan brukes til et lite skritt eller en naturlig vending. Overkroppens stilling avhenger av plagget: en frontal stilling viser symmetrien, mens en trekvartsvending viser volumet. Ikke innta smertefulle stillinger for et fotografi.",
+      "Ta tre helkroppsbilder: forfra, med overkroppen vridd i trekvartsstilling og med et lite skritt fremover. Sammenlign synligheten av plaggets silhuett og balansen.",
+      "Hvordan bør du velge en positur for en kleskatalog?",
+      [
+        "Alltid svaie så mye som mulig",
+        "Ta hensyn til plaggets synlighet, oppdraget og stabiliteten",
+        "Alltid stå på ett ben"
+      ],
+      1
+    ],
+    [
+      "Armer, hender og samspill med klær",
+      "Hendene skal støtte komposisjonen: berør lett en lomme, et jakkeslag eller et belte, eller la dem hvile naturlig langs sidene. Unngå å presse sammen huden, spenne fingrene for mye eller dekke viktige plaggdetaljer. Avtal plassering av hendene med fotografen og stylisten; ikke trekk i ømfintlig stoff uten tillatelse.",
+      "Prøv tre håndstillinger i samme positur: avslappet ned, lett berøring av et jakkeslag og én hånd nær en lomme. Sammenlign synligheten av tilbehør, hender og viktige plaggdetaljer.",
+      "Hva bør du kontrollere når du poserer med hendene?",
+      [
+        "Bare antallet fingre i bildet",
+        "At hendene alltid er helt skjult",
+        "At hendene er avslappet og ikke dekker viktige detaljer"
+      ],
+      2
+    ],
+    [
+      "Hodets, nakkens og hakens stilling",
+      "Hold nakken komfortabel. En liten endring i hodevinkelen påvirker kjevelinjen og lysfordelingen. Vend deg først mot kameraet, deretter litt mot lyskilden. Ikke overstrekk nakken eller len hodet bakover lenge. Ta hensyn til kragen, smykkene og stemningen i bildet.",
+      "Ta fem portretter: rett frem, litt til høyre, litt til venstre, haken litt høyere og litt lavere. Sammenlign lys og kragens synlighet; utelat stillinger som gir ubehag.",
+      "Hvordan kan du trygt endre hodets stilling?",
+      [
+        "Med små, behagelige bevegelser uten spenning",
+        "Ved å lene hodet brått bakover",
+        "Ved å strekke nakken så langt som mulig"
+      ],
+      0
+    ],
+    [
+      "Blikk og øyeretning",
+      "Blikket kan rettes direkte inn i objektivet, mot et valgt punkt utenfor bildet eller mot en gjenstand du samhandler med. Direkte øyekontakt skaper forbindelse med betrakteren, mens et blikk til siden kan bidra til å fortelle en historie. Avtal blikkpunktet før fotograferingen; ikke se direkte inn i en kraftig lyskilde og ta pauser hvis øynene blir slitne.",
+      "Velg tre punkter: objektivet, en gjenstand nær det og et punkt til siden. Ta tre bilder med samme positur og endre bare blikket. Beskriv stemningen i hvert bilde.",
+      "Hvordan bør blikkretningen velges?",
+      [
+        "Alltid se inn i objektivet",
+        "Etter bildeoppdraget og fotografens veiledning",
+        "Alltid se direkte inn i lampen"
+      ],
+      1
+    ],
+    [
+      "Ansiktsuttrykk og følelsesmessige uttrykk",
+      "Et nøytralt uttrykk begynner med å slappe av i kjeven og pannen. For et smil, bruk en naturlig følelsesmessig impuls uten å holde smilet til du blir sliten. Redaksjonell fotografering kan kreve ro, besluttsomhet, glede eller ettertenksomhet. Gå gradvis mellom uttrykkene og unngå overdrivelse med mindre det kunstneriske oppdraget krever det.",
+      "Ta fire portretter: nøytralt, med et lite smil, selvsikkert og ettertenksomt. Slapp av i ansiktet mellom bildene. Velg en bildetekst som formidler hver stemning.",
+      "Hvordan bør du gå mellom ansiktsuttrykk?",
+      [
+        "Spenn ansiktsmusklene kraftig",
+        "Aldri slappe av mellom bildene",
+        "Gradvis, med avslapning mellom opptakene"
+      ],
+      2
+    ],
+    [
+      "Sittende positurer og støttende gjenstander",
+      "Sørg for at stolen, benken eller en annen gjenstand er stabil og beregnet på å bære vekt. Sett deg kontrollert, gi føttene støtte og hold ryggen komfortabel. Varier overkroppens rotasjon og armstillingen mens du kontrollerer folder og plaggets synlighet. Ikke len deg mot skjør dekor eller klatre opp på møbler uten tillatelse.",
+      "Prøv tre varianter på en stabil stol: rett frem, litt vendt og med en underarm hvilende på låret. Kontroller hvordan ben- og armstillingene påvirker plaggets synlighet.",
+      "Hva bør du gjøre før du bruker en rekvisitt?",
+      [
+        "Kontrollere stabiliteten og avtale bruken",
+        "Stå oppå den for en effektfull positur",
+        "Anta at alle gjenstander er trygge"
+      ],
+      0
+    ],
+    [
+      "Dynamisk posering",
+      "Et dynamisk bilde kan skapes med et lite skritt, en jevn vending, en armbevegelse eller stoff i bevegelse. Avtal fotograferingsøyeblikket og bevegelsens grenser. Begynn langsomt; ikke løp på glatt gulv eller hopp uten forberedelse. En bevegelse som kan gjentas, hjelper fotografen med å fange riktig øyeblikk.",
+      "Ta fem langsomme skritt på et fritt område og stopp ved samme punkt. Spill inn en kort video eller bildeserie. Finn fasen der plagget er mest synlig samtidig som bevegelsen er kontrollert.",
+      "Hva bidrar til et dynamisk bilde som kan gjentas?",
+      [
+        "Uforutsigbare, brå bevegelser",
+        "En avtalt rute og kontrollert tempo",
+        "Bevegelse uten hensyn til plassen"
+      ],
+      1
+    ],
+    [
+      "Belysning, skygger og presentasjon av klær",
+      "Mykt, diffust lys reduserer harde skygger, mens retningsbestemt lys fremhever form og tekstur. Ved å vende kroppen eller ansiktet i forhold til lyset kan du vise eller skjule en plaggdetalj. Diskuter ønsket effekt med fotografen; ikke juster utstyret selv. Vær oppmerksom på kabler, stativer og varmt utstyr.",
+      "Ta tre bilder i diffust dagslys nær et vindu: vendt mot vinduet, sidelengs og på skrå. Sammenlign skygger og stoffets synlighet. Ikke se direkte på solen.",
+      "Hva bestemmer modellens plassering i forhold til lyset?",
+      [
+        "Bare skofargen",
+        "En fast regel om alltid å vende seg bort fra vinduet",
+        "Fotograferingsoppdraget, skyggene og detaljenes synlighet"
+      ],
+      2
+    ],
+    [
+      "Testfotografering og profesjonell tilbakemelding",
+      "Avtal før fotograferingen formålet med bildene, klær, akseptable positurer, publisering og grenser for samhandling. Endre én detalj i posituren om gangen slik at resultatene kan sammenlignes. Vurder deretter tekniske kriterier: skarphet, komposisjon, samsvar med oppdraget, plaggets synlighet og naturlig bevegelse. Avslå oppgaver som overskrider avtalte grenser.",
+      "Lag en miniserie med seks bilder: portrett, trekvart, helkropp, sittende, dynamisk og en plaggdetalj. Velg tre etter tekniske kriterier og noter to konkrete mål for neste økt. Ikke publiser andres bilder uten samtykke.",
+      "Hva regnes som konstruktiv tilbakemelding?",
+      [
+        "Konkrete kommentarer om positur, belysning og oppdrag",
+        "Fornærmende vurderinger av kroppen",
+        "Et krav om å overskride avtalte grenser"
+      ],
+      0
+    ]
+  ],
+  "styleLessons": [
+    [
+      "Personlig stil og antrekkets formål",
+      "Stil er et system av valg, ikke en plikt til å følge trender. Begynn med formålet: hverdagsklær, casting, forretningsmøte, motevisning eller feiring. Ta hensyn til kleskode, klima, bevegelse, personlige preferanser og budsjett. I modellarbeid har det avtalte kreative konseptet prioritet, men det går ikke foran sikkerhet eller personlige grenser.",
+      "Velg tre situasjoner: casting, kundemøte og kveldsarrangement. Noter for hver situasjon krav til klær, sko og komfort samt to passende antrekk med plagg du allerede eier.",
+      "Hvor begynner valget av antrekk?",
+      [
+        "Med å fastslå formålet og forholdene",
+        "Med å kjøpe det dyreste merket",
+        "Med å kopiere et vilkårlig moteriktig uttrykk"
+      ],
+      0
+    ],
+    [
+      "Passform og mål",
+      "God passform betyr at plaggets snitt passer kroppen og tiltenkt bruk. Ta mål med et mykt målebånd uten å stramme det og bruk størrelsestabellen til den aktuelle produsenten. Kontroller skuldersømmer, bevegelsesfrihet rundt bryst og hofter, linningens plassering og ermelengde. Størrelser er ikke like på tvers av merker; velg klær etter passform fremfor tallet på etiketten.",
+      "Mål ermelengde, bryst, midje og hofter over lette klær eller bruk målene til et plagg som passer godt. Sammenlign med ett merkes størrelsestabell. Kontroller om du kan sitte, løfte armene og gå komfortabelt.",
+      "Hva er viktigst når du velger størrelse?",
+      [
+        "Alltid å velge en mindre størrelse",
+        "Passform, bevegelsesfrihet og produsentens størrelsestabell",
+        "Å bruke størrelsen til et annet merke uten å prøve"
+      ],
+      1
+    ],
+    [
+      "Silhuett og visuelle proporsjoner",
+      "En silhuett er antrekkets ytre kontur. Rette, tettsittende, voluminøse og A-formede snitt gir ulike inntrykk. Lengden på ytterplagget, midjelinjen, lommenes plassering og kontrastgrenser endrer de oppfattede proporsjonene. Det finnes ingen obligatorisk ideell kroppstype: velg effekten som passer oppdraget uten å bedømme en persons verdi etter kroppsbygning.",
+      "Sammenlign to antrekk med ulike lengder på ytterlaget og ulik plassering av midjelinjen. Fotografer dem fra samme avstand. Beskriv hvordan konturen endres uten å bedømme kroppen.",
+      "Hva er en silhuett?",
+      [
+        "Navnet på en klesstørrelse",
+        "Prisen på stoffet",
+        "Antrekkets ytre kontur"
+      ],
+      2
+    ],
+    [
+      "Basisplagg og kapselgarderobe",
+      "En kapselgarderobe er en samling plagg som fungerer sammen og dekker bestemte behov. Begynn med nøytrale eller foretrukne farger som passer sammen, passende under- og overdeler, ett ekstra lag og komfortable sko. Antallet plagg avhenger av livsstil, årstid og tilgang til vaskemuligheter. Du trenger ikke kjøpe alt nytt: gjennomgå først garderoben du allerede har.",
+      "Velg to underdeler, tre overdeler og ett ekstra lag fra din egen garderobe. Sett sammen minst fem kombinasjoner som faktisk kan brukes, og noter hva som virkelig mangler.",
+      "Hva er formålet med en kapselgarderobe?",
+      [
+        "Å skape kombinerbare antrekk til situasjonene du trenger dem for",
+        "Å kjøpe identiske plagg fra ett merke",
+        "Å utelukke alle sterke farger"
+      ],
+      0
+    ],
+    [
+      "Casual og smart casual",
+      "Casual er avslappet klesstil, mens smart casual kombinerer komfort med et velstelt og gjennomtenkt uttrykk. Eksempler er rene bukser eller passende jeans, skjorte, strikkeplagg, blazer og sko tilpasset arrangementet. Spesifikke krav avhenger av arrangør og kultur; ved tvil bør forventningene avklares på forhånd. Vær oppmerksom på tilstanden til stoff, sko og lukkinger.",
+      "Sett sammen et casual antrekk og gjør det til smart casual ved å bytte ett eller to plagg. Forklar hvordan graden av formalitet endret seg og hvorfor.",
+      "Hva kjennetegner smart casual?",
+      [
+        "Obligatorisk smoking",
+        "En kombinasjon av avslappet komfort og et velstelt, passende uttrykk",
+        "Fullstendig fravær av regler"
+      ],
+      1
+    ],
+    [
+      "Forretningsmessige og formelle kleskoder",
+      "Business formal krever vanligvis et mer strukturert og samordnet antrekk enn business casual. Black tie og white tie angir ulike nivåer av formell kveldskledning, ikke bare svarte eller hvite klær. Les alltid invitasjonen og avklar vertens krav. Ta hensyn til kulturelle normer og likeverdige alternativer uten å påtvinge kjønnsstereotypier.",
+      "Vurder tre fiktive invitasjoner: business casual, business formal og black tie. Beskriv passende antrekk, sko og ett spørsmål til arrangøren som kan forebygge feil.",
+      "Hvor bør du kontrollere kravene til formelle klær?",
+      [
+        "Bare på sosiale medier",
+        "Ut fra fargen på arrangementets logo",
+        "I invitasjonen og hos arrangøren"
+      ],
+      2
+    ],
+    [
+      "Lag på lag og sesongtilpassede klær",
+      "Lag gjør det lettere å tilpasse klærne til temperaturen og endrer silhuetten. Et basislag gir komfort, et mellomlag kan holde på varmen, og et ytterlag beskytter ved behov mot vind og nedbør. Kontroller at lagene ikke begrenser bevegelse eller skaper uønskede folder. Velg egnede lette materialer i varmt vær og unngå overoppheting for utseendets skyld.",
+      "Sett sammen et antrekk for en kjølig morgen og en varmere dag. Inkluder et lag som kan tas av, og kontroller bevegelsesfriheten i hver variant.",
+      "Hva er hovedformålet med sesongtilpasset lagdeling?",
+      [
+        "Å tilpasse seg forholdene og bevare komforten",
+        "Alltid å bruke tre tykke lag",
+        "Å skjule alle kroppsformer"
+      ],
+      0
+    ],
+    [
+      "Sko og samordning av antrekket",
+      "Sko skal passe aktiviteten, underlaget, kleskoden og fotens form. Stabilitet og komfort er viktig ved langvarig ståing eller gange; avtal den visuelle effekten med stylisten ved fotografering. Kontroller såler, lukkinger og mulig gnaging. Ikke uthold smerte for et antrekks skyld, og ta med reservesko til lange visninger.",
+      "Velg sko for en gangrute, et forretningsarrangement og en studiofotografering. Kontroller stabilitet, samordning med antrekket og egnethet for forholdene i hvert alternativ.",
+      "Hvordan bør du velge sko til et langt arrangement?",
+      [
+        "Bare etter hælhøyde",
+        "Etter komfort, stabilitet og arrangementets krav",
+        "Etter skostørrelsen til en annen person"
+      ],
+      1
+    ],
+    [
+      "Prøving, forberedelse og pleie av klær",
+      "Prøv hele antrekket med de tiltenkte skoene og egnede underlag. Kontroller passform i bevegelse, om plagget er ugjennomsiktig i aktuell belysning, sømmenes tilstand, flekker og lukkinger. Les vaskeanvisningen før behandling; ikke bruk én universell vaske- eller stryketemperatur for alle stoffer. Endre andres klær eller designerens prøveplagg bare med ansvarlig persons tillatelse.",
+      "Forbered ett antrekk til fotografering: undersøk sømmene, test bevegelse, rengjør skoene, les vaskeanvisningen og lag en liste over reserveutstyr.",
+      "Hva bør du gjøre før du stryker et ukjent stoff?",
+      [
+        "Alltid bruke høyeste temperatur",
+        "Ignorere symbolene på etiketten",
+        "Kontrollere pleieanvisningen og egnet innstilling"
+      ],
+      2
+    ],
+    [
+      "Å sette sammen et komplett antrekk og vurdere resultatet",
+      "Bygg antrekket fra formål til detaljer: tiltenkt bruk, silhuett, passform, farge, sko, tilbehør og praktisk funksjon. Ett uttrykksfullt aksentpunkt bidrar ofte til visuell tydelighet, men er ikke obligatorisk. Modellen skal fremheve kundens plagg fremfor å overskygge det med uvedkommende detaljer. Tilbakemeldinger skal handle om antrekkets samsvar med oppdraget, ikke om personens utseende.",
+      "Lag to antrekk: et nøytralt castinguttrykk og et uttrykksfullt redaksjonelt uttrykk. Forklar fem valg for hvert og kontroller passform, bevegelsesfrihet og egnethet for oppdraget. Noter én forbedring.",
+      "Hvilke kriterier brukes til å vurdere et ferdig profesjonelt antrekk?",
+      [
+        "Egnethet for oppdraget, passform og samordning av detaljer",
+        "Bare prisen på klærne",
+        "Personens vekt"
+      ],
+      0
+    ]
+  ],
+  "colorLessons": [
+    [
+      "Grunnleggende fargelære: kulør, lyshet og metning",
+      "Farger beskrives ved kulør (for eksempel blå), lyshet (hvor lys eller mørk fargen er) og metning (fargens intensitet). Disse egenskapene virker sammen i klær. To blå plagg kan ha ulik lyshet og metning og skape tydelig kontrast. Ta utgangspunkt i hovedplagget eller fotograferingsoppdraget; de øvrige fargene skal støtte den ønskede effekten. Belysning, tekstur og kamera påvirker fargeoppfatningen.",
+      "Velg tre gjenstander med samme kulør, men ulik lyshet eller metning. Legg dem frem i diffust dagslys og beskriv forskjellene. Sammenlign dem deretter i kunstig belysning.",
+      "Hva beskriver fargemetning?",
+      [
+        "Kulørens intensitet",
+        "Plaggets størrelse",
+        "Vasketemperaturen"
+      ],
+      0
+    ],
+    [
+      "Fargesirkelen og harmoniske kombinasjoner",
+      "Fargesirkelen hjelper med å planlegge forholdet mellom kulører. I en tradisjonell kunstnerisk undervisningsmodell kalles nabofarger analoge, motstående farger komplementære, og tre omtrent jevnt fordelte farger en triade. Eksempler er blått og grønt for en analog palett og blått og oransje for kontrast. Kulørenes plassering varierer mellom fargemodeller, så vurder faktiske fargeprøver. Harmoni avhenger også av hver farges relative areal, lyshet, metning og kreative formål.",
+      "Lag tre paletter med klær eller fargekort: analog, kontrasterende og triadisk. Velg en dominerende farge og en aksent i hver. Sammenlign hvilken palett som passer et nedtonet katalogoppdrag, og hvilken som passer en uttrykksfull fotografering.",
+      "Hva kalles farger som ligger ved siden av hverandre i fargesirkelen?",
+      [
+        "Akromatiske uansett kulør",
+        "Analoge",
+        "Nødvendigvis komplementære"
+      ],
+      1
+    ],
+    [
+      "Nøytrale paletter og monokrome antrekk",
+      "Hvitt, grått og svart er akromatiske farger; beige, marineblått og enkelte bruntoner brukes ofte som praktiske nøytrale farger. Et monokromt antrekk bygger på én kulør med variasjoner i lyshet og metning. Ulike teksturer gjør lagene lettere å skille. Kritthvite og svært mørke materialer kan miste detaljer på bilder ved uegnet eksponering, så kontroller resultatet med fotografen.",
+      "Sett sammen et nøytralt antrekk og et separat monokromt antrekk av tilgjengelige plagg. Fotografer dem i identisk belysning og kontroller om lag, sømmer og viktige detaljer kan skilles fra hverandre.",
+      "Hva bygger et monokromt antrekk på?",
+      [
+        "En obligatorisk kombinasjon av tre kontrastfarger",
+        "Bare hvite klær",
+        "Én kulør med tillatte variasjoner"
+      ],
+      2
+    ],
+    [
+      "Fargeaksenter og personlige paletter",
+      "En aksent er en iøynefallende detalj som styrer oppmerksomheten: et skjerf, en veske, sko eller en plaggdetalj. Forholdet 60/30/10 kan brukes som veiledning for dominerende farge, sekundærfarge og aksentfarge, men er ingen streng regel. Farge nær ansiktet påvirker det visuelle inntrykket avhengig av belysning og sminke. Å sammenligne stoffer nær ansiktet er mer nyttig enn kategoriske påstander om at bestemte kulører er forbudt for noen. Velg palett etter personlige preferanser og oppdraget uten å betrakte hud eller utseende som en feil.",
+      "Prøv to ulike kulører nær ansiktet i samme diffuse belysning og legg til én fargeaksent. Kontroller hvilket alternativ som formidler ønsket stemning best. Noter observasjonene uten å bedømme utseendet.",
+      "Hvorfor brukes en fargeaksent?",
+      [
+        "For å styre oppmerksomheten og støtte antrekkets konsept",
+        "For alltid å skjule ansiktet",
+        "For å gjøre alle elementer like sterke i fargen"
+      ],
+      0
+    ],
+    [
+      "Naturfibre og stoffegenskaper",
+      "Bomull absorberer vanligvis fuktighet godt og passer til mange hverdagsplagg; lin velges ofte i varmt vær, med hensyn til at det lett krøller. Ull brukes i plagg med ulik varmeisolasjon, mens silke kan gi karakteristisk glans og mykt fall. Egenskapene avhenger ikke bare av fiberen, men også av veving, tetthet, etterbehandling og blandingens sammensetning. Ikke fastslå sammensetningen ut fra utseende eller farlige hjemmetester: les etiketten.",
+      "Finn tre plagg med ulik oppgitt fibersammensetning. Sammenlign tetthet, smidighet, tekstur og pleieanvisninger. Noter hvilken årstid og type fotografering hvert plagg egner seg til.",
+      "Hva bør du kontrollere for å fastslå stoffets sammensetning?",
+      [
+        "Bare fargen",
+        "Plaggets etikett med fibersammensetning",
+        "Lukten når stoffet antennes"
+      ],
+      1
+    ],
+    [
+      "Regenererte og syntetiske fibre",
+      "Viskose, modal og lyocell er fibre fremstilt av bearbeidet cellulose; polyester, polyamid og elastan er vanlige syntetiske fibre. Elastan tilsettes ofte for elastisitet, mens polyester kan bidra til å bevare formen og tørke raskt, selv om egenskapene avhenger av stoffets konstruksjon. Blandingsstoffer kombinerer ulike egenskaper. Ikke anta at et syntetisk eller naturlig materiale automatisk er bedre: vurder komfort, bruksområde, holdbarhet og pleieanvisninger.",
+      "Sammenlign etikettene på to plagg av blandingsstoff. Kontroller forsiktig elastisiteten uten å skade stoffet og vurder om plaggene passer til bevegelse på catwalken. Ikke strekk designerens prøveplagg uten tillatelse.",
+      "Hvorfor tilsettes ofte elastan?",
+      [
+        "For å garantere vanntetthet",
+        "For alltid å gjøre stoffet tyngre",
+        "For å øke plaggets elastisitet"
+      ],
+      2
+    ],
+    [
+      "Tekstur, fall og stoffets egenskaper foran kameraet",
+      "Tekstur er stoffets opplevde overflate, mens fall beskriver hvordan stoffet danner folder under sin egen vekt. Matte og blanke overflater reflekterer lys ulikt; tette stoffer kan holde formen, mens mykt fallende stoffer kan fremheve bevegelse. Fine gjentakende mønstre kan skape moaré i digitale fotografier. Kontroller stoffet i bevegelse og med et prøvebilde, særlig ved sterk belysning eller kontrastmønstre. Ikke utsett materialer for fuktighet eller overdreven varme uten avtale.",
+      "Velg et matt, et blankt og et mykt fallende plagg. Fotografer hvert plagg i identisk belysning, i en statisk positur og med en liten bevegelse. Sammenlign lysreflekser, folder og detaljenes synlighet.",
+      "Hvordan kan du oppdage uønsket gjenskinn eller moaré?",
+      [
+        "Ta et prøvebilde under fotograferingsforholdene",
+        "Vurdere bare stoffets pris",
+        "Kontrollere bare størrelsen på etiketten"
+      ],
+      0
+    ],
+    [
+      "Smykker og samordning av proporsjoner",
+      "Øredobber, ringer, klokker, armbånd og halskjeder skal støtte komposisjonen uten å hindre bevegelse eller presentasjon av plagg. Velg størrelse og plassering etter oppdraget: et stort smykke kan være hovedmotivet, mens et minimalistisk smykke kan utfylle antrekket. Kontroller låser, hudkontakt og risikoen for at smykket hekter seg fast i stoff. Hvis smykkene tilhører kunden, avtal prøving, festing, registrering og tilbakelevering. Ta av smykket hvis det gir hudirritasjon.",
+      "Lag to versjoner av samme antrekk: én med et iøynefallende smykke og én med flere små smykker. Kontroller synligheten av krage og lukkinger samt bevegelsesfriheten; avgjør hvilken versjon som passer til en kleskatalog og hvilken til smykkereklame.",
+      "Hva er viktig å kontrollere før du bruker smykker på catwalken?",
+      [
+        "Bare kostnaden",
+        "Låser, sikkerhet og egnethet for oppdraget",
+        "At alle smykker er like store"
+      ],
+      1
+    ],
+    [
+      "Vesker, belter, skjerf og hodeplagg",
+      "Tilbehør har praktiske eller kompositoriske formål. Et belte kan markere midjen, et skjerf kan tilføre farge og tekstur, en veske kan støtte antrekkets formål, og et hodeplagg kan fullføre silhuetten. Under visningen skal tilbehøret plasseres slik at publikum ser varen som markedsføres, uten at bevegelsen begrenses. Ikke stram belter eller skjerf til det blir ubehagelig; kontroller lukkingene og avtal plasseringen med stylisten.",
+      "Velg to sett med tilbehør til ett antrekk: ett til et forretningsmøte og ett til en redaksjonell fotografering. Gjennomfør en prøvegang og ta et fotografi. Finn ut hvilket tilbehør som faktisk støtter formålet.",
+      "Hvordan vurderer du om et tilbehør passer?",
+      [
+        "Etter antallet logoer",
+        "Ved å kreve at alle materialer er like",
+        "Etter funksjon, sikkerhet og egnethet for antrekket"
+      ],
+      2
+    ],
+    [
+      "Avsluttende styling: palett, teksturer og tilbehør",
+      "Arbeid i rekkefølge: les oppdraget, velg hovedplagget, bestem paletten, kontroller materialene, legg til egnet tilbehør og ta et prøvebilde. Ta hensyn til arrangementets forhold, kulturell sammenheng, tillatte handlinger og budsjett. Kontroller før visningen at antrekket er komplett og at lukkingene fungerer; lever tilbake andres eiendeler i avtalt stand etter fotograferingen. Begrunn valgene med profesjonelle kriterier fremfor vurderinger av modellens kropp.",
+      "Lag to antrekk av tilgjengelige plagg: ett for en nedtonet katalog og ett for et uttrykksfullt motebilde. Lag en palett for hvert, noter sammensetningen av to stoffer, velg tilbehør og forklar funksjonen. Kontroller resultatet i bevegelse og på et bilde.",
+      "Hva inngår i den avsluttende kontrollen av antrekket?",
+      [
+        "Egnethet for oppdraget, farge, tekstur, sikkerhet og et prøvebilde",
+        "Bare antallet tilbehørsdeler",
+        "Bare merkenes omdømme"
+      ],
+      0
+    ]
+  ],
+  "makeupLessons": [
+    [
+      "Forberedelse av huden før sminke",
+      "Avtal før oppstart ønsket uttrykk, ingrediensene i produktene, kjente reaksjoner på kosmetikk og modellens begrensninger. Vask hendene, rens huden forsiktig med et kjent produkt, påfør en egnet fuktighetskrem og la den trekke inn. Bruk primer ved behov: den erstatter ikke hudpleie og er ikke nødvendig for alle uttrykk. Ikke eksperimenter med nye aggressive hudpleieprodukter rett før fotografering. Ikke påfør dekorativ kosmetikk på skadet eller irritert hud uten egnet faglig veiledning. Slutt å bruke et produkt hvis det gir svie.",
+      "Planlegg forberedelsene til en fotografering i dagslys på eget ansikt eller på en øvingsmal. Kontroller produktenes etiketter og holdbarhet; finn ut hvilke trinn som er nødvendige, og hvilke som kan utelates.",
+      "Hvordan bør huden forberedes før sminke?",
+      [
+        "Skånsom rens, egnet fuktighetspleie og rene hender",
+        "Obligatorisk intensiv peeling før visningen",
+        "Påføre alle nye produkter samtidig"
+      ],
+      0
+    ],
+    [
+      "Verktøy, arbeidsflate og hygiene",
+      "Del arbeidsflaten i et rent område og et område for brukt utstyr. Rengjør børster og gjenbrukbart verktøy mellom modeller i henhold til produsentens anvisninger og profesjonelle hygienerutiner. Bruk engangsapplikatorer til mascara og leppeprodukter uten å dyppe en brukt applikator tilbake i en felles beholder. Overfør kremprodukter til en egen palett med en ren spatel. Ikke del personlige øyeprodukter eller bruk kosmetikk som har endret lukt eller konsistens. Arbeid med modellens samtykke.",
+      "Forbered en ren arbeidsflate, sett av plass til brukt verktøy og sorter børstene etter funksjon. Vis på en øvingspalett hvordan et kremprodukt kan doseres trygt uten å berøre originalbeholderen på nytt med brukt verktøy.",
+      "Hva er den sikrere måten å bruke felles mascara på flere modeller?",
+      [
+        "Én børste til alle",
+        "En ny engangsapplikator uten å dyppe en brukt applikator på nytt",
+        "Tørke av en brukt applikator med et papir og legge den tilbake i beholderen"
+      ],
+      1
+    ],
+    [
+      "Foundation og valg av nyanse",
+      "Foundation jevner ut hudfargens visuelle uttrykk, men trenger ikke skjule hudens naturlige tekstur helt. Velg nyanse med hensyn til ansikt, hals og synlig hud, og kontroller overgangen i nøytral belysning. Undertone og lyshet er ulike egenskaper. Påfør en liten mengde i tynne lag fra midten av ansiktet og utover, og ton ut kantene. Dekkevnen avhenger av oppdraget og modellens preferanser. Unngå en synlig linje langs kjeven.",
+      "Sammenlign to lignende nyanser på egen hud hvis produktet allerede tåles godt, eller på en ansiktsmal. Påfør tynne fargeprøver og vurder dem i identisk belysning. Øv på å tone ut kanten på malen.",
+      "Hvor er det nyttig å kontrollere overgangen til foundation?",
+      [
+        "Bare på flaskekorken",
+        "Bare på håndbaken",
+        "Ved overgangen mellom ansikt og hals i egnet belysning"
+      ],
+      2
+    ],
+    [
+      "Concealer, fargekorrigering og fiksering",
+      "Bruk concealer lokalt når oppdraget krever ekstra dekkevne. Påfør fargekorrigerende produkt sparsomt og bare der det trengs, og velg nyanse etter hudtonens dybde og den aktuelle fargeforskjellen. Ikke dekk hele ansiktet med et tykt lag unødvendig. Påfør et tynt lag pudder der glans må reduseres eller kremprodukter fikseres. Ved fotografering kontrollerer du effekten med et prøvebilde: for mye produkt kan fremheve tekstur og folder.",
+      "Påfør litt concealer på et begrenset område av en øvingsmal, ton ut kantene og sammenlign et tynt pudderlag med et tykt. Beskriv forskjellene i direkte lys og sidelys.",
+      "Hvordan bør concealer brukes?",
+      [
+        "Lokalt, i nødvendig mengde, med uttonede kanter",
+        "Obligatorisk i et tykt lag over hele ansiktet",
+        "Bare som erstatning for alle hudpleieprodukter"
+      ],
+      0
+    ],
+    [
+      "Rouge, konturering og highlighter",
+      "Konturering bruker forskjeller i lyshet til å skape visuelt dybdeinntrykk, highlighter fremhever områder gjennom reflektert lys, og rouge tilfører en fargeaksent. Plasseringen avhenger av ansiktsform, belysning, kreativt konsept og personlige preferanser. Det finnes ikke én riktig plassering for alle. Ta litt produkt om gangen, ton ut kantene og kontroller ansiktet forfra og fra siden. Skimrende produkter kan øke gjenskinn på catwalken eller ved blitslys, så test dem på forhånd.",
+      "Marker tre områder på en ansiktsmal av papir: illustrativ skygge, fargeaksent og lysaksent. Lag to versjoner, et mykt dagsuttrykk og et mer uttrykksfullt sceneuttrykk. Forklar hvorfor plasseringen er ulik.",
+      "Hva bestemmer plasseringen av kontureringen?",
+      [
+        "En obligatorisk lik plassering for alle ansikter",
+        "Kunstnerisk formål, ansiktstrekk og belysning",
+        "Bare produktets pris"
+      ],
+      1
+    ],
+    [
+      "Øyesminke og forming av øyenbryn",
+      "Begynn med avtalt form og rent verktøy. For et mykt uttrykk, bruk en nøytral nyanse på øyelokket og en dypere nyanse mot den ytre delen, med en jevnt uttonet overgang. Form brynene etter hårenes naturlige vekstretning og oppdraget. Bruk bare produkter beregnet på øyeområdet. Ikke påfør kosmetikk på irriterte øyne eller bruk andres personlige produkter. Løsvipper er valgfritt: lim og påføring skal følge anvisningene, og behandlingen må avbrytes ved en ubehagelig reaksjon.",
+      "Tegn en myk overgang mellom to nyanser og en brynsform som følger hårenes vekstretning på en øyemal. Sammenlign en nøytral versjon med en mer kontrastrik versjon; forklar hvilken som passer best til et portrett i dagslys.",
+      "Hvilke produkter kan brukes nær øynene?",
+      [
+        "Hvilken som helst kroppsmaling",
+        "Hvilket som helst hobbyglitter",
+        "Produkter beregnet på dette området"
+      ],
+      2
+    ],
+    [
+      "Leppesminke og balanse i uttrykket",
+      "Vurder først hvordan leppefargen passer sammen med resten av paletten. Påfør ved behov et kjent fuktighetsgivende leppeprodukt, og tørk forsiktig av overskuddet. Bruk leppeblyant til å definere konturen og bidra til at fargen holder hvis uttrykket krever det. Påfør leppestift eller glans med rent verktøy, og doser produktet på en separat palett ved arbeid med flere modeller. En sterk nyanse kan fungere som en selvstendig aksent, men uttrykksfulle øyne og lepper kan også kombineres når det kreative oppdraget tilsier det.",
+      "Lag tre versjoner på en leppemal: nøytral, mettet matt og moderat blank. Kombiner hver med et illustrativt øyesminkeuttrykk og finn et egnet fotograferingsscenario.",
+      "Hvordan bør intensiteten i leppefargen velges?",
+      [
+        "Etter helhetskonsept, palett og modellens preferanser",
+        "Alltid etter veskens farge",
+        "Alltid ved å velge et helt fargeløst produkt"
+      ],
+      0
+    ],
+    [
+      "Dag-, forretnings- og naturlig herresminke",
+      "Dag- og forretningssminke bygger ofte på få produkter, naturlig tekstur og kontroll av uønsket glans. For et naturlig herreuttrykk foran kamera kan lokal tonekorrigering, lett pudder og velstelte øyenbryn brukes med modellens samtykke. Teknikkene passer for alle kjønn; oppdraget, ikke kjønn, bestemmer intensiteten. Ved skjeggvekst bør synlig opphopning av foundation på hårene unngås, og overgangen til halsen kontrolleres. Sminke er ingen forutsetning for et velstelt utseende.",
+      "Lag to uttrykksmaler: et forretningsportrett i dagslys og et naturlig herreuttrykk til katalogfotografering. Velg færrest nødvendige produkter, korrigeringsområder og kriterier for et naturlig resultat.",
+      "Hva er viktigst ved naturlig sminke foran kameraet?",
+      [
+        "Obligatorisk full dekning av huden",
+        "Egnethet for oppdraget og sømløse overganger",
+        "Sterkest mulige fargeaksenter for alle"
+      ],
+      1
+    ],
+    [
+      "Kvelds-, catwalk- og kamerasminke",
+      "Et kveldsuttrykk kan inneholde tydeligere kontraster eller uttrykksfulle aksenter. Samordne catwalksminken med designeren og ta hensyn til betraktningsavstand, belysning og kunstnerisk konsept. Nærbilder krever nøye uttoning; scenelys kan endre hvordan farger og lysaksenter fremstår. Ikke legg automatisk kraftigere sminke: kontroller den først med et prøvebilde under faktiske forhold. Forbered individuelle produkter til oppfriskning før entréen; ikke påfør produkter nær øynene i hast eller mens du beveger deg.",
+      "Lag tre uttrykk på en ansiktsmal av papir: kveld, catwalk og nærbilde. Finn hovedaksent, dekningsgrad og en plan for kontroll i egnet belysning for hvert uttrykk.",
+      "Hvordan bør intensiteten i catwalksminken bestemmes?",
+      [
+        "Alltid doble mengden kosmetikk",
+        "Bare stole på dagslys",
+        "Ta hensyn til konsept, belysning og prøvebilder"
+      ],
+      2
+    ],
+    [
+      "Avslutning, fjerning av sminke og sluttøvelse",
+      "Kontroller før fotograferingen uttrykket i angitt belysning, foundationkantene, renheten langs vippekanten, leppenes tilstand og detaljenes synlighet. Spør modellen om komforten. Under en visning bør bare nødvendige områder friskes opp med rent verktøy. Etter arbeidet fjernes kosmetikken med et egnet produkt etter anvisningene, uten å gni følsomme områder; rengjør verktøy, kast engangsutstyr og la arbeidsflaten være ren. Hvis en reaksjon er kraftig eller vedvarende, slutt å bruke produktet og oppsøk medisinsk hjelp ved behov. Vurder teknikk, hygiene og egnethet for uttrykket fremfor personens utseende.",
+      "Forbered en fullstendig sminkeplan for en katalog eller motevisning: oppdrag, rent verktøy, fem trinn i rekkefølge, lyskontroll, oppfriskning, fjerning og opprydding. Gjennomfør planen på en ansiktsmal eller på deg selv med kjente produkter. Finn to forbedringspunkter.",
+      "Hva inngår i en profesjonell avslutning av arbeidet?",
+      [
+        "Kontroll av uttrykk og modellens komfort, trygg fjerning og hygiene",
+        "Bare fotografere resultatet",
+        "La brukt verktøy ligge til neste modell"
+      ],
+      0
+    ]
+  ],
+  "groomingLessons": [
+    [
+      "Daglig hygiene og profesjonelle forberedelser",
+      "Personlig hygiene bidrar til komfort for modellen og teamet ved arbeid i nær kontakt. Dusj regelmessig, bytt undertøy og klær når de blir skitne eller etter intens aktivitet, og vask hendene før ansiktspleie og etter toalettbesøk. Velg deodorant etter toleranse og lokalets krav; sterke dufter kan påvirke kolleger som er følsomme for lukt. Ikke skjul smuss med parfyme. Hvis du får symptomer på smittsom sykdom, informer arrangøren og avtal ny tid fremfor å skjule risikoen for teamet.",
+      "Lag en personlig sjekkliste før fotografering: rene klær, ekstra undertøy, pleieprodukter, papirlommetørklær og en ren kam. Bestem hva som må gjøres hjemme, og hva som skal gjøres rett før avreise.",
+      "Hva er viktigst når du forbereder deg på å jobbe med et team?",
+      [
+        "Renhet, komfort og respekt for andre",
+        "Sterkest mulig parfyme",
+        "Å dele personlige pleieprodukter"
+      ],
+      0
+    ],
+    [
+      "Grunnleggende hudpleie for ansiktet",
+      "En grunnleggende hudpleierutine omfatter skånsom rens, fuktighetspleie ved behov og solbeskyttelse ved eksponering for ultrafiolett stråling. Velg produkter etter toleranse, ikke bare reklamepåstander. Ikke skrubb huden til den blir rød, og ikke innfør flere nye aktive produkter rett før en viktig fotografering. Oppsøk hudlege ved vedvarende irritasjon, utslett eller smertefulle hudforandringer. Normal hudtekstur, porer og individuelle trekk er ikke profesjonelle mangler hos en modell.",
+      "Skriv ned de vanlige morgen- og kveldsrutinene dine. Kontroller produktenes holdbarhet og noter hvilke som gir ubehag. Lag en enkel plan for fotograferingsdagen uten å innføre ukjente behandlinger.",
+      "Hva bør du gjøre hvis kosmetikk gir vedvarende irritasjon?",
+      [
+        "Påføre produktet oftere",
+        "Slutte å bruke det mistenkte produktet og oppsøke lege ved behov",
+        "Dekke irritasjonen med kraftig sminke og fortsette"
+      ],
+      1
+    ],
+    [
+      "Solbeskyttelse og utendørsarbeid",
+      "Ved utendørsfotografering må du ta hensyn til UV-stråling, varme, kulde, vind og arbeidets varighet. Bruk skygge, egnede klær og bredspektret solkrem med SPF 30 eller høyere på eksponert hud i henhold til anvisningene. Ved langvarig soleksponering må solkrem vanligvis påføres på nytt omtrent annenhver time og etter kraftig svetting eller bading, som angitt på etiketten. Avtal pauser og beskyttelsesmuligheter med stylisten. Ikke oppsøk solbrenthet eller brunfarge for et uttrykks skyld.",
+      "Planlegg en tre timer lang utendørsfotografering: tilgang til skygge, drikkevann, klær til pausene og ny påføring av solkrem. Lag et alternativ for ekstremvær.",
+      "Hvordan bør du organisere beskyttelse under en lang fotografering i solen?",
+      [
+        "Påføre solkrem én gang for hele dagen",
+        "Unngå skygge for å bli brun",
+        "Kombinere solkrem, skygge, klær og ny påføring"
+      ],
+      2
+    ],
+    [
+      "Pleie av hår og hodebunn",
+      "Hvor ofte håret bør vaskes, avhenger av hodebunnens tilstand, hårtype, aktivitet og produkter som brukes. Påfør sjampo hovedsakelig i hodebunnen og balsam etter anvisningene og hårets behov. Gre ut håret forsiktig, begynn der belastningen blir minst, og ta hensyn til hårets tekstur. Krøllete hår kan ha nytte av andre teknikker enn rett hår. Ikke del kammer uten grundig rengjøring. Rådfør deg med en fagperson ved vedvarende kløe, ømhet eller skade i hodebunnen.",
+      "Forbered et personlig hårpleiesett. Sammenlign pleiebehovene for to ulike hårtyper ved hjelp av produktanvisninger, og planlegg hvordan den naturlige teksturen skal bevares under fotografering.",
+      "Hva bestemmer hvor ofte håret bør vaskes?",
+      [
+        "Hårets og hodebunnens behov samt personens livsstil",
+        "Én universell regel for alle modeller",
+        "Bare hårets lengde"
+      ],
+      0
+    ],
+    [
+      "Hårstyling, varmebeskyttelse og samarbeid med stylist",
+      "Avtal før stylingen ønsket resultat, hårets tilstand og tillatte behandlinger. Ved bruk av hårføner, rettetang eller krølltang velges moderat temperatur som passer hårtypen, og anvisningene for utstyret og varmebeskyttelsesproduktet følges. Ikke berør huden med varme verktøy eller bruk vanlig rettetang på vått hår. Unngå svært stramme frisyrer og langvarig smertefull belastning. Klipping, farging og andre vesentlige endringer krever modellens frivillige samtykke på forhånd.",
+      "Lag to stylingplaner på papir: et nøytralt castinguttrykk og et uttrykksfullt catwalkuttrykk. Finn nødvendig utstyr, trygge alternativer til varme verktøy og behandlinger som krever avtale.",
+      "Hva kreves før en vesentlig endring av modellens frisyre?",
+      [
+        "Bare muntlig instruks fra en hvilken som helst medarbeider",
+        "Modellens frivillige samtykke på forhånd",
+        "Ingenting dersom fotograferingen allerede har begynt"
+      ],
+      1
+    ],
+    [
+      "Pleie av hender, negler og føtter",
+      "Rene hender og velstelte negler er særlig viktige ved nærbilder i reklame. Avtal neglelengde og styling etter oppdraget; naturlige negler uten lakk er også akseptable. Ikke klipp neglebåndene dypt eller bruk verktøy med utilstrekkelig hygiene. Ikke skjul smertefulle eller mistenkelige negleforandringer med lakk fremfor å rådføre deg med en fagperson. Før catwalkarbeid kontrollerer du føttene for gnaging og skotøyets komfort, og gjør klar rene sokker og reservesko.",
+      "Undersøk hender, negler og sko. Forbered et trygt pleiesett og utform to negleuttrykk til ulike reklameoppdrag. Ikke gjennomfør behandlinger som kan føre til skade.",
+      "Hva bør du gjøre hvis skoene gnager før en visning?",
+      [
+        "Ignorere smerten til arrangementet er ferdig",
+        "Velge enda trangere sko",
+        "Informere ansvarlig person og bytte eller tilpasse skoene på en trygg måte"
+      ],
+      2
+    ],
+    [
+      "Munnhygiene og frisk pust",
+      "Puss tennene regelmessig to ganger daglig med fluortannkrem og rengjør mellom tennene med en egnet metode. Ta med drikkevann på lange arbeidsdager og behold de vanlige spisevanene. Pustefriskere erstatter ikke daglig hygiene eller behandling av tannproblemer. Ikke bruk aggressive hjemmelagde blekeblandinger før en fotografering som haster. Oppsøk tannlege ved vedvarende dårlig ånde, blødning eller smerte. Tannhelsen er ikke grunn til å ydmyke noen.",
+      "Sett sammen et kompakt personlig sett for en lang arbeidsdag og noter morgen- og kveldshygienen. Vurder hvor du kan bruke personlige pleieprodukter uten å redusere renheten på arbeidsplassen.",
+      "Hva er grunnlaget for god munnhygiene over tid?",
+      [
+        "Regelmessig tannpuss, rengjøring mellom tennene og nødvendig tannpleie",
+        "Bare tyggegummi",
+        "Daglige aggressive blekebehandlinger"
+      ],
+      0
+    ],
+    [
+      "Dufter, kroppspleie og respekt for grenser",
+      "Velg kroppspleieprodukter etter toleranse og arbeidsforhold. Duften bør være moderat eller fraværende dersom lokalet krever et duftfritt miljø. Fjerning av kroppshår er et personlig valg; spesifikke krav til et uttrykk må diskuteres på forhånd uten tvang. Ikke gjennomgå ukjente, potensielt skadelige behandlinger rett før fotografering. Organiser omkledning og påføring av kroppsprodukter med privatliv og modellens samtykke. Uønsket berøring kan alltid stoppes.",
+      "Vurder to situasjoner: fotografering i et lite duftfritt studio og prøving som krever et privat rom. Formuler respektfulle setninger for å diskutere vilkårene og avslå uønskede behandlinger.",
+      "Hvordan bør en pleiebehandling som berører personlige grenser, avtales?",
+      [
+        "Anta samtykke automatisk",
+        "Diskutere vilkårene på forhånd og innhente frivillig samtykke",
+        "Kreve at behandlingen fullføres uansett ubehag"
+      ],
+      1
+    ],
+    [
+      "Søvn, restitusjon og ernæring i arbeidsdagen",
+      "Tilstrekkelig søvn, regelmessige vanlige måltider, drikkevann og pauser er viktige for arbeid av høy kvalitet. En lang dag på beina krever mulighet til hvile og, i varmt vær, tilgang til avkjøling og vann. Ikke bruk sulting, dehydrering, avføringsmidler, vanndrivende midler eller ekstreme metoder for vektendring før casting. Diskuter måltider og hvile med arrangøren; ved uttalt svakhet, svimmelhet eller andre bekymringsfulle symptomer skal du stoppe arbeidet og søke hjelp. Helsen skal ikke ofres for utseendets skyld.",
+      "Lag en realistisk plan for fotograferingsdagen med vanlige måltider, vann, hvileperioder og reiserute. Finn ut hvem du skal informere hvis du føler deg dårlig. Ikke sett mål om vektnedgang som del av øvelsen.",
+      "Hvordan bør du forberede deg på en lang arbeidsdag?",
+      [
+        "Bevisst begrense væskeinntaket",
+        "Hoppe over alle måltider",
+        "Sikre tilstrekkelig søvn, måltider, vann og pauser"
+      ],
+      2
+    ],
+    [
+      "Modellens personlige utstyr og siste forberedelser",
+      "Del forberedelsene i tre trinn: dagen før bekrefter du oppdrag, tidspunkt, vilkår og nødvendige ting; om morgenen følger du den kjente pleierutinen og kontrollerer klær og personlig utstyr; på arbeidsstedet avtaler du hårstyling, sminke, omkledningsrom og pauser. Et personlig sett kan inneholde ren kam, hygieneprodukter, vann, ekstra klær og sko, papirlommetørklær og individuelt forbruksmateriell. Ikke bruk medisiner eller andres produkter uten behov og passende anvisninger. Fjern sminken etter arbeidet, rengjør utstyret, fyll opp settet og hvil.",
+      "Lag en sjekkliste for katalogfotografering og en utendørs motevisning. Del den inn i forberedelser hjemme, ting i vesken, handlinger på arbeidsstedet og pleie etter arbeidet. Kontroller at privatliv, sikkerhet, hygiene og restitusjon er dekket.",
+      "Hvordan bør modellens samlede beredskap vurderes?",
+      [
+        "Etter oppfyllelse av avtalt oppdrag, hygiene, komfort og sikkerhet",
+        "Bare etter utseende og vekt",
+        "Etter antall dyre kosmetikkprodukter modellen eier"
+      ],
+      0
+    ]
+  ],
+  "productionLessons": [
+    [
+      "Typer fotografering og modellens rolle",
+      "Katalogfotografering viser plagg og passform, reklame formidler et merkeløfte, redaksjonell fotografering forteller en visuell historie, og skjønnhetsfotografering fokuserer på ansikt, sminke eller produkt. Video krever også gjentakbare bevegelser og timing. Formålene kan overlappe. Fastslå før oppstart hva som markedsføres, hvor materialet skal brukes, og hvilke bilder som forventes. Ikke anta at én slående positur fungerer i alle formater.",
+      "Velg ett plagg fra garderoben. Beskriv tre ulike bilder for en katalog, en reklamekampanje og en redaksjonell historie. Angi formål, modellens posisjon og plaggets synlighet for hvert bilde.",
+      "Hva er den viktigste veiledningen ved valg av positur?",
+      [
+        "Fotograferingens mål og det avtalte oppdraget",
+        "Modellens antall følgere",
+        "Samme positur for hvert prosjekt"
+      ],
+      0
+    ],
+    [
+      "Brief, moodboard og prosjektforberedelse",
+      "En brief beskriver prosjektets formål, målgruppe, format, krav og begrensninger. Et moodboard formidler den visuelle retningen gjennom referanser til palett, belysning, stemning og komposisjon. Referanser innebærer ikke automatisk samtykke til en positur, et antrekk eller fysisk kontakt. Bekreft sted, ankomsttid, ansvarlig kontaktperson, garderobe, prøving, bildebruk og arbeidsgrenser. Ikke publiser konfidensielt prosjektmateriale uten tillatelse.",
+      "Skriv en brief for en fiktiv kåpereklame: målgruppe, tre nødvendige bilder, stil, sted, tidsplan, begrensninger og spørsmål til kunden. Lag et lite skriftlig moodboard som beskriver palett og belysning.",
+      "Hva bør du gjøre hvis et krav i briefen er uklart?",
+      [
+        "Avklare det med ansvarlig person før du fortsetter",
+        "På egen hånd love hvilket som helst resultat",
+        "Betrakte en referanse som tillatelse til enhver handling"
+      ],
+      0
+    ],
+    [
+      "Produksjonsteamet og rollefordeling",
+      "Fotografen tar visuelle beslutninger og fotograferer, regissøren iscenesetter video, stylisten håndterer klær og tilbehør, og fagpersoner innen sminke og hår forbereder avtalt uttrykk. En produsent eller koordinator organiserer prosessen, og assistenter hjelper med utstyr. I små prosjekter kan én person ha flere roller. Modellen bør vite hvem som gir kreative instruksjoner og hvem som har ansvar for sikkerheten. Ved motstridende instruksjoner, be rolig om en samordnet beslutning fremfor å gripe inn i teknisk utstyr selv.",
+      "Tegn et teamskjema for en reklamefotografering med fem personer. Finn ut hvem du skal henvende deg til om et problem med et plagg, manusendring, farlig rekvisitt og spørsmål om tidsplanen.",
+      "Hvem bør du henvende deg til når instruksjonene strider mot hverandre?",
+      [
+        "En tilfeldig tilskuer",
+        "Den ansvarlige for iscenesettingen eller koordinatoren for å bli enige om en løsning",
+        "Ingen; følg alle instruksjonene samtidig"
+      ],
+      1
+    ],
+    [
+      "Tidsplan, call sheet og disiplin på arbeidsstedet",
+      "Et call sheet er et arbeidsdokument med tidsplan, adresse, kontaktpersoner, deltakernes oppmøtetider og organisatorisk informasjon; innholdet avhenger av prosjektet. Modellens oppmøtetid kan være før fotograferingen starter fordi det trengs forberedelser. Beregn ekstra reisetid, meld forsinkelser så tidlig som mulig og finn ut hvor du kan skifte og oppbevare eiendelene dine. Ikke del dokumenter med personlige kontaktopplysninger uten tillatelse. Å følge tidsplanen innebærer ikke å gi avkall på avtalte pauser, vann eller trygge forhold.",
+      "Lag et øvings-call sheet uten virkelige personopplysninger: ankomst, prøving, sminke, tre fotograferingsøkter, lunsj, pauser og avslutning. Beregn avreisetid med hensyn til reisen.",
+      "Hva betyr oppmøtetiden i et call sheet?",
+      [
+        "Alltid tidspunktet fotograferingen avsluttes",
+        "Tidspunktet modellen må publisere et fotografi",
+        "Deltakerens ankomst- eller beredskapstid slik prosjektet angir"
+      ],
+      2
+    ],
+    [
+      "Katalogfotografering og presentasjon av plagg",
+      "Katalogfotografering krever nøyaktig presentasjon av plagg, konsekvent komposisjon og tydelige detaljer. Avtal standardstillinger: forfra, bakfra, fra siden og i trekvartsvinkel dersom kunden krever det. Ikke dekk lommer, lukkinger eller trykk med hendene uten grunn i briefen. Etter antrekksbytte venter du på stylistens kontroll. Behold samme posisjon på markeringen slik at bildeseriene kan sammenlignes. Hvis et plagg sitter dårlig eller begrenser bevegelsen, informer stylisten fremfor å skjule problemet for enhver pris.",
+      "Ta fire bilder av én jakke eller skjorte med samme avstand og belysning. Kontroller synligheten av ermer, krage, lukkinger og silhuett; ta på nytt bilder der en hånd dekker en detalj.",
+      "Hva er særlig viktig for en katalogserie?",
+      [
+        "Tydelig presentasjon av plagget og gjentakbare bilder",
+        "En mest mulig komplisert positur i hvert bilde",
+        "Å skjule alle lukkinger"
+      ],
+      0
+    ],
+    [
+      "Reklame og redaksjonell fotografering: historie og følelser",
+      "Et reklameuttrykk formidler vanligvis merkets budskap, mens et redaksjonelt uttrykk kan være eksperimentelt og stemningsfullt. Fastslå først hvilken følelse, handling eller situasjon bildet skal formidle. Gjør små endringer i blikk, gester og kroppsstilling; ikke kopier referanser bokstavelig hvis de strider mot oppdraget eller grensene dine. Ved arbeid med et produkt må du avklare plassering og retning, særlig hvis logoen eller emballasjen må være synlig. Ikke tilskriv produktet egenskaper som ikke finnes i det godkjente manuset.",
+      "Fotografer to versjoner av en fiktiv veskereklame: et rolig forretningsuttrykk og et dynamisk urbant uttrykk. Endre gest, blikk og veskens posisjon samtidig som vesken forblir synlig. Forklar budskapet i hver versjon.",
+      "Hvordan velges et følelsesmessig uttrykk til reklame?",
+      [
+        "Etter godkjent merkebudskap og bildets formål",
+        "Alltid etter den mest populære posituren på nettet",
+        "Bare etter fargen på studioveggene"
+      ],
+      0
+    ],
+    [
+      "Videoproduksjon, markeringer og kontinuitet",
+      "Video krever oppmerksomhet på bevegelsenes begynnelse og slutt, posisjon i forhold til kameraet, tempo og gjentakbarhet mellom opptak. En gulvmarkering hjelper deg med å komme tilbake til en bestemt posisjon, mens kontinuitet gjør at opptak kan klippes sammen uten merkbare hopp, for eksempel ved å løfte en veske med samme hånd og vende i samme retning. Lytt etter start- og stoppsignaler. Avklar om du skal se mot kameraet. Ikke kryss utstyrets bevegelsesveier eller flytt kabler.",
+      "Spill inn tre korte opptak: nærm deg en markering, løft en gjenstand med samme hånd, vend og stopp. Sammenlign tempo og bevegelsesrekkefølge. Gjenta et opptak hvis handlingene avviker betydelig.",
+      "Hvorfor er kontinuitet nødvendig?",
+      [
+        "For at modellen aldri skal bevege seg",
+        "For at materiale fra ulike opptak kan klippes sammen konsekvent",
+        "For at kameraet bare skal ta opp én gang"
+      ],
+      1
+    ],
+    [
+      "Samarbeid med andre modeller, gruppekomposisjon og samtykke",
+      "Ved gruppefotografering avtaler du avstand, blikkretninger, handlingsrekkefølge og hver deltakers posisjon. Ikke skjul en partner eller produktet som markedsføres uten krav fra iscenesettingen. Berøring, fysisk støtte, nære positurer og justering av klær må diskuteres på forhånd med alle deltakerne; samtykke kan trekkes tilbake. Tilby et alternativ uten kontakt hvis noen avslår. Ikke improviser løft, stunt eller potensielt farlige handlinger.",
+      "Utform sammen med en samtykkende partner eller på et diagram tre trygge gruppekomposisjoner: to personer side om side, tre figurer diagonalt og samspill med en gjenstand uten fysisk kontakt. Beskriv avstander og blikkretninger.",
+      "Hva bør du gjøre hvis en partner ikke samtykker til berøring?",
+      [
+        "Overtale personen etter at opptaket har startet",
+        "Betrakte regissørens godkjenning som personens samtykke",
+        "Respektere avslaget og avtale en alternativ plassering"
+      ],
+      2
+    ],
+    [
+      "Fotografering på location, utstyr og uventede situasjoner",
+      "Avklar før fotografering på location forventede forhold, transport, tilgang til toaletter, vann og ly, og hvem som har ansvar for sikkerheten. Ikke stå i kjørefelt, på ustabil dekor, tak eller glatte flater for et bilde uten egnede risikotiltak; farlig iscenesetting krever opplærte spesialister og tillatelse, og modellen kan avslå. Hold avstand til ubeskyttede kabler og varmt utstyr. Hvis været eller tilstanden din forverres, eller det oppstår fare, stopp arbeidet og informer koordinatoren. Stedet bør tilby privatliv ved omkledning.",
+      "Vurder en fiktiv utendørsfotografering i sterk vind. Noter risikoer, trygge alternativer, hvileområder og kriterier for å stoppe. Ikke gjenskap et farlig scenario i praksis.",
+      "Hva bør du gjøre når du oppdager en fare på arbeidsstedet?",
+      [
+        "Stoppe, informere ansvarlig person og velge et trygt alternativ",
+        "Fortsette av hensyn til tidsplanen",
+        "Flytte ukjent utstyr selv"
+      ],
+      0
+    ],
+    [
+      "Prosjektavslutning, valg av materiale og profesjonell tilbakemelding",
+      "Bekreft etter fotograferingen at alle avtalte bilder er tatt, lever tilbake klær og rekvisitter til ansvarlig person, kontroller eiendelene dine og bekreft betalingsvilkårene. Avtal når og i hvilken form du kan få materialet, om bruk i portefølje er tillatt, og hvem som skal krediteres ved publisering. Ikke publiser uredigert eller konfidensielt materiale uten tillatelse. Tilbakemelding bør gjelde gjennomføringen av oppdraget, bevegelsenes gjentakbarhet, kommunikasjon og sikkerhet. Noter tilbakemeldingen og én konkret ferdighet til neste økt.",
+      "Organiser en liten øvingsfotografering av ett plagg: brief, tidsplan, fire fotografier og et kort videoopptak. Fyll deretter ut en sjekkliste for tilbakelevering, publiseringsrettigheter og tre kriterier for profesjonell egenvurdering. Innhent samtykke på forhånd dersom andre deltar.",
+      "Hva bør du avklare før du publiserer bilder i en portefølje?",
+      [
+        "Bare antallet likerklikk",
+        "Tillatt bruk av materialet og avtalte publiseringsvilkår",
+        "Bare filnavnet"
+      ],
+      1
+    ]
+  ],
+  "portfolioLessons": [
+    [
+      "Profesjonell portefølje: formål og struktur",
+      "En portefølje viser hvilke oppgaver modellen kan utføre, og er ikke bare en samling tiltalende fotografier. Velg et aktuelt portrett, et helkroppsbilde, flere ulike uttrykk og positurer, bilder av plagg og eksempler på den typen arbeid du ønsker å gjøre. Nybegynnere trenger bare et lite utvalg av høy kvalitet; nøyaktig antall avhenger av byråets og kundens krav. Fjern utdaterte, gjentakende og overdrevent retusjerte bilder. Bruk bare materiale du har tillatelse til å publisere.",
+      "Planlegg en portefølje med åtte bilder ved hjelp av egne godkjente fotografier eller en liste over fremtidige bilder. Skriv ned hvilken ferdighet hvert bilde viser. Finn to formater som mangler og som kan fotograferes uten dyrt utstyr.",
+      "Hvilke kriterier bør styre utvalget til porteføljen?",
+      [
+        "Aktualitet, kvalitet og ferdigheten som vises",
+        "Bare antallet fotografier",
+        "Bare kostnaden ved fotograferingen"
+      ],
+      0
+    ],
+    [
+      "Digitals: naturlige modellbilder",
+      "Digitals, også kalt polaroids i modellbransjen, viser dagens utseende uten omfattende redigering eller avansert iscenesetting. Ofte etterspørres et portrett forfra, profil, trekvartsvinkel og helkroppsbilde mot nøytral bakgrunn. Fotografer i jevnt lys, med komfortable klær som oppfyller avtalte krav, uten filtre som endrer ansiktstrekk eller proporsjoner. Bekreft de nøyaktige formatene med mottakeren. Ikke send intime fotografier eller materiale som overskrider grensene dine; mindreårige trenger særskilte beskyttelsestiltak og medvirkning fra foresatte.",
+      "Lag et trygt sett med fire digitals i vanlige, ugjennomsiktige klær mot en ensfarget vegg. Bruk en stabil kamerastøtte og konsekvent belysning. Kontroller skarphet, aktualitet og fravær av filtre som endrer utseendet.",
+      "Hva er hovedformålet med digitals?",
+      [
+        "Å lage et sterkt endret, retusjert bilde",
+        "Å vise dagens utseende og grunnleggende vinkler",
+        "Å vise klespriser"
+      ],
+      1
+    ],
+    [
+      "Comp card og kort profesjonell profil",
+      "Et comp card er et kompakt presentasjonskort for en modell, vanligvis med navn, flere bilder og informasjon som trengs for arbeidet. Avhengig av bransjeområde kan det inneholde høyde, klesmål, skostørrelse, arbeidssted og profesjonelle kontaktopplysninger. Gi oppdaterte opplysninger uten bevisst forvrengning. Ikke publiser hjemmeadresse, dokumentnummer eller unødvendige personopplysninger. Bruk en profesjonell kontakt eller kontaktopplysningene til en verifisert representant på et offentlig kort. Formatkravene varierer.",
+      "Skisser et kort på papir: navn eller profesjonelt navn, plass til fire bilder, fiktive mål og en profesjonell kontakt. Bruk oppdiktede kontaktopplysninger i øvelsen. Bestem hva kunden trenger å vite, og hva som bør forbli privat.",
+      "Hva bør ikke inkluderes på et offentlig comp card?",
+      [
+        "Profesjonelt navn",
+        "En godkjent profesjonell kontakt",
+        "Hjemmeadresse og nummer på identitetsdokument"
+      ],
+      2
+    ],
+    [
+      "Modellpresentasjon og self-tapes",
+      "En self-tape er en video du spiller inn selv etter castinginstruksjonene. Les først kravene til varighet, bildeutsnitt, vinkler, tekst og innsendingsmåte. Forbered et stille rom, stabilt kamera, tilstrekkelig lys og nøytral bakgrunn. Presenter deg tydelig uten overdrevne effekter eller uoppfordret informasjon. Hvis det kreves gange eller en handling, frigjør plassen og spill inn flere trygge opptak. Kontroller lyd, bildeutsnitt og filnavn.",
+      "Spill inn en øvingsvideo på 30–45 sekunder: presentasjon, kort beskrivelse av ferdigheter og en rolig helkroppsvending dersom bildeutsnittet tillater det. Gjennomgå opptaket med hensyn til tydelig tale og kamerastabilitet. Ikke publiser det unødvendig.",
+      "Hva bør du kontrollere før du sender inn en self-tape?",
+      [
+        "At instruksjonene er fulgt, og at lyd- og bildekvaliteten er god",
+        "Antallet visuelle effekter",
+        "At konfidensielle dokumenter er synlige i bildet"
+      ],
+      0
+    ],
+    [
+      "Finne og undersøke modellbyråer",
+      "Fastslå byråets spesialisering: catwalk, kommersiell reklame, katalog, skuespill eller andre prosjekter. Undersøk det offisielle nettstedet, ekte kontaktopplysninger, selskapsinformasjon, representerte modeller og gjennomførte prosjekter. Verifiser meldinger gjennom offisielle kanaler, særlig invitasjoner mottatt på sosiale medier. Ikke stol bare på antall følgere, løfter om berømmelse eller fotografier av andres arbeid. Samarbeidsvilkår og provisjoner bør være tydelige før signering; krav og regler varierer fra land til land.",
+      "Lag en undersøkelsestabell for tre fiktive byråer: spesialisering, offisiell kontakt, verifiserbare prosjekter, kontraktsvilkår, åpenhet om betaling og sikkerhet ved casting. Finn informasjon som trenger uavhengig bekreftelse.",
+      "Hva er den beste måten å verifisere en invitasjon fra et byrå på?",
+      [
+        "Stole på alle kontoer med en tiltalende logo",
+        "Verifisere identitet og vilkår gjennom uavhengige offisielle kontakter",
+        "Umiddelbart sende dokumenter til en ukjent person"
+      ],
+      1
+    ],
+    [
+      "Castingsøknader og profesjonell korrespondanse",
+      "Kontroller før du søker prosjektbeskrivelse, dato, sted, nødvendige ferdigheter, betalingsvilkår og tiltenkt bildebruk. Send bare etterspurt materiale gjennom en offisiell kanal, legg ved oppdatert portefølje og presenter deg kort. Ikke påstå at du har erfaring du mangler. Still konkrete spørsmål hvis vilkårene er uklare. Ikke gi passopplysninger, bankkoder eller andre sensitive opplysninger til ukjente mottakere; opplysninger som faktisk kreves for en kontrakt, bør leveres gjennom en verifisert sikker kanal.",
+      "Skriv en øvingssøknad til casting for en kleskatalog: emne, presentasjon, tilgjengelighet, lenke til en godkjent portefølje og to spørsmål om vilkårene. Kontroller at den er kortfattet og ikke inneholder unødvendige personopplysninger.",
+      "Hva gjør en søknad profesjonell?",
+      [
+        "En lang liste med ubekreftede prestasjoner",
+        "Å sende alle personlige dokumenter umiddelbart",
+        "Å oppfylle kravene, levere oppdatert materiale og kommunisere tydelig"
+      ],
+      2
+    ],
+    [
+      "Forberedelse til fysisk og digital casting",
+      "Bekreft tidspunkt, adresse eller møtelenke, ansvarlig persons navn og kleskrav. Velg ved fysisk casting et komfortabelt antrekk som ved behov gjør det mulig å vurdere plaggets passform og bevegelse; ta bare med avtalte ting. Kontroller ved digital casting internettilgang, lyd, lys og en alternativ kontaktmåte. Planlegg en trygg reiserute og informer en betrodd person om et ukjent møtested. Mindreårige deltar i samsvar med gjeldende regler og med følge av foresatte. Det er akseptabelt å avslå en utrygg oppgave.",
+      "Lag to sjekklister: én for fysisk casting og én for videomøte. Ta med verifisering av arrangøren, reise eller tekniske forberedelser, klær, dokumenter bare når de beviselig er nødvendige, kontaktopplysninger og hva du gjør ved forsinkelser.",
+      "Hva må bekreftes før en fysisk casting?",
+      [
+        "Arrangør, sted, tidspunkt og vilkår for deltakelse",
+        "Bare fargen på veggene",
+        "Bare antallet søkere"
+      ],
+      0
+    ],
+    [
+      "Selvpresentasjon og gjennomføring av en castingoppgave",
+      "Hils på teamet, presenter deg og lytt nøye til oppdraget. Svar konkret på spørsmål om ferdigheter, tilgjengelighet og erfaring; be om avklaring hvis instruksjonene er uklare. Vis gange, positurer eller en kort handling i avtalt format uten farlige stunt eller å skjule begrensninger som er relevante for sikkerheten. Ta imot korrigeringer rolig. En casting vurderer egnethet for et bestemt prosjekt, så et avslag er ikke en universell vurdering av utseendet eller det profesjonelle potensialet ditt.",
+      "Gjennomfør en fem minutters øvingscasting med en betrodd partner eller et kamera: presentasjon, to positurer, gange og svar om tilgjengelighet. Be om eller noter tilbakemelding om tydelig tale, gjennomføring av oppgaven og ro.",
+      "Hva bør du gjøre hvis en castinginstruksjon er uklar?",
+      [
+        "Late som om alt er klart",
+        "Be høflig om avklaring og deretter utføre den avtalte oppgaven",
+        "Godta enhver handling for å bli valgt"
+      ],
+      1
+    ],
+    [
+      "Risikable tilbud, betalinger og personlig sikkerhet",
+      "Vær forsiktig med garantier om berømmelse eller arbeid mot umiddelbar betaling, press om å signere uleste kontrakter, krav om hemmelighold overfor nærstående, forespørsler om intimt materiale og invitasjoner til et uverifisert privat sted. Enkelttjenester som fotografering eller opplæring kan koste penger, men kostnad, frivillighet, leverandør og vilkår bør være tydelige; en avgift alene beviser verken legitimitet eller svindel. Kontroller kontrakter og uavhengige kontaktopplysninger, ikke betal under press og ikke del verifiseringskoder. Forlat stedet og søk hjelp hvis du blir truet. Beskyttelsestiltakene for mindreårige er særlig strenge.",
+      "Gjennomgå tre fiktive meldinger: løfte om kontrakt etter en hastende overføring, invitasjon med verifiserbar offentlig adresse og forespørsel om et hemmelig møte. Finn faresignaler og skriv et trygt svar der du ber om verifiserbare opplysninger eller avslår.",
+      "Hva bør du gjøre hvis det kreves umiddelbar overføring mot garantert arbeid?",
+      [
+        "Overføre pengene for ikke å gå glipp av muligheten",
+        "Sende passordet til bankappen",
+        "Ikke betale under press; verifisere organisasjonen og vilkårene"
+      ],
+      2
+    ],
+    [
+      "Utviklingsstrategi, castingresultater og oppdatering av porteføljen",
+      "Før en arbeidslogg: søknadsdato, prosjekt, krav, svar, avtalte vilkår og neste trinn. Oppbevar informasjon sikkert og slett unødvendige kopier av sensitivt materiale. Etter et avslag kan du når det passer be høflig om konkret tilbakemelding, men ikke krev forklaringer eller gjentatte svar. Oppdater digitals og arbeidsinformasjon etter vesentlige endringer; legg til nye fotografier når de utvider ferdighetene som vises. Planlegg utvikling gjennom regelmessig øving, varierte oppdrag og trygge forhold, ikke ekstreme kroppslige endringer.",
+      "Lag en fireukers utviklingsplan: oppdater fotografier, øv på en self-tape, forbered et comp card og send flere målrettede søknader til verifiserte mottakere. Sett målbare kvalitetskriterier som ikke er knyttet til vekt eller garantert arbeid.",
+      "Hvordan bør utviklingen til en nybegynnermodell vurderes?",
+      [
+        "Etter ferdighetenes kvalitet, oppdatert materiale og gjennomføring av en realistisk plan",
+        "Etter om alle kontrakter oppnås",
+        "Etter daglige endringer i kroppsmål"
+      ],
+      0
+    ]
+  ],
+  "etiquetteLessons": [
+    [
+      "Profesjonell etikette og modellens rolle",
+      "Profesjonell etikette innebærer forutsigbar, respektfull og ansvarlig atferd som hjelper teamet med å utføre avtalt arbeid. En modell representerer ikke bare seg selv, men også kundens kreative konsept innenfor kontraktens rammer. Hils på kolleger, finn ut hvem som har ansvaret, følg avtalte regler på stedet og respekter alles arbeid uavhengig av stilling. Høflighet betyr ikke ubetinget lydighet: modellen kan avslå utrygge, nedverdigende eller uavtalte oppgaver. Det er bedre å erkjenne en feil og foreslå en konkret rettelse enn å skjule den.",
+      "Skriv fem regler for profesjonell opptreden på din første arbeidsdag. Øv i rollespill på å møte koordinatoren, avklare en oppgave og rolig melde fra om en egen feil.",
+      "Hva er grunnlaget for profesjonell etikette?",
+      [
+        "Ansvar, respekt og overholdelse av avtalte vilkår",
+        "Ubetinget lydighet overfor alle krav",
+        "Å vise at man er bedre enn kollegene"
+      ],
+      0
+    ],
+    [
+      "Kommunikasjon, hilsener og presentasjoner",
+      "Snakk tydelig, bruk en tone som passer situasjonen, og respekter personens foretrukne tiltaleform. Når du møter noen, presenter deg selv og om nødvendig rollen din. Ikke avbryt andre eller gjør narr av deres aksent eller feil. Unngå overdreven fortrolighet og uoppfordrede kommentarer om utseende. Håndtrykk, kyss på kinnet og andre fysiske hilsener avhenger av kultur og personlig samtykke; en nøytral muntlig hilsen er passende når preferansene er ukjente. Ved kommunikasjon på et ukjent språk kan du be om gjentakelse eller oversettelse.",
+      "Spill inn tre presentasjoner: til en kunde, til et nytt produksjonsteam og ved et internasjonalt arrangement. Kontroller tydelighet, lengde og respektfull tone.",
+      "Hvordan bør du hilse på noen hvis du ikke kjenner preferansene deres?",
+      [
+        "Klemme personen umiddelbart",
+        "Begynne med en nøytral, høflig hilsen",
+        "Kreve at personen følger dine egne skikker"
+      ],
+      1
+    ],
+    [
+      "Forretningskorrespondanse og bekreftelse av avtaler",
+      "Skriv meldinger med tydelig emne, kort bakgrunn og en konkret forespørsel. Bekreft dato, tidssone ved fjernarbeid, adresse, koordinatorens kontaktopplysninger, avtalte oppgaver og tilgjengelighet. Dokumenter vesentlige endringer skriftlig gjennom avtalt kanal. Ikke send gjentatte meldinger hvert minutt; bruk angitt kontaktmåte i hastesaker. Ikke del kollegers private kontaktopplysninger eller konfidensiell prosjektinformasjon. Hvis du ikke kan ta imot en invitasjon, avslå høflig uten å finne på unnskyldninger.",
+      "Skriv tre korte meldinger: bekreftelse av deltakelse, avklaring av et uklart krav og melding om forsinkelse. Ta med nødvendige detaljer uten å røpe private opplysninger.",
+      "Hvordan bør vesentlige endringer i vilkårene dokumenteres?",
+      [
+        "Bare gjennom rykter fra kolleger",
+        "De bør ikke dokumenteres i det hele tatt",
+        "Skriftlig gjennom avtalt arbeidskanal"
+      ],
+      2
+    ],
+    [
+      "Punktlighet og planlegging av arbeidstid",
+      "Punktlighet betyr å være klar til avtalt tid, ikke bare å ha kommet til bygningen. Bekreft når du skal være til stede og hvor mye tid som er satt av til prøving eller forberedelser. Beregn ekstra reisetid og meld fra tidlig om forsinkelser. Ikke påta deg to uforenlige prosjekter; ta hensyn til reise, antrekksbytter og hvile. Ved endringer i tidsplanen må nye vilkår, varighet og mulighet for pauser avklares. Respekt for teamets tidsplan fjerner ikke behovet for trygg hvile og måltider.",
+      "Lag en tidsplan for to fiktive prosjekter samme dag, med tid til reise og forberedelse. Finn en konflikt i tidsplanen og skriv en passende melding for å avtale en justert plan.",
+      "Hva bør du gjøre hvis du regner med å bli forsinket?",
+      [
+        "Informere ansvarlig person så tidlig som mulig og gi et realistisk tidsanslag",
+        "Ikke svare før du kommer frem",
+        "Skylde på kolleger uten å forklare omstendighetene"
+      ],
+      0
+    ],
+    [
+      "Kommunikasjon med kunder, designere og fotografer",
+      "Fastslå først personens rolle og det avtalte formålet med arbeidet. Kunden definerer ønsket resultat, designeren og stylisten bestemmer hvordan plagget presenteres, og fotografen eller regissøren leder iscenesettingen innenfor prosjektet. Ved motstridende instruksjoner ber du ansvarlig person samordne en løsning. Gi saklige tilbakemeldinger: for eksempel at falden begrenser skrittlengden eller at en bestemt vinkel skjuler plagget. Ikke lov resultater på vegne av andre fagpersoner. Kommuniser respektfullt og behold retten til å avklare oppgavens grenser og avslå uavtalte handlinger.",
+      "Spill ut en situasjon der designeren ber om lange skritt og fotografen ber om en statisk positur. Formuler et avklarende spørsmål til koordinatoren og foreslå å gjennomføre oppgavene etter hverandre.",
+      "Hvordan bør motstridende instrukser fra fagpersoner håndteres?",
+      [
+        "Følge instruksen til den mest berømte personen",
+        "Be dem bli enige om en samordnet løsning",
+        "Ignorere begge oppgavene"
+      ],
+      1
+    ],
+    [
+      "Konstruktiv tilbakemelding og konflikthåndtering",
+      "Skill observerbare handlinger fra vurderinger av personen. Å si at neste opptak trenger et langsommere stopp er mer nyttig enn fornærmelser. Lytt til tilbakemeldinger, avklar ønsket resultat og gjenta oppgaven ved behov. Ved uenighet beskriver du det konkrete problemet, konsekvensene og en mulig løsning. Ikke svar med trusler eller offentlig ydmykelse. Ved trakassering, trusler eller diskriminering går sikkerhet foran forsoning: avbryt kontakten, kontakt ansvarlig person eller ekstern støtte og ta vare på relevant informasjon dersom det er trygt.",
+      "Omformuler tre harde utsagn til konkrete tilbakemeldinger om gjennomføringen av oppgaven. Forbered et rolig svar på konstruktiv kritikk og en egen formulering for å stoppe uakseptabel atferd.",
+      "Hvordan ser konstruktiv tilbakemelding ut?",
+      [
+        "En fornærmelse om noens utseende",
+        "En trussel om å miste arbeid fordi man stiller spørsmål",
+        "En konkret observasjon av en handling og et tydelig forbedringskriterium"
+      ],
+      2
+    ],
+    [
+      "Sosiale arrangementer, presentasjoner og nettverksbygging",
+      "Kontroller før arrangementet format, kleskode, adgangsregler og fotograferingsregler. Presenter deg når du møter noen, og vis interesse for deres profesjonelle arbeid uten å gjøre hver samtale til en vedvarende forespørsel om jobb. Ikke monopoliser gjestenes oppmerksomhet; avslutt samtaler høflig. Utveksling av kontaktopplysninger skal være frivillig. Ved presentasjoner respekterer du programmet, talerne og fotograferingsreglene. Å drikke alkohol er ingen profesjonell plikt; du kan avslå uten forklaring. Ikke spre sladder eller privat informasjon.",
+      "Forbered en kort presentasjon til en motepresentasjon, to nøytrale faglige spørsmål og en høflig måte å avslutte samtalen på. Øv på å utveksle kontaktopplysninger med samtykke.",
+      "Hvordan bør profesjonelle kontaktopplysninger utveksles?",
+      [
+        "Spørre om utveksling av kontaktopplysninger passer, og respektere et avslag",
+        "Fotografere noens telefon uten tillatelse",
+        "Kreve det private nummeret til alle gjester"
+      ],
+      0
+    ],
+    [
+      "Interkulturell kommunikasjon og inkludering",
+      "Tiltaleformer, personlig avstand, gester, klær og gjestfrihet kan variere mellom land, fellesskap og individer. Ikke anta en persons preferanser ut fra opprinnelse, religion eller utseende. Lær reglene på det aktuelle stedet, avklar uttalen av navn og bruk respektfull tiltale. Ved språkbarrierer bør du snakke tydelig, kontrollere forståelsen og bruke tolk ved behov. Ta hensyn til tilgjengelighet og kollegers avtalte behov uten å gjøre offentlige antakelser om helsen deres.",
+      "Vurder en fiktiv internasjonal fotografering der deltakerne snakker ulike språk og foretrekker ulike hilsener. Foreslå en nøytral innledning, en metode for oversettelse av instruksjoner og en måte å bekrefte forståelsen på.",
+      "Hvordan kan du finne ut hvilken tiltaleform en person foretrekker?",
+      [
+        "Gjette ut fra nasjonalitet",
+        "Spørre personen selv på en høflig måte",
+        "Bruke et nedsettende kallenavn"
+      ],
+      1
+    ],
+    [
+      "Sosiale medier, konfidensialitet og omdømme",
+      "Skill privat og profesjonelt innhold så langt det er praktisk og trygt. Før publisering av backstagebilder, kolleksjonsmateriale, kollegers ansikter eller kommersielle produkter kontrollerer du tillatelser og mulige tidsbegrensninger. Krediter medvirkende etter avtalte vilkår. Ikke publiser arbeidsdokumenter, kontaktopplysninger eller plasseringen av et privat lokale uten tillatelse. Ikke kjøp falske anmeldelser eller påstå samarbeid som aldri har funnet sted. Rett feilaktige innlegg og informer berørte deltakere ved behov; sletting av et innlegg garanterer ikke at alle kopier forsvinner.",
+      "Skriv tre øvingsinnlegg: en godkjent prosjektkunngjøring, en takk til teamet og en porteføljeoppdatering. Finn for hvert innlegg ut hvem som må gi tillatelse, hvilke opplysninger som skal utelates og når publisering er tillatt.",
+      "Hva bør du gjøre før du publiserer konfidensielle backstagebilder?",
+      [
+        "Publisere dem før konkurrentene",
+        "Skjule fotografens navn og publisere dem",
+        "Kontrollere tillatelser, tidspunkt og prosjektbegrensninger"
+      ],
+      2
+    ],
+    [
+      "Avsluttende øvelse: en profesjonell arbeidsdag",
+      "Et profesjonelt omdømme bygges gjennom konsekvente forberedelser, tydelig kommunikasjon, gjennomføring av avtalte oppgaver, respekt for grenser, omsorg for materialer og en passende prosjektavslutning. Før arbeidsdagen kontrollerer du brief, tidsplan, kontakter og at utstyret er komplett; på arbeidsstedet avklarer du endringer og følger sikkerhetsreglene; etterpå leverer du tilbake rekvisitter, bekrefter betalingsvilkår og kontrollerer publiseringstillatelser. Ikke lov garanterte resultater av casting eller reklamekampanjer. Vurder arbeidet etter observerbare ferdigheter fremfor popularitet eller utseende.",
+      "Simuler en full arbeidsdag: bekreft bestillingen, presenter deg, motta oppgaven, avtal en endring, motta tilbakemelding og avslutt prosjektet. Lag en sjekkliste med ti handlinger og vurder tydelighet i kommunikasjonen, pålitelighet og respekt for grenser.",
+      "Hva kjennetegner et varig profesjonelt omdømme?",
+      [
+        "Pålitelig oppfyllelse av avtaler, respekt og ansvarlig kommunikasjon",
+        "Antall følgere uavhengig av atferd",
+        "Vilje til å godta ethvert krav"
+      ],
+      0
+    ]
+  ],
+  "safetyLessons": [
+    [
+      "Verifisering av kunder og sikkerhet før arbeidet",
+      "Fastslå før du godtar et prosjekt hvem kunden, mellomleddet og ansvarlig person på stedet er. Verifiser kontaktopplysninger gjennom en uavhengig offisiell kanal og bekreft adresse, arbeidets art, betaling, teammedlemmer og omkledningsforhold. Ikke stol på løfter om en garantert karriere eller en tiltalende konto. Ved et ukjent møtested planlegger du transport, mulighet til å forlate stedet på egen hånd og kontakt med en betrodd person. Ikke send passord, bankkoder eller dokumenter til en uverifisert mottaker. Hvis arrangøren nekter å forklare vesentlige vilkår, er det rimelig å avslå tilbudet.",
+      "Gjennomgå en fiktiv invitasjon til fotografering fra en ukjent konto. Noter seks kontroller, spørsmål til arrangøren og vilkår som ville fått deg til å avslå møtet.",
+      "Hva bør du gjøre før du godtar et tilbud fra en ukjent kunde?",
+      [
+        "Verifisere organisasjonen, kontaktene og arbeidsvilkårene uavhengig",
+        "Overføre penger for å vise engasjement",
+        "Sende alle dokumenter før vilkårene er avklart"
+      ],
+      0
+    ],
+    [
+      "Modellkontrakten: parter, omfang og forpliktelser",
+      "En kontrakt bør tydeliggjøre hvem som inngår avtalen, hvilke tjenester og resultater som forventes, når og hvor arbeidet foregår, partenes plikter, betaling og oppsigelsesvilkår. Skill en byråavtale fra en kontrakt for et bestemt prosjekt; modellens rettslige status og dokumentasjonskrav avhenger av landet og det faktiske forholdet. Les alle vedlegg, ikke signer tomme felt og ikke godta uklare bestemmelser under press. Be om en kopi av den endelige teksten og tid til å gjennomgå den. Rådfør deg med en uavhengig lokal jurist ved vesentlige forpliktelser eller uklare kontrakter. Leksjonen lærer deg å lese kontrakter og erstatter ikke juridisk rådgivning.",
+      "Finn åtte elementer i en fiktiv kontrakt: parter, omfang, sted, datoer, betaling, bildebruksrettigheter, avbestilling og tvisteløsning. Identifiser manglende opplysninger og forbered spørsmål.",
+      "Hva bør du gjøre hvis kontraktsvilkårene er uklare?",
+      [
+        "Signere uten å lese vedleggene",
+        "Be om avklaring og tid til gjennomgang før signering",
+        "Bare stole på muntlige løfter"
+      ],
+      1
+    ],
+    [
+      "Honorarer, provisjoner og arbeidsutgifter",
+      "Avklar beløp, valuta, betalingsenhet (time, skift eller prosjekt), betalingsdato og -måte, overtidsvilkår, reise og andre avtalte utgifter. Byråets provisjon skal være åpen: prosent, beregningsgrunnlag og hvem som trekker den. Finn ut hvilke skatter og obligatoriske avgifter som kan gjelde; reglene varierer med jurisdiksjon og arbeidstakerstatus. Skill honoraret for fotograferingen fra eventuelt eget honorar for bruk av materialet. Ikke betrakt lovet beløp som nettoinntekt før fradragene er avklart. Krav om umiddelbar forskuddsbetaling for garantert arbeid er en alvorlig grunn til å verifisere tilbudet uavhengig.",
+      "Regn ut et øvingseksempel: honorar på 500 enheter, provisjon på 20 % av hele beløpet og avtalte utgifter på 30 som ikke refunderes. Beløpet før skatt og andre fradrag blir 370. Finn hvilke tilleggsopplysninger du trenger for å fastslå sluttbeløpet.",
+      "Hvilken informasjon trengs for å vurdere godtgjørelsen?",
+      [
+        "Bare det annonserte beløpet",
+        "Byråets antall følgere",
+        "Sats, provisjon, utgifter, betalingsdatoer og gjeldende fradrag"
+      ],
+      2
+    ],
+    [
+      "Bruksrettigheter til fotografi, video og modellens avbildning",
+      "Opphavsretten til et fotografi og tillatelse til å bruke en modells avbildning er separate spørsmål. Eierskapet til bildet bestemmes av gjeldende lov og avtaler, mens modellens samtykke til bruk av avbildningen kan dokumenteres separat. Ikke anta at deltakelse i fotografering automatisk gir rett til å publisere andres fotografier i egen portefølje eller gir kunden ubegrenset bruk av ansiktet ditt. Avklar tillatt bruk, medier, geografiske områder, tidsperiode, kommersielt formål, bildeendringer og publiseringstillatelser. Innhent uavhengig juridisk rådgivning ved omstridte eller uklare bestemmelser.",
+      "Forbered en øvingstabell for et reklamefotografi: nettsted, sosiale medier, trykt reklame, utendørsreklame og porteføljebruk. Finn hvilke tillatelser og begrensninger som må kontrolleres for hver bruk.",
+      "Gir deltakelse i en fotografering automatisk opphavsrett til fotografiet?",
+      [
+        "Nei; eierskap og tillatt bruk må fastslås separat",
+        "Ja, ved alle fotograferinger",
+        "Ja, hvis modellen er midt i bildet"
+      ],
+      0
+    ],
+    [
+      "Lisenser, eksklusivitet og digitale kopier",
+      "En lisens definerer tillatt bruk av materialet, mens eksklusivitet kan begrense arbeid med konkurrenter. Kontroller produktkategorier, varighet, geografisk område, unntak og godtgjørelse for begrensninger. Diskuter retusjering, digitale kopier, syntetiske bilder, stemmekloning, trening av KI-systemer med materialet og filoverføring til tredjeparter separat. Ikke betrakt tillatelse til vanlig reklamefotografering som automatisk samtykke til disse bruksformene. Be om klare vilkår for nye formål, lagring og mulighet til å avslutte fremtidig bruk; rettslige konsekvenser avhenger av avtalen og gjeldende lov.",
+      "Sammenlign to fiktive tilbud: en begrenset reklamekampanje på tre måneder og tillatelse til tidsubegrenset bruk av en digital avbildning. Noter forskjeller i risiko og spørsmål om geografisk område, formål, overføring, godtgjørelse og avslutning.",
+      "Hva bør avklares før du samtykker til å lage en digital kopi?",
+      [
+        "Bare skjermoppløsningen",
+        "Formål, varighet, tillatt bruk, overføring og godtgjørelse",
+        "Bare fargen på klærne i originalfotografiet"
+      ],
+      1
+    ],
+    [
+      "Avbestilling, ombooking og dokumentasjon av utført arbeid",
+      "Avtal på forhånd konsekvensene av avbestilling og ombooking: varslingsfrister, eventuell godtgjørelse, refusjon, reserverte datoer og prosedyre for endring av tidsplanen. Ikke anta at samme godtgjørelsesordning gjelder i alle land eller kontrakter. Før oversikt over faktisk arbeidstid, avtalte endringer og utgifter, og oppbevar dokumentasjon sikkert. Ved uenighet om betaling sender du en rolig skriftlig forespørsel med henvisning til avtalte vilkår. Ikke signer en bekreftelse på mottak av penger du ikke har fått. Undersøk lovlige lokale muligheter for tvisteløsning hvis uenigheten vedvarer.",
+      "Vurder et scenario der kunden utsetter fotograferingen etter at du har kjøpt en billett. Noter dokumentene og avklarende spørsmål, og skriv en kort nøytral melding om ombooking og refusjon.",
+      "Hva bidrar til å dokumentere utført arbeid og avtalte endringer?",
+      [
+        "Bare muntlige rykter",
+        "Å slette all korrespondanse",
+        "Avtaler, arbeidstidsregistrering og relevant prosjektdokumentasjon"
+      ],
+      2
+    ],
+    [
+      "Samtykke, personlige grenser og uakseptabel opptreden",
+      "Avtal før arbeidet starter klær, positurer, fysisk kontakt, omkledningsforhold og bildeinnhold. Samtykke til én handling innebærer ikke samtykke til en annen; diskuter endringer på forhånd. Ved uønsket berøring, trusler, tvang eller trakassering avbryter du kontakten og kommer deg i sikkerhet hvis mulig. Kontakt koordinatoren, en betrodd person eller kompetente lokale tjenester; bruk lokalt nødnummer ved umiddelbar fare. Ikke krev at den utsatte personen konfronterer gjerningspersonen alene. Konsekvenser av å avslutte arbeidet og rettigheter til allerede produsert materiale må vurderes separat etter gjeldende regler.",
+      "Forbered tre formuleringer til arbeidssituasjoner: avklare grenser, avslå en uavtalt positur og be om at uønsket berøring stopper. Beskriv en trygg plan for å forlate stedet uten å spille ut en fysisk konfrontasjon.",
+      "Hva bør du gjøre hvis noen prøver å tvinge en modell til en uavtalt handling?",
+      [
+        "Avbryte kontakten, komme i sikkerhet og søke hjelp",
+        "Holde ut for å bevare kontrakten",
+        "Anta at samtykke automatisk er gitt"
+      ],
+      0
+    ],
+    [
+      "Beskyttelse av mindreårige modeller",
+      "Mindreåriges deltakelse krever særskilt beskyttelse. Aldersgrenser, tillatelser, tillatt arbeidstid, ledsagelse, pauser og andre forpliktelser avhenger av landets lovgivning. Arrangøren og foresatte bør på forhånd verifisere prosjektets lovlighet og sikkerhet og sørge for at barnet forstår vilkårene. Ikke send intimt materiale, godta hemmelige møter uten en betrodd voksen eller skjul arrangørens krav for vedkommende. En deltaker kan melde fra om ubehag og få hjelp; en voksens samtykke gjør ikke farlige eller utnyttende handlinger akseptable.",
+      "Lag en øvingssjekkliste for foresatte: verifisering av kunden, lokale lovkrav, prosjektinnhold, ledsagelse, private omkledningsforhold, hvile, kommunikasjon og publiseringstillatelser.",
+      "Hva kreves når man organiserer arbeid for en mindreårig modell?",
+      [
+        "Et hemmelig møte uten ledsagelse",
+        "Kontroll av lokale krav og forsterkede beskyttelsestiltak med medvirkning fra foresatte",
+        "Å gi avkall på pauser av hensyn til tidsplanen"
+      ],
+      1
+    ],
+    [
+      "Svindel, personopplysninger og digital sikkerhet",
+      "Et svindeltilbud kan utgi seg for å komme fra et ekte byrå, love kontrakt mot en hastende betaling, be om verifiseringskoder eller lede deg til en falsk nettside. Verifiser nettadresser og avsenderadresser uavhengig av oppgitte lenker; aktiver flerfaktorautentisering for arbeidskontoer og bruk unike passord. Gi bare nødvendige opplysninger gjennom verifiserte kanaler og ikke legg dokumenter i en offentlig portefølje. Ved mistanke om svindel stopper du pengeoverføringer, kontakter banken eller plattformen gjennom offisielle kontaktkanaler og melder eventuelt saken til kompetent myndighet. Ta vare på relevante meldinger hvis det er trygt.",
+      "Analyser en fiktiv e-post som lover kontrakt etter betaling og ber om en SMS-kode. Finn faresignaler, noter uavhengige verifiseringstrinn og forklar hva du gjør hvis betalingen allerede er sendt. Ikke følg mistenkelige lenker.",
+      "Hva bør du gjøre hvis en ukjent rekrutterer ber om en kode fra en bank-SMS?",
+      [
+        "Gi koden etter å ha fått løfte om arbeid",
+        "Publisere koden i en offentlig gruppe",
+        "Ikke gi koden; verifisere tilbudet gjennom en offisiell kanal"
+      ],
+      2
+    ],
+    [
+      "Avsluttende kontraktsgjennomgang og plan for beskyttelse av profesjonelle interesser",
+      "Før du godtar et prosjekt, verifiser partenes identitet, arbeidsbeskrivelse, grenser, sted, tidsplan, betaling, utgifter, materialrettigheter, eksklusivitet, avbestilling og tvisteløsning. Vurder risiko for helse, privatliv og digital avbildning separat. Fastslå hvilke vilkår som reguleres av lokal lov og hvilke partene avtaler; ikke trekk universelle konklusjoner uten kontroll. Be om skriftlig avtale dersom vilkårene endres vesentlig. Ved umiddelbar fare går sikkerhet foran forhandling. Oppbevar dokumenter og støttekontakter, og søk kvalifisert faglig hjelp ved vesentlige juridiske spørsmål.",
+      "Gjennomgå en fiktiv kontrakt for reklamefotografering: én arbeidsdag, fast honorar, ingen angitt periode for bildebruk og eksklusivitet uten definerte konkurrenter. Finn mangler, forbered seks spørsmål og avgjør hvilke vilkår som må avklares før signering.",
+      "Hva er den mest profesjonelle fremgangsmåten før signering?",
+      [
+        "Kontrollere vesentlige vilkår, risikoer og gjeldende regler og avklare mangler",
+        "Godta alt for å få ditt første prosjekt",
+        "Bare vurdere lovet beløp"
+      ],
+      0
+    ]
+  ],
+  "showLessons": [
+    [
+      "Formater for motevisninger og modellens ansvar",
+      "En kolleksjon kan presenteres som en tradisjonell catwalkvisning, en presentasjon med stillestående modeller, en visning med koreograferte bevegelser eller en digital sending. Under en moteuke kan ett team arbeide med flere visninger, men hvert sted har sin egen tidsplan og sine egne regler. Modellens oppgave er å presentere det avtalte uttrykket, følge iscenesettingen, beskytte plaggene og opprettholde trygge arbeidsforhold. Bekreft format, publikum, antall entréer, varighet og hvem som har ansvar for iscenesettingen. Ikke bruk reglene fra en tidligere visning automatisk på en ny.",
+      "Utform tre presentasjonsformater for en fiktiv kolleksjon: tradisjonell catwalk, statisk presentasjon og videopresentasjon. Beskriv modellens rolle, bevegelsesbegrensninger og nødvendige prøver for hvert format.",
+      "Hva bestemmer modellens oppgaver ved en bestemt visning?",
+      [
+        "Arrangementets avtalte format, brief og iscenesetting",
+        "Bare designerens berømmelse",
+        "Ett felles manus for alle moteuker"
+      ],
+      0
+    ],
+    [
+      "Organisering av visningen: tidsplan og ansvarlig personell",
+      "Bekreft før arbeidet ankomsttid, akkreditering, prøving, sminke, generalprøve, rekkefølge og omtrentlig sluttid. Visningsregissøren bestemmer iscenesettingen, modellkoordinatoren styrer rekkefølgen, stylister og påkledere håndterer antrekkene, og teknisk personell har ansvar for lys, lyd og konstruksjoner på stedet. Stillingstitlene kan variere. Finn ut hvem som godkjenner entréer, og hvem du skal informere om fare, forsinkelser eller problemer med plaggene. Ikke forlat arbeidsområdet uten avtale, unntatt når umiddelbar handling er nødvendig for sikkerheten din.",
+      "Lag en tidsplan for en fiktiv visning med ankomst, prøving, forberedelse, teknisk prøve, pause, visning og avslutning. Identifiser ansvarlig person for hvert trinn og sett av tid til endringer.",
+      "Hvem bør bekrefte at modellen er klar for neste entré?",
+      [
+        "En hvilken som helst gjest",
+        "Den utpekte koordinatoren eller en annen ansvarlig for entréene",
+        "Modellen selv, basert på egne antakelser om musikken"
+      ],
+      1
+    ],
+    [
+      "Prøving av kolleksjonen og samarbeid med designeren",
+      "Ved prøving kontrolleres passform, lengde, lukkinger, skotøyets egnethet og hvordan plagget oppfører seg i bevegelse. Ta på antrekket etter instruksjonene og meld fra om begrensninger i pust, skrittlengde eller sikt samt eventuell smerte. Avtal underplagg og privatliv ved omkledning. Ikke endre et prøveplagg selv: justering, festing med nåler og reparasjoner utføres av en autorisert fagperson. Noter antrekkets nummer og avtalt måte å kle på seg. Avklar om bilder under prøving er tillatt, siden kolleksjonen kan være konfidensiell før visningen.",
+      "Bruk egne klær til å kontrollere et antrekk mens du står, tar et vanlig skritt, stopper og vender. Noter fem observasjoner om passform og bevegelse. Forbered spørsmål til påklederen om faldlengde, lukkinger, sko og tilbehør.",
+      "Hva bør du gjøre hvis klærne begrenser trygg bevegelse?",
+      [
+        "Klippe stoffet selv",
+        "Skjule problemet frem til entréen",
+        "Informere påklederen og avtale en trygg løsning"
+      ],
+      2
+    ],
+    [
+      "Teknisk prøve og catwalkens utforming",
+      "Under den tekniske prøven studerer du ruten, underlaget, trappetrinn, helninger, vendinger, venteområder og utgangen til backstage. Avtal startsignal, markeringer, positurens varighet og bevegelsesregler når modeller går i motsatt retning. Kontroller hvordan lysendringer påvirker synligheten av hindringer; ikke stol bare på musikkens rytme. Gjennomfør første prøve i stabile sko, og bruk prøveplagget og visningsskoene først etter å ha kontrollert forholdene. Informer teknisk ansvarlig hvis underlaget er glatt eller konstruksjonen virker usikker.",
+      "Marker en trygg øvingsrute på et plant gulv: start, to kontrollpunkter, vending og utgang. Gå langsomt og deretter med et avtalt signal. Finn områdene der avstanden må opprettholdes.",
+      "Hva bør kontrolleres før prøving i visningsskoene?",
+      [
+        "Underlaget, ruten, skoenes stabilitet og signalene",
+        "Bare musikkens volum",
+        "Bare antallet tilskuere"
+      ],
+      0
+    ],
+    [
+      "Rekkefølge og samarbeid med koordinatoren",
+      "Hvert antrekk kan ha et nummer, modellens navn, plass i rekkefølgen og egne bevegelsesinstruksjoner. Rekkefølgen endres noen ganger rett før visningen; følg den aktuelle listen og koordinatorens instruksjoner. Ikke gå inn før du får bekreftelse, selv om du hører musikk fra en tidligere prøve. Hvis du går glipp av et signal, ikke løp for å ta igjen gruppen: bli i et trygt område og avklar neste trinn. Bruk den tidligere avtalte reserverutinen hvis kontakten med koordinatoren forsvinner. Unngå trengsel ved inngangen.",
+      "Lag et skjema med seks fiktive entréer, antrekksnumre og signaler. Bytt om på to numre og øv på å motta en endret instruks uten å gå inn på ruten før bekreftelse.",
+      "Hva bør du gjøre hvis du går glipp av et entrésignal?",
+      [
+        "Umiddelbart løpe ut på catwalken",
+        "Avklare neste trinn med koordinatoren uten å skape fare",
+        "Gå forbi andre modeller på et smalt parti"
+      ],
+      1
+    ],
+    [
+      "Backstage: oppbevaring av plagg, privatliv og disiplin",
+      "Plassen backstage er ofte begrenset, og flere fagpersoner arbeider samtidig. Oppbevar eiendeler på anviste steder, ikke blokker passasjer, flytt andres antrekk eller berør utstyr. Bruk det anviste private omkledningsområdet; adgang og hjelp fra påkledere skal avtales med modellen. Ikke fotografer personer som skifter eller konfidensielle antrekk uten tillatelse. Avklar adgangsreglene for gjester og presse. Hold området ryddig, men ikke håndter farlige gjenstander på egen hånd: informer ansvarlig person.",
+      "Tegn en fiktiv plan for backstage: klesstativer, rent område, privat omkledningsrom, venteområde, adgang til catwalken og utgang. Marker hvilke områder som må holdes frie, og hvor fotografering er forbudt.",
+      "Hva må respekteres i et omkledningsområde?",
+      [
+        "Ubegrenset filming av enhver gjest",
+        "Oppbevaring av eiendeler langs rømningsveier",
+        "Privatliv, samtykke og adgangsregler"
+      ],
+      2
+    ],
+    [
+      "Raske antrekksbytter og kontroll av komplett antrekk",
+      "Raske antrekksbytter krever forberedelse fremfor utrygg hast. Legg neste antrekk klart i avtalt rekkefølge og kontroller antrekksnummer, sko, tilbehør og lukkinger. Avklar hvilken hjelp påklederen gir, og avtal tillatt fysisk kontakt på forhånd. Ta av og på plagg uten å skade stoffet, miste balansen eller skade deg på nåler og lukkinger. Før entréen kontrollerer ansvarlig person at antrekket er komplett. Hvis byttet ikke er ferdig eller antrekket er utrygt, informer koordinatoren fremfor å gå inn under utrygge forhold.",
+      "Forbered to antrekk med vanlige klær og gjennomfør tre rolige bytter. Bruk en sjekkliste med seks punkter uten å sikte mot en fartsrekord. Reduser unødvendige trinn gjennom bedre organisering fremfor brå bevegelser.",
+      "Hva er den beste måten å redusere tiden for antrekksbytte på?",
+      [
+        "Organisere antrekkene og handlingsrekkefølgen på forhånd",
+        "Løpe i sko som ikke er lukket",
+        "Hoppe over kontroll av lukkingene"
+      ],
+      0
+    ],
+    [
+      "Gruppeentréer, finale og samspill på catwalken",
+      "Gruppeentréer krever avtalte intervaller, posisjoner og felles tempo. Ikke kom så nær modellen foran at du tråkker på falden eller hindrer en vending. Følg angitt retning der ruter krysser hverandre. Finalen kan omfatte felles gange, formasjon, designerens bukk eller statisk presentasjon; iscenesettingen bestemmer formatet. Ikke improviser fysisk kontakt eller skjul hovedplagget uten instruks. Hvis en annen deltaker senker farten, hold trygg avstand og følg teamets instruksjoner.",
+      "Øv med frivillige partnere eller markerte posisjoner på gulvet på tre deltakeres påfølgende entréer, trygg avstand og en sluttformasjon. Kontroller at rutene ikke krysser hverandre uventet.",
+      "Hva bør du gjøre hvis modellen foran senker farten?",
+      [
+        "Gå forbi uten å ta hensyn til ruten",
+        "Holde avstand og tilpasse tempoet etter avtalte regler",
+        "Dytte modellen for å få vedkommende til å gå fortere"
+      ],
+      1
+    ],
+    [
+      "Uventede situasjoner under en visning",
+      "Problemer med sko, lukkinger, musikk, belysning eller hindringer krever en sikkerhetsvurdering. Følg under en teknisk pause det tidligere avtalte signalet; hvis det er utrygt å fortsette, stopp og kontakt en medarbeider. Hvis du faller, ikke reis deg automatisk: vurder tilstanden din og tilkall hjelp; ikke fortsett entréen ved tegn på alvorlig skade. Ved fare for brann, sammenbrudd i konstruksjoner eller annen umiddelbar fare følger du sikkerhetspersonalets instruksjoner og etablert evakueringsrutine. Ikke gå tilbake til et farlig område for å hente eiendeler. Ikke simuler nødsituasjoner på et virkelig arrangementssted.",
+      "Vurder fire scenarier på papir: ødelagt lukking, svikt i belysningen, uteblitt musikksignal og en modell som har falt og melder om sterke smerter. Finn for hvert scenario første trygge handling, ansvarlig person og vilkår for å gjenoppta arbeidet.",
+      "Hva har prioritet ved en uventet fare?",
+      [
+        "Å fortsette visningen for enhver pris",
+        "Å beholde en slående positur",
+        "Menneskers sikkerhet og å søke hjelp raskt"
+      ],
+      2
+    ],
+    [
+      "Avslutning av visningen og sluttprøve",
+      "Bekreft med koordinatoren etter siste entré om arbeidet ditt er ferdig. Ta av og lever tilbake klær, sko og tilbehør i avtalt rekkefølge; meld fra om skader du oppdager fremfor å skjule dem. Kontroller personlige eiendeler, dokumenter avtalt arbeidstid og avklar betaling og tillatelse til publisering av bilder. Takk teamet og noter konkrete observasjoner om timing, rute, presentasjon av plagg og antrekksbytter. Profesjonelle resultater bestemmes av oppfyllelse av oppdraget og sikkerhet, ikke smertetoleranse eller visningens popularitet.",
+      "Organiser en øvingsprøve med to antrekk: registrering, prøving, rute, avtalt signal, to entréer, antrekksbytte, finale og tilbakelevering av eiendeler. Vurder hvert trinn på en skala fra 1 til 5 etter tre kriterier: forberedelse, nøyaktighet og sikkerhet. Finn to konkrete forbedringer.",
+      "Hva bør du gjøre etter siste entré?",
+      [
+        "Bekrefte at arbeidet er ferdig, levere tilbake eiendeler og avklare organisatoriske forhold",
+        "Forlate stedet med andres tilbehør uten avtale",
+        "Publisere konfidensielt materiale uten tillatelse"
+      ],
+      0
+    ]
+  ],
+  "finalLessons": [
+    [
+      "Individuell kartlegging av profesjonelle ferdigheter",
+      "Avsluttende praksis kombinerer innlærte ferdigheter i en rekke arbeidsoppgaver. Lag et kompetansekart som dekker catwalkgang, posering, styling, forberedelse av uttrykket, kommunikasjon, arbeid etter brief, portefølje og sikkerhet. Definer et observerbart kriterium for hvert område, som et stabilt stopp ved en markering, plaggets synlighet eller korrekt bekreftelse av vilkårene. Noter resultatet som gjennomført selvstendig, trenger mer øving eller ikke vurdert. Egenvurdering erstatter ikke vurdering fra en kvalifisert instruktør og bør ikke avhenge av høyde, vekt eller sammenligning av utseende med andre.",
+      "Lag en tabell med åtte kompetanser. Ta med én øvelse, et gjennomføringskriterium og nåværende trygghetsnivå for hver. Velg to kompetanser å øve mer på før avsluttende eksamen.",
+      "Hvilket kriterium passer for vurdering av catwalkgang?",
+      [
+        "Stabil gange og kontrollert stopp ved markeringen",
+        "Kroppens samsvar med et vilkårlig ideal",
+        "Antallet følgere på sosiale medier"
+      ],
+      0
+    ],
+    [
+      "Praktisk prosjekt: en fullstendig catwalkentré",
+      "Forbered et plant, sklisikkert underlag, komfortable sko, en fri rute og markeringer for start, positur og utgang. Avtal et simulert musikksignal, tempo og varighet på stoppet. Gjennomfør hele gangen med naturlig pust, stabilt fotfeste og kontrollert vending. Gjennomgå deretter opptaket hvis det er praktisk, og sammenlign ruten med planen din. Vurder gjentakbarhet, presentasjon av plagget og sikkerhet. Ikke øv på tilsiktede fall eller bruk ustabile sko for å øke vanskelighetsgraden. Stopp ved smerte eller svimmelhet.",
+      "Gjennomfør tre gangsekvenser langs samme trygge rute. Noter etter hver om start, tempo, avstand, stopp, vending og utgang var korrekte. Endre bare ett teknisk element på neste gangsekvens.",
+      "Hva viser beredskap for en fullstendig catwalkentré?",
+      [
+        "Maksimal hastighet uavhengig av forholdene",
+        "Gjentakbar rute, gjennomføring av oppgaven og stabilitet",
+        "Evne til å fortsette å gå gjennom smerte"
+      ],
+      1
+    ],
+    [
+      "Praktisk prosjekt: en katalogportefølje",
+      "Velg et plagg og skriv en kort brief som angir hvilke detaljer som skal vises, og hvilke vinkler som kreves. Monter kameraet på en stabil støtte og behold samme lys, avstand og bakgrunn gjennom serien. Forbered et bilde forfra, i trekvartsvinkel, i profil eller bakfra etter oppgaven, samt en plaggdetalj. Ikke skjul viktige detaljer med hendene. Ved utvalg av bilder kontrollerer du skarphet, stoffets synlighet, nøyaktige vinkler og fravær av forvrengende filtre. Bruk eget materiale eller innhent tillatelse på forhånd.",
+      "Ta fire katalogbilder og ett detaljbilde med tilgjengelige klær. Lag en tabell som sammenligner resultatene med briefen; finn to vellykkede bilder og ett som bør tas på nytt. Ikke publiser andres bilder uten tillatelse.",
+      "Hvordan kan du kontrollere kvaliteten på en katalogserie?",
+      [
+        "Etter klesprisen",
+        "Etter antallet redigeringseffekter",
+        "Etter plaggets synlighet, skarphet og samsvar med briefen"
+      ],
+      2
+    ],
+    [
+      "Praktisk prosjekt: styling av tre uttrykk",
+      "Lag tre ulike briefer: en nøytral casting, en forretningspresentasjon og en uttrykksfull redaksjonell fotografering. Velg klær etter formål, bevegelsesfrihet, passform, lysforhold og temperatur. Lag en palett, kontroller stoffteksturer og legg til tilbehør som ikke hindrer oppgaven. Det er unødvendig å kjøpe nye ting: bruk tilgjengelige klær eller skisser. Kontroller antrekkene i bevegelse og sittende; vurder lukkinger og sko separat ved uvanlige uttrykk. Begrunn valgene med profesjonelle kriterier.",
+      "Forbered tre antrekk eller tre detaljerte antrekksskisser. Angi formål, hovedplagg, palett, sko, tilbehør og komfortkontroll for hvert. Sammenlign hvor godt de ulike løsningene oppfyller sine respektive briefer.",
+      "Hva vurderes i avsluttende styling?",
+      [
+        "Egnethet for oppgaven, samordning av detaljer, passform og sikkerhet",
+        "Bare merkets pris",
+        "Obligatorisk etterlevelse av én motetrend"
+      ],
+      0
+    ],
+    [
+      "Praktisk prosjekt: sminke og forberedelse av utseendet",
+      "Velg et portrett i dagslys eller et fiktivt sceneuttrykk og avtal ønsket resultat, belysning, palett og dekkevne. Planlegg rekkefølgen for hudforberedelse, verktøyhygiene, påføring og fiksering av produkter, kontroll av uttrykket og fjerning av kosmetikk. Bruk en ansiktsmal av papir eller kjente produkter du tåler godt, på deg selv. Ikke test aggressive produkter rett før fotografering eller del personlige applikatorer. Stopp påføringen ved ubehag. Vurder teknikk, renhet og egnethet for oppgaven fremfor ansiktets attraktivitet.",
+      "Forbered maler for to uttrykk, dagsuttrykk og catwalkuttrykk. Finn nødvendig verktøy, arbeidsrekkefølge, fargeaksenter og metoder for kontroll i belysningen. Noter regler for rengjøring og oppbevaring av utstyr.",
+      "Hvordan bør resultatet av en sminkeøvelse vurderes?",
+      [
+        "Etter antallet påførte produkter",
+        "Etter hygiene, teknikk, komfort og egnethet for uttrykket",
+        "Etter likhet med en annen persons utseende"
+      ],
+      1
+    ],
+    [
+      "Praktisk prosjekt: videoopptak og arbeid etter brief",
+      "Lag et kort reklamemanus for en hverdagsgjenstand: startposisjon, handling, produktpresentasjon og stopp. Avklar bildeutsnitt, kameraplassering, varighet og blikkretning. Behold handlingsrekkefølgen, hånden som brukes, og gjenstandens posisjon i hvert opptak, slik at opptakene kan klippes sammen konsekvent. Ikke ta med farlige bevegelser eller udokumenterte påstander om produktet. Hvis en partner deltar, avtal samspill og filming på forhånd. Vurder lyd, rytme og handlingens tydelighet etter opptaket.",
+      "Spill inn tre trygge videoopptak på 10–20 sekunder med én enkel handling. Sammenlign start, slutt, gjenstandens posisjon og tempo. Velg det mest egnede opptaket og forklar valget.",
+      "Hvorfor bør handlingsrekkefølgen beholdes mellom opptak?",
+      [
+        "For å fjerne alle kreative beslutninger",
+        "For å øke antallet filer",
+        "For å sikre kontinuitet ved redigering"
+      ],
+      2
+    ],
+    [
+      "Praktisk prosjekt: forberedelse til og deltakelse i casting",
+      "Forbered en øvingssøknad med oppdaterte digitals eller en liste over planlagte fotografier, en kort presentasjon, tilgjengelighet og nødvendige profesjonelle opplysninger uten unødvendige personopplysninger. Studer den fiktive briefen, verifiser den antatte arrangøren og forbered spørsmål om betaling, sted, datoer og bilderettigheter. Øv på presentasjonen, rolig gange og to enkle instrukser. Hvis en oppgave overskrider avtalte grenser, tilby høflig et alternativ eller avslå. Vurder kvaliteten på forberedelsene fremfor om en kontrakt oppnås.",
+      "Lag en eksempelsøknad med fiktive kontaktopplysninger og spill inn en kort øvings-self-tape. Gjennomfør en simulert casting med en betrodd deltaker eller alene foran kameraet. Vurder presentasjonens tydelighet, opptakets kvalitet og samsvar med briefen.",
+      "Hva er det profesjonelle resultatet av en øvingscasting?",
+      [
+        "En forberedt søknad, tydelig kommunikasjon og trygg gjennomføring av oppgaven",
+        "Garantert mottak av en virkelig kontrakt",
+        "Aksept av alle arrangørens krav"
+      ],
+      0
+    ],
+    [
+      "Scenarioøvelser: sikkerhet, grenser og kontrakter",
+      "Profesjonell beredskap omfatter evnen til å ta beslutninger når forholdene endres. Ved en ukjent kunde verifiserer du først identitet og kontakter; ved en uklar kontrakt ber du om avklaring før signering; ved uønsket berøring avbryter du kontakten og søker hjelp; ved skade eller fare prioriterer du sikkerhet. Skill opphavsrett til materiale fra tillatelse til bruk av en avbildning. Ikke samtykk til utvidet bruk av fotografier eller en digital kopi uten å forstå vilkårene. Konkrete juridiske spørsmål krever kontroll av gjeldende lov og ved behov rådgivning fra en fagperson.",
+      "Analyser fire scenarier skriftlig: hastende forskuddsbetaling for garantert arbeid, kontrakt uten angitt periode for bildebruk, plutselig endring av grensene for fotograferingen og et fall med sterke smerter. Finn for hvert scenario første trygge handling, ansvarlig person og nødvendig avklaring. Ikke gjenskap farlige situasjoner fysisk.",
+      "Hva bør du gjøre hvis en kontrakt ikke angir perioden for bruk av avbildningen din?",
+      [
+        "Signere og anta at perioden automatisk er ubegrenset",
+        "Avklare og avtale perioden før signering, med juridisk rådgivning ved behov",
+        "Slette kontraktskopien og stole på løfter"
+      ],
+      1
+    ],
+    [
+      "Helhetlig øving på en profesjonell arbeidsdag",
+      "Kombiner det du har lært i en øvingsarbeidsdag: gjennomgå brief og tidsplan, velg klær, forbered utstyr, avtal grenser, øv på entréen, ta katalogbilder eller spill inn video, og avslutt prosjektet på en passende måte. Sett av tid til forberedelser og hvile på forhånd. Hvis andre deltar, avtal roller og frivillig deltakelse. Kontroller stedets sikkerhet, privatliv og filmtillatelse. Lever deretter tilbake rekvisitter, rydd arbeidsplassen og forbered skriftlig tilbakemelding om observerbare handlinger.",
+      "Planlegg en økt på opptil 90 minutter med pause. Gjennomfør tilgjengelige trygge trinn eller analyser utilgjengelige trinn skriftlig. Vurder forberedelse, gjennomføring av brief, kommunikasjon og sikkerhet; noter hva som faktisk ble utført, og hva som bare ble studert.",
+      "Hva bør du gjøre hvis praktisk utstyr ikke er tilgjengelig?",
+      [
+        "Påstå at den praktiske vurderingen er gjennomført i sin helhet",
+        "Improvisere med en farlig erstatning",
+        "Vurdere et trygt alternativ og ærlig dokumentere hvilke ferdigheter som ikke er vurdert"
+      ],
+      2
+    ],
+    [
+      "Avsluttende egenvurdering og eksamensforberedelse",
+      "Repeter materialet fra alle tolv moduler. Kontroller om du kan forklare stabil gange, prinsipper for posering, valg av klær og farger, kosmetikkhygiene, arbeid etter brief, utforming av portefølje, profesjonell etikette, kontraktsvilkår og trygg opptreden ved motevisninger. Repeter temaer der du gjorde feil, og forklar riktig fremgangsmåte med egne ord. Avsluttende teoretisk eksamen tester kunnskap, mens praktiske oppgaver i dette nettkurset rapporteres av deltakerne selv. Kursbeviset er ikke en offentlig godkjent kvalifikasjon, ansettelsesgaranti eller dokumentasjon på praktisk vurdering ved fysisk oppmøte. Fortsett å utvikle ferdigheter under trygge forhold etter kurset.",
+      "Gå tilbake til kompetansekartet fra modulens første leksjon og oppdater vurderingene. Finn tre styrker, tre temaer å repetere og en øvingsplan for neste måned. Kontroller at alle leksjonene faktisk er studert før du starter avsluttende eksamen.",
+      "Hva bekrefter nettakademiets kursbevis når kravene er oppfylt?",
+      [
+        "Gjennomføring av utdanningsprogrammet og den fastsatte kunnskapsvurderingen",
+        "En garantert profesjonell kontrakt",
+        "En offentlig godkjent kvalifikasjon og uavhengig vurdering av alle praktiske ferdigheter"
+      ],
+      0
+    ]
+  ],
+  "ui": {
+    "Школа подготовки моделей · Подиум · Стиль · Профессиональный этикет": "Modellskole · Catwalk · Stil · Profesjonell etikette",
+    "Для мужчин и женщин. Первый выпуск: русский язык. Остальные переводы будут добавлены по мере наполнения.": "For menn og kvinner. Oversettelser legges til trinnvis.",
+    "Мой прогресс": "Min fremgang",
+    "Прогресс сохраняется только в этом браузере. Практические задания отмечаются самостоятельно; это не очная оценка навыков.": "Fremgangen lagres bare i denne nettleseren. Praktiske oppgaver rapporteres av deltakerne selv; dette er ikke en ferdighetsvurdering ved fysisk oppmøte.",
+    "Браузер не разрешает сохранение прогресса: результаты будут доступны до закрытия страницы.": "Nettleseren tillater ikke lagring av fremgang: resultatene er tilgjengelige til siden lukkes.",
+    "Учебная программа": "Kursplan",
+    "Модуль 1 · Подиум и дефиле": "Modul 1 · Catwalk og modellgang",
+    "Цель: освоить устойчивую походку, безопасные повороты, позирование и действия при непредвиденных ситуациях.": "Mål: utvikle stabil gange, trygge vendinger, posering og håndtering av uventede situasjoner.",
+    "Старт": "Start",
+    "Проход": "Gange",
+    "Поза / поворот": "Positur / vending",
+    "Возвращение / выход": "Retur / utgang",
+    "Модуль 2 · Фотопозирование и мимика": "Modul 2 · Fotoposering og ansiktsuttrykk",
+    "Цель: освоить работу с камерой, взглядом, выражением лица, светом и демонстрацией одежды.": "Mål: arbeide med kameraet, blikket, ansiktsuttrykk, belysning og presentasjon av plagg.",
+    "Анфас": "Forfra",
+    "Три четверти": "Trekvart",
+    "Профиль": "Profil",
+    "Положение модели": "Modellens posisjon",
+    "Модуль 3 · Стиль и гардероб": "Modul 3 · Stil og garderobe",
+    "Цель: научиться подбирать одежду по назначению, посадке, дресс-коду и условиям съёмки, собирать совместимые комплекты без навязанных стандартов внешности.": "Mål: velge klær etter formål, passform, kleskode og fotograferingsforhold og sette sammen passende antrekk uten påtvungne utseendenormer.",
+    "Задача": "Formål",
+    "Посадка": "Passform",
+    "Комплект": "Antrekk",
+    "Проверка": "Kontroll",
+    "Модуль 4 · Цвет, ткани и аксессуары": "Modul 4 · Farger, tekstiler og tilbehør",
+    "Цель: создавать согласованные палитры, выбирать материалы по свойствам и назначению, безопасно работать с украшениями и аксессуарами.": "Mål: lage samordnede paletter, velge materialer etter egenskaper og formål og håndtere smykker og tilbehør trygt.",
+    "Близкие": "Analoge",
+    "Контраст": "Kontrast",
+    "Монохром": "Monokromt",
+    "Модуль 5 · Макияж": "Modul 5 · Sminke",
+    "Цель: освоить подготовку кожи, чистые инструменты, нанесение косметики и адаптацию образа к камере, подиуму и дневному освещению.": "Mål: lære hudforberedelse, rent verktøy, påføring av kosmetikk og tilpasning av uttrykk til kamera, catwalk og dagslys.",
+    "Световой акцент": "Lysaksent",
+    "Румяна / цвет": "Rouge / farge",
+    "Условная тень": "Skygge",
+    "Пример, не универсальное правило": "Eksempel, ikke en universell regel",
+    "Модуль 6 · Уход и гигиена": "Modul 6 · Personlig pleie og hygiene",
+    "Цель: освоить безопасную ежедневную подготовку, уход за собой и восстановление в условиях профессиональной работы модели.": "Mål: lære trygge daglige forberedelser, personlig pleie og restitusjon under profesjonelt modellarbeid.",
+    "Дома": "Hjemme",
+    "Гигиена": "Hygiene",
+    "Личный набор": "Personlig utstyr",
+    "На площадке": "På arbeidsstedet",
+    "Согласование": "Avtale",
+    "Вода и отдых": "Vann og hvile",
+    "После работы": "Etter arbeidet",
+    "Снятие макияжа": "Fjerning av sminke",
+    "Восстановление": "Restitusjon",
+    "Модуль 7 · Работа на съёмках": "Modul 7 · Arbeid ved fotografering",
+    "Цель: понимать задачи фотосъёмок и видео, работать по брифу, взаимодействовать с командой и безопасно выполнять профессиональные задания.": "Mål: forstå foto- og videooppdrag, følge en brief, samarbeide med et team og utføre profesjonelle oppgaver trygt.",
+    "Бриф": "Brief",
+    "Цель / границы": "Mål / grenser",
+    "Подготовка": "Forberedelse",
+    "Образ / время": "Uttrykk / timing",
+    "Съёмка": "Fotografering",
+    "Кадр / дубль": "Bildeutsnitt / opptak",
+    "Завершение": "Avslutning",
+    "Вещи / права": "Eiendeler / rettigheter",
+    "Модуль 8 · Портфолио и кастинги": "Modul 8 · Portefølje og castinger",
+    "Цель: подготовить профессиональные материалы, пройти кастинг, проверить агентство и выстроить безопасную стратегию развития.": "Mål: forberede profesjonelt materiale, delta i castinger, verifisere byråer og bygge en trygg utviklingsstrategi.",
+    "Портфолио": "Portefølje",
+    "Агентство": "Byrå",
+    "Заявка": "Søknad",
+    "Кастинг": "Casting",
+    "Обратная связь": "Tilbakemelding",
+    "Модуль 9 · Профессиональный этикет": "Modul 9 · Profesjonell etikette",
+    "Цель: освоить культуру речи, деловое общение, профессиональное поведение и уважительное взаимодействие с международной командой.": "Mål: utvikle kommunikasjonsferdigheter, forretningsetikette, profesjonell opptreden og respektfullt samarbeid med internasjonale team.",
+    "Выслушать": "Lytt",
+    "Задание": "Oppgave",
+    "Уточнить": "Avklar",
+    "Условия": "Vilkår",
+    "Согласовать": "Avtal",
+    "Границы": "Grenser",
+    "Выполнить": "Utfør",
+    "И подтвердить": "Og bekreft",
+    "Модуль 10 · Безопасность и договоры": "Modul 10 · Sikkerhet og kontrakter",
+    "Цель: понимать ключевые условия модельных контрактов, проверять заказчиков, защищать личные границы и осознанно согласовывать права на образ.": "Mål: forstå sentrale vilkår i modellkontrakter, verifisere kunder, beskytte personlige grenser og inngå informerte avtaler om bilderettigheter.",
+    "Стороны": "Parter",
+    "Работа": "Arbeid",
+    "Границы / срок": "Omfang / periode",
+    "Оплата": "Betaling",
+    "Расходы": "Utgifter",
+    "Права": "Rettigheter",
+    "Лицензия": "Lisens",
+    "Дополнительные материалы": "Videre lesning",
+    "Общие принципы, не юридическая консультация. Источники о мошенничестве могут описывать правила отдельных стран.": "Generelle prinsipper, ikke juridisk rådgivning. Ressurser om forebygging av svindel kan beskrive reglene i bestemte land.",
+    "FTC (США): признаки мошенничества в модельной индустрии": "FTC (USA): tegn på svindel i modellbransjen",
+    "WIPO: общие сведения об авторском праве": "WIPO: oversikt over opphavsrett",
+    "Ontario (Канада): пример местного регулирования агентств": "Ontario (Canada): eksempel på lokal regulering av byråer",
+    "Модуль 11 · Работа на показах": "Modul 11 · Arbeid ved motevisninger",
+    "Цель: освоить организацию модного показа, взаимодействие с командой, технические репетиции, смену образов и безопасные действия на подиуме и за кулисами.": "Mål: forstå organisering av motevisninger, teamarbeid, tekniske prøver, antrekksbytter og trygg opptreden på catwalken og backstage.",
+    "Примерка": "Prøving",
+    "Репетиция": "Prøve",
+    "Маршрут": "Rute",
+    "Выход": "Entré",
+    "Сигнал": "Signal",
+    "Финал": "Finale",
+    "Возврат вещей": "Tilbakelevering",
+    "Модуль 12 · Итоговая практика": "Modul 12 · Avsluttende praktisk trening",
+    "Цель: объединить навыки всех модулей в безопасные практические проекты, выполнить самооценку и подготовиться к итоговому экзамену.": "Mål: kombinere alle moduler i trygge praktiske prosjekter, gjennomføre egenvurdering og forberede avsluttende eksamen.",
+    "План": "Plan",
+    "Критерии": "Kriterier",
+    "Практика": "Praksis",
+    "Безопасность": "Sikkerhet",
+    "Результат": "Resultat",
+    "Повторение": "Repetisjon",
+    "Экзамен": "Eksamen",
+    "Итоговый экзамен и сертификат": "Avsluttende eksamen og kursbevis",
+    "50 вопросов по всем 12 модулям. Для допуска завершите 120 уроков. Проходной результат — 45 из 50 (90%). Время не ограничено. Порядок вопросов и вариантов перемешивается при каждой попытке. После неудачной попытки можно повторить экзамен.": "50 spørsmål fra alle 12 moduler. Fullfør alle 120 leksjoner for å få tilgang. Bestått krever 45 av 50 riktige svar (90 %). Det er ingen tidsbegrensning. Spørsmål og svaralternativer stokkes ved hvert forsøk. Du kan ta eksamen på nytt etter et mislykket forsøk.",
+    "Это проверка теоретических знаний в браузере, а не государственная квалификация или очная практическая аттестация. Результат сохраняется локально; он не является защищённой записью об аттестации.": "Dette er en teoretisk kunnskapsprøve i nettleseren, ikke en offentlig godkjent kvalifikasjon eller ferdighetsvurdering ved fysisk oppmøte. Resultatene lagres lokalt og utgjør ikke et sikkert sertifiseringsregister.",
+    "Начать экзамен": "Start eksamen",
+    "🔒 Получить сертификат": "🔒 Hent kursbevis",
+    "Генератор именного сертификата будет добавлен следующим этапом.": "Generatoren for personlige kursbevis legges til etter lokaliseringen.",
+    "← Назад": "← Tilbake",
+    "Далее →": "Neste →",
+    "Завершить экзамен": "Avslutt eksamen",
+    "Отменить попытку": "Avbryt forsøket",
+    "Схема выхода: старт, проход, остановка и поворот, выход": "Catwalkrute: start, gange, stopp og vending, utgang",
+    "Схема трёх направлений съёмки: прямо, три четверти и профиль": "Tre fotograferingsvinkler: forfra, trekvart og profil",
+    "Схема подбора образа: задача, посадка, комплект, проверка": "Valg av antrekk: formål, passform, antrekk og kontroll",
+    "Примеры близких, контрастных и монохромных палитр": "Eksempler på analoge, kontrasterende og monokrome paletter",
+    "Условная карта лица: световые, цветовые и теневые акценты; расположение адаптируется к образу": "Illustrativ ansiktsmal: lysaksenter, farge og skygger; plasseringen avhenger av uttrykket",
+    "Три этапа подготовки модели: дома, на площадке, после работы": "Tre forberedelsestrinn: hjemme, på arbeidsstedet og etter arbeidet",
+    "Рабочий процесс съёмки: бриф, подготовка, съёмка, завершение": "Arbeidsflyt ved fotografering: brief, forberedelse, fotografering og avslutning",
+    "Путь к кастингу: портфолио, проверка агентства, заявка и кастинг": "Veien til casting: portefølje, verifisering av byrå, søknad og casting",
+    "Профессиональное общение: выслушать, уточнить, согласовать, выполнить": "Profesjonell kommunikasjon: lytt, avklar, avtal og utfør",
+    "Проверка договора: стороны, работа, оплата, права": "Kontraktsgjennomgang: parter, arbeid, betaling og rettigheter",
+    "Этапы показа: примерка, репетиция, выход и завершение": "Visningens trinn: prøving, prøve, entré og avslutning",
+    "Итоговая практика: план, выполнение, проверка, повторение": "Avsluttende praksis: planlegg, utfør, vurder og gjenta",
+    " / 120 уроков курса · ": " / 120 kursleksjoner · ",
+    " пройдено": " fullført",
+    "В разработке · 10 уроков": "Under utvikling · 10 leksjoner",
+    "Изучить модуль": "Studer modulen",
+    " · ✓ Пройдено": " · ✓ Fullført",
+    " Я выполнил(а) практическое задание или разобрал(а) безопасный сценарий.": " Jeg har gjennomført den praktiske oppgaven eller studert et trygt scenario.",
+    "Урок пройден": "Leksjon fullført",
+    "Проверить и завершить урок": "Kontroller og fullfør leksjonen",
+    "Выберите ответ.": "Velg et svar.",
+    "Ответ неверный. Перечитайте материал и попробуйте ещё раз.": "Feil svar. Repeter materialet og prøv igjen.",
+    "Подтвердите выполнение практического задания.": "Bekreft at den praktiske oppgaven er gjennomført.",
+    "Верно! Урок завершён.": "Riktig! Leksjonen er fullført.",
+    "Повторить экзамен": "Ta eksamen på nytt",
+    "До допуска осталось ": "Gjenstående leksjoner før tilgang: ",
+    " уроков.": ".",
+    "Экзамен сдан: ": "Eksamen bestått: ",
+    "Допуск открыт. Можно начинать экзамен.": "Du har tilgang. Du kan starte eksamen.",
+    "Вопрос ": "Spørsmål ",
+    " из 50 · отвечено ": " av 50 · besvart ",
+    "Выберите ответ, чтобы продолжить.": "Velg et svar for å fortsette.",
+    "Отменить текущую попытку? Ответы этой попытки не сохранятся.": "Avbryte dette forsøket? Svarene fra forsøket lagres ikke.",
+    "Ответьте на все 50 вопросов.": "Besvar alle 50 spørsmål.",
+    "Экзамен сдан!": "Eksamen bestått!",
+    "Экзамен не сдан": "Eksamen ikke bestått",
+    "Результат: ": "Resultat: ",
+    "% · ошибок: ": "% · feil: ",
+    "Успешный результат сохранён в текущем браузере, если доступно локальное хранилище. Сертификат станет доступен после добавления генератора.": "Det beståtte resultatet er lagret i nettleseren hvis lokal lagring er tilgjengelig. Kursbeviset blir tilgjengelig når generatoren er lagt til.",
+    "Для сдачи необходимо не менее 45 верных ответов. Повторите указанные темы и попробуйте снова.": "Minst 45 riktige svar kreves. Repeter de angitte temaene og prøv igjen.",
+    "Темы для повторения": "Temaer å repetere"
+  },
+  "exam": [
+    [
+      1,
+      "Før entréen merker du at skosålene glir på underlaget. Hva bør du gjøre?",
+      "Informere koordinatoren og finne en trygg løsning før entréen",
+      "Øke hastigheten for å redusere kontakten med gulvet",
+      "Fortsette hvis publikum allerede venter"
+    ],
+    [
+      1,
+      "Hvordan kan du utføre en trygg vending på 180 grader?",
+      "Senk farten og ta et skritt i den nye retningen med kontrollert fotfeste",
+      "Vri overkroppen kraftig over en stillestående fot",
+      "Overfør all vekt til tærne og vri kneet"
+    ],
+    [
+      1,
+      "Under en catwalkvisning senker modellen foran plutselig farten. Hva bør du gjøre?",
+      "Tilpasse tempoet jevnt og holde avstand",
+      "Øke farten og gå forbi på et smalt parti",
+      "Beholde tidligere hastighet uavhengig av avstand"
+    ],
+    [
+      1,
+      "Etter et fall på catwalken opplever du sterke smerter og svimmelhet. Hva bør du gjøre?",
+      "Avbryte visningen og tilkalle hjelp",
+      "Reise deg raskt og fullføre entréen",
+      "Vente til musikken slutter før du melder fra om smerten"
+    ],
+    [
+      2,
+      "På et portrett tatt for nært virker de nærmeste delene av ansiktet større. Hva bør du endre først?",
+      "Øke kameraavstanden og deretter tilpasse bildeutsnittet",
+      "Bruke en mørkere bakgrunn",
+      "Øke kontrasten ved redigering"
+    ],
+    [
+      2,
+      "En fotograf tar bilder av en jakke til en katalog. Modellens hånd dekker lukkingen. Hvordan kan bildet korrigeres?",
+      "Endre håndens posisjon slik at lukkingen er synlig",
+      "Presse hånden hardere mot lukkingen",
+      "Bare endre ansiktsuttrykket"
+    ],
+    [
+      2,
+      "En bildeserie skal formidle tre ulike stemninger. Hvordan bør du arbeide med ansiktsuttrykkene?",
+      "Bytte uttrykk jevnt og slappe av mellom bildene",
+      "Beholde et spent uttrykk under hele fotograferingen",
+      "Alltid beholde samme blikk"
+    ],
+    [
+      2,
+      "En regissør foreslår at du sitter på en ukjent dekorativ konstruksjon. Hva bør du gjøre først?",
+      "Kontrollere at bruken er tillatt og konstruksjonen stabil",
+      "Sette deg forsiktig uten kontroll",
+      "Be fotografen ta bildet raskere"
+    ],
+    [
+      3,
+      "En jakke har din vanlige størrelse, men begrenser skuldrene og armene. Hva bør styre valget?",
+      "Passform, bevegelsesfrihet og merkets størrelsestabell",
+      "Beholde størrelsen fordi tallet er viktigere enn passformen",
+      "Velge en enda mindre størrelse for en markert silhuett"
+    ],
+    [
+      3,
+      "Hva er en praktisk måte å begynne å bygge en kapselgarderobe på?",
+      "Velge kombinerbare plagg for virkelige situasjoner og teste kombinasjoner",
+      "Bare kjøpe plagg fra den nyeste kolleksjonen",
+      "Velge mange separate plagg som ikke passer sammen"
+    ],
+    [
+      3,
+      "En invitasjon angir black tie, men tillatte klesalternativer er uklare. Hva bør du gjøre?",
+      "Avklare kravene med arrangøren",
+      "Anta at alle svarte klær er tilstrekkelige",
+      "Velge klær etter vanlig kleskode på kontoret"
+    ],
+    [
+      3,
+      "Ved katalogfotografering skal antrekket først og fremst fremheve kundens plagg. Hvordan bør det velges?",
+      "Ta hensyn til brief, passform og hovedplaggets synlighet",
+      "Legge til flest mulig sterke fargeaksenter i tilbehøret",
+      "Bare velge de dyreste tingene"
+    ],
+    [
+      4,
+      "Hvordan kan du lage et monokromt antrekk med visuell variasjon?",
+      "Bruke én kulør med variasjoner i lyshet og tekstur",
+      "Bruke tre jevnt fordelte kulører i fargesirkelen",
+      "Bare kombinere komplementærfarger"
+    ],
+    [
+      4,
+      "Hvor er det mest pålitelig å kontrollere et plaggs fibersammensetning?",
+      "På plaggets etikett med fibersammensetningen",
+      "Ut fra prisen og butikkens navn",
+      "Ut fra stoffets glans"
+    ],
+    [
+      4,
+      "Et fint gjentakende mønster skaper moaré i et prøvebilde. Hva bør du gjøre?",
+      "Avtale tilpassede forhold med fotografen og kontrollere et nytt bilde",
+      "Fortsette fotograferingen uten å kontrollere resultatet",
+      "Fukte stoffet for å fjerne effekten"
+    ],
+    [
+      4,
+      "Hvordan bør smykker velges til reklame for en kjole når kjolen er hovedmotivet?",
+      "Velge smykker etter briefen og sørge for at de ikke skjuler detaljer",
+      "Velge det største smykket uavhengig av oppgaven",
+      "Bruke alle tilgjengelige smykker"
+    ],
+    [
+      5,
+      "Hvordan bør huden forberedes før en viktig fotografering?",
+      "Bruke kjent, skånsom rens og egnet hudpleie",
+      "Teste flere nye aktive produkter samtidig",
+      "Alltid gjennomføre en intensiv peeling"
+    ],
+    [
+      5,
+      "Hvordan kan en sminkør bruke felles mascara på en sikrere måte?",
+      "Bruke en ny engangsapplikator uten å dyppe en brukt applikator på nytt",
+      "Bruke én applikator for hele teamet",
+      "Legge en brukt applikator tilbake etter å ha tørket den med papir"
+    ],
+    [
+      5,
+      "Foundation har en tydelig annen farge enn halsen. Hva bør du gjøre?",
+      "Kontrollere nyansen i egnet lys og tone ut eller korrigere overgangen",
+      "Påføre et tykkere lag av samme nyanse",
+      "Ignorere halsen hvis det bare tas et portrett"
+    ],
+    [
+      5,
+      "Hvordan bør intensiteten i catwalksminken bestemmes?",
+      "Ta hensyn til belysning, konsept og prøvebilde",
+      "Alltid påføre et tykkest mulig lag",
+      "Bruke samme plassering for alle ansikter og visninger"
+    ],
+    [
+      6,
+      "Sterk sol forventes under en lang utendørsfotografering. Hvordan bør du forberede deg?",
+      "Planlegge skygge, beskyttende klær, solkrem med SPF 30+ og ny påføring etter anvisningene",
+      "Påføre solkrem bare én gang for hele dagen",
+      "Unngå pauser i skyggen"
+    ],
+    [
+      6,
+      "En stylist foreslår hårfarging som ikke var med i briefen. Hva bør du gjøre?",
+      "Diskutere behandlingen på forhånd og selv avgjøre om du samtykker",
+      "Automatisk godta fordi arbeidet har begynt",
+      "Utsette diskusjonen til etter fargingen"
+    ],
+    [
+      6,
+      "Hvordan bør du forberede deg på en lang arbeidsdag på beina?",
+      "Planlegge regelmessige måltider, vann, hvile og komfortable sko",
+      "Begrense væskeinntaket for å forlate arbeidsstedet sjeldnere",
+      "Hoppe over måltider for utseendets skyld"
+    ],
+    [
+      6,
+      "En kollega på arbeidsstedet ber om å få bruke din personlige kam. Hvordan opprettholder du hygienen?",
+      "Ikke dele den uten grundig rengjøring og tilby rent verktøy",
+      "Levere kammen uten rengjøring",
+      "Rengjøre den først etter at hele teamet har brukt den"
+    ],
+    [
+      7,
+      "Call sheet angir at modellen ankommer før fotograferingen starter. Hvorfor?",
+      "For planlagte forberedelser, prøving eller sminke",
+      "Fordi ankomsttid alltid betyr slutten av skiftet",
+      "Fordi modellen må begynne fotograferingen uten instruksjoner"
+    ],
+    [
+      7,
+      "En modell løfter produktet med ulike hender i to videoopptak. Hva er problemet?",
+      "Kontinuiteten kan forstyrres under redigering",
+      "Bildet blir automatisk uskarpt",
+      "Belysningen endres automatisk"
+    ],
+    [
+      7,
+      "En partner samtykker ikke til foreslått berøring i et bilde. Hva bør du gjøre?",
+      "Avtale en versjon av iscenesettingen uten kontakt",
+      "Utføre handlingen fordi regissøren har godkjent den",
+      "Starte opptaket og diskutere samtykke etterpå"
+    ],
+    [
+      7,
+      "Farlig utstyr oppdages på ruten under fotografering på location. Hva bør du gjøre?",
+      "Stoppe, informere ansvarlig person og avtale en trygg rute",
+      "Flytte ukjent utstyr selv",
+      "Gå raskere gjennom det farlige partiet"
+    ],
+    [
+      8,
+      "Hvilke fotografier passer best som digitals?",
+      "Oppdaterte naturlige bilder uten filtre som endrer utseendet",
+      "Kraftig retusjerte bilder med effekter",
+      "Bare gamle redaksjonelle fotografier"
+    ],
+    [
+      8,
+      "Hvilken informasjon passer på et offentlig comp card?",
+      "Profesjonelt navn, oppdatert materiale og godkjent profesjonell kontakt",
+      "Hjemmeadresse og passkopi",
+      "Passord for tilgang til porteføljen"
+    ],
+    [
+      8,
+      "Hva bør kontrolleres før innsending av en self-tape?",
+      "Samsvar med instruksjoner, bildeutsnitt, lyd og filformat",
+      "Flest mulig effekter",
+      "Offentlig tilgang til hvert opptak"
+    ],
+    [
+      8,
+      "En ukjent agent lover en garantert kontrakt etter umiddelbar pengeoverføring. Hva bør du gjøre?",
+      "Ikke betale under press og verifisere organisasjonen uavhengig",
+      "Overføre penger mens tilbudet gjelder",
+      "Sende en bankkode for bekreftelse"
+    ],
+    [
+      9,
+      "Du innser at du blir forsinket til en prøving. Hva er den profesjonelle reaksjonen?",
+      "Informere ansvarlig person på forhånd og oppgi realistisk ankomsttid",
+      "Melde fra først etter prøvingen",
+      "Sende en melding uten å nevne mulig forsinkelse"
+    ],
+    [
+      9,
+      "Fotografen og designeren gir motstridende instrukser. Hva er best?",
+      "Be ansvarlig person samordne en felles løsning",
+      "Utføre begge uforenlige oppgavene samtidig",
+      "På eget initiativ slutte å kommunisere med hele teamet"
+    ],
+    [
+      9,
+      "Ved en internasjonal presentasjon kjenner du ikke en persons hilsenpreferanser. Hvordan bør du begynne?",
+      "Med en nøytral, høflig hilsen",
+      "Med obligatorisk fysisk kontakt",
+      "Med en spøk om personens opprinnelse"
+    ],
+    [
+      9,
+      "Kan du publisere et backstagebilde av en ny kolleksjon umiddelbart?",
+      "Bare etter kontroll av tillatelser og tidspunkt for publisering",
+      "Ja, hvis du tok bildet med egen telefon",
+      "Ja, hvis du ikke tagger designeren"
+    ],
+    [
+      10,
+      "Honoraret er 500, provisjonen er 20 % av beløpet, og utgifter som ikke refunderes er 30. Hvor mye gjenstår før skatt?",
+      "370",
+      "400",
+      "470"
+    ],
+    [
+      10,
+      "Kontrakten angir ingen periode for bruk av reklamebildet. Hva bør du gjøre?",
+      "Avklare og avtale perioden før signering",
+      "Anta at perioden automatisk er én måned",
+      "Anta at kunden ikke kan bruke bildet i det hele tatt"
+    ],
+    [
+      10,
+      "Omfatter tillatelse til vanlig fotografering også å lage en digital kopi?",
+      "Ikke automatisk: formål og vilkår for slik bruk må avklares separat",
+      "Alltid, hvis fotografiet er digitalt",
+      "Alltid, hvis kunden har betalt for arbeidet"
+    ],
+    [
+      10,
+      "Hva må vurderes ved arbeid med en mindreårig modell?",
+      "Lokale lovkrav, medvirkning fra foresatte og forsterkede beskyttelsestiltak",
+      "Bare fotografens samtykke",
+      "Bare modellbyråets samtykke"
+    ],
+    [
+      11,
+      "Under prøving setter en lang fald seg fast i skoene. Hva bør du gjøre?",
+      "Informere påklederen og avtale en trygg justering",
+      "Klippe prøveplagget selv",
+      "Kontrollere problemet først under den offentlige visningen"
+    ],
+    [
+      11,
+      "Hvordan kan du organisere et raskt antrekksbytte uten unødvendig risiko?",
+      "Legge frem antrekkene på forhånd og kontrollere lukkingene før entréen",
+      "Erstatte forberedelser med maksimal hastighet",
+      "Hoppe over kontroll av sko og tilbehør"
+    ],
+    [
+      11,
+      "Du gikk glipp av koordinatorens entrésignal. Hva bør du gjøre?",
+      "Bli på et trygt sted og avklare neste trinn",
+      "Løpe ut og ta igjen gruppen",
+      "Begynne en ny gangsekvens på eget initiativ"
+    ],
+    [
+      11,
+      "Kan du forlate stedet umiddelbart etter siste entré?",
+      "Først bekrefte at arbeidet er ferdig og levere tilbake avtalte eiendeler",
+      "Ja, selv om du fortsatt har på kundens klær",
+      "Ja, hvis du ikke har fått instruksjoner om tilbakelevering"
+    ],
+    [
+      12,
+      "Hvordan bør en fullstendig catwalkgang vurderes under en øvingsprøve?",
+      "Etter stabilitet, rutens gjentakbarhet og samsvar med briefen",
+      "Etter deltakerens kroppsvekt",
+      "Etter hastighet uavhengig av teknikk"
+    ],
+    [
+      12,
+      "En øvingsportefølje mangler et praktisk fotografi. Hvordan bør resultatet dokumenteres?",
+      "Ærlig angi at ferdigheten ikke er vurdert, og planlegge øving",
+      "Markere ferdigheten som fullt bekreftet",
+      "Bruke en annens fotografi uten tillatelse"
+    ],
+    [
+      12,
+      "Hvordan kan kvaliteten på avsluttende styling kontrolleres?",
+      "Etter passform, samordning av detaljer, komfort og samsvar med oppdraget",
+      "Etter antall kjøpte ting",
+      "Etter likhet med en annen modell"
+    ],
+    [
+      12,
+      "Hva bekrefter kursbeviset fra dette nettakademiet?",
+      "Gjennomført utdanningskurs og fastsatt kunnskapsvurdering",
+      "En offentlig godkjent yrkeskvalifikasjon",
+      "Garantert ansettelse hos et modellbyrå"
+    ],
+    [
+      1,
+      "Etter stopp på catwalken skal du posere. Hvordan kan du opprettholde stabiliteten?",
+      "Overføre vekten jevnt til en stabil base uten å låse knærne",
+      "Stoppe brått og holde pusten",
+      "Innta en smertefull svai for visuell effekt"
+    ],
+    [
+      10,
+      "Under fotografering foreslås en handling utenfor avtalte vilkår. Hva bør du gjøre?",
+      "Stoppe, avklare de nye vilkårene og selv avgjøre om du samtykker",
+      "Fortsette og betrakte tidligere samtykke som universelt",
+      "Samtykke for å unngå diskusjon med teamet"
+    ]
+  ]
+}
