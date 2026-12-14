@@ -294,5 +294,357 @@
       ],
       0
     ]
+  ],
+  "exam": [
+    [
+      1,
+      "Pirms uznākšanas pamanāt, ka apavu zoles uz virsmas slīd. Kā jārīkojas?",
+      "Informēt koordinatoru un pirms uznākšanas atrast drošu risinājumu",
+      "Palielināt ātrumu, lai samazinātu saskari ar grīdu",
+      "Turpināt, ja skatītāji jau gaida"
+    ],
+    [
+      1,
+      "Kā droši veikt 180 grādu pagriezienu?",
+      "Samazināt tempu un spert soli jaunajā virzienā, kontrolējot atbalstu",
+      "Strauji pagriezt ķermeni uz nekustīgas pēdas",
+      "Pārnest visu svaru uz pirkstgaliem un sagriezt ceļgalu"
+    ],
+    [
+      1,
+      "Modes skates laikā priekšā esošais modelis pēkšņi palēnina gaitu. Kā jārīkojas?",
+      "Vienmērīgi pielāgot tempu un saglabāt attālumu",
+      "Paātrināt gaitu un apdzīt šaurā posmā",
+      "Saglabāt iepriekšējo ātrumu neatkarīgi no attāluma"
+    ],
+    [
+      1,
+      "Pēc kritiena uz modes mēles jūtat stipras sāpes un reiboni. Kā jārīkojas?",
+      "Pārtraukt uzstāšanos un saukt palīdzību",
+      "Ātri piecelties un pabeigt uznācienu",
+      "Sagaidīt mūzikas beigas, pirms ziņot par sāpēm"
+    ],
+    [
+      2,
+      "Pārāk tuvā portretā sejai tuvākās daļas izskatās lielākas. Kas jāmaina vispirms?",
+      "Palielināt attālumu līdz kamerai, pēc tam pielāgot kadrējumu",
+      "Izmantot tumšāku fonu",
+      "Palielināt kontrastu pēcapstrādē"
+    ],
+    [
+      2,
+      "Fotogrāfs fotografē žaketi katalogam. Modeļa roka aizsedz aizdari. Kā labot kadru?",
+      "Mainīt rokas novietojumu, lai aizdare būtu redzama",
+      "Piespiest roku ciešāk pie aizdares",
+      "Mainīt tikai sejas izteiksmi"
+    ],
+    [
+      2,
+      "Fotogrāfiju sērijā jāatspoguļo trīs dažādas noskaņas. Kā strādāt ar mīmiku?",
+      "Vienmērīgi mainīt izteiksmes un starp kadriem atslābināties",
+      "Visas uzņemšanas laikā saglabāt saspringtu izteiksmi",
+      "Vienmēr saglabāt vienu skatienu"
+    ],
+    [
+      2,
+      "Režisors iesaka apsēsties uz nepazīstamas dekoratīvas konstrukcijas. Kas jādara vispirms?",
+      "Pārbaudīt, vai tās izmantošana ir atļauta un vai tā ir stabila",
+      "Uzmanīgi apsēsties bez pārbaudes",
+      "Lūgt fotogrāfam ātrāk uzņemt kadru"
+    ],
+    [
+      3,
+      "Žaketes izmērs atbilst jūsu parastajam izmēram, taču tā ierobežo plecu un roku kustības. Pēc kā vadīties izvēlē?",
+      "Pēc piegulšanas, kustību brīvības un zīmola izmēru tabulas",
+      "Saglabāt šo izmēru, jo skaitlis ir svarīgāks par piegulšanu",
+      "Izvēlēties vēl mazāku izmēru izteiktam siluetam"
+    ],
+    [
+      3,
+      "Kā praktiski sākt veidot kapsulas garderobi?",
+      "Izvēlēties savstarpēji saderīgus apģērbus reālām situācijām un pārbaudīt kombinācijas",
+      "Pirkt tikai jaunākās kolekcijas apģērbus",
+      "Izvēlēties daudz atsevišķu, savstarpēji nesaderīgu apģērbu"
+    ],
+    [
+      3,
+      "Ielūgumā norādīts black tie, taču atļautie apģērba varianti nav skaidri. Kā rīkoties?",
+      "Precizēt prasības pie organizatora",
+      "Pieņemt, ka pietiek ar jebkādu melnu apģērbu",
+      "Izvēlēties apģērbu atbilstoši parastam biroja ģērbšanās kodam"
+    ],
+    [
+      3,
+      "Kataloga fotosesijā tērpam galvenokārt jāizceļ pasūtītāja apģērbs. Kā to izvēlēties?",
+      "Ņemt vērā darba uzdevumu, piegulšanu un galvenā apģērba redzamību",
+      "Pievienot pēc iespējas vairāk spilgtu aksesuāru",
+      "Izvēlēties tikai visdārgākās lietas"
+    ],
+    [
+      4,
+      "Kā izveidot monohromu tērpu, saglabājot vizuālu daudzveidību?",
+      "Izmantot vienu krāsas toni ar dažādām gaišuma pakāpēm un tekstūrām",
+      "Izmantot trīs vienādā attālumā izvietotus toņus krāsu aplī",
+      "Kombinēt tikai komplementāras krāsas"
+    ],
+    [
+      4,
+      "Kur visdrošāk pārbaudīt apģērba šķiedru sastāvu?",
+      "Apģērba šķiedru sastāva etiķetē",
+      "Pēc cenas un veikala nosaukuma",
+      "Pēc auduma spīduma pakāpes"
+    ],
+    [
+      4,
+      "Smalks atkārtojošs raksts pārbaudes foto rada muarē efektu. Kā rīkoties?",
+      "Saskaņot ar fotogrāfu apstākļu maiņu un pārbaudīt jaunu kadru",
+      "Turpināt fotografēšanu, nepārbaudot rezultātu",
+      "Samitrināt audumu, lai novērstu efektu"
+    ],
+    [
+      4,
+      "Kā izvēlēties rotaslietas kleitas reklāmai, ja galvenais objekts ir kleita?",
+      "Izvēlēties rotaslietas atbilstoši uzdevumam un pārliecināties, ka tās neaizsedz detaļas",
+      "Izvēlēties lielāko rotu neatkarīgi no uzdevuma",
+      "Uzvilkt visas pieejamās rotaslietas"
+    ],
+    [
+      5,
+      "Kā sagatavot ādu pirms svarīgas fotosesijas?",
+      "Lietot pazīstamu, saudzīgu tīrīšanas līdzekli un piemērotus ādas kopšanas līdzekļus",
+      "Vienlaikus izmēģināt vairākus jaunus aktīvos līdzekļus",
+      "Vienmēr veikt intensīvu pīlingu"
+    ],
+    [
+      5,
+      "Kā vizāžists var drošāk lietot kopīgu skropstu tušu?",
+      "Izmantot jaunu vienreizlietojamu aplikatoru, atkārtoti neiemērcot izmantoto aplikatoru",
+      "Izmantot vienu aplikatoru visai komandai",
+      "Pēc noslaucīšanas ar salveti ievietot izmantoto aplikatoru atpakaļ"
+    ],
+    [
+      5,
+      "Tonālā krēma tonis ievērojami atšķiras no kakla ādas toņa. Kā rīkoties?",
+      "Pārbaudīt toni piemērotā apgaismojumā un izlīdzināt vai koriģēt pāreju",
+      "Uzklāt biezāku tā paša toņa kārtu",
+      "Ignorēt kaklu, ja tiek fotografēts tikai portrets"
+    ],
+    [
+      5,
+      "Kā noteikt modes skates grima intensitāti?",
+      "Ņemt vērā apgaismojumu, koncepciju un pārbaudes kadru",
+      "Vienmēr uzklāt pēc iespējas biezāku kārtu",
+      "Izmantot vienu shēmu visām sejām un skatēm"
+    ],
+    [
+      6,
+      "Ilgstošā fotosesijā ārā gaidāma spoža saule. Kā sagatavoties?",
+      "Ieplānot ēnu, aizsargapģērbu, saules aizsarglīdzekli ar SPF 30+ un atkārtotu uzklāšanu saskaņā ar norādījumiem",
+      "Uzklāt saules aizsarglīdzekli tikai vienreiz visai dienai",
+      "Izvairīties no pārtraukumiem ēnā"
+    ],
+    [
+      6,
+      "Stilists ierosina matu krāsošanu, kas nebija paredzēta darba uzdevumā. Kā rīkoties?",
+      "Iepriekš apspriest procedūru un brīvi izlemt, vai tai piekrist",
+      "Automātiski piekrist, jo darbs jau sācies",
+      "Atlikt sarunu līdz krāsošanas beigām"
+    ],
+    [
+      6,
+      "Kā sagatavoties ilgai darba dienai, stāvot kājās?",
+      "Ieplānot regulāras maltītes, ūdeni, atpūtu un ērtus apavus",
+      "Ierobežot dzeršanu, lai retāk atstātu uzņemšanas laukumu",
+      "Izlaist maltītes izskata dēļ"
+    ],
+    [
+      6,
+      "Kolēģis uzņemšanas laukumā vēlas lietot jūsu personīgo ķemmi. Kā ievērot higiēnu?",
+      "Nedalīties ar to bez pienācīgas tīrīšanas un piedāvāt tīru piederumu",
+      "Iedot ķemmi bez tīrīšanas",
+      "Notīrīt tikai pēc tam, kad to lietojusi visa komanda"
+    ],
+    [
+      7,
+      "Darba grafikā norādīts, ka modelim jāierodas pirms fotografēšanas sākuma. Kāpēc?",
+      "Plānotajai sagatavošanai, pielaikošanai vai grimam",
+      "Tāpēc, ka ierašanās laiks vienmēr nozīmē maiņas beigas",
+      "Tāpēc, ka modelim jāsāk filmēties bez norādījumiem"
+    ],
+    [
+      7,
+      "Divos video dubļos modelis paņem produktu ar atšķirīgām rokām. Kāda ir problēma?",
+      "Montāžā var tikt traucēta kadru nepārtrauktība",
+      "Kadrs automātiski kļūst izplūdis",
+      "Apgaismojums automātiski mainās"
+    ],
+    [
+      7,
+      "Partneris nepiekrīt kadrā paredzētajam pieskārienam. Kā rīkoties?",
+      "Vienoties par ainas variantu bez fiziska kontakta",
+      "Izpildīt darbību, jo režisors to apstiprinājis",
+      "Sākt dubli un piekrišanu apspriest pēc tam"
+    ],
+    [
+      7,
+      "Uzņemot ārpus studijas, maršrutā atklāj bīstamu aprīkojumu. Kā rīkoties?",
+      "Apstāties, informēt atbildīgo personu un saskaņot drošu maršrutu",
+      "Patstāvīgi pārvietot nepazīstamu aprīkojumu",
+      "Ātrāk šķērsot bīstamo posmu"
+    ],
+    [
+      8,
+      "Kādas fotogrāfijas vislabāk piemērotas modeļa digitālajiem testa foto?",
+      "Aktuāli, dabiski attēli bez izskatu mainošiem filtriem",
+      "Stipri retušēti attēli ar efektiem",
+      "Tikai senas modes redakciju fotogrāfijas"
+    ],
+    [
+      8,
+      "Kādu informāciju drīkst iekļaut publiskā modeļa vizītkartē (comp card)?",
+      "Profesionālo vārdu, aktuālus materiālus un apstiprinātu profesionālo kontaktinformāciju",
+      "Mājas adresi un pases skenējumu",
+      "Portfolio piekļuves paroles"
+    ],
+    [
+      8,
+      "Kas jāpārbauda pirms pašfilmēta atlases video nosūtīšanas?",
+      "Atbilstība norādījumiem, kadrējums, skaņa un faila formāts",
+      "Pēc iespējas lielāks efektu skaits",
+      "Visu dubļu publiska pieejamība"
+    ],
+    [
+      8,
+      "Nepazīstams aģents sola garantētu līgumu pēc tūlītēja naudas pārskaitījuma. Kā rīkoties?",
+      "Nemaksāt spiediena ietekmē un neatkarīgi pārbaudīt organizāciju",
+      "Pārskaitīt naudu, kamēr piedāvājums ir spēkā",
+      "Nosūtīt bankas kodu apstiprināšanai"
+    ],
+    [
+      9,
+      "Saprotat, ka kavēsiet pielaikošanu. Kāda ir profesionāla rīcība?",
+      "Iepriekš informēt atbildīgo personu un norādīt reālistisku ierašanās laiku",
+      "Ziņot tikai pēc pielaikošanas",
+      "Nosūtīt ziņu, nepieminot iespējamo kavēšanos"
+    ],
+    [
+      9,
+      "Fotogrāfs un dizainers sniedz pretrunīgus norādījumus. Kā labāk rīkoties?",
+      "Lūgt atbildīgajai personai saskaņot vienotu risinājumu",
+      "Vienlaikus izpildīt abus nesaderīgos uzdevumus",
+      "Pēc savas iniciatīvas pārtraukt saziņu ar visu komandu"
+    ],
+    [
+      9,
+      "Starptautiskā prezentācijā nezināt, kādu sasveicināšanos cilvēks dod priekšroku. Kā sākt?",
+      "Ar neitrālu, pieklājīgu sveicienu",
+      "Ar obligātu fizisku kontaktu",
+      "Ar joku par cilvēka izcelsmi"
+    ],
+    [
+      9,
+      "Vai drīkst nekavējoties publicēt jaunās kolekcijas aizkulišu foto?",
+      "Tikai pēc atļauju un publicēšanas laika pārbaudes",
+      "Jā, ja foto uzņemts ar paša tālruni",
+      "Jā, ja neatzīmē dizaineru"
+    ],
+    [
+      10,
+      "Honorārs ir 500, komisija ir 20% no šīs summas, bet neatlīdzināmie izdevumi ir 30. Cik paliek pirms nodokļiem?",
+      "370",
+      "400",
+      "470"
+    ],
+    [
+      10,
+      "Līgumā nav norādīts reklāmas attēla izmantošanas termiņš. Kā rīkoties?",
+      "Precizēt termiņu un vienoties par to pirms parakstīšanas",
+      "Pieņemt, ka termiņš automātiski ir viens mēnesis",
+      "Pieņemt, ka pasūtītājs attēlu vispār nedrīkst izmantot"
+    ],
+    [
+      10,
+      "Vai piekrišana parastai fotosesijai ietver digitālas kopijas izveidošanu?",
+      "Ne automātiski: šādas izmantošanas nolūki un nosacījumi jāprecizē atsevišķi",
+      "Vienmēr, ja fotogrāfija ir digitāla",
+      "Vienmēr, ja pasūtītājs par darbu ir samaksājis"
+    ],
+    [
+      10,
+      "Kas jāņem vērā, strādājot ar nepilngadīgu modeli?",
+      "Vietējās tiesību aktu prasības, likumiskā pārstāvja iesaiste un pastiprināti aizsardzības pasākumi",
+      "Tikai fotogrāfa piekrišana",
+      "Tikai modeļu aģentūras piekrišana"
+    ],
+    [
+      11,
+      "Pielaikošanas laikā garā apakšmala aizķeras aiz apaviem. Kā rīkoties?",
+      "Informēt ģērbēju un vienoties par drošu pielāgojumu",
+      "Pašam nogriezt paraugtērpu",
+      "Pārbaudīt problēmu tikai publiskās skates laikā"
+    ],
+    [
+      11,
+      "Kā organizēt ātru tērpa maiņu bez nevajadzīga riska?",
+      "Iepriekš izkārtot tērpus un pirms uznākšanas pārbaudīt aizdares",
+      "Aizstāt sagatavošanos ar maksimālu ātrumu",
+      "Izlaist apavu un aksesuāru pārbaudi"
+    ],
+    [
+      11,
+      "Nokavējāt koordinatora signālu uznākšanai. Kā rīkoties?",
+      "Palikt drošā zonā un precizēt turpmāko rīcību",
+      "Izskriet un panākt grupu",
+      "Pēc savas iniciatīvas sākt jaunu gājienu"
+    ],
+    [
+      11,
+      "Vai uzreiz pēc pēdējā uznāciena drīkst atstāt norises vietu?",
+      "Vispirms apstiprināt darba beigas un atdot norunātās mantas",
+      "Jā, pat ja vēl mugurā pasūtītāja apģērbs",
+      "Jā, ja nav saņemti norādījumi par atdošanu"
+    ],
+    [
+      12,
+      "Kā vērtēt pilna modes mēles gājiena mācību mēģinājumu?",
+      "Pēc stabilitātes, maršruta atkārtojamības un atbilstības uzdevumam",
+      "Pēc dalībnieka ķermeņa svara",
+      "Pēc ātruma neatkarīgi no tehnikas"
+    ],
+    [
+      12,
+      "Mācību portfolio trūkst praktiska foto. Kā fiksēt rezultātu?",
+      "Godīgi norādīt, ka prasme nav novērtēta, un ieplānot vingrināšanos",
+      "Atzīmēt prasmi kā pilnībā apstiprinātu",
+      "Bez atļaujas izmantot cita cilvēka foto"
+    ],
+    [
+      12,
+      "Kā pārbaudīt noslēguma tēla kvalitāti?",
+      "Pēc piegulšanas, detaļu saskaņotības, komforta un atbilstības uzdevumam",
+      "Pēc nopirkto lietu skaita",
+      "Pēc līdzības citam modelim"
+    ],
+    [
+      12,
+      "Ko apliecina šīs tiešsaistes akadēmijas sertifikāts?",
+      "Mācību kursa pabeigšanu un paredzētās zināšanu pārbaudes nokārtošanu",
+      "Valsts atzītu profesionālo kvalifikāciju",
+      "Garantētu nodarbinātību modeļu aģentūrā"
+    ],
+    [
+      1,
+      "Pēc apstāšanās uz modes mēles jāieņem poza. Kā saglabāt stabilitāti?",
+      "Vienmērīgi pārnest svaru uz stabilu atbalstu, nefiksējot ceļgalus",
+      "Strauji apstāties un aizturēt elpu",
+      "Vizuāla efekta dēļ ieņemt sāpīgi izliektu pozu"
+    ],
+    [
+      10,
+      "Uzņemšanas laikā tiek piedāvāta darbība ārpus saskaņotajiem nosacījumiem. Kā rīkoties?",
+      "Apstāties, precizēt jaunos nosacījumus un brīvi izlemt, vai piekrist",
+      "Turpināt, uzskatot iepriekšējo piekrišanu par vispārēju",
+      "Piekrist, lai izvairītos no sarunas ar komandu"
+    ]
   ]
 }
