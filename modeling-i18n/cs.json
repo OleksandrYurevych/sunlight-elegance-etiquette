@@ -1,0 +1,1992 @@
+{
+  "version": 1,
+  "language": "cs",
+  "modules": [
+    "Přehlídkové molo a chůze",
+    "Fotografické pózování a mimika",
+    "Styl a šatník",
+    "Barvy, látky a doplňky",
+    "Líčení",
+    "Osobní péče a hygiena",
+    "Práce při fotografování a natáčení",
+    "Portfolio a castingy",
+    "Profesionální etiketa",
+    "Bezpečnost a smlouvy",
+    "Práce na módních přehlídkách",
+    "Závěrečný praktický výcvik"
+  ],
+  "lessons": [
+    [
+      "Držení těla a neutrální postoj",
+      "Postavte se stabilně s chodidly přibližně na šířku boků a nezamknutými koleny. Mírně se vytáhněte za temenem hlavy, uvolněte ramena a držte bradu rovnoběžně s podlahou. Neprohýbejte bedra ani nevtahujte břicho až do nepohodlí. Držení těla má umožňovat volné dýchání a pohyb.",
+      "Před zrcadlem vydržte 20 sekund v neutrálním postoji, poté udělejte pět běžných kroků a vraťte se do postoje. Opakujte třikrát. Při bolesti přestaňte.",
+      "Co je základem stabilního postoje?",
+      [
+        "Uvolněná ramena a stabilní opora",
+        "Přehnané prohnutí beder",
+        "Zcela propnutá kolena"
+      ],
+      0
+    ],
+    [
+      "Základy chůze po přehlídkovém mole",
+      "Začněte v pohodlné obuvi na rovné neklouzavé podlaze. Dívejte se dopředu, používejte přirozenou délku kroku a plynule přenášejte váhu. Chodidla se mohou přibližovat ke středové čáře, ale nemusí se křížit: stabilita je důležitější než vizuální efekt. Pohyb paží závisí na zadání režiséra.",
+      "Vyznačte na podlaze rovnou čáru. Třikrát po ní ujděte 5–6 metrů pohodlným tempem; natočte se zepředu a posuďte stabilitu.",
+      "Co je při učení chůze nejdůležitější?",
+      [
+        "Co nejdelší krok",
+        "Stabilita a plynulé přenášení váhy",
+        "Neustálé křížení chodidel"
+      ],
+      1
+    ],
+    [
+      "Rytmus a tempo",
+      "Tempo přehlídky určují hudba, režisér a rozestupy mezi účastníky. Nejprve cvičte bez hudby, poté v pravidelném rytmu. Nezrychlujte, abyste dohnali jiného účastníka: zachovávejte bezpečný odstup a tempo upravujte postupně.",
+      "Ujděte stejnou vzdálenost dvěma pohodlnými rychlostmi. Zaznamenejte, při kterém tempu je chůze nejrovnoměrnější.",
+      "Jak máte během přehlídky upravovat tempo?",
+      [
+        "Prudce zrychlit",
+        "Dívat se pouze na chodidla",
+        "Postupně a při zachování bezpečných rozestupů"
+      ],
+      2
+    ],
+    [
+      "Paže, ramena a pohled",
+      "Nechte paže pohybovat se přirozeně nebo je držte v poloze vyžadované stylingem. Vyhněte se napjatým zápěstím a sevřeným pěstím, pokud nejsou součástí uměleckého zadání. Dívejte se na zvolený bod a periferním viděním zároveň sledujte případné překážky.",
+      "Natočte dvě chůze: jednu s přirozeným pohybem paží a druhou s pažemi uvolněnými podél těla. Porovnejte napětí ramen.",
+      "Kam máte směřovat pohled?",
+      [
+        "Dopředu při zachování přehledu o okolí",
+        "Neustále na podlahu",
+        "Pouze na diváky po stranách"
+      ],
+      0
+    ],
+    [
+      "Zastavení a závěrečná póza",
+      "Před značkou postupně zkracujte krok, přeneste váhu na stabilní oporu a zaujměte určenou pózu. Nezamkněte kolena ani nezadržujte dech. Póza má prezentovat oděv bez nutnosti bolestivého prohnutí zad. Její délku dohodněte s režisérem.",
+      "Vyznačte cílový bod. Dojděte k němu, zastavte na dvě sekundy a opusťte pózu. Opakujte pětkrát v pohodlné obuvi.",
+      "Co určuje závěrečnou pózu?",
+      [
+        "Povinné hluboké prohnutí zad",
+        "Zadání přehlídky, oděv a stabilita",
+        "Co nejdelší zastavení"
+      ],
+      1
+    ],
+    [
+      "Otočky a změny směru",
+      "Před otočkou zpomalte, zajistěte stabilní došlap a vykročte do nového směru. Nekruťte kolenem nad nehybným chodidlem. Otočky na podpatcích se učte až tehdy, když je zvládáte jistě v obuvi bez podpatků.",
+      "Proveďte tři pomalé otočky o 90 a 180 stupňů na každou stranu s dostatkem volného prostoru.",
+      "Jaký je bezpečnější způsob nácviku otočky?",
+      [
+        "Maximální rychlostí",
+        "Prudkým zkroucením kolena",
+        "Pomalu, pomocí kroků a kontrolované opory"
+      ],
+      2
+    ],
+    [
+      "Obuv a podpatky",
+      "Obuv má dobře sedět, bezpečně držet chodidlo a mít nepoškozené podrážky. Začněte v ploché nebo nízké stabilní obuvi. Zvyšování výšky podpatků je dobrovolné. Zkontrolujte povrch a překážky; při bolesti či nestabilitě zastavte a vyměňte obuv.",
+      "Prohlédněte podrážky a zapínání a udělejte několik kroků poblíž stabilní opory. Pokud ztrácíte rovnováhu, nepřecházejte k náročnější obuvi.",
+      "Kdy můžete zvýšit obtížnost cvičení?",
+      [
+        "Když je základní chůze stabilní a bezbolestná",
+        "I když boty kloužou",
+        "Ihned v nejvyšších podpatcích"
+      ],
+      0
+    ],
+    [
+      "Pád na přehlídkovém mole",
+      "Při pádu má bezpečnost přednost před pokračováním přehlídky. Nevyskakujte automaticky na nohy. Zhodnoťte svůj stav; po úderu do hlavy, při silné bolesti, závrati, podezření na poranění krku nebo neschopnosti zatížit končetinu se nepokoušejte pokračovat a přivolejte pomoc. Pokud nejsou známky zranění a cítíte se stabilně, klidně vstaňte, případně s pomocí personálu, a řiďte se jeho pokyny. Netrénujte úmyslné pády.",
+      "Bez skutečného pádu si slovně nacvičte situaci: zastavte, zhodnoťte svůj stav, požádejte o pomoc a informujte odpovědnou osobu. Proberte, kde se nachází personál místa konání.",
+      "Co máte udělat nejdříve po pádu?",
+      [
+        "Ihned vyskočit na nohy",
+        "Zhodnotit svůj stav a v případě potřeby přivolat pomoc",
+        "Skrýt bolest a dokončit přehlídku"
+      ],
+      1
+    ],
+    [
+      "Problémy s oděvem a rekvizitami",
+      "Před nástupem zkontrolujte zapínání, délku lemu a volnost pohybu. Pokud se oděv zachytí, netahejte za něj silou: zastavte a opatrně jej uvolněte nebo požádejte personál o pomoc. Hrozí-li pád či nechtěné odhalení těla, přerušte chůzi a postupujte podle dohodnutého signálu.",
+      "V běžném bezpečném oděvu nacvičte zastavení a signalizaci žádosti o pomoc. S partnerem proberte, jak opustit molo, pokud se poškodí bota.",
+      "Co máte udělat, pokud se zachytí lem oděvu?",
+      [
+        "Pokračovat silou",
+        "Překážku ignorovat",
+        "Zastavit a bezpečně odstranit překážku nebo požádat o pomoc"
+      ],
+      2
+    ],
+    [
+      "Kompletní zkouška přehlídkové chůze",
+      "Dohodněte trasu, značky, rozestupy, tempo, pózu a odchod do zákulisí. Nejprve projděte trasu bez diváků. Po natočení zhodnoťte držení těla, rytmus, stabilitu, otočky a prezentaci oděvu. Nehodnoťte své tělo podle hmotnosti či výšky, ale posuzujte získané dovednosti.",
+      "Proveďte celou chůzi v pohodlné obuvi: nástup, chůze, zastavení, póza, otočka a odchod. Zaznamenejte výsledek a určete dvě dovednosti ke zlepšení.",
+      "Co se hodnotí při závěrečné zkoušce?",
+      [
+        "Kontrola pohybu, bezpečnost a splnění zadání",
+        "Hmotnost a výška účastníka",
+        "Pouze rychlost chůze"
+      ],
+      0
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Fotoaparát, úhel a vzdálenost",
+      "Úhel fotoaparátu určuje, které části obličeje a oděvu jsou viditelné, zatímco vzdálenost ovlivňuje perspektivu. Při fotografování z velké blízkosti mohou nos a bližší části těla působit větší. U neutrálního portrétu začněte s fotoaparátem přibližně v úrovni očí a v dostatečné vzdálenosti; výřez upravte až po volbě vzdálenosti. Nadhled a podhled používejte záměrně podle zadání, nikoli jako univerzální prostředek ke změně vzhledu.",
+      "Umístěte telefon na stabilní oporu. Pořiďte tři portréty se stejným výrazem: v úrovni očí, mírně shora a mírně zdola. Porovnejte dvě vzdálenosti fotoaparátu bez hodnocení vzhledu jako dobrého či špatného. Zaznamenejte změny perspektivy a viditelnosti oděvu.",
+      "Co především mění perspektivu obličeje?",
+      [
+        "Vzdálenost mezi fotoaparátem a modelem",
+        "Barva pozadí",
+        "Název souboru"
+      ],
+      0
+    ],
+    [
+      "Základní pózy celé postavy",
+      "Začněte stabilním postojem s mírně uvolněnými koleny a volným dýcháním. Přeneste část váhy na jednu nohu, aby druhá zůstala volná pro malý krok nebo přirozenou otočku. Poloha trupu závisí na oděvu: čelní postoj ukazuje symetrii, zatímco natočení do tříčtvrtečního úhlu odhaluje objem. Nezaujímejte bolestivé polohy kvůli fotografii.",
+      "Pořiďte tři snímky celé postavy: čelně, s trupem natočeným do tříčtvrtečního úhlu a s malým krokem vpřed. Porovnejte viditelnost siluety oděvu a rovnováhu.",
+      "Jak vybrat pózu pro katalog oděvů?",
+      [
+        "Vždy se maximálně prohnout",
+        "Zohlednit viditelnost oděvu, zadání a stabilitu",
+        "Vždy stát na jedné noze"
+      ],
+      1
+    ],
+    [
+      "Paže, ruce a práce s oděvem",
+      "Ruce mají podpořit kompozici: lehce se dotýkejte kapsy, klopy či pásku nebo je nechte přirozeně podél těla. Vyhněte se mačkání kůže, nadměrnému napětí prstů a zakrývání důležitých detailů oděvu. Umístění rukou dohodněte s fotografem a stylistou; bez svolení netahejte za jemnou látku.",
+      "Ve stejném postoji vyzkoušejte tři polohy rukou: volně spuštěné, lehký dotyk klopy a jednu ruku poblíž kapsy. Porovnejte viditelnost doplňků, rukou a klíčových detailů oděvu.",
+      "Co máte kontrolovat při pózování rukou?",
+      [
+        "Pouze počet prstů v záběru",
+        "Aby byly ruce vždy zcela skryté",
+        "Aby byly ruce uvolněné a nezakrývaly klíčové detaily"
+      ],
+      2
+    ],
+    [
+      "Poloha hlavy, krku a brady",
+      "Držte krk v pohodlné poloze. Malá změna úhlu hlavy ovlivňuje linii čelisti a rozložení světla. Nejprve se otočte k fotoaparátu, poté mírně ke zdroji světla. Nepřetěžujte krk ani dlouho nezaklánějte hlavu. Zohledněte límec, šperky a náladu snímku.",
+      "Pořiďte pět portrétů: přímo vpřed, mírně doprava, mírně doleva, s bradou trochu výše a trochu níže. Porovnejte světlo a viditelnost límce; vynechte polohy způsobující nepohodlí.",
+      "Jak bezpečně měnit polohu hlavy?",
+      [
+        "Malými pohodlnými pohyby bez napětí",
+        "Prudkým záklonem hlavy",
+        "Maximálním natažením krku"
+      ],
+      0
+    ],
+    [
+      "Pohled a směr očí",
+      "Pohled může směřovat přímo do objektivu, ke zvolenému bodu mimo záběr nebo k předmětu, s nímž pracujete. Přímý oční kontakt vytváří spojení s divákem, zatímco pohled stranou může pomoci vyprávět příběh. Před fotografováním dohodněte bod, na který se budete dívat; nedívejte se přímo do silného zdroje světla a při únavě očí odpočívejte.",
+      "Vyberte tři body: objektiv, předmět v jeho blízkosti a bod stranou. Pořiďte tři snímky se stejnou pózou a měňte pouze pohled. Popište náladu každého snímku.",
+      "Jak vybrat směr pohledu?",
+      [
+        "Vždy se dívat do objektivu",
+        "Podle zadání snímku a pokynů fotografa",
+        "Vždy se dívat přímo do lampy"
+      ],
+      1
+    ],
+    [
+      "Mimika a vyjadřování emocí",
+      "Neutrální výraz začíná uvolněním čelisti a čela. K úsměvu využijte přirozený emocionální podnět a nedržte jej až do únavy. Editorialová fotografie může vyžadovat klid, odhodlání, radost nebo zamyšlení. Mezi výrazy přecházejte postupně a vyhněte se přehánění, pokud je umělecké zadání nevyžaduje.",
+      "Pořiďte čtyři portréty: neutrální, s lehkým úsměvem, sebevědomý a zamyšlený. Mezi snímky uvolněte obličej. Ke každému zvolte popisek vystihující náladu.",
+      "Jak přecházet mezi výrazy?",
+      [
+        "Silně napínat obličejové svaly",
+        "Mezi snímky nikdy neuvolňovat obličej",
+        "Postupně, s uvolněním mezi záběry"
+      ],
+      2
+    ],
+    [
+      "Pózy vsedě a opěrné předměty",
+      "Ujistěte se, že židle, lavice nebo jiný předmět jsou stabilní a určené k nesení váhy. Sedněte si kontrolovaně, opřete chodidla a udržujte záda v pohodlné poloze. Měňte natočení trupu a polohu paží a sledujte záhyby i viditelnost oděvu. Neopírejte se o křehké kulisy ani nelezte na nábytek bez svolení.",
+      "Na stabilní židli vyzkoušejte tři varianty: čelně, mírně natočení a s předloktím opřeným o stehno. Zkontrolujte, jak poloha nohou a paží ovlivňuje viditelnost oděvu.",
+      "Co máte udělat před použitím rekvizity?",
+      [
+        "Zkontrolovat stabilitu a dohodnout její použití",
+        "Postavit se na ni kvůli výrazné póze",
+        "Předpokládat, že každý předmět je bezpečný"
+      ],
+      0
+    ],
+    [
+      "Dynamické pózování",
+      "Dynamického snímku lze dosáhnout malým krokem, plynulou otočkou, pohybem paže nebo látky. Dohodněte okamžik zachycení a hranice pohybu. Začněte pomalu; neběhejte po kluzké podlaze ani neskákejte bez přípravy. Opakovatelný pohyb pomáhá fotografovi zachytit správný okamžik.",
+      "Ve volném prostoru udělejte pět pomalých kroků se zastavením na stejném místě. Natočte krátké video nebo sérii snímků. Určete fázi, v níž je oděv nejlépe viditelný a pohyb zůstává kontrolovaný.",
+      "Co pomáhá vytvořit opakovatelný dynamický snímek?",
+      [
+        "Nepředvídatelné prudké pohyby",
+        "Dohodnutá trasa a kontrolované tempo",
+        "Pohyb bez ohledu na prostor"
+      ],
+      1
+    ],
+    [
+      "Osvětlení, stíny a prezentace oděvu",
+      "Měkké rozptýlené světlo omezuje ostré stíny, zatímco směrové světlo zdůrazňuje tvar a texturu. Natočení těla či obličeje vůči světlu může odhalit nebo zakrýt detail oděvu. Požadovaný efekt proberte s fotografem; sami neupravujte techniku. Dávejte pozor na kabely, stojany a horká zařízení.",
+      "V rozptýleném denním světle u okna pořiďte tři snímky: čelem k oknu, bokem a šikmo. Porovnejte stíny a viditelnost látky. Nedívejte se přímo do slunce.",
+      "Co určuje polohu modelu vůči světlu?",
+      [
+        "Pouze barva obuvi",
+        "Pevné pravidlo být vždy otočen zády k oknu",
+        "Zadání fotografování, stíny a viditelnost detailů"
+      ],
+      2
+    ],
+    [
+      "Zkušební fotografování a profesionální zpětná vazba",
+      "Před fotografováním se dohodněte na účelu snímků, oděvu, přijatelných pózách, zveřejnění a hranicích interakce. Měňte vždy jen jeden detail pózy, abyste mohli porovnat výsledky. Následně hodnoťte technická kritéria: ostrost, kompozici, soulad se zadáním, viditelnost oděvu a přirozený pohyb. Odmítněte úkoly porušující dohodnuté hranice.",
+      "Připravte minisérii šesti snímků: portrét, tříčtvrteční úhel, celá postava, póza vsedě, dynamický snímek a detail oděvu. Vyberte tři podle technických kritérií a zaznamenejte dva konkrétní cíle pro další cvičení. Nezveřejňujte snímky jiných lidí bez souhlasu.",
+      "Co se považuje za konstruktivní zpětnou vazbu?",
+      [
+        "Konkrétní připomínky k póze, osvětlení a zadání",
+        "Urážlivé hodnocení těla",
+        "Požadavek porušit dohodnuté hranice"
+      ],
+      0
+    ]
+  ],
+  "styleLessons": [
+    [
+      "Osobní styl a účel outfitu",
+      "Styl je soustava rozhodnutí, nikoli povinnost sledovat trendy. Začněte účelem: každodenní oděv, casting, obchodní schůzka, módní přehlídka nebo oslava. Zohledněte dress code, klima, pohyb, osobní preference a rozpočet. Při modelingu má přednost dohodnutý kreativní koncept, ale nesmí převážit nad bezpečností a osobními hranicemi.",
+      "Vyberte tři situace: casting, schůzku s klientem a večerní akci. U každé uveďte požadavky na oděv, obuv a pohodlí a dva vhodné outfity z věcí, které již vlastníte.",
+      "Čím začíná výběr outfitu?",
+      [
+        "Určením účelu a podmínek",
+        "Nákupem nejdražší značky",
+        "Kopírováním libovolného módního vzhledu"
+      ],
+      0
+    ],
+    [
+      "Střih, padnutí oděvu a míry",
+      "Dobře padnoucí oděv má střih odpovídající tělu a zamýšlenému použití. Měřte pružným krejčovským metrem bez utahování a nahlédněte do velikostní tabulky konkrétního výrobce. Zkontrolujte ramenní švy, volnost pohybu v oblasti hrudníku a boků, polohu pasu a délku rukávů. Velikosti různých značek nejsou totožné; vybírejte podle toho, jak oděv sedí, nikoli podle čísla na štítku.",
+      "Změřte délku rukávu, obvod hrudníku, pasu a boků přes lehké oblečení nebo použijte rozměry dobře padnoucího oděvu. Porovnejte je s tabulkou jedné značky. Zkontrolujte, zda můžete pohodlně sedět, zvednout paže a chodit.",
+      "Co je nejdůležitější při volbě velikosti?",
+      [
+        "Vždy zvolit menší velikost",
+        "Padnutí oděvu, volnost pohybu a tabulka výrobce",
+        "Použít velikost jiné značky bez vyzkoušení"
+      ],
+      1
+    ],
+    [
+      "Silueta a vizuální proporce",
+      "Silueta je vnější obrys outfitu. Rovné, přiléhavé, objemné a áčkové střihy vytvářejí různé dojmy. Délka svrchního oděvu, linie pasu, umístění kapes a kontrastní předěly mění vnímané proporce outfitu. Neexistuje povinný ideální typ postavy: volte efekt odpovídající zadání, aniž byste hodnotili lidskou hodnotu podle tělesné stavby.",
+      "Porovnejte dva outfity s různou délkou vnější vrstvy a odlišnou polohou pasu. Vyfotografujte je ze stejné vzdálenosti. Popište změnu obrysu bez hodnocení těla.",
+      "Co je silueta?",
+      [
+        "Název velikosti oděvu",
+        "Cena látky",
+        "Vnější obrys outfitu"
+      ],
+      2
+    ],
+    [
+      "Základní šatník a kapsulový šatník",
+      "Kapsulový šatník je soubor vzájemně kombinovatelných kusů oděvu, které odpovídají konkrétním potřebám. Začněte neutrálními nebo oblíbenými slučitelnými barvami, vhodnými spodními a horními díly, jednou další vrstvou a pohodlnou obuví. Počet kusů závisí na životním stylu, ročním období a možnostech praní. Nemusíte kupovat vše nové: nejprve projděte stávající šatník.",
+      "Ze svého oblečení vyberte dva spodní díly, tři horní díly a jednu další vrstvu. Sestavte alespoň pět skutečně nositelných kombinací a zaznamenejte, co opravdu chybí.",
+      "Jaký je účel kapsulového šatníku?",
+      [
+        "Vytvářet kombinovatelné outfity pro potřebné situace",
+        "Kupovat stejné kusy jedné značky",
+        "Vyloučit všechny výrazné barvy"
+      ],
+      0
+    ],
+    [
+      "Casual a smart casual",
+      "Casual je uvolněné oblečení, zatímco smart casual spojuje pohodlí s upraveným a promyšleným vzhledem. Příkladem jsou čisté kalhoty nebo vhodné džíny, košile, úplet, sako a obuv odpovídající akci. Konkrétní požadavky závisí na pořadateli a kultuře; v případě pochybností si je předem vyjasněte. Věnujte pozornost stavu látky, obuvi a zapínání.",
+      "Sestavte casual outfit a výměnou jednoho nebo dvou kusů jej proměňte ve smart casual. Vysvětlete, jak a proč se změnila míra formálnosti.",
+      "Čím se vyznačuje smart casual?",
+      [
+        "Povinným smokingem",
+        "Spojením uvolněného pohodlí a upraveného, vhodného vzhledu",
+        "Úplnou absencí pravidel"
+      ],
+      1
+    ],
+    [
+      "Obchodní a formální dress code",
+      "Business formal obvykle vyžaduje strukturovanější a sladěnější outfit než business casual. Black tie a white tie označují odlišné stupně večerní formálnosti, nikoli pouhý černý nebo bílý oděv. Vždy si přečtěte pozvánku a vyjasněte požadavky hostitele. Zohledněte kulturní normy a rovnocenné alternativy bez vnucování genderových stereotypů.",
+      "Posuďte tři fiktivní pozvánky: business casual, business formal a black tie. Popište vhodný outfit, obuv a jednu otázku pro pořadatele, která může předejít chybě.",
+      "Kde máte ověřit požadavky na formální oděv?",
+      [
+        "Pouze na sociálních sítích",
+        "Podle barvy loga akce",
+        "V pozvánce a u pořadatele"
+      ],
+      2
+    ],
+    [
+      "Vrstvení a sezónní oblékání",
+      "Vrstvy pomáhají přizpůsobit oblečení teplotě a měnit siluetu. Základní vrstva poskytuje pohodlí, střední může udržovat teplo a vnější podle potřeby chrání před větrem a srážkami. Zkontrolujte, zda vrstvy neomezují pohyb nebo nevytvářejí nežádoucí záhyby. V horku volte vhodné lehké materiály a nepřehřívejte se kvůli vzhledu.",
+      "Sestavte outfit pro chladné ráno a teplejší den. Zahrňte odnímatelnou vrstvu a ověřte volnost pohybu v obou variantách.",
+      "Jaký je hlavní účel sezónního vrstvení?",
+      [
+        "Přizpůsobení podmínkám a zachování pohodlí",
+        "Vždy nosit tři silné vrstvy",
+        "Skrýt každý tvar těla"
+      ],
+      0
+    ],
+    [
+      "Obuv a sladění outfitu",
+      "Obuv má odpovídat činnosti, povrchu, dress codu a tvaru chodidla. Při dlouhém stání nebo chůzi je důležitá stabilita a pohodlí; při fotografování dohodněte vizuální efekt se stylistou. Zkontrolujte podrážky, zapínání a možné odírání. Nesnášejte bolest kvůli outfitu a na dlouhé přehlídky si vezměte náhradní obuv.",
+      "Vyberte obuv pro pěší trasu, obchodní akci a studiové fotografování. U každé možnosti zkontrolujte stabilitu, sladění s outfitem a vhodnost pro dané podmínky.",
+      "Jak vybírat obuv na dlouhou akci?",
+      [
+        "Pouze podle výšky podpatku",
+        "Podle pohodlí, stability a požadavků akce",
+        "Podle velikosti obuvi jiné osoby"
+      ],
+      1
+    ],
+    [
+      "Zkoušení, příprava a péče o oděv",
+      "Vyzkoušejte kompletní outfit se zamýšlenou obuví a vhodnými spodními vrstvami. Ověřte padnutí při pohybu, neprůhlednost za příslušného osvětlení, stav švů, skvrny a zapínání. Před ošetřením oděvu si přečtěte štítek s pokyny k údržbě; nepoužívejte jednu univerzální teplotu praní či žehlení na všechny látky. Cizí oděvy nebo návrhářské vzorky upravujte pouze se svolením odpovědné osoby.",
+      "Připravte jeden outfit k fotografování: prohlédněte švy, vyzkoušejte pohyb, očistěte obuv, přečtěte pokyny k údržbě a sepište náhradní potřeby.",
+      "Co udělat před žehlením neznámé látky?",
+      [
+        "Vždy použít nejvyšší teplotu",
+        "Ignorovat symboly na štítku",
+        "Zkontrolovat pokyny k údržbě a vhodné nastavení"
+      ],
+      2
+    ],
+    [
+      "Vytvoření kompletního outfitu a hodnocení výsledku",
+      "Budujte outfit od účelu k detailům: zamýšlené použití, silueta, padnutí, barva, obuv, doplňky a praktičnost. Jeden výrazný akcent často pomáhá zachovat vizuální přehlednost, ale není povinný. Model má prezentovat oděv klienta, nikoli jej zastínit nesouvisejícími detaily. Zpětnou vazbu zaměřte na soulad outfitu se zadáním, nikoli na vzhled osoby.",
+      "Vytvořte dva outfity: neutrální castingový a výrazný editorialový. U každého zdůvodněte pět voleb a zkontrolujte padnutí, volnost pohybu a vhodnost pro zadání. Zaznamenejte jedno zlepšení.",
+      "Jaká kritéria se používají při hodnocení hotového profesionálního outfitu?",
+      [
+        "Vhodnost pro zadání, padnutí a sladění detailů",
+        "Pouze cena oblečení",
+        "Hmotnost osoby"
+      ],
+      0
+    ]
+  ],
+  "colorLessons": [
+    [
+      "Základy barev: odstín, světlost a sytost",
+      "Barvu popisuje odstín (například modrá), světlost (jak je světlá či tmavá) a sytost (intenzita barvy). Tyto vlastnosti v oděvu působí společně. Dva modré oděvy se mohou lišit světlostí a sytostí, a vytvářet tak znatelný kontrast. Vycházejte z hlavního oděvu nebo zadání fotografování; ostatní barvy mají podporovat zamýšlený efekt. Osvětlení, textura a fotoaparát mění vnímání barev.",
+      "Vyberte tři předměty stejného odstínu, ale odlišné světlosti nebo sytosti. Rozložte je v rozptýleném denním světle a popište rozdíly. Poté je porovnejte při umělém osvětlení.",
+      "Co popisuje sytost barvy?",
+      [
+        "Intenzitu odstínu",
+        "Velikost oděvu",
+        "Teplotu praní"
+      ],
+      0
+    ],
+    [
+      "Barevný kruh a harmonické kombinace",
+      "Barevný kruh pomáhá plánovat vztahy mezi odstíny. V tradičním výtvarném modelu se sousední barvy nazývají analogické, protilehlé komplementární a tři přibližně rovnoměrně vzdálené barvy tvoří triádu. Příkladem analogické palety je modrá se zelenou, kontrastu modrá s oranžovou. Umístění odstínů se mezi barevnými modely liší, proto posuzujte skutečné vzorky. Harmonie závisí také na relativní ploše jednotlivých barev, světlosti, sytosti a kreativním účelu.",
+      "Vytvořte pomocí oblečení nebo barevných kartiček tři palety: analogickou, kontrastní a triadickou. U každé vyberte dominantní barvu a akcent. Porovnejte, která paleta vyhovuje střídmému katalogovému zadání a která výraznému fotografování.",
+      "Jak se nazývají barvy ležící vedle sebe v barevném kruhu?",
+      [
+        "Achromatické bez ohledu na odstín",
+        "Analogické",
+        "Nutně komplementární"
+      ],
+      1
+    ],
+    [
+      "Neutrální palety a monochromatické outfity",
+      "Bílá, šedá a černá jsou achromatické barvy; béžová, námořnická modř a některé hnědé odstíny se často používají jako praktické neutrální barvy. Monochromatický outfit vychází z jednoho odstínu s různou světlostí a sytostí. Odlišné textury pomáhají rozlišovat vrstvy. Čistě bílé a velmi tmavé materiály mohou při nevhodné expozici na fotografii ztratit detaily, proto výsledek ověřte s fotografem.",
+      "Z dostupných kusů sestavte neutrální outfit a zvlášť monochromatický outfit. Vyfotografujte je při stejném osvětlení a ověřte, zda lze rozlišit vrstvy, švy a klíčové detaily.",
+      "Na čem je založen monochromatický outfit?",
+      [
+        "Na povinné kombinaci tří kontrastních barev",
+        "Pouze na bílém oděvu",
+        "Na jednom odstínu s přípustnými obměnami"
+      ],
+      2
+    ],
+    [
+      "Barevné akcenty a osobní palety",
+      "Akcent je nápadný detail usměrňující pozornost: šátek, kabelka, obuv nebo prvek oděvu. Poměr 60/30/10 může sloužit jako vodítko pro dominantní, vedlejší a akcentovou barvu, není však přísným pravidlem. Barva v blízkosti obličeje ovlivňuje vizuální dojem v závislosti na osvětlení a líčení. Porovnávání látek u obličeje je užitečnější než kategorická tvrzení, že je určitý odstín pro někoho zakázaný. Paletu vybírejte podle osobních preferencí a zadání, aniž byste pokožku nebo vzhled považovali za vadu.",
+      "Při stejném rozptýleném osvětlení vyzkoušejte u obličeje dva různé odstíny a přidejte jeden barevný akcent. Ověřte, která varianta lépe vystihuje zamýšlenou náladu. Zaznamenejte pozorování bez hodnocení vzhledu.",
+      "Proč používat barevný akcent?",
+      [
+        "K usměrnění pozornosti a podpoře konceptu outfitu",
+        "K zakrytí obličeje za všech okolností",
+        "Aby byly všechny prvky stejně výrazné"
+      ],
+      0
+    ],
+    [
+      "Přírodní vlákna a vlastnosti látek",
+      "Bavlna obecně dobře absorbuje vlhkost a hodí se pro mnoho běžných oděvů; len se často volí do teplého počasí s ohledem na jeho mačkavost. Vlna se používá v oděvech s různou mírou tepelné izolace, zatímco hedvábí může poskytovat charakteristický lesk a splývavost. Vlastnosti závisejí nejen na vlákně, ale i na vazbě, hustotě, povrchové úpravě a složení směsi. Neurčujte složení podle vzhledu nebo nebezpečnými domácími zkouškami: přečtěte štítek.",
+      "Najděte tři oděvy s rozdílným uvedeným složením vláken. Porovnejte hustotu, poddajnost, texturu a pokyny k údržbě. Zaznamenejte, pro jaké roční období a typ fotografování se každý hodí.",
+      "Co zkontrolovat při určování složení látky?",
+      [
+        "Pouze její barvu",
+        "Štítek se složením vláken",
+        "Zápach látky při zapálení"
+      ],
+      1
+    ],
+    [
+      "Regenerovaná a syntetická vlákna",
+      "Viskóza, modal a lyocell jsou vlákna získaná ze zpracované celulózy; polyester, polyamid a elastan jsou běžná syntetická vlákna. Elastan se často přidává kvůli pružnosti, zatímco polyester může přispívat k držení tvaru a rychlému schnutí, přičemž vlastnosti závisí na konstrukci látky. Směsové látky kombinují různé vlastnosti. Nepředpokládejte, že syntetický nebo přírodní materiál je automaticky lepší: zohledněte pohodlí, účel, trvanlivost a pokyny k údržbě.",
+      "Porovnejte štítky dvou oděvů ze směsových látek. Jemně ověřte pružnost bez poškození materiálu a zvažte, zda se kusy hodí k pohybu po mole. Nenatahujte návrhářské vzorky bez svolení.",
+      "Proč se často přidává elastan?",
+      [
+        "K zaručení nepromokavosti",
+        "Aby byla látka vždy těžší",
+        "Ke zvýšení pružnosti oděvu"
+      ],
+      2
+    ],
+    [
+      "Textura, splývavost a chování látky před kamerou",
+      "Textura je vnímaná struktura povrchu látky, zatímco splývavost popisuje, jak pod vlastní vahou vytváří záhyby. Matné a lesklé povrchy odrážejí světlo odlišně; husté látky mohou držet tvar a splývavé látky zdůrazňovat pohyb. Jemné opakující se vzory někdy způsobují na digitálních fotografiích moaré. Ověřte látku při pohybu a na zkušebním snímku, zejména při silném osvětlení či kontrastních vzorech. Nevystavujte materiály vlhkosti nebo nadměrnému teplu bez dohody.",
+      "Vyberte matný, lesklý a měkce splývavý oděv. Každý vyfotografujte při stejném osvětlení ve statické póze a při malém pohybu. Porovnejte odlesky, záhyby a viditelnost detailů.",
+      "Jak rozpoznat nežádoucí odlesky nebo moaré?",
+      [
+        "Pořídit zkušební snímek v podmínkách fotografování",
+        "Posoudit pouze cenu látky",
+        "Zkontrolovat pouze velikost na štítku"
+      ],
+      0
+    ],
+    [
+      "Šperky a sladění měřítka",
+      "Náušnice, prsteny, hodinky, náramky a náhrdelníky mají podpořit kompozici bez omezení pohybu či prezentace oděvu. Velikost a umístění volte podle zadání: velký šperk může být hlavním objektem, minimalistický může outfit doplnit. Zkontrolujte zapínání, kontakt s kůží a riziko zachycení o látku. Patří-li šperky klientovi, dohodněte zkoušení, upevnění, evidenci a vrácení. Pokud šperk způsobuje podráždění pokožky, sundejte jej.",
+      "Vytvořte dvě verze stejného outfitu: jednu s výrazným šperkem a druhou s několika drobnými šperky. Zkontrolujte viditelnost límce a zapínání i volnost pohybu; rozhodněte, která se hodí pro katalog oděvů a která pro reklamu na šperky.",
+      "Co je důležité zkontrolovat před nošením šperků na mole?",
+      [
+        "Pouze jejich cenu",
+        "Zapínání, bezpečnost a vhodnost pro zadání",
+        "Zda mají všechny stejnou velikost"
+      ],
+      1
+    ],
+    [
+      "Kabelky, pásky, šátky a pokrývky hlavy",
+      "Doplňky mají praktickou nebo kompoziční funkci. Pásek může vymezit linii pasu, šátek přidat barvu a texturu, kabelka podpořit účel outfitu a pokrývka hlavy doplnit siluetu. Umístění doplňků při přehlídce má divákům umožnit vidět propagovaný předmět bez omezení pohybu. Neutahujte pásky či šátky až do nepohodlí; ověřte zapínání a dohodněte umístění doplňků se stylistou.",
+      "K jednomu outfitu vyberte dvě sady doplňků: pro obchodní schůzku a editorialové fotografování. Proveďte zkušební chůzi a pořiďte fotografii. Určete, které doplňky skutečně podporují účel.",
+      "Jak posoudit vhodnost doplňku?",
+      [
+        "Podle počtu log",
+        "Požadavkem, aby všechny materiály byly stejné",
+        "Podle funkce, bezpečnosti a vhodnosti pro outfit"
+      ],
+      2
+    ],
+    [
+      "Závěrečný styling: paleta, textury a doplňky",
+      "Postupujte v pořadí: přečtěte zadání, vyberte hlavní oděv, stanovte paletu, zkontrolujte materiály, přidejte vhodné doplňky a pořiďte zkušební snímek. Zohledněte podmínky akce, kulturní kontext, povolené činnosti a rozpočet. Před přehlídkou ověřte úplnost outfitu a zapínání; po fotografování vraťte cizí věci v dohodnutém stavu. Volby vysvětlujte profesionálními kritérii, nikoli hodnocením těla modelu.",
+      "Z dostupných kusů vytvořte dva outfity: pro střídmý katalog a pro výrazný módní snímek. U každého vytvořte paletu, zaznamenejte složení dvou látek, vyberte doplněk a vysvětlete jeho funkci. Ověřte výsledek při pohybu a na fotografii.",
+      "Co patří do závěrečné kontroly outfitu?",
+      [
+        "Vhodnost pro zadání, barva, textura, bezpečnost a zkušební snímek",
+        "Pouze počet doplňků",
+        "Pouze pověst značek"
+      ],
+      0
+    ]
+  ],
+  "makeupLessons": [
+    [
+      "Příprava pleti před líčením",
+      "Před zahájením se dohodněte na vzhledu, složení přípravků, známých reakcích na kosmetiku a omezeních modelu. Umyjte si ruce, jemně očistěte pleť známým přípravkem, naneste vhodný hydratační krém a nechte jej vstřebat. Podkladovou bázi používejte podle potřeby: nenahrazuje péči o pleť a není nezbytná pro každý vzhled. Neexperimentujte s novými agresivními přípravky těsně před fotografováním. Bez odpovídající odborné rady nenanášejte dekorativní kosmetiku na poškozená či podrážděná místa. Pokud přípravek vyvolává pálení, přestaňte jej používat.",
+      "Na vlastním obličeji nebo cvičné šabloně naplánujte přípravu na denní fotografování. Zkontrolujte označení přípravků a dobu jejich použitelnosti; určete nezbytné kroky a ty, které lze vynechat.",
+      "Jak připravit pleť před líčením?",
+      [
+        "Jemné čištění, vhodná hydratace a čisté ruce",
+        "Povinný intenzivní peeling před přehlídkou",
+        "Nanesení všech nových přípravků najednou"
+      ],
+      0
+    ],
+    [
+      "Pomůcky, pracoviště a hygiena",
+      "Rozdělte pracovní plochu na čistou část a prostor pro použité pomůcky. Mezi jednotlivými modely čistěte štětce a opakovaně použitelné nástroje podle pokynů výrobce a profesionálních hygienických postupů. Pro řasenku a přípravky na rty používejte jednorázové aplikátory a použitý aplikátor znovu neponořujte do společného balení. Krémové přípravky přenášejte čistou špachtlí na samostatnou paletu. Nesdílejte osobní oční kosmetiku ani nepoužívejte přípravky se změněnou vůní či konzistencí. Pracujte se souhlasem modelu.",
+      "Připravte čistou pracovní plochu, vyhraďte místo pro použité nástroje a uspořádejte štětce podle funkce. Na cvičné paletě předveďte bezpečné dávkování krémového přípravku, aniž se použitý nástroj znovu dotkne původního balení.",
+      "Jak bezpečněji používat společnou řasenku pro více modelů?",
+      [
+        "Jeden kartáček pro všechny",
+        "Nový jednorázový aplikátor bez opakovaného namáčení",
+        "Otřít použitý aplikátor ubrouskem a vrátit jej do balení"
+      ],
+      1
+    ],
+    [
+      "Make-up a výběr odstínu",
+      "Make-up vizuálně sjednocuje barvu pleti, nemusí však zcela zakrývat její přirozenou strukturu. Odstín vybírejte s ohledem na obličej, krk a odhalenou pokožku a kontrolujte přechod v neutrálním osvětlení. Podtón a světlost jsou rozdílné vlastnosti. Nanášejte malé množství v tenkých vrstvách od středu obličeje ven a rozetřete okraje. Krytí závisí na zadání a preferencích modelu. Vyhněte se viditelné linii podél čelisti.",
+      "Na vlastní pokožce, pokud přípravek již dobře snášíte, nebo na cvičné šabloně porovnejte dva podobné odstíny. Naneste tenké vzorky a posuďte je při stejném osvětlení. Nacvičte roztírání okraje na šabloně.",
+      "Kde je vhodné kontrolovat přechod make-upu?",
+      [
+        "Pouze na víčku lahvičky",
+        "Pouze na hřbetu ruky",
+        "Na přechodu obličeje a krku při vhodném osvětlení"
+      ],
+      2
+    ],
+    [
+      "Korektor, barevná korekce a fixace",
+      "Korektor používejte lokálně, pokud zadání vyžaduje větší krytí. Barevný korektor nanášejte střídmě a pouze tam, kde je potřeba; odstín vybírejte podle hloubky tónu pleti a konkrétní barevné odchylky. Nezakrývejte zbytečně celý obličej silnou vrstvou. Tenkou vrstvu pudru nanášejte tam, kde je nutné omezit lesk nebo zafixovat krémové přípravky. Při fotografování ověřte účinek zkušebním snímkem: nadbytek přípravku může zdůraznit texturu a záhyby.",
+      "Naneste malé množství korektoru na omezenou část cvičné šablony, rozetřete okraje a porovnejte tenkou vrstvu pudru se silnou. Popište rozdíly v přímém a bočním světle.",
+      "Jak používat korektor?",
+      [
+        "Lokálně, v potřebném množství a s rozetřenými okraji",
+        "Povinně v silné vrstvě na celý obličej",
+        "Pouze jako náhradu všech přípravků péče o pleť"
+      ],
+      0
+    ],
+    [
+      "Tvářenka, konturování a rozjasňovač",
+      "Konturování využívá rozdíly ve světlosti k vytvoření vizuální hloubky, rozjasňovač zdůrazňuje místa odraženým světlem a tvářenka přidává barevný akcent. Umístění závisí na tvaru obličeje, osvětlení, kreativním konceptu a osobních preferencích. Neexistuje jedno správné rozložení pro všechny. Nabírejte přípravek po malých dávkách, rozetřete okraje a zkontrolujte obličej zepředu i ze strany. Třpytivé přípravky mohou na mole nebo při použití blesku zesilovat odlesky, proto je předem vyzkoušejte.",
+      "Na papírové šabloně obličeje vyznačte tři oblasti: názorný stín, barevný akcent a rozjasnění. Vytvořte dvě verze, jemné denní a výraznější scénické líčení. Vysvětlete, proč se umístění liší.",
+      "Co určuje umístění kontur?",
+      [
+        "Povinné stejné rozložení na každém obličeji",
+        "Umělecký záměr, rysy obličeje a osvětlení",
+        "Pouze cena přípravku"
+      ],
+      1
+    ],
+    [
+      "Líčení očí a úprava obočí",
+      "Začněte dohodnutým tvarem a čistými pomůckami. Pro jemný vzhled použijte neutrální odstín na víčko a hlubší odstín směrem k vnějšímu koutku, přechod plynule rozetřete. Obočí upravujte podle přirozeného směru růstu chloupků a zadání. Používejte pouze přípravky určené pro oční okolí. Nenášejte kosmetiku na podrážděné oči ani nepoužívejte cizí osobní přípravky. Umělé řasy jsou volitelné: při použití lepidla a aplikaci dodržujte pokyny a při nepříjemné reakci postup ukončete.",
+      "Na šablonu oka nakreslete jemný přechod mezi dvěma odstíny a tvar obočí respektující směr růstu chloupků. Porovnejte neutrální a kontrastnější verzi; vysvětlete, která lépe odpovídá dennímu portrétu.",
+      "Které přípravky lze použít v blízkosti očí?",
+      [
+        "Jakoukoli barvu na tělo",
+        "Jakékoli dekorační třpytky",
+        "Přípravky určené pro tuto oblast"
+      ],
+      2
+    ],
+    [
+      "Líčení rtů a vyváženost vzhledu",
+      "Nejprve posuďte soulad barvy rtů se zbytkem palety. Podle potřeby naneste známý hydratační přípravek na rty a jemně odsajte přebytek. Pokud to vzhled vyžaduje, použijte konturovací tužku k vymezení obrysu a lepší výdrži barvy. Rtěnku či lesk nanášejte čistým nástrojem; při práci s více modely dávkujte přípravek na samostatnou paletu. Výrazný odstín může působit jako samostatný akcent, ale výrazné oči a rty lze také kombinovat, pokud to kreativní zadání vyžaduje.",
+      "Na šabloně rtů vytvořte tři verze: neutrální, sytou matnou a mírně lesklou. Každou spojte s názorným líčením očí a určete vhodný scénář fotografování.",
+      "Jak volit intenzitu barvy rtů?",
+      [
+        "Podle celkového konceptu, palety a preferencí modelu",
+        "Vždy podle barvy kabelky",
+        "Vždy volit zcela bezbarvý přípravek"
+      ],
+      0
+    ],
+    [
+      "Denní, obchodní a přirozené pánské líčení",
+      "Denní a obchodní líčení často využívá malé množství přípravků, přirozenou texturu a kontrolu nežádoucího lesku. Pro přirozený pánský vzhled před kamerou lze se souhlasem modelu použít lokální korekci tónu, lehký pudr a upravené obočí. Tyto techniky vyhovují lidem jakéhokoli pohlaví; intenzitu určuje zadání, nikoli pohlaví. U vousů zabraňte viditelnému hromadění make-upu na chloupcích a zkontrolujte přechod ke krku. Líčení není podmínkou upraveného vzhledu.",
+      "Vytvořte dvě šablony vzhledu: denní obchodní portrét a přirozené pánské katalogové fotografování. Vyberte minimum potřebných přípravků, místa korekce a kritéria přirozeného výsledku.",
+      "Co je nejdůležitější u přirozeného líčení před kamerou?",
+      [
+        "Povinné úplné zakrytí pokožky",
+        "Vhodnost pro zadání a plynulé přechody",
+        "Co nejvýraznější akcenty pro všechny"
+      ],
+      1
+    ],
+    [
+      "Večerní, přehlídkové a kamerové líčení",
+      "Večerní vzhled může obsahovat výraznější kontrasty nebo nápadné akcenty. Přehlídkové líčení slaďte s návrhářem, vzdáleností diváků, osvětlením a uměleckým konceptem. Detailní záběry vyžadují pečlivé roztírání; scénické osvětlení může měnit působení barev a rozjasněných míst. Nenanášejte automaticky silnější líčení: nejprve jej ověřte zkušebním snímkem ve skutečných podmínkách. Před nástupem připravte individuální pomůcky k úpravám; přípravky v blízkosti očí nenanášejte ve spěchu ani za pohybu.",
+      "Na papírové šabloně vytvořte tři vzhledy: večerní, přehlídkový a pro detailní záběr. U každého určete hlavní akcent, míru krytí a plán kontroly při příslušném osvětlení.",
+      "Jak určit intenzitu přehlídkového líčení?",
+      [
+        "Vždy zdvojnásobit množství kosmetiky",
+        "Spoléhat výhradně na denní světlo",
+        "Zohlednit koncept, osvětlení a zkušební snímky"
+      ],
+      2
+    ],
+    [
+      "Dokončení líčení, odlíčení a závěrečné cvičení",
+      "Před fotografováním zkontrolujte vzhled v určeném osvětlení, okraje make-upu, čistotu linie řas, stav rtů a viditelnost detailů. Zeptejte se modelu na pohodlí. Během přehlídky upravujte čistými nástroji jen potřebná místa. Po práci odstraňte kosmetiku vhodným přípravkem podle návodu bez tření citlivých oblastí; očistěte nástroje, vyhoďte jednorázové pomůcky a zanechte čisté pracoviště. Při výrazné nebo přetrvávající reakci přípravek přestaňte používat a podle potřeby vyhledejte lékařskou pomoc. Hodnoťte techniku, hygienu a vhodnost pro vzhled, nikoli vzhled osoby.",
+      "Připravte kompletní plán líčení pro katalog nebo přehlídku: zadání, čisté nástroje, pět navazujících etap, kontrolu osvětlení, úpravy, odlíčení a úklid. Proveďte jej na šabloně nebo na sobě se známými přípravky. Určete dvě zlepšení.",
+      "Co patří k profesionálnímu dokončení práce?",
+      [
+        "Kontrola vzhledu a pohodlí modelu, bezpečné odlíčení a hygiena",
+        "Pouze vyfotografování výsledku",
+        "Ponechání použitých nástrojů dalšímu modelu"
+      ],
+      0
+    ]
+  ],
+  "groomingLessons": [
+    [
+      "Každodenní hygiena a profesionální příprava",
+      "Osobní hygiena podporuje pohodlí modelu i týmu při práci v těsném kontaktu. Pravidelně se sprchujte, měňte spodní prádlo a oděv po znečištění nebo intenzivní aktivitě a myjte si ruce před péčí o obličej a po použití toalety. Deodorant vybírejte podle snášenlivosti a požadavků pracoviště; silné vůně mohou vadit kolegům citlivým na vůně. Nezakrývejte nečistoty parfémem. Při příznacích nakažlivé nemoci informujte pořadatele a dohodněte nový termín namísto skrývání rizika pro tým.",
+      "Sestavte osobní kontrolní seznam přípravy na fotografování: čistý oděv, náhradní spodní prádlo, přípravky osobní péče, kapesníky a čistý hřeben. Rozhodněte, co udělat doma a co těsně před odchodem.",
+      "Co je nejdůležitější při přípravě na práci v týmu?",
+      [
+        "Čistota, pohodlí a ohleduplnost k ostatním",
+        "Co nejsilnější parfém",
+        "Sdílení osobních hygienických pomůcek"
+      ],
+      0
+    ],
+    [
+      "Základní péče o pleť",
+      "Základní péče o pleť zahrnuje jemné čištění, hydrataci podle potřeby a ochranu před sluncem při vystavení ultrafialovému záření. Přípravky vybírejte podle snášenlivosti, nikoli pouze reklamních tvrzení. Nedrhněte pokožku do zarudnutí ani nezavádějte několik nových účinných přípravků bezprostředně před důležitým fotografováním. Při přetrvávajícím podráždění, vyrážce nebo bolestivých kožních změnách se poraďte s dermatologem. Přirozená textura, póry a individuální rysy nejsou profesními nedostatky modelu.",
+      "Zapište běžnou ranní a večerní péči. Zkontrolujte dobu použitelnosti přípravků a zaznamenejte ty, které způsobují nepohodlí. Připravte jednoduchý plán na den fotografování bez neznámých procedur.",
+      "Co dělat, pokud kosmetika způsobuje přetrvávající podráždění?",
+      [
+        "Nanášet přípravek častěji",
+        "Přestat používat podezřelý přípravek a podle potřeby se poradit s lékařem",
+        "Zakrytí podráždění silným líčením a pokračování v práci"
+      ],
+      1
+    ],
+    [
+      "Ochrana před sluncem a práce venku",
+      "Při venkovním fotografování zohledněte UV záření, horko, chlad, vítr a délku práce. Využívejte stín, vhodné oblečení a na odhalenou pokožku nanášejte širokospektrální opalovací přípravek s SPF alespoň 30 podle návodu. Při dlouhém pobytu na slunci je obvykle nutné obnovovat aplikaci přibližně každé dvě hodiny a po silném pocení nebo plavání podle pokynů na obalu. Dohodněte se se stylistou na přestávkách a možnostech ochrany. Neusilujte o spálení či opálení kvůli vzhledu.",
+      "Naplánujte tříhodinové venkovní fotografování: přístup do stínu, pitnou vodu, oblečení na přestávky a opakovanou aplikaci opalovacího přípravku. Připravte alternativu pro extrémní počasí.",
+      "Jak zajistit ochranu při dlouhém fotografování na slunci?",
+      [
+        "Nanést opalovací přípravek jednou na celý den",
+        "Vyhýbat se stínu kvůli opálení",
+        "Kombinovat opalovací přípravek, stín, oděv a opakovanou aplikaci"
+      ],
+      2
+    ],
+    [
+      "Péče o vlasy a pokožku hlavy",
+      "Četnost mytí vlasů závisí na stavu pokožky hlavy, typu vlasů, aktivitě a používaných přípravcích. Šampon nanášejte především na pokožku hlavy a kondicionér podle návodu a potřeb vlasů. Rozčesávejte jemně od míst, kde je tah nejmenší, s ohledem na strukturu vlasů. Kudrnatým vlasům mohou vyhovovat jiné techniky než rovným. Nesdílejte hřebeny bez řádného čištění. Při přetrvávajícím svědění, bolestivosti nebo poškození pokožky hlavy se poraďte s odborníkem.",
+      "Připravte osobní sadu pro péči o vlasy. Pomocí návodů k přípravkům porovnejte potřeby dvou typů vlasů a naplánujte, jak při fotografování zachovat přirozenou strukturu.",
+      "Co určuje četnost mytí vlasů?",
+      [
+        "Potřeby vlasů a pokožky hlavy a životní styl osoby",
+        "Jedno univerzální pravidlo pro všechny modely",
+        "Pouze délka vlasů"
+      ],
+      0
+    ],
+    [
+      "Úprava vlasů, tepelná ochrana a spolupráce se stylistou",
+      "Před úpravou dohodněte požadovaný výsledek, stav vlasů a přípustné postupy. Při používání fénu, žehličky nebo kulmy zvolte mírnou teplotu odpovídající typu vlasů a dodržujte pokyny k zařízení i přípravku tepelné ochrany. Nedotýkejte se pokožky horkými nástroji a nepoužívejte běžnou žehličku na mokré vlasy. Vyhněte se příliš utaženým účesům a dlouhodobému bolestivému tahu. Stříhání, barvení a jiné zásadní změny vyžadují předchozí dobrovolný souhlas modelu.",
+      "Na papíře vytvořte dva plány účesu: neutrální castingový a výrazný přehlídkový. Určete potřebné pomůcky, bezpečné alternativy horkých nástrojů a postupy vyžadující dohodu.",
+      "Co je nutné před zásadní změnou účesu modelu?",
+      [
+        "Pouze ústní pokyn libovolného pracovníka",
+        "Předchozí dobrovolný souhlas modelu",
+        "Nic, pokud již fotografování začalo"
+      ],
+      1
+    ],
+    [
+      "Péče o ruce, nehty a chodidla",
+      "Čisté ruce a upravené nehty jsou zvlášť důležité pro detailní reklamní záběry. Délku a úpravu nehtů dohodněte podle zadání; přirozené nelakované nehty jsou také přijatelné. Nestříhejte nehtovou kůžičku příliš hluboko ani nepoužívejte nedostatečně hygienické nástroje. Bolestivé či podezřelé změny nehtů nezakrývejte lakem namísto návštěvy odborníka. Před prací na mole zkontrolujte případné odírání chodidel a pohodlí obuvi a připravte čisté ponožky a náhradní boty.",
+      "Prohlédněte ruce, nehty a obuv. Připravte bezpečnou sadu péče a navrhněte dvě úpravy nehtů pro různá reklamní zadání. Neprovádějte postupy, které mohou způsobit zranění.",
+      "Co dělat, když obuv před přehlídkou odírá chodidla?",
+      [
+        "Ignorovat bolest až do konce akce",
+        "Zvolit ještě těsnější obuv",
+        "Informovat odpovědnou osobu a obuv vyměnit nebo bezpečně upravit"
+      ],
+      2
+    ],
+    [
+      "Ústní hygiena a svěží dech",
+      "Čistěte si zuby pravidelně dvakrát denně fluoridovou zubní pastou a vhodným způsobem čistěte mezizubní prostory. Na dlouhé pracovní dny si berte pitnou vodu a dodržujte běžný stravovací režim. Osvěžovače dechu nenahrazují každodenní hygienu ani léčbu zubních potíží. Kvůli naléhavému fotografování nepoužívejte agresivní domácí bělicí směsi. Při přetrvávajícím zápachu z úst, krvácení nebo bolesti se poraďte se zubním lékařem. Stav chrupu není důvodem k ponižování kohokoli.",
+      "Sestavte kompaktní osobní sadu na dlouhý pracovní den a zaznamenejte ranní a večerní hygienické návyky. Zvažte, kde můžete používat vlastní pomůcky bez narušení čistoty pracoviště.",
+      "Co je základem dlouhodobé ústní hygieny?",
+      [
+        "Pravidelné čištění zubů, mezizubních prostor a potřebná stomatologická péče",
+        "Pouze žvýkačka",
+        "Každodenní agresivní bělení"
+      ],
+      0
+    ],
+    [
+      "Vůně, péče o tělo a respektování hranic",
+      "Přípravky péče o tělo vybírejte podle snášenlivosti a pracovních podmínek. Vůně má být mírná nebo zcela chybět, pokud pracoviště vyžaduje prostředí bez parfemace. Odstraňování tělesného ochlupení je osobní volbou; zvláštní požadavky na vzhled musí být projednány předem bez nátlaku. Nepodstupujte neznámé potenciálně škodlivé procedury těsně před fotografováním. Převlékání a nanášení tělových přípravků organizujte s ohledem na soukromí a souhlas modelu. Jakýkoli nechtěný dotyk lze zastavit.",
+      "Zvažte dvě situace: fotografování v malém studiu bez parfemace a zkoušení oděvu vyžadující soukromý prostor. Připravte respektující formulace pro jednání o podmínkách a odmítnutí nežádoucích procedur.",
+      "Jak dohodnout proceduru zasahující do osobních hranic?",
+      [
+        "Automaticky předpokládat souhlas",
+        "Předem projednat podmínky a získat dobrovolný souhlas",
+        "Vyžadovat dokončení bez ohledu na nepohodlí"
+      ],
+      1
+    ],
+    [
+      "Spánek, regenerace a výživa během pracovního dne",
+      "Dostatek spánku, pravidelná běžná jídla, pitná voda a přestávky jsou důležité pro kvalitní práci. Dlouhý den na nohou vyžaduje možnosti odpočinku a v horku přístup k ochlazení a vodě. Kvůli castingu nepoužívejte hladovění, dehydrataci, projímadla, diuretika ani extrémní metody změny hmotnosti. S pořadatelem proberte možnosti jídla a odpočinku; při výrazné slabosti, závrati nebo jiných znepokojivých příznacích přerušte práci a vyhledejte pomoc. Zdraví se nemá obětovat kvůli vzhledu.",
+      "Vytvořte realistický plán dne fotografování včetně běžných jídel, vody, přestávek a trasy cesty. Určete, koho informovat, pokud se necítíte dobře. V rámci cvičení si nestanovujte cíle hubnutí.",
+      "Jak se připravit na dlouhý pracovní den?",
+      [
+        "Úmyslně omezit pití",
+        "Vynechat všechna jídla",
+        "Zajistit dostatek spánku, jídla, vody a přestávek"
+      ],
+      2
+    ],
+    [
+      "Osobní výbava modelu a závěrečná příprava",
+      "Rozdělte přípravu do tří etap: den předem potvrďte zadání, čas, podmínky a potřebné věci; ráno dodržte známou rutinu péče a zkontrolujte oděv i výbavu; na pracovišti dohodněte účes, líčení, prostor k převlékání a přestávky. Osobní výbava může zahrnovat čistý hřeben, hygienické přípravky, vodu, náhradní oblečení a obuv, kapesníky a individuální pomůcky. Nepoužívejte léky ani cizí přípravky bez potřeby a odpovídajících pokynů. Po práci se odličte, očistěte pomůcky, doplňte výbavu a odpočívejte.",
+      "Vytvořte kontrolní seznam pro katalogové fotografování a venkovní módní přehlídku. Rozdělte jej na domácí přípravu, obsah tašky, činnosti na pracovišti a péči po práci. Ověřte zahrnutí soukromí, bezpečnosti, hygieny a regenerace.",
+      "Jak hodnotit celkovou připravenost modelu?",
+      [
+        "Podle splnění dohodnutého zadání, hygieny, pohodlí a bezpečnosti",
+        "Pouze podle vzhledu a hmotnosti",
+        "Podle počtu vlastněných drahých kosmetických přípravků"
+      ],
+      0
+    ]
+  ],
+  "productionLessons": [
+    [
+      "Druhy fotografování a role modelu",
+      "Katalogová fotografie ukazuje oděvy a jejich padnutí, reklama sděluje příslib značky, editorialová fotografie vypráví vizuální příběh a beauty fotografie se zaměřuje na obličej, líčení nebo produkt. Video navíc vyžaduje opakovatelné pohyby a správné načasování. Tyto účely se mohou překrývat. Před zahájením zjistěte, co je propagováno, kde se materiál použije a jaké záběry se očekávají. Nepředpokládejte, že jediná výrazná póza funguje ve všech formátech.",
+      "Vyberte jeden oděv ze svého šatníku. Popište tři různé snímky pro katalog, reklamní kampaň a editorialový příběh. U každého určete účel, polohu modelu a viditelnost oděvu.",
+      "Co je hlavním vodítkem při výběru pózy?",
+      [
+        "Cíl fotografování a dohodnuté zadání",
+        "Počet sledujících modelu",
+        "Stejná póza pro každý projekt"
+      ],
+      0
+    ],
+    [
+      "Brief, moodboard a příprava projektu",
+      "Brief neboli zadání popisuje účel projektu, cílovou skupinu, formát, požadavky a omezení. Moodboard vyjadřuje vizuální směr prostřednictvím ukázek barevné palety, osvětlení, nálady a kompozice. Referenční materiály nepředstavují automatický souhlas s jakoukoli pózou, oděvem nebo fyzickým kontaktem. Potvrďte místo, čas příchodu, odpovědnou kontaktní osobu, šatník, podmínky zkoušení, využití snímků a pracovní hranice. Bez svolení nezveřejňujte důvěrné projektové materiály.",
+      "Napište zadání fiktivní reklamy na kabát: cílová skupina, tři požadované záběry, styl, místo, časový plán, omezení a otázky pro klienta. Vytvořte stručný slovní moodboard popisující paletu a osvětlení.",
+      "Co dělat, pokud je požadavek v zadání nejednoznačný?",
+      [
+        "Vyjasnit jej s odpovědnou osobou před pokračováním",
+        "Samostatně slíbit jakýkoli výsledek",
+        "Považovat referenci za svolení k jakékoli činnosti"
+      ],
+      0
+    ],
+    [
+      "Produkční tým a rozdělení rolí",
+      "Fotograf zajišťuje vizuální rozhodnutí a pořizování snímků, režisér řídí realizaci videa, stylista odpovídá za oděvy a doplňky a specialisté na líčení a vlasy připravují dohodnutý vzhled. Producent nebo koordinátor organizuje celý proces a asistenti pomáhají s vybavením. U malých projektů může jedna osoba zastávat více rolí. Model má vědět, kdo dává kreativní pokyny a kdo odpovídá za bezpečnost. Při rozporu v pokynech klidně požádejte o koordinované rozhodnutí namísto vlastního zasahování do technického vybavení.",
+      "Nakreslete schéma pětičlenného týmu reklamního fotografování. Určete, na koho se obrátit při problému s oděvem, změně scénáře, nebezpečné rekvizitě a otázce ohledně harmonogramu.",
+      "Na koho se obrátit při rozporných pokynech?",
+      [
+        "Na náhodného diváka",
+        "Na osobu odpovědnou za realizaci nebo koordinátora, aby bylo dohodnuto řešení",
+        "Na nikoho; splnit všechny pokyny současně"
+      ],
+      1
+    ],
+    [
+      "Harmonogram, call sheet a pracovní disciplína",
+      "Call sheet je pracovní dokument obsahující harmonogram, adresu, kontakty, časy nástupu jednotlivých účastníků a organizační informace; jeho obsah závisí na projektu. Čas nástupu modelu může předcházet začátku fotografování kvůli nezbytné přípravě. Počítejte s časovou rezervou na cestu, zpoždění hlaste co nejdříve a zjistěte, kde se můžete převléknout a uložit věci. Dokument s osobními kontakty nesdílejte bez svolení. Dodržování harmonogramu nevyžaduje vzdát se dohodnutých přestávek, vody ani bezpečných podmínek.",
+      "Připravte cvičný call sheet bez skutečných osobních údajů: příchod, zkouška oděvu, líčení, tři bloky fotografování, oběd, přestávky a ukončení. Vypočítejte čas odchodu s ohledem na cestu.",
+      "Co znamená čas nástupu v call sheetu?",
+      [
+        "Vždy čas ukončení fotografování",
+        "Čas, kdy model musí zveřejnit fotografii",
+        "Čas příchodu nebo připravenosti účastníka podle projektu"
+      ],
+      2
+    ],
+    [
+      "Katalogové fotografování a prezentace oděvu",
+      "Katalogové fotografování vyžaduje přesnou prezentaci oděvu, jednotnou kompozici a zřetelné detaily. Dohodněte standardní polohy: zepředu, zezadu, z boku a v tříčtvrtečním úhlu, pokud to klient požaduje. Nezakrývejte rukama kapsy, zapínání ani potisky bez důvodu vyplývajícího ze zadání. Po výměně outfitu vyčkejte na kontrolu stylisty. Zachovávejte stejnou polohu na značce, aby byly série srovnatelné. Pokud oděv špatně sedí nebo omezuje pohyb, informujte stylistu místo snahy problém za každou cenu skrýt.",
+      "Pořiďte čtyři snímky jedné bundy nebo košile se stejnou vzdáleností a osvětlením. Zkontrolujte viditelnost rukávů, límce, zapínání a siluety; zopakujte snímky, na nichž ruka zakrývá detail.",
+      "Co je zvlášť důležité pro katalogovou sérii?",
+      [
+        "Zřetelná prezentace oděvu a opakovatelné snímky",
+        "Co nejsložitější póza na každém snímku",
+        "Zakrytí všech zapínání"
+      ],
+      0
+    ],
+    [
+      "Reklamní a editorialová fotografie: příběh a emoce",
+      "Reklamní vzhled obvykle sděluje poselství značky, zatímco editorialový vzhled může být experimentální a atmosférický. Nejprve určete emoci, činnost nebo situaci, kterou má snímek sdělovat. Mírně měňte pohled, gesta a polohu těla; nekopírujte reference doslovně, pokud odporují zadání nebo vašim hranicím. Při práci s produktem vyjasněte jeho umístění a orientaci, zejména pokud má být viditelné logo nebo obal. Nepřisuzujte produktu vlastnosti, které nejsou ve schváleném scénáři.",
+      "Vyfotografujte dvě verze fiktivní reklamy na kabelku: klidný obchodní vzhled a dynamický městský vzhled. Měňte gesta, pohled a polohu kabelky, ale ponechte ji viditelnou. Vysvětlete sdělení každé verze.",
+      "Jak se vybírá emocionální výraz pro reklamu?",
+      [
+        "Podle schváleného sdělení značky a účelu záběru",
+        "Vždy podle nejpopulárnější pózy na internetu",
+        "Pouze podle barvy stěn studia"
+      ],
+      0
+    ],
+    [
+      "Natáčení videa, značky a kontinuita",
+      "Video vyžaduje pozornost k začátku a konci pohybu, poloze vůči kameře, tempu a opakovatelnosti jednotlivých záběrů. Značka na podlaze pomáhá vracet se na určené místo, zatímco kontinuita umožňuje sestříhat záběry bez znatelných skoků, například když kabelku zvedáte stejnou rukou a otáčíte se stejným směrem. Naslouchejte pokynům k zahájení a ukončení záběru. Vyjasněte si, zda se máte dívat do kamery. Nevstupujte do dráhy pohybující se techniky ani nepřemisťujte kabely.",
+      "Natočte tři krátké záběry: přistupte ke značce, zvedněte předmět stejnou rukou, otočte se a zastavte. Porovnejte tempo a sled pohybů. Zopakujte záběr, pokud se činnosti výrazně liší.",
+      "Proč je kontinuita potřebná?",
+      [
+        "Aby se model nikdy nepohyboval",
+        "Aby bylo možné materiál z různých záběrů sestříhat do plynulého celku",
+        "Aby kamera natáčela pouze jednou"
+      ],
+      1
+    ],
+    [
+      "Práce s partnery, skupinová kompozice a souhlas",
+      "Při skupinovém fotografování dohodněte rozestupy, směry pohledů, sled činností a umístění každého účastníka. Nezakrývejte partnera ani propagovaný produkt bez požadavku vyplývajícího z režie. Dotyky, fyzickou oporu, těsné pózy a úpravy oděvu je třeba předem projednat se všemi účastníky; souhlas lze odvolat. Pokud někdo odmítne, nabídněte alternativu bez kontaktu. Neimprovizujte zdvihání osob, kaskadérské prvky ani potenciálně nebezpečné činnosti.",
+      "S dobrovolně souhlasícím partnerem nebo pomocí nákresu navrhněte tři bezpečné skupinové kompozice: dvě osoby vedle sebe, tři postavy diagonálně a práce s předmětem bez fyzického kontaktu. Popište rozestupy a směry pohledů.",
+      "Co dělat, pokud partner nesouhlasí s dotykem?",
+      [
+        "Přesvědčovat jej po zahájení záběru",
+        "Považovat souhlas režiséra za souhlas partnera",
+        "Respektovat odmítnutí a dohodnout alternativní uspořádání"
+      ],
+      2
+    ],
+    [
+      "Fotografování mimo studio, vybavení a nečekané situace",
+      "Před fotografováním v exteriéru či jiné lokaci zjistěte očekávané podmínky, dopravu, dostupnost toalet, vody a úkrytu i osobu odpovědnou za bezpečnost. Kvůli záběru nestůjte v jízdních pruzích, na nestabilních kulisách, střechách nebo kluzkých površích bez odpovídajících opatření proti rizikům; nebezpečná realizace vyžaduje vyškolené specialisty a povolení a model ji může odmítnout. Vyhýbejte se nechráněným kabelům a horkému vybavení. Pokud se zhorší počasí či váš stav nebo vznikne nebezpečí, přerušte práci a informujte koordinátora. Místo má zajišťovat soukromí při převlékání.",
+      "Zvažte fiktivní venkovní fotografování za silného větru. Sepište rizika, bezpečné alternativy, místa k odpočinku a kritéria pro zastavení práce. Nebezpečný scénář neprovádějte v praxi.",
+      "Co dělat při zjištění nebezpečí na pracovišti?",
+      [
+        "Zastavit, informovat odpovědnou osobu a zvolit bezpečnou alternativu",
+        "Pokračovat kvůli harmonogramu",
+        "Samostatně přemístit neznámé vybavení"
+      ],
+      0
+    ],
+    [
+      "Ukončení projektu, výběr materiálu a profesionální zpětná vazba",
+      "Po fotografování potvrďte, že byly pořízeny všechny dohodnuté záběry, vraťte oděvy a rekvizity odpovědné osobě, zkontrolujte své věci a potvrďte platební podmínky. Dohodněte, kdy a v jaké podobě můžete získat materiály, zda je povoleno použití v portfoliu a koho uvést při zveřejnění. Nezveřejňujte neupravené ani důvěrné materiály bez svolení. Zpětná vazba má hodnotit splnění zadání, opakovatelnost pohybů, komunikaci a bezpečnost. Zaznamenejte ji a určete jednu konkrétní dovednost pro další cvičení.",
+      "Zorganizujte cvičné minifotografování jednoho oděvu: zadání, harmonogram, čtyři fotografie a krátký videozáběr. Poté vyplňte kontrolní seznam vrácení věcí, práv ke zveřejnění a tří kritérií profesního sebehodnocení. Pokud se účastní další lidé, získejte jejich souhlas předem.",
+      "Co vyjasnit před zveřejněním snímků v portfoliu?",
+      [
+        "Pouze počet označení To se mi líbí",
+        "Povolené využití materiálu a dohodnuté podmínky zveřejnění",
+        "Pouze název souboru"
+      ],
+      1
+    ]
+  ],
+  "portfolioLessons": [
+    [
+      "Profesionální portfolio: účel a struktura",
+      "Portfolio ukazuje úkoly, které model dokáže plnit, není jen sbírkou atraktivních fotografií. Vyberte aktuální portrét, snímek celé postavy, několik různých výrazů a póz, snímky oděvů a ukázky typů práce, které chcete vykonávat. Začátečníkům stačí malý kvalitní výběr; přesný počet závisí na požadavcích agentury a klienta. Odstraňte zastaralé, opakující se a příliš retušované snímky. Používejte pouze materiál, který smíte zveřejnit.",
+      "Z vlastních snímků s povoleným použitím nebo seznamu plánovaných záběrů sestavte návrh portfolia osmi snímků. Zapište, jakou dovednost každý dokládá. Určete dva chybějící formáty, které lze vyfotografovat bez drahého vybavení.",
+      "Jaká kritéria mají řídit výběr do portfolia?",
+      [
+        "Aktuálnost, kvalita a doložená dovednost",
+        "Pouze počet fotografií",
+        "Pouze náklady na fotografování"
+      ],
+      0
+    ],
+    [
+      "Digitals: přirozené fotografie modelu",
+      "Digitals, v modelingu označované také jako polaroidy, ukazují aktuální vzhled bez výrazných úprav nebo složité inscenace. Často se požaduje čelní portrét, profil, tříčtvrteční záběr a snímek celé postavy na neutrálním pozadí. Fotografujte v rovnoměrném světle, v pohodlném oděvu splňujícím dohodnuté požadavky, bez filtrů měnících rysy obličeje či proporce. Přesné formáty potvrďte s příjemcem. Neposílejte intimní fotografie ani materiály porušující vaše hranice; nezletilí potřebují zvláštní ochranná opatření a zapojení zákonného zástupce.",
+      "Vytvořte bezpečnou sadu čtyř digitals v běžném neprůhledném oblečení před jednobarevnou stěnou. Použijte stabilní oporu fotoaparátu a stejnoměrné osvětlení. Ověřte ostrost, aktuálnost a absenci filtrů měnících vzhled.",
+      "Jaký je hlavní účel digitals?",
+      [
+        "Vytvořit výrazně pozměněný retušovaný snímek",
+        "Ukázat aktuální vzhled a základní úhly",
+        "Předvést ceny oděvů"
+      ],
+      1
+    ],
+    [
+      "Comp card a stručný profesní profil",
+      "Comp card je kompaktní prezentační karta modelu, obvykle obsahující jméno, několik snímků a informace potřebné pro práci. Podle oboru může zahrnovat výšku, oděvní míry, velikost obuvi, město působení a profesní kontakty. Uvádějte aktuální údaje bez úmyslného zkreslování. Nezveřejňujte adresu bydliště, číslo dokladu ani zbytečné osobní údaje. Pro veřejnou kartu použijte profesní kontakt nebo kontakt ověřeného zástupce. Požadavky na formát se liší.",
+      "Na papíře načrtněte kartu: jméno nebo profesní jméno, místo pro čtyři snímky, fiktivní míry a profesní kontakt. Pro cvičení použijte smyšlené kontaktní údaje. Rozhodněte, co klient potřebuje a co má zůstat soukromé.",
+      "Co nemá být uvedeno na veřejné comp card?",
+      [
+        "Profesní jméno",
+        "Schválený profesní kontakt",
+        "Adresa bydliště a číslo dokladu totožnosti"
+      ],
+      2
+    ],
+    [
+      "Prezentace modelu a self-tape",
+      "Self-tape je video, které si sami natočíte podle castingových pokynů. Nejprve si přečtěte požadavky na délku, rámování, úhly, text a způsob odevzdání. Připravte klidný prostor, stabilní kameru, dostatek světla a neutrální pozadí. Představte se jasně, bez nadměrných efektů či nevyžádaných informací. Je-li požadována chůze nebo činnost, uvolněte prostor a natočte několik bezpečných záběrů. Zkontrolujte zvuk, rámování a název souboru.",
+      "Natočte cvičné video v délce 30–45 sekund: představení, stručný popis dovedností a klidnou otočku celé postavy, pokud ji rámování umožňuje. Zkontrolujte zřetelnost řeči a stabilitu kamery. Video zbytečně nezveřejňujte.",
+      "Co ověřit před odevzdáním self-tape?",
+      [
+        "Dodržení pokynů a kvalitu zvuku a obrazu",
+        "Počet vizuálních efektů",
+        "Přítomnost důvěrných dokumentů v záběru"
+      ],
+      0
+    ],
+    [
+      "Vyhledávání a prověřování modelingových agentur",
+      "Zjistěte zaměření agentury: přehlídkové molo, komerční reklama, katalog, herectví nebo jiné projekty. Prohlédněte oficiální web, skutečné kontakty, údaje o společnosti, zastupované modely a dokončené projekty. Zprávy ověřujte prostřednictvím oficiálních kanálů, zvláště pozvánky přijaté na sociálních sítích. Nespoléhejte pouze na počty sledujících, přísliby slávy či fotografie práce jiných lidí. Podmínky spolupráce a provize mají být jasné před podpisem; požadavky a pravidla se liší podle země.",
+      "Vytvořte prověřovací tabulku tří fiktivních agentur: specializace, oficiální kontakt, ověřitelné projekty, smluvní podmínky, transparentnost plateb a bezpečnost castingu. Určete informace vyžadující nezávislé potvrzení.",
+      "Jak nejlépe ověřit pozvánku od agentury?",
+      [
+        "Věřit každému účtu s atraktivním logem",
+        "Ověřit totožnost a podmínky prostřednictvím nezávislých oficiálních kontaktů",
+        "Ihned zaslat dokumenty neznámé osobě"
+      ],
+      1
+    ],
+    [
+      "Castingové přihlášky a profesionální korespondence",
+      "Před podáním přihlášky ověřte popis projektu, datum, místo, požadované dovednosti, platební podmínky a zamýšlené využití snímků. Oficiálním kanálem odešlete pouze vyžádané materiály, přiložte aktuální portfolio a stručně se představte. Netvrďte, že máte zkušenosti, které nemáte. Pokud jsou podmínky nejasné, položte konkrétní otázky. Neznámým příjemcům nesdělujte údaje z pasu, bankovní kódy ani jiné citlivé informace; údaje skutečně potřebné pro smlouvu poskytujte ověřeným zabezpečeným kanálem.",
+      "Napište cvičnou přihlášku na casting pro katalog oděvů: předmět, představení, dostupnost, odkaz na portfolio s povoleným použitím a dvě otázky ohledně podmínek. Ověřte stručnost a absenci zbytečných osobních údajů.",
+      "Co činí přihlášku profesionální?",
+      [
+        "Dlouhý seznam neověřených úspěchů",
+        "Okamžité zaslání všech osobních dokumentů",
+        "Splnění požadavků, aktuální materiály a jasná komunikace"
+      ],
+      2
+    ],
+    [
+      "Příprava na osobní a vzdálený casting",
+      "Potvrďte čas, adresu nebo odkaz na schůzku, jméno odpovědné osoby a požadavky na oblečení. Pro osobní casting zvolte pohodlný outfit, který v případě potřeby umožní posoudit padnutí oděvu a pohyb; přineste pouze dohodnuté věci. Pro vzdálený casting ověřte internetové připojení, zvuk, osvětlení a záložní způsob kontaktu. Naplánujte bezpečnou trasu a informujte důvěryhodnou osobu o neznámém místě. Nezletilí se účastní v souladu s platnými pravidly a v doprovodu zákonného zástupce. Odmítnout nebezpečný úkol je přijatelné.",
+      "Vytvořte dva kontrolní seznamy: pro osobní casting a pro videohovor. Zahrňte ověření pořadatele, cestu nebo technickou přípravu, oblečení, doklady pouze při prokazatelné potřebě, kontakty a postup při zpoždění.",
+      "Co musí být potvrzeno před osobním castingem?",
+      [
+        "Pořadatel, místo, čas a podmínky účasti",
+        "Pouze barva stěn",
+        "Pouze počet uchazečů"
+      ],
+      0
+    ],
+    [
+      "Sebeprezentace a plnění castingového úkolu",
+      "Pozdravte tým, představte se a pozorně vyslechněte zadání. Na otázky o dovednostech, dostupnosti a zkušenostech odpovídejte konkrétně; při nejasných pokynech požádejte o vysvětlení. Předveďte chůzi, pózy nebo krátkou činnost v dohodnutém formátu bez nebezpečných kaskadérských prvků či skrývání omezení důležitých pro bezpečnost. Přijímejte korekce klidně. Casting posuzuje vhodnost pro konkrétní projekt, takže odmítnutí není univerzálním hodnocením vašeho vzhledu ani profesního potenciálu.",
+      "Proveďte pětiminutový cvičný casting s důvěryhodným partnerem nebo před kamerou: představení, dvě pózy, chůze a odpověď ohledně dostupnosti. Požádejte o zpětnou vazbu nebo zaznamenejte srozumitelnost řeči, splnění úkolu a klidné vystupování.",
+      "Co dělat, pokud je castingový pokyn nejasný?",
+      [
+        "Předstírat, že je vše jasné",
+        "Zdvořile požádat o vysvětlení a poté splnit dohodnutý úkol",
+        "Přijmout jakoukoli činnost, abyste byli vybráni"
+      ],
+      1
+    ],
+    [
+      "Rizikové nabídky, platby a osobní bezpečnost",
+      "Buďte obezřetní vůči zárukám slávy či práce výměnou za okamžitou platbu, nátlaku na podpis nepřečtené smlouvy, požadavkům na utajení před blízkými, žádostem o intimní materiály a pozvánkám na neověřená soukromá místa. Jednotlivé služby, například fotografování či školení, mohou být placené, ale jejich cena, dobrovolnost, poskytovatel a podmínky mají být transparentní; samotný poplatek nedokazuje ani legitimitu, ani podvod. Prověřujte smlouvy a nezávislé kontakty, neplaťte pod nátlakem a nesdělujte ověřovací kódy. Při ohrožení odejděte a vyhledejte pomoc. Ochranná opatření pro nezletilé jsou zvlášť přísná.",
+      "Projděte tři fiktivní zprávy: příslib smlouvy po naléhavém převodu peněz, pozvánku s ověřitelnou veřejnou adresou a žádost o tajnou schůzku. Určete varovné signály a napište bezpečnou odpověď s žádostí o ověřitelné údaje nebo odmítnutím.",
+      "Co dělat při požadavku na okamžitý převod peněz výměnou za zaručenou práci?",
+      [
+        "Převést peníze, abyste nezmeškali příležitost",
+        "Zaslat heslo do bankovní aplikace",
+        "Neplatit pod nátlakem a ověřit organizaci i podmínky"
+      ],
+      2
+    ],
+    [
+      "Strategie rozvoje, výsledky castingů a aktualizace portfolia",
+      "Veďte pracovní deník: datum přihlášky, projekt, požadavky, odpověď, dohodnuté podmínky a další krok. Informace uchovávejte bezpečně a odstraňujte nepotřebné kopie citlivých materiálů. Po odmítnutí můžete ve vhodné situaci zdvořile požádat o konkrétní zpětnou vazbu, nevyžadujte však vysvětlení ani opakované odpovědi. Po významných změnách aktualizujte digitals a profesní údaje; nové fotografie přidávejte, pokud rozšiřují soubor doložených dovedností. Rozvoj plánujte pravidelným cvičením, různorodými úkoly a bezpečnými podmínkami, nikoli extrémními změnami těla.",
+      "Vytvořte čtyřtýdenní plán rozvoje: aktualizujte fotografie, nacvičte self-tape, připravte comp card a odešlete několik cílených přihlášek ověřeným příjemcům. Stanovte měřitelná kritéria kvality nesouvisející s hmotností ani zaručeným zaměstnáním.",
+      "Jak hodnotit rozvoj začínajícího modelu?",
+      [
+        "Podle kvality dovedností, aktuálních materiálů a plnění realistického plánu",
+        "Podle získání každé smlouvy",
+        "Podle každodenních změn tělesných rozměrů"
+      ],
+      0
+    ]
+  ],
+  "etiquetteLessons": [
+    [
+      "Profesionální etiketa a role modelu",
+      "Profesionální etiketa znamená předvídatelné, ohleduplné a odpovědné chování, které pomáhá týmu splnit dohodnutou práci. Model zastupuje nejen sebe, ale také kreativní koncept klienta v mezích smlouvy. Pozdravte kolegy, zjistěte, kdo je odpovědný, dodržujte dohodnutá pravidla pracoviště a respektujte práci každého bez ohledu na jeho postavení. Zdvořilost neznamená bezpodmínečnou poslušnost: model může odmítnout nebezpečné, ponižující či nedohodnuté úkoly. Je lepší přiznat chybu a navrhnout konkrétní nápravu než ji skrývat.",
+      "Napište pět pravidel profesionálního chování pro první pracovní den. Formou hraní rolí nacvičte setkání s koordinátorem, vyjasnění úkolu a klidné oznámení vlastní chyby.",
+      "Co je základem profesionální etikety?",
+      [
+        "Odpovědnost, respekt a dodržování dohodnutých podmínek",
+        "Bezpodmínečná poslušnost vůči každému požadavku",
+        "Projevování nadřazenosti nad kolegy"
+      ],
+      0
+    ],
+    [
+      "Komunikace, pozdravy a představování",
+      "Mluvte srozumitelně, používejte tón odpovídající situaci a způsob oslovení, který daná osoba upřednostňuje. Při setkání se představte a podle potřeby uveďte svou roli. Nepřerušujte ostatní ani se neposmívejte jejich přízvuku či chybám. Vyhněte se přehnané důvěrnosti a nevyžádaným poznámkám o vzhledu. Podání ruky, polibky na tvář a další fyzické pozdravy závisejí na kultuře a osobním souhlasu; při neznalosti preferencí je vhodný neutrální slovní pozdrav. Při komunikaci v neznámém jazyce požádejte o zopakování nebo překlad.",
+      "Nahrajte tři představení: klientovi, novému produkčnímu týmu a na mezinárodní akci. Zkontrolujte srozumitelnost, délku a uctivý tón.",
+      "Jak pozdravit osobu, jejíž preference neznáte?",
+      [
+        "Ihned ji obejmout",
+        "Začít neutrálním zdvořilým pozdravem",
+        "Vyžadovat dodržování vlastních zvyklostí"
+      ],
+      1
+    ],
+    [
+      "Obchodní korespondence a potvrzování dohod",
+      "Pište zprávy s jasným předmětem, stručným kontextem a konkrétní žádostí. Potvrďte datum, časové pásmo při práci na dálku, adresu, kontakt na koordinátora, dohodnuté úkoly a dostupnost. Významné změny dokumentujte písemně prostřednictvím dohodnutého kanálu. Neposílejte opakované zprávy každou minutu; v naléhavých případech použijte určený způsob kontaktu. Nesdělujte osobní kontakty kolegů ani důvěrné informace o projektu. Nemůžete-li pozvání přijmout, zdvořile odmítněte bez vymýšlení výmluv.",
+      "Napište tři krátké zprávy: potvrzení účasti, vyjasnění nejasného požadavku a oznámení zpoždění. Uveďte nezbytné podrobnosti bez zveřejnění soukromých údajů.",
+      "Jak dokumentovat významné změny podmínek?",
+      [
+        "Pouze prostřednictvím zvěstí od kolegů",
+        "Vůbec je nedokumentovat",
+        "Písemně prostřednictvím dohodnutého pracovního kanálu"
+      ],
+      2
+    ],
+    [
+      "Dochvilnost a řízení pracovní doby",
+      "Dochvilnost znamená být připraven v dohodnutý čas, nikoli pouze dorazit do budovy. Potvrďte, kdy máte být na místě a kolik času je vyhrazeno na zkoušení oděvu nebo přípravu. Počítejte s časovou rezervou na cestu a zpoždění oznamujte včas. Nezavazujte se ke dvěma neslučitelným projektům; zohledněte cestu, převlékání a odpočinek. Pokud se harmonogram změní, vyjasněte nové podmínky, dobu trvání a možnosti přestávek. Respektování harmonogramu týmu neruší potřebu bezpečného odpočinku a jídla.",
+      "Vytvořte harmonogram dvou fiktivních projektů v jednom dni s časem na cestu a přípravu. Určete časový konflikt a napište vhodnou zprávu k dohodnutí nového harmonogramu.",
+      "Co udělat, pokud očekáváte zpoždění?",
+      [
+        "Co nejdříve informovat odpovědnou osobu a uvést realistický odhad času",
+        "Neodpovídat až do příchodu",
+        "Obviňovat kolegy bez vysvětlení okolností"
+      ],
+      0
+    ],
+    [
+      "Komunikace s klienty, návrháři a fotografy",
+      "Nejprve zjistěte roli osoby a dohodnutý účel práce. Klient určuje požadovaný výsledek, návrhář a stylista způsob prezentace oděvu a fotograf či režisér vede realizaci v rámci projektu. Při rozporu v pokynech požádejte odpovědnou osobu o koordinaci řešení. Poskytujte věcnou zpětnou vazbu: například lem omezuje délku kroku nebo určitý úhel zakrývá oděv. Neslibujte výsledky jménem jiných odborníků. Komunikujte ohleduplně a zachovejte si právo vyjasnit hranice úkolu a odmítnout nedohodnuté činnosti.",
+      "Nacvičte situaci, kdy návrhář požaduje dlouhý krok a fotograf statickou pózu. Formulujte upřesňující otázku pro koordinátora a navrhněte splnění obou úkolů postupně.",
+      "Jak řešit protichůdné pokyny odborníků?",
+      [
+        "Řídit se pokynem nejslavnější osoby",
+        "Požádat je o dohodu na koordinovaném řešení",
+        "Ignorovat oba úkoly"
+      ],
+      1
+    ],
+    [
+      "Konstruktivní zpětná vazba a řešení konfliktů",
+      "Oddělujte pozorovatelné jednání od hodnocení osoby. Poznámka, že příští záběr vyžaduje pomalejší zastavení, je užitečnější než urážky. Vyslechněte zpětnou vazbu, vyjasněte očekávaný výsledek a podle potřeby úkol zopakujte. Při sporu popište konkrétní problém, jeho důsledky a možné řešení. Neodpovídejte výhrůžkami ani veřejným ponižováním. Při obtěžování, výhrůžkách či diskriminaci má bezpečnost přednost před usmířením: ukončete interakci, obraťte se na odpovědnou osobu nebo externí podporu a uchovejte relevantní informace, je-li to bezpečné.",
+      "Přeformulujte tři tvrdé výroky na konkrétní zpětnou vazbu o plnění úkolu. Připravte klidnou odpověď na konstruktivní kritiku a samostatnou formulaci k zastavení nepřijatelného chování.",
+      "Jak vypadá konstruktivní zpětná vazba?",
+      [
+        "Urážka něčího vzhledu",
+        "Výhrůžka ztrátou práce za položení jakékoli otázky",
+        "Konkrétní pozorování jednání a jasné kritérium zlepšení"
+      ],
+      2
+    ],
+    [
+      "Společenské akce, prezentace a navazování kontaktů",
+      "Před akcí ověřte formát, dress code, pravidla vstupu a fotografování. Při setkání se představte a projevte zájem o profesní práci druhého, aniž byste každý rozhovor měnili v naléhavou žádost o zaměstnání. Nezabírejte veškerou pozornost hostů; rozhovory ukončujte zdvořile. Výměna kontaktů musí být dobrovolná. Při prezentacích respektujte program, řečníky a pravidla fotografování. Pití alkoholu není profesní povinností; můžete odmítnout bez vysvětlení. Nešiřte pomluvy ani soukromé informace.",
+      "Připravte stručné představení na módní prezentaci, dvě neutrální profesní otázky a zdvořilý způsob ukončení rozhovoru. Nacvičte výměnu kontaktů se souhlasem.",
+      "Jak si vyměňovat profesní kontakty?",
+      [
+        "Zeptat se, zda výměna kontaktů vyhovuje, a respektovat odmítnutí",
+        "Vyfotografovat cizí telefon bez svolení",
+        "Vyžadovat osobní číslo každého hosta"
+      ],
+      0
+    ],
+    [
+      "Mezikulturní komunikace a inkluze",
+      "Způsoby oslovení, osobní odstup, gesta, oděv a zvyklosti pohostinnosti se mohou lišit mezi zeměmi, komunitami i jednotlivci. Nepředpokládejte preference osoby podle původu, náboženství nebo vzhledu. Seznamte se s pravidly konkrétního místa, vyjasněte výslovnost jmen a používejte ohleduplné oslovení. Při jazykové bariéře mluvte jasně, ověřujte porozumění a podle potřeby využijte tlumočníka. Zohledněte přístupnost a dohodnuté potřeby kolegů bez veřejných domněnek o jejich zdraví.",
+      "Zvažte fiktivní mezinárodní fotografování, jehož účastníci mluví různými jazyky a upřednostňují různé pozdravy. Navrhněte neutrální zahájení, způsob překladu pokynů a ověření porozumění.",
+      "Jak zjistit preferovaný způsob oslovení osoby?",
+      [
+        "Odhadnout jej podle národnosti",
+        "Zdvořile se zeptat samotné osoby",
+        "Používat ponižující přezdívku"
+      ],
+      1
+    ],
+    [
+      "Sociální sítě, důvěrnost a pověst",
+      "Oddělujte osobní a profesní obsah, nakolik je to praktické a bezpečné. Před zveřejněním fotografií ze zákulisí, materiálů kolekce, tváří kolegů či komerčních produktů ověřte svolení a případná časová omezení. Uvádějte autory a spolupracovníky podle dohodnutých podmínek. Bez svolení nezveřejňujte pracovní dokumenty, kontakty ani polohu soukromého pracoviště. Nekupujte falešné recenze ani netvrďte, že proběhla spolupráce, která se nikdy neuskutečnila. Chybné příspěvky opravte a podle potřeby informujte dotčené účastníky; odstranění příspěvku nezaručuje zmizení všech kopií.",
+      "Připravte tři cvičné příspěvky: schválené oznámení projektu, poděkování týmu a aktualizaci portfolia. U každého určete, čí svolení potřebujete, které informace vynechat a kdy lze příspěvek zveřejnit.",
+      "Co udělat před zveřejněním důvěrných snímků ze zákulisí?",
+      [
+        "Zveřejnit je před konkurencí",
+        "Skrýt jméno fotografa a zveřejnit je",
+        "Ověřit svolení, načasování a omezení projektu"
+      ],
+      2
+    ],
+    [
+      "Závěrečné cvičení: profesionální pracovní den",
+      "Profesní pověst se buduje důslednou přípravou, jasnou komunikací, plněním dohodnutých úkolů, respektem k hranicím, péčí o materiály a řádným ukončením projektu. Před pracovním dnem zkontrolujte zadání, harmonogram, kontakty a úplnost výbavy; na pracovišti vyjasňujte změny a dodržujte bezpečnostní pravidla; poté vraťte rekvizity, potvrďte platební podmínky a ověřte svolení ke zveřejnění. Neslibujte zaručené výsledky castingu ani reklamní kampaně. Práci hodnoťte podle pozorovatelných dovedností, nikoli popularity nebo vzhledu.",
+      "Simulujte celý pracovní den: potvrďte rezervaci, představte se, přijměte úkol, dohodněte změnu, přijměte zpětnou vazbu a ukončete projekt. Vytvořte kontrolní seznam deseti činností a posuďte srozumitelnost komunikace, spolehlivost a respekt k hranicím.",
+      "Co svědčí o dlouhodobě dobré profesní pověsti?",
+      [
+        "Spolehlivé plnění dohod, respekt a odpovědná komunikace",
+        "Počet sledujících bez ohledu na chování",
+        "Ochota vyhovět každému požadavku"
+      ],
+      0
+    ]
+  ],
+  "safetyLessons": [
+    [
+      "Ověřování klientů a bezpečnost před zahájením práce",
+      "Před přijetím projektu zjistěte, kdo je klient, zprostředkovatel a odpovědná osoba na pracovišti. Ověřte kontakty nezávislým oficiálním kanálem a potvrďte adresu, povahu práce, platbu, členy týmu a podmínky převlékání. Nespoléhejte na přísliby zaručené kariéry ani atraktivní účet. U neznámého místa naplánujte dopravu, možnost samostatného odchodu a kontakt s důvěryhodnou osobou. Nezasílejte hesla, bankovní kódy ani doklady neověřenému příjemci. Pokud pořadatel odmítá vysvětlit zásadní podmínky, je rozumné nabídku odmítnout.",
+      "Projděte fiktivní pozvánku na fotografování z neznámého účtu. Sepište šest kontrol, otázky pro pořadatele a podmínky, za nichž byste schůzku odmítli.",
+      "Co udělat před přijetím nabídky neznámého klienta?",
+      [
+        "Nezávisle ověřit organizaci, kontakty a pracovní podmínky",
+        "Převést peníze na důkaz zájmu",
+        "Zaslat všechny doklady před vyjasněním podmínek"
+      ],
+      0
+    ],
+    [
+      "Modelingová smlouva: strany, rozsah a povinnosti",
+      "Smlouva má jasně uvádět, kdo ji uzavírá, jaké služby a výsledky se očekávají, kdy a kde práce proběhne, povinnosti stran, odměnu a podmínky ukončení. Rozlišujte smlouvu s agenturou a smlouvu na konkrétní projekt; právní postavení modelu a požadavky na dokumentaci závisejí na zemi a skutečné povaze vztahu. Přečtěte všechny přílohy, nepodepisujte prázdná pole a nepřijímejte nejasná ustanovení pod nátlakem. Vyžádejte si kopii konečného znění a čas na kontrolu. U významných závazků či nejasných smluv se poraďte s nezávislým místním právníkem. Tato lekce učí čtení smluv, nenahrazuje právní poradenství.",
+      "Ve fiktivní smlouvě najděte osm prvků: strany, rozsah, místo, termíny, odměnu, práva k užití snímků, zrušení a řešení sporů. Určete chybějící informace a připravte otázky.",
+      "Co udělat, jsou-li smluvní podmínky nejasné?",
+      [
+        "Podepsat bez přečtení příloh",
+        "Před podpisem požádat o vysvětlení a čas na kontrolu",
+        "Spoléhat pouze na ústní sliby"
+      ],
+      1
+    ],
+    [
+      "Honoráře, provize a pracovní výdaje",
+      "Vyjasněte částku, měnu, jednotku odměny (hodina, směna nebo projekt), datum a způsob platby, podmínky přesčasů, cestovní a jiné dohodnuté výdaje. Provize agentury má být transparentní: procentní sazba, základ výpočtu a kdo ji odečítá. Zjistěte, jaké daně a povinné odvody mohou platit; pravidla se liší podle právního řádu a postavení pracovníka. Rozlišujte honorář za fotografování a případnou samostatnou odměnu za užití materiálu. Nepovažujte slíbenou částku za čistý příjem před zjištěním srážek. Požadavek na okamžitou zálohu za zaručenou práci je vážným důvodem k nezávislému ověření nabídky.",
+      "Vypočítejte cvičný příklad: honorář 500 jednotek, provize 20 % z celé částky a dohodnuté nehrazené výdaje 30. Před daněmi a dalšími srážkami zbývá 370. Určete další podmínky potřebné pro výpočet konečné částky.",
+      "Jaké informace jsou potřebné pro posouzení odměny?",
+      [
+        "Pouze inzerovaná částka",
+        "Počet sledujících agentury",
+        "Sazba, provize, výdaje, termíny plateb a příslušné srážky"
+      ],
+      2
+    ],
+    [
+      "Práva k užití fotografií, videí a podoby modelu",
+      "Autorské právo k fotografii a svolení k užití podoby modelu jsou odlišné otázky. Nositele práv k obrazu určují platné zákony a dohody, zatímco souhlas modelu s užitím jeho podoby lze dokumentovat samostatně. Nepředpokládejte, že účast na fotografování automaticky opravňuje zveřejnit cizí fotografie v portfoliu nebo klientovi umožňuje neomezeně užívat vaši tvář. Vyjasněte povolené způsoby užití, média, území, dobu, komerční účel, úpravy snímků a svolení ke zveřejnění. U sporných či nejasných ustanovení vyhledejte nezávislé právní poradenství.",
+      "Připravte cvičnou tabulku pro reklamní fotografii: web, sociální sítě, tisková reklama, venkovní reklama a užití v portfoliu. U každého způsobu užití určete svolení a omezení, která je třeba ověřit.",
+      "Získává model účastí na fotografování automaticky autorské právo k fotografii?",
+      [
+        "Ne; nositele práv a povolené užití je třeba určit samostatně",
+        "Ano, při každém fotografování",
+        "Ano, pokud je model uprostřed záběru"
+      ],
+      0
+    ],
+    [
+      "Licence, exkluzivita a digitální repliky",
+      "Licence vymezuje povolené způsoby užití materiálu, zatímco exkluzivita může omezovat práci pro konkurenty. Ověřte kategorie produktů, dobu, území, výjimky a odměnu za omezení. Samostatně projednejte retušování, digitální repliky, syntetické obrazy, klonování hlasu, trénování systémů AI pomocí materiálu a předávání souborů třetím stranám. Nepovažujte svolení k běžnému reklamnímu fotografování za automatický souhlas s těmito způsoby užití. Vyžádejte si jasné podmínky týkající se nových účelů, uchovávání a možnosti ukončit budoucí užívání; právní následky závisejí na dohodě a platném právu.",
+      "Porovnejte dvě fiktivní nabídky: omezenou tříměsíční reklamní kampaň a svolení k časově neomezenému užití digitální podoby. Zaznamenejte rozdíly v rizicích a otázky týkající se území, účelů, předávání, odměny a ukončení.",
+      "Co vyjasnit před souhlasem s vytvořením digitální repliky?",
+      [
+        "Pouze rozlišení obrazovky",
+        "Účely, dobu, povolené způsoby užití, předávání a odměnu",
+        "Pouze barvu oděvu na původní fotografii"
+      ],
+      1
+    ],
+    [
+      "Zrušení, změny termínu a dokumentace provedené práce",
+      "Předem dohodněte důsledky zrušení a změn termínu: oznamovací lhůty, případnou odměnu, náhrady výdajů, rezervované termíny a postup při změně harmonogramu. Nepředpokládejte, že jeden způsob náhrady platí ve všech zemích či smlouvách. Evidujte skutečně odpracované hodiny, dohodnuté změny a výdaje a uchovávejte doklady bezpečně. Při sporu o platbu zašlete klidný písemný dotaz s odkazem na dohodnuté podmínky. Nepodepisujte potvrzení o přijetí peněz, které jste neobdrželi. Pokud spor zůstává nevyřešený, zjistěte zákonné místní možnosti nápravy.",
+      "Zvažte scénář, kdy klient odloží fotografování poté, co jste koupili jízdenku. Sepište doklady a upřesňující otázky a napište stručnou neutrální zprávu ohledně nového termínu a náhrady výdajů.",
+      "Co pomáhá doložit provedenou práci a dohodnuté změny?",
+      [
+        "Pouze ústní zvěsti",
+        "Smazání veškeré korespondence",
+        "Dohody, evidence pracovní doby a relevantní doklady o projektu"
+      ],
+      2
+    ],
+    [
+      "Souhlas, osobní hranice a nepřijatelné chování",
+      "Před zahájením práce se dohodněte na oděvu, pózách, fyzickém kontaktu, podmínkách převlékání a obsahu snímků. Souhlas s jednou činností neznamená souhlas s jinou; změny projednávejte předem. Při nechtěných dotycích, výhrůžkách, nátlaku nebo obtěžování ukončete interakci a pokud možno se přesuňte do bezpečí. Kontaktujte koordinátora, důvěryhodnou osobu nebo příslušné místní služby; při bezprostředním nebezpečí použijte místní tísňovou linku. Nevyžadujte, aby dotčená osoba sama konfrontovala pachatele. Důsledky ukončení práce a práva k již vytvořenému materiálu je třeba posoudit samostatně podle platných pravidel.",
+      "Připravte tři formulace pro pracovní situace: vyjasnění hranic, odmítnutí nedohodnuté pózy a žádost o ukončení nechtěného dotyku. Popište bezpečný plán odchodu z pracoviště bez předvádění fyzické konfrontace.",
+      "Co udělat, pokud se někdo snaží přinutit model k nedohodnuté činnosti?",
+      [
+        "Ukončit interakci, přemístit se do bezpečí a vyhledat pomoc",
+        "Snášet situaci kvůli zachování smlouvy",
+        "Předpokládat automatický souhlas"
+      ],
+      0
+    ],
+    [
+      "Ochrana nezletilých modelů",
+      "Účast nezletilých vyžaduje zvláštní ochranu. Věkové hranice, povolení, přípustná pracovní doba, doprovod, přestávky a další povinnosti závisejí na zákonech dané země. Pořadatel a zákonný zástupce mají předem ověřit zákonnost a bezpečnost projektu a zajistit, aby dítě podmínkám rozumělo. Neposílejte intimní materiály, nesouhlaste s tajnými schůzkami bez důvěryhodného dospělého a neskrývejte před ním požadavky pořadatele. Účastník může oznámit nepohodlí a získat pomoc; souhlas dospělého nečiní nebezpečné či vykořisťující jednání přijatelným.",
+      "Vytvořte cvičný kontrolní seznam pro zákonného zástupce: ověření klienta, místní právní požadavky, obsah projektu, doprovod, soukromí při převlékání, odpočinek, komunikace a svolení ke zveřejnění.",
+      "Co je nutné při organizaci práce nezletilého modelu?",
+      [
+        "Tajná schůzka bez doprovodu",
+        "Kontrola místních požadavků a posílená ochranná opatření se zapojením zákonného zástupce",
+        "Vzdát se přestávek kvůli harmonogramu"
+      ],
+      1
+    ],
+    [
+      "Podvody, osobní údaje a digitální bezpečnost",
+      "Podvodná nabídka se může vydávat za skutečnou agenturu, slibovat smlouvu výměnou za naléhavou platbu, žádat ověřovací kódy nebo vás přesměrovat na falešnou stránku. Ověřujte adresy webů a odesílatelů nezávisle na dodaných odkazech; na pracovních účtech zapněte vícefaktorové ověřování a používejte jedinečná hesla. Poskytujte pouze nezbytné údaje ověřenými kanály a neumisťujte doklady do veřejného portfolia. Při podezření na podvod zastavte převody peněz, kontaktujte banku či platformu prostřednictvím oficiálních kontaktů a podle potřeby věc oznamte příslušnému orgánu. Uchovejte relevantní zprávy, je-li to bezpečné.",
+      "Analyzujte fiktivní e-mail slibující smlouvu po zaplacení a žádající SMS kód. Určete varovné signály, sepište kroky nezávislého ověření a vysvětlete postup, pokud již byla platba odeslána. Neotevírejte podezřelé odkazy.",
+      "Co dělat, když neznámý náborář žádá kód z bankovní SMS?",
+      [
+        "Poskytnout jej po příslibu práce",
+        "Zveřejnit jej ve veřejné skupině",
+        "Kód nesdělovat a ověřit nabídku oficiálním kanálem"
+      ],
+      2
+    ],
+    [
+      "Závěrečná kontrola smlouvy a plán ochrany profesních zájmů",
+      "Před přijetím projektu ověřte totožnost stran, popis práce, hranice, místo, harmonogram, odměnu, výdaje, práva k materiálům, exkluzivitu, zrušení a postup řešení sporů. Samostatně posuďte rizika pro zdraví, soukromí a digitální podobu. Určete, které podmínky upravuje místní právo a které sjednávají strany; bez kontroly nevyvozujte univerzální závěry. Při významné změně podmínek požadujte písemnou dohodu. Při bezprostředním nebezpečí má bezpečnost přednost před vyjednáváním. Uchovávejte dokumenty a kontakty na pomoc a při významných právních otázkách vyhledejte kvalifikovaného odborníka.",
+      "Projděte cvičnou smlouvu na reklamní fotografování: jeden pracovní den, pevný honorář, neurčená doba užití snímků a exkluzivita bez vymezení konkurentů. Určete mezery, připravte šest otázek a stanovte podmínky, které je nutné vyjasnit před podpisem.",
+      "Jaký je nejprofesionálnější postup před podpisem smlouvy?",
+      [
+        "Ověřit zásadní podmínky, rizika a platná pravidla a vyjasnit mezery",
+        "Přijmout vše kvůli získání prvního projektu",
+        "Posoudit pouze slíbenou částku"
+      ],
+      0
+    ]
+  ],
+  "showLessons": [
+    [
+      "Formáty módních přehlídek a odpovědnost modelu",
+      "Kolekci lze představit tradiční přehlídkou na mole, prezentací s modely stojícími na místě, přehlídkou s choreografií pohybu nebo digitálním přenosem. Během týdne módy může jeden tým pracovat na několika přehlídkách, každé místo má však vlastní harmonogram a pravidla. Úkolem modelu je prezentovat dohodnutý vzhled, dodržovat režijní pokyny, chránit oděvy a zachovávat bezpečné pracovní podmínky. Potvrďte formát, publikum, počet nástupů, dobu trvání a osobu odpovědnou za realizaci. Nepřenášejte automaticky pravidla předchozí přehlídky na novou.",
+      "Navrhněte tři formáty prezentace fiktivní kolekce: tradiční molo, statickou prezentaci a videoprezentaci. U každého popište roli modelu, omezení pohybu a potřebné zkoušky.",
+      "Co určuje povinnosti modelu na konkrétní přehlídce?",
+      [
+        "Dohodnutý formát, zadání a režie akce",
+        "Pouze sláva návrháře",
+        "Jeden společný scénář pro všechny týdny módy"
+      ],
+      0
+    ],
+    [
+      "Organizace přehlídky: harmonogram a odpovědný personál",
+      "Před prací potvrďte čas příchodu, akreditaci, zkoušku oděvu, líčení, nácvik, pořadí výstupů a přibližný čas ukončení. Režisér přehlídky určuje realizaci, koordinátor modelů řídí pořadí výstupů, stylisté a garderobiéři zajišťují outfity a technický tým má na starosti osvětlení, zvuk a konstrukce místa konání. Názvy funkcí se mohou lišit. Zjistěte, kdo povoluje nástup a koho informovat o nebezpečí, zpoždění či problémech s oděvem. Neopouštějte pracoviště bez dohody, kromě případů, kdy je okamžité jednání nezbytné pro vaši bezpečnost.",
+      "Vytvořte harmonogram fiktivní přehlídky zahrnující příchod, zkoušku oděvu, přípravu, technickou zkoušku, přestávku, přehlídku a ukončení. Určete odpovědnou osobu pro každou etapu a vyhraďte čas na změny.",
+      "Kdo má potvrdit připravenost k dalšímu nástupu?",
+      [
+        "Libovolný host akce",
+        "Určený koordinátor nebo jiná osoba odpovědná za nástupy",
+        "Model podle vlastního předpokladu o hudbě"
+      ],
+      1
+    ],
+    [
+      "Zkouška kolekce a spolupráce s návrhářem",
+      "Při zkoušce se kontroluje padnutí, délka, zapínání, vhodnost obuvi a chování oděvu v pohybu. Oblečte outfit podle pokynů a oznamte každé omezení dýchání, kroku nebo výhledu i případnou bolest. Dohodněte spodní vrstvy a soukromí při převlékání. Vzorek sami neupravujte: úpravy, špendlení a opravy provádí pověřený odborník. Zaznamenejte číslo outfitu a dohodnutý způsob oblékání. Vyjasněte si, zda jsou povoleny fotografie ze zkoušky, protože kolekce může být před přehlídkou důvěrná.",
+      "Pomocí vlastního oblečení zkontrolujte outfit ve stoje, při běžném kroku, zastavení a otočce. Zapište pět pozorování o padnutí a pohybu. Připravte otázky pro garderobiéra ohledně délky lemu, zapínání, obuvi a doplňků.",
+      "Co dělat, pokud oděv omezuje bezpečný pohyb?",
+      [
+        "Sami odstřihnout látku",
+        "Skrýt problém až do nástupu",
+        "Informovat garderobiéra a dohodnout bezpečné řešení"
+      ],
+      2
+    ],
+    [
+      "Technická zkouška a uspořádání mola",
+      "Při technické zkoušce prostudujte trasu, povrch, schody, svahy, otočky, čekací prostory a východ do zákulisí. Dohodněte signál k nástupu, značky, délku pózy a pravidla pohybu při chůzi modelů v protisměru. Ověřte, jak změny osvětlení ovlivňují viditelnost překážek; nespoléhejte pouze na rytmus hudby. První zkoušku proveďte ve stabilní obuvi a vzorový oděv a přehlídkové boty použijte až po kontrole podmínek. Pokud povrch klouže nebo konstrukce působí nejistě, informujte odpovědného technika.",
+      "Na rovné podlaze vyznačte bezpečnou cvičnou trasu: start, dva kontrolní body, otočku a odchod. Projděte ji pomalu a následně podle dohodnutého signálu. Určete místa, kde je nutné zachovávat rozestupy.",
+      "Co zkontrolovat před zkouškou v přehlídkové obuvi?",
+      [
+        "Povrch, trasu, stabilitu obuvi a signály",
+        "Pouze hlasitost hudby",
+        "Pouze počet diváků"
+      ],
+      0
+    ],
+    [
+      "Pořadí výstupů a spolupráce s koordinátorem",
+      "Každý outfit může mít číslo, jméno modelu, pozici v pořadí výstupů a zvláštní pokyny k pohybu. Pořadí se někdy mění těsně před přehlídkou; řiďte se aktuálním seznamem a pokyny koordinátora. Nenastupujte bez potvrzení, ani když slyšíte hudbu z předchozí zkoušky. Pokud zmeškáte signál, neběhejte za skupinou: zůstaňte v bezpečném prostoru a vyjasněte další postup. Při ztrátě kontaktu s koordinátorem použijte předem dohodnutý záložní postup. Nevytvářejte tlačenici u vstupu.",
+      "Vytvořte tabulku šesti fiktivních nástupů s čísly outfitů a signály. Zaměňte dvě čísla a nacvičte přijetí změněného pokynu bez vstupu na trasu před potvrzením.",
+      "Co dělat, pokud zmeškáte signál k nástupu?",
+      [
+        "Ihned vyběhnout na molo",
+        "Vyjasnit další postup s koordinátorem bez vytvoření nebezpečí",
+        "Předbíhat jiné modely v úzkém úseku"
+      ],
+      1
+    ],
+    [
+      "Zákulisí: uložení oděvů, soukromí a disciplína",
+      "Prostor zákulisí bývá omezený a pracuje v něm současně několik odborníků. Ukládejte věci na určená místa, neblokujte průchody, nepřemisťujte cizí outfity ani se nedotýkejte techniky. Používejte vyhrazený soukromý prostor k převlékání; přístup a pomoc garderobiérů musí být dohodnuty s modelem. Bez svolení nefotografujte převlékající se osoby ani důvěrné outfity. Vyjasněte pravidla přístupu hostů a tisku. Udržujte pořádek, ale neprovádějte sami technický úklid nebezpečných předmětů: informujte odpovědnou osobu.",
+      "Nakreslete fiktivní plán zákulisí: stojany s oděvy, čistý prostor, soukromou převlékárnu, čekací prostor, přístup na molo a východ. Vyznačte místa, která musí zůstat volná, a místa se zákazem fotografování.",
+      "Co je nutné respektovat v převlékárně?",
+      [
+        "Neomezené natáčení libovolným hostem",
+        "Ukládání věcí podél únikových cest",
+        "Soukromí, souhlas a pravidla přístupu"
+      ],
+      2
+    ],
+    [
+      "Rychlé převlékání a kontrola úplnosti outfitu",
+      "Rychlé převlékání vyžaduje přípravu, nikoli nebezpečný spěch. Uspořádejte další outfit v dohodnutém pořadí a zkontrolujte jeho číslo, obuv, doplňky a zapínání. Vyjasněte pomoc garderobiéra a předem dohodněte přípustný fyzický kontakt. Oděvy svlékejte a oblékejte bez poškození látky, ztráty rovnováhy či poranění špendlíky nebo zapínáním. Před nástupem odpovědná osoba ověří úplnost. Pokud převlékání není dokončeno nebo outfit není bezpečný, informujte koordinátora namísto nástupu v nebezpečném stavu.",
+      "Připravte dva outfity z běžného oblečení a proveďte tři klidná převlečení. Použijte šestibodový kontrolní seznam bez snahy o rychlostní rekord. Omezte zbytečné kroky lepší organizací, nikoli prudkými pohyby.",
+      "Jak nejlépe zkrátit dobu převlékání?",
+      [
+        "Předem uspořádat outfity a sled činností",
+        "Běhat v nezapnuté obuvi",
+        "Vynechat kontrolu zapínání"
+      ],
+      0
+    ],
+    [
+      "Skupinové nástupy, finále a interakce na mole",
+      "Skupinové nástupy vyžadují dohodnuté rozestupy, pozice a celkové tempo. Nepřibližujte se k modelu před vámi natolik, abyste šlápli na jeho lem nebo omezili otočku. Na křížících se trasách dodržujte určený směr. Finále může zahrnovat skupinovou chůzi, formaci, úklonu návrháře nebo statickou prezentaci; formát určuje režie. Neimprovizujte fyzický kontakt ani nezakrývejte hlavní oděv bez zadání. Pokud jiný účastník zpomalí, zachovejte bezpečný odstup a řiďte se pokyny týmu.",
+      "S ochotnými partnery nebo pozicemi vyznačenými na podlaze nacvičte postupné nástupy tří účastníků, bezpečné rozestupy a závěrečnou formaci. Ověřte, že se trasy neočekávaně nekříží.",
+      "Co dělat, pokud model před vámi zpomalí?",
+      [
+        "Předběhnout jej bez ohledu na trasu",
+        "Zachovat odstup a upravit tempo podle dohodnutých pravidel",
+        "Postrčit jej, aby šel rychleji"
+      ],
+      1
+    ],
+    [
+      "Nečekané situace během přehlídky",
+      "Problémy s obuví, zapínáním, hudbou, osvětlením či překážkami vyžadují posouzení bezpečnosti. Při technické přestávce se řiďte dříve dohodnutým signálem; pokud není bezpečné pokračovat v pohybu, zastavte a kontaktujte člena personálu. Při pádu automaticky nevstávejte: zhodnoťte svůj stav a přivolejte pomoc; při známkách vážného zranění nepokračujte ve výstupu. Hrozí-li požár, zřícení konstrukce nebo jiné bezprostřední nebezpečí, řiďte se pokyny bezpečnostního personálu a stanoveným evakuačním postupem. Nevracejte se do nebezpečného prostoru pro věci. Nesimulujte nouzové situace na skutečném místě konání.",
+      "Na papíře zvažte čtyři scénáře: poškozené zapínání, výpadek osvětlení, zmeškaný hudební signál a pád modelu se silnou bolestí. U každého určete první bezpečný krok, odpovědnou osobu a podmínku obnovení práce.",
+      "Co má při nečekaném nebezpečí přednost?",
+      [
+        "Pokračování přehlídky za každou cenu",
+        "Zachování výrazné pózy",
+        "Bezpečnost lidí a včasné přivolání pomoci"
+      ],
+      2
+    ],
+    [
+      "Ukončení přehlídky a závěrečná zkouška",
+      "Po posledním výstupu si u koordinátora potvrďte, zda vaše práce skončila. Svlékněte a vraťte oděvy, obuv a doplňky v dohodnutém pořadí; zjištěné poškození oznamte, nesnažte se je skrýt. Zkontrolujte osobní věci, zaznamenejte dohodnutou pracovní dobu a vyjasněte platební podmínky a svolení ke zveřejnění snímků. Poděkujte týmu a zapište konkrétní pozorování o načasování, trase, prezentaci oděvů a převlékání. Profesionální výsledek určuje splnění zadání a bezpečnost, nikoli snášení bolesti či popularita přehlídky.",
+      "Zorganizujte cvičnou zkoušku se dvěma outfity: registrace, zkouška oděvu, trasa, dohodnutý signál, dva nástupy, převlečení, finále a vrácení věcí. Každou etapu ohodnoťte na stupnici od 1 do 5 podle tří kritérií: příprava, přesnost a bezpečnost. Určete dvě konkrétní zlepšení.",
+      "Co udělat po posledním výstupu?",
+      [
+        "Potvrdit ukončení práce, vrátit věci a vyjasnit organizační záležitosti",
+        "Odejít s cizími doplňky bez dohody",
+        "Zveřejnit důvěrné materiály bez svolení"
+      ],
+      0
+    ]
+  ],
+  "finalLessons": [
+    [
+      "Individuální mapa profesních dovedností",
+      "Závěrečná praxe spojuje naučené dovednosti do sledu pracovních úkolů. Vytvořte mapu kompetencí zahrnující chůzi po mole, pózování, styling, přípravu vzhledu, komunikaci, práci podle zadání, portfolio a bezpečnost. Pro každou oblast stanovte pozorovatelné kritérium, například stabilní zastavení na značce, viditelnost oděvu či přesné potvrzení podmínek. Výsledek zaznamenejte jako samostatně splněno, vyžaduje další nácvik nebo nehodnoceno. Sebehodnocení nenahrazuje hodnocení kvalifikovaného instruktora a nemá záviset na výšce, hmotnosti ani porovnávání vzhledu s ostatními.",
+      "Vytvořte tabulku osmi kompetencí. U každé uveďte jedno cvičení, kritérium výkonu a současnou míru jistoty. Vyberte dvě kompetence k dalšímu nácviku před závěrečnou zkouškou.",
+      "Které kritérium je vhodné pro hodnocení chůze po mole?",
+      [
+        "Stabilní chůze a kontrolované zastavení na značce",
+        "Soulad těla s libovolným ideálem",
+        "Počet sledujících na sociálních sítích"
+      ],
+      0
+    ],
+    [
+      "Praktický projekt: kompletní výstup na mole",
+      "Připravte rovný neklouzavý povrch, pohodlnou obuv, volnou trasu a značky pro start, pózu a odchod. Dohodněte simulovaný hudební signál, tempo a dobu zastavení. Proveďte celou chůzi s přirozeným dýcháním, stabilní oporou a kontrolovanou otočkou. Poté si podle možností prohlédněte záznam a porovnejte trasu s plánem. Posuďte opakovatelnost, prezentaci oděvu a bezpečnost. Netrénujte úmyslné pády ani nepoužívejte nestabilní obuv ke zvýšení obtížnosti. Při bolesti či závrati přestaňte.",
+      "Proveďte tři chůze po stejné bezpečné trase. Po každé zaznamenejte správnost startu, tempa, rozestupů, zastavení, otočky a odchodu. Při další chůzi změňte pouze jeden technický prvek.",
+      "Co svědčí o připravenosti na kompletní výstup?",
+      [
+        "Maximální rychlost bez ohledu na podmínky",
+        "Opakovatelnost trasy, splnění zadání a stabilita",
+        "Schopnost pokračovat v pohybu přes bolest"
+      ],
+      1
+    ],
+    [
+      "Praktický projekt: katalogové portfolio",
+      "Vyberte oděv a napište krátké zadání určující detaily k prezentaci a požadované úhly. Umístěte fotoaparát na stabilní oporu a během celé série zachovejte jednotné světlo, vzdálenost a pozadí. Připravte čelní záběr, tříčtvrteční záběr, profil nebo pohled zezadu podle úkolu a detail oděvu. Nezakrývejte důležité prvky rukama. Při výběru snímků zkontrolujte ostrost, viditelnost látky, správné úhly a absenci zkreslujících filtrů. Používejte vlastní materiál nebo předem získejte svolení.",
+      "Z dostupného oblečení pořiďte čtyři katalogové fotografie a jednu detailní fotografii. Vytvořte tabulku porovnávající výsledky se zadáním; určete dva zdařilé záběry a jeden k opakování. Nezveřejňujte snímky jiných lidí bez svolení.",
+      "Jak ověřit kvalitu katalogové série?",
+      [
+        "Podle ceny oděvu",
+        "Podle počtu efektů při úpravách",
+        "Podle viditelnosti oděvu, ostrosti a souladu se zadáním"
+      ],
+      2
+    ],
+    [
+      "Praktický projekt: styling tří outfitů",
+      "Vytvořte tři různá zadání: neutrální casting, obchodní prezentaci a výrazné editorialové fotografování. Oděvy vybírejte podle účelu, volnosti pohybu, padnutí, osvětlení a teploty. Vytvořte paletu, zkontrolujte textury látek a přidejte doplňky, které nenarušují úkol. Není nutné nakupovat nové věci: využijte dostupné oděvy nebo náčrty. Ověřte outfity při pohybu i vsedě; u neobvyklého vzhledu posuzujte zapínání a obuv zvlášť. Své volby vysvětlete profesionálními kritérii.",
+      "Připravte tři outfity nebo tři podrobné návrhy. U každého určete účel, hlavní oděv, paletu, obuv, doplněk a kontrolu pohodlí. Porovnejte, jak dobře jednotlivá řešení splňují příslušná zadání.",
+      "Co se hodnotí při závěrečném stylingu?",
+      [
+        "Vhodnost pro úkol, sladění detailů, padnutí a bezpečnost",
+        "Pouze cena značky",
+        "Povinné dodržování jediného módního trendu"
+      ],
+      0
+    ],
+    [
+      "Praktický projekt: líčení a příprava vzhledu",
+      "Vyberte denní portrét nebo fiktivní scénický vzhled a dohodněte požadovaný výsledek, osvětlení, paletu a krytí. Naplánujte pořadí přípravy pleti, hygieny pomůcek, nanášení a fixace přípravků, kontroly vzhledu a odlíčení. Použijte papírovou šablonu obličeje nebo na sobě známé, dobře snášené přípravky. Nezkoušejte agresivní přípravky těsně před fotografováním ani nesdílejte osobní aplikátory. Při nepohodlí aplikaci ukončete. Hodnoťte techniku, čistotu a vhodnost pro úkol, nikoli atraktivitu obličeje.",
+      "Připravte šablony dvou vzhledů, denního a přehlídkového. Určete potřebné pomůcky, sled práce, barevné akcenty a způsoby kontroly při osvětlení. Zapište pravidla čištění a ukládání pomůcek.",
+      "Jak hodnotit výsledek cvičného líčení?",
+      [
+        "Podle počtu nanesených přípravků",
+        "Podle hygieny, techniky, pohodlí a vhodnosti pro vzhled",
+        "Podle podobnosti se vzhledem jiné osoby"
+      ],
+      1
+    ],
+    [
+      "Praktický projekt: videozáběr a práce podle zadání",
+      "Vytvořte krátký reklamní scénář pro běžný předmět: výchozí poloha, činnost, prezentace produktu a zastavení. Vyjasněte rámování, polohu kamery, dobu trvání a směr pohledu. V každém záběru zachovejte sled činností, použitou ruku a polohu předmětu, aby bylo možné záběry plynule sestříhat. Nezahrnujte nebezpečné pohyby ani nepodložená tvrzení o produktu. Pokud se účastní partner, dohodněte interakci a natáčení předem. Po natočení posuďte zvuk, rytmus a zřetelnost činnosti.",
+      "Natočte tři bezpečné videozáběry v délce 10–20 sekund s jednou jednoduchou činností. Porovnejte začátek, konec, polohu předmětu a tempo. Vyberte nejvhodnější záběr a vysvětlete volbu.",
+      "Proč zachovávat sled činností mezi záběry?",
+      [
+        "Aby se odstranila všechna kreativní rozhodnutí",
+        "Aby se zvýšil počet souborů",
+        "Aby byla zajištěna kontinuita při střihu"
+      ],
+      2
+    ],
+    [
+      "Praktický projekt: příprava a účast na castingu",
+      "Připravte cvičnou přihlášku obsahující aktuální digitals nebo seznam plánovaných fotografií, stručné představení, dostupnost a nezbytné profesní informace bez nadbytečných osobních údajů. Prostudujte fiktivní zadání, ověřte údajného pořadatele a připravte otázky na odměnu, místo, termíny a práva k užití snímků. Nacvičte představení, klidnou chůzi a splnění dvou jednoduchých pokynů. Pokud úkol překračuje dohodnuté hranice, zdvořile nabídněte alternativu nebo odmítněte. Hodnoťte kvalitu přípravy, nikoli získání smlouvy.",
+      "Vytvořte vzor přihlášky s fiktivními kontaktními údaji a natočte krátkou cvičnou self-tape. Proveďte simulovaný casting s důvěryhodnou osobou nebo samostatně před kamerou. Posuďte srozumitelnost představení, kvalitu záznamu a soulad se zadáním.",
+      "Jaký je profesionální výsledek cvičného castingu?",
+      [
+        "Připravená přihláška, jasná komunikace a bezpečné splnění úkolu",
+        "Zaručené získání skutečné smlouvy",
+        "Souhlas se všemi požadavky pořadatele"
+      ],
+      0
+    ],
+    [
+      "Situační cvičení: bezpečnost, hranice a smlouvy",
+      "Profesní připravenost zahrnuje schopnost rozhodovat při změně podmínek. U neznámého klienta nejprve ověřte totožnost a kontakty; u nejasné smlouvy požádejte o vysvětlení před podpisem; při nechtěném dotyku ukončete interakci a vyhledejte pomoc; při zranění či nebezpečí upřednostněte bezpečnost. Rozlišujte autorská práva k materiálu a svolení k užití podoby osoby. Nesouhlaste s rozšířeným užitím fotografií ani digitální replikou bez pochopení podmínek. Konkrétní právní otázky vyžadují kontrolu platného práva a podle potřeby konzultaci s odborníkem.",
+      "Písemně analyzujte čtyři situace: naléhavou zálohu za zaručenou práci, smlouvu bez doby užití snímků, náhlou změnu hranic fotografování a pád se silnou bolestí. U každé určete první bezpečný krok, odpovědnou osobu a potřebné vyjasnění. Nebezpečné situace fyzicky nenapodobujte.",
+      "Co dělat, pokud smlouva neurčuje dobu užití podoby osoby?",
+      [
+        "Podepsat s předpokladem, že doba je automaticky neomezená",
+        "Vyjasnit a dohodnout dobu před podpisem, případně vyhledat právní radu",
+        "Smazat svou kopii smlouvy a spoléhat na sliby"
+      ],
+      1
+    ],
+    [
+      "Komplexní nácvik profesionálního pracovního dne",
+      "Spojte naučené postupy do cvičného pracovního dne: projděte zadání a harmonogram, vyberte oděv, připravte výbavu, dohodněte hranice, nacvičte nástup, pořiďte katalogové fotografie nebo video a řádně ukončete projekt. Předem vyhraďte čas na přípravu a odpočinek. Pokud se účastní další lidé, dohodněte role a dobrovolnou účast. Ověřte bezpečnost místa, soukromí a svolení k natáčení. Poté vraťte rekvizity, ukliďte pracoviště a připravte písemnou zpětnou vazbu k pozorovatelným činnostem.",
+      "Naplánujte cvičení v délce až 90 minut s přestávkou. Proveďte dostupné bezpečné etapy nebo nedostupné etapy písemně analyzujte. Posuďte přípravu, splnění zadání, komunikaci a bezpečnost; zaznamenejte, co bylo skutečně provedeno a co pouze prostudováno.",
+      "Co dělat, pokud praktické vybavení není dostupné?",
+      [
+        "Tvrdit, že praktické hodnocení bylo plně dokončeno",
+        "Improvizovat s nebezpečnou náhradou",
+        "Prostudovat bezpečnou alternativu a poctivě zaznamenat nehodnocené dovednosti"
+      ],
+      2
+    ],
+    [
+      "Závěrečné sebehodnocení a příprava na zkoušku",
+      "Zopakujte materiály všech dvanácti modulů. Ověřte, zda dokážete vysvětlit stabilní chůzi, zásady pózování, výběr oděvů a barev, hygienu kosmetiky, práci podle zadání, tvorbu portfolia, profesionální etiketu, smluvní podmínky a bezpečné chování při přehlídkách. Vraťte se k tématům, v nichž jste chybovali, a vlastními slovy vysvětlete správný postup. Závěrečná teoretická zkouška ověřuje znalosti, zatímco praktické úkoly tohoto online kurzu účastníci vykazují sami. Osvědčení o absolvování kurzu není státem uznávanou kvalifikací, zárukou zaměstnání ani dokladem o osobním praktickém hodnocení. Po dokončení kurzu pokračujte v rozvoji dovedností za bezpečných podmínek.",
+      "Vraťte se k mapě dovedností z první lekce tohoto modulu a aktualizujte hodnocení. Určete tři silné stránky, tři témata k opakování a plán cvičení na příští měsíc. Před zahájením závěrečné zkoušky ověřte, že jste skutečně prostudovali všechny lekce.",
+      "Co potvrzuje osvědčení této online akademie po splnění požadavků?",
+      [
+        "Absolvování vzdělávacího programu a předepsané ověření znalostí",
+        "Zaručenou profesní smlouvu",
+        "Státem uznávanou kvalifikaci a nezávislé hodnocení všech praktických dovedností"
+      ],
+      0
+    ]
+  ],
+  "ui": {
+    "Школа подготовки моделей · Подиум · Стиль · Профессиональный этикет": "Modelingová škola · Přehlídkové molo · Styl · Profesionální etiketa",
+    "Для мужчин и женщин. Первый выпуск: русский язык. Остальные переводы будут добавлены по мере наполнения.": "Pro muže i ženy. Překlady se přidávají postupně.",
+    "Мой прогресс": "Můj pokrok",
+    "Прогресс сохраняется только в этом браузере. Практические задания отмечаются самостоятельно; это не очная оценка навыков.": "Pokrok se ukládá pouze v tomto prohlížeči. Splnění praktických úkolů uvádějí sami účastníci; nejde o osobní hodnocení dovedností.",
+    "Браузер не разрешает сохранение прогресса: результаты будут доступны до закрытия страницы.": "Prohlížeč neumožňuje uložit pokrok: výsledky budou dostupné do zavření stránky.",
+    "Учебная программа": "Studijní plán",
+    "Модуль 1 · Подиум и дефиле": "Modul 1 · Přehlídkové molo a chůze",
+    "Цель: освоить устойчивую походку, безопасные повороты, позирование и действия при непредвиденных ситуациях.": "Cíl: rozvíjet stabilní chůzi, bezpečné otočky, pózování a reakce na nečekané situace.",
+    "Старт": "Start",
+    "Проход": "Chůze",
+    "Поза / поворот": "Póza / otočka",
+    "Возвращение / выход": "Návrat / odchod",
+    "Модуль 2 · Фотопозирование и мимика": "Modul 2 · Fotografické pózování a mimika",
+    "Цель: освоить работу с камерой, взглядом, выражением лица, светом и демонстрацией одежды.": "Cíl: pracovat s fotoaparátem, pohledem, mimikou, osvětlením a prezentací oděvu.",
+    "Анфас": "Zepředu",
+    "Три четверти": "Tříčtvrteční úhel",
+    "Профиль": "Profil",
+    "Положение модели": "Poloha modelu",
+    "Модуль 3 · Стиль и гардероб": "Modul 3 · Styl a šatník",
+    "Цель: научиться подбирать одежду по назначению, посадке, дресс-коду и условиям съёмки, собирать совместимые комплекты без навязанных стандартов внешности.": "Cíl: vybírat oblečení podle účelu, padnutí, dress codu a podmínek fotografování a sestavovat sladěné outfity bez vnucovaných norem vzhledu.",
+    "Задача": "Účel",
+    "Посадка": "Padnutí",
+    "Комплект": "Outfit",
+    "Проверка": "Kontrola",
+    "Модуль 4 · Цвет, ткани и аксессуары": "Modul 4 · Barvy, látky a doplňky",
+    "Цель: создавать согласованные палитры, выбирать материалы по свойствам и назначению, безопасно работать с украшениями и аксессуарами.": "Cíl: vytvářet sladěné palety, vybírat materiály podle vlastností a účelu a bezpečně zacházet se šperky a doplňky.",
+    "Близкие": "Analogické",
+    "Контраст": "Kontrast",
+    "Монохром": "Monochromatické",
+    "Модуль 5 · Макияж": "Modul 5 · Líčení",
+    "Цель: освоить подготовку кожи, чистые инструменты, нанесение косметики и адаптацию образа к камере, подиуму и дневному освещению.": "Cíl: naučit se přípravu pleti, používání čistých pomůcek, nanášení kosmetiky a přizpůsobení vzhledu kameře, molu a dennímu světlu.",
+    "Световой акцент": "Rozjasnění",
+    "Румяна / цвет": "Tvářenka / barva",
+    "Условная тень": "Stín",
+    "Пример, не универсальное правило": "Příklad, nikoli univerzální pravidlo",
+    "Модуль 6 · Уход и гигиена": "Modul 6 · Osobní péče a hygiena",
+    "Цель: освоить безопасную ежедневную подготовку, уход за собой и восстановление в условиях профессиональной работы модели.": "Cíl: naučit se bezpečnou každodenní přípravu, osobní péči a regeneraci při profesionálním modelingu.",
+    "Дома": "Doma",
+    "Гигиена": "Hygiena",
+    "Личный набор": "Osobní výbava",
+    "На площадке": "Na pracovišti",
+    "Согласование": "Dohoda",
+    "Вода и отдых": "Voda a odpočinek",
+    "После работы": "Po práci",
+    "Снятие макияжа": "Odlíčení",
+    "Восстановление": "Regenerace",
+    "Модуль 7 · Работа на съёмках": "Modul 7 · Práce při fotografování a natáčení",
+    "Цель: понимать задачи фотосъёмок и видео, работать по брифу, взаимодействовать с командой и безопасно выполнять профессиональные задания.": "Cíl: porozumět fotografickým a video úkolům, pracovat podle zadání, spolupracovat s týmem a bezpečně plnit profesní úkoly.",
+    "Бриф": "Zadání",
+    "Цель / границы": "Cíl / hranice",
+    "Подготовка": "Příprava",
+    "Образ / время": "Vzhled / načasování",
+    "Съёмка": "Fotografování",
+    "Кадр / дубль": "Kompozice / záběr",
+    "Завершение": "Ukončení",
+    "Вещи / права": "Věci / práva",
+    "Модуль 8 · Портфолио и кастинги": "Modul 8 · Portfolio a castingy",
+    "Цель: подготовить профессиональные материалы, пройти кастинг, проверить агентство и выстроить безопасную стратегию развития.": "Cíl: připravovat profesionální materiály, účastnit se castingů, prověřovat agentury a vytvářet bezpečnou strategii rozvoje.",
+    "Портфолио": "Portfolio",
+    "Агентство": "Agentura",
+    "Заявка": "Přihláška",
+    "Кастинг": "Casting",
+    "Обратная связь": "Zpětná vazba",
+    "Модуль 9 · Профессиональный этикет": "Modul 9 · Profesionální etiketa",
+    "Цель: освоить культуру речи, деловое общение, профессиональное поведение и уважительное взаимодействие с международной командой.": "Cíl: rozvíjet komunikační dovednosti, obchodní etiketu, profesionální vystupování a ohleduplnou spolupráci s mezinárodními týmy.",
+    "Выслушать": "Naslouchejte",
+    "Задание": "Úkol",
+    "Уточнить": "Vyjasněte",
+    "Условия": "Podmínky",
+    "Согласовать": "Dohodněte",
+    "Границы": "Hranice",
+    "Выполнить": "Proveďte",
+    "И подтвердить": "A potvrďte",
+    "Модуль 10 · Безопасность и договоры": "Modul 10 · Bezpečnost a smlouvy",
+    "Цель: понимать ключевые условия модельных контрактов, проверять заказчиков, защищать личные границы и осознанно согласовывать права на образ.": "Cíl: porozumět klíčovým podmínkám modelingových smluv, ověřovat klienty, chránit osobní hranice a uzavírat informované dohody o právech k užití snímků.",
+    "Стороны": "Strany",
+    "Работа": "Práce",
+    "Границы / срок": "Rozsah / doba",
+    "Оплата": "Platba",
+    "Расходы": "Výdaje",
+    "Права": "Práva",
+    "Лицензия": "Licence",
+    "Дополнительные материалы": "Další četba",
+    "Общие принципы, не юридическая консультация. Источники о мошенничестве могут описывать правила отдельных стран.": "Obecné zásady, nikoli právní poradenství. Materiály o prevenci podvodů mohou popisovat pravidla konkrétních zemí.",
+    "FTC (США): признаки мошенничества в модельной индустрии": "FTC (USA): známky podvodů v modelingu",
+    "WIPO: общие сведения об авторском праве": "WIPO: přehled autorského práva",
+    "Ontario (Канада): пример местного регулирования агентств": "Ontario (Kanada): příklad místní regulace agentur",
+    "Модуль 11 · Работа на показах": "Modul 11 · Práce na módních přehlídkách",
+    "Цель: освоить организацию модного показа, взаимодействие с командой, технические репетиции, смену образов и безопасные действия на подиуме и за кулисами.": "Cíl: porozumět organizaci módních přehlídek, týmové práci, technickým zkouškám, převlékání a bezpečnému chování na mole i v zákulisí.",
+    "Примерка": "Zkouška oděvu",
+    "Репетиция": "Nácvik",
+    "Маршрут": "Trasa",
+    "Выход": "Nástup",
+    "Сигнал": "Signál",
+    "Финал": "Finále",
+    "Возврат вещей": "Vrácení věcí",
+    "Модуль 12 · Итоговая практика": "Modul 12 · Závěrečný praktický výcvik",
+    "Цель: объединить навыки всех модулей в безопасные практические проекты, выполнить самооценку и подготовиться к итоговому экзамену.": "Cíl: spojit všechny moduly v bezpečných praktických projektech, provést sebehodnocení a připravit se na závěrečnou zkoušku.",
+    "План": "Plán",
+    "Критерии": "Kritéria",
+    "Практика": "Praxe",
+    "Безопасность": "Bezpečnost",
+    "Результат": "Výsledek",
+    "Повторение": "Opakování",
+    "Экзамен": "Zkouška",
+    "Итоговый экзамен и сертификат": "Závěrečná zkouška a osvědčení",
+    "50 вопросов по всем 12 модулям. Для допуска завершите 120 уроков. Проходной результат — 45 из 50 (90%). Время не ограничено. Порядок вопросов и вариантов перемешивается при каждой попытке. После неудачной попытки можно повторить экзамен.": "50 otázek ze všech 12 modulů. Pro přístup dokončete všech 120 lekcí. K úspěchu je potřeba 45 správných odpovědí z 50 (90 %). Časový limit není stanoven. Otázky a možnosti odpovědí se při každém pokusu promíchají. Po neúspěšném pokusu můžete zkoušku opakovat.",
+    "Это проверка теоретических знаний в браузере, а не государственная квалификация или очная практическая аттестация. Результат сохраняется локально; он не является защищённой записью об аттестации.": "Jde o teoretickou zkoušku znalostí v prohlížeči, nikoli o státem uznávanou kvalifikaci či osobní hodnocení dovedností. Výsledky se ukládají místně a nepředstavují zabezpečený evidenční systém osvědčení.",
+    "Начать экзамен": "Zahájit zkoušku",
+    "🔒 Получить сертификат": "🔒 Získat osvědčení",
+    "Генератор именного сертификата будет добавлен следующим этапом.": "Generátor osobních osvědčení bude přidán po lokalizaci.",
+    "← Назад": "← Zpět",
+    "Далее →": "Další →",
+    "Завершить экзамен": "Ukončit zkoušku",
+    "Отменить попытку": "Zrušit pokus",
+    "Схема выхода: старт, проход, остановка и поворот, выход": "Trasa na mole: start, chůze, zastavení a otočka, odchod",
+    "Схема трёх направлений съёмки: прямо, три четверти и профиль": "Tři úhly fotografování: čelní, tříčtvrteční a profil",
+    "Схема подбора образа: задача, посадка, комплект, проверка": "Výběr outfitu: účel, padnutí, outfit a kontrola",
+    "Примеры близких, контрастных и монохромных палитр": "Příklady analogických, kontrastních a monochromatických palet",
+    "Условная карта лица: световые, цветовые и теневые акценты; расположение адаптируется к образу": "Názorná šablona obličeje: rozjasnění, barva a stíny; umístění závisí na vzhledu",
+    "Три этапа подготовки модели: дома, на площадке, после работы": "Tři fáze přípravy: doma, na pracovišti a po práci",
+    "Рабочий процесс съёмки: бриф, подготовка, съёмка, завершение": "Průběh fotografování: zadání, příprava, fotografování a ukončení",
+    "Путь к кастингу: портфолио, проверка агентства, заявка и кастинг": "Cesta na casting: portfolio, ověření agentury, přihláška a casting",
+    "Профессиональное общение: выслушать, уточнить, согласовать, выполнить": "Profesionální komunikace: naslouchat, vyjasnit, dohodnout a provést",
+    "Проверка договора: стороны, работа, оплата, права": "Kontrola smlouvy: strany, práce, platba a práva",
+    "Этапы показа: примерка, репетиция, выход и завершение": "Etapy přehlídky: zkouška oděvu, nácvik, nástup a ukončení",
+    "Итоговая практика: план, выполнение, проверка, повторение": "Závěrečná praxe: naplánovat, provést, zhodnotit a zopakovat",
+    " / 120 уроков курса · ": " / 120 lekcí kurzu · ",
+    " пройдено": " dokončeno",
+    "В разработке · 10 уроков": "Ve vývoji · 10 lekcí",
+    "Изучить модуль": "Studovat modul",
+    " · ✓ Пройдено": " · ✓ Dokončeno",
+    " Я выполнил(а) практическое задание или разобрал(а) безопасный сценарий.": " Splnil(a) jsem praktický úkol nebo prostudoval(a) bezpečný scénář.",
+    "Урок пройден": "Lekce dokončena",
+    "Проверить и завершить урок": "Zkontrolovat a dokončit lekci",
+    "Выберите ответ.": "Vyberte odpověď.",
+    "Ответ неверный. Перечитайте материал и попробуйте ещё раз.": "Nesprávně. Zopakujte si materiál a zkuste to znovu.",
+    "Подтвердите выполнение практического задания.": "Potvrďte splnění praktického úkolu.",
+    "Верно! Урок завершён.": "Správně! Lekce dokončena.",
+    "Повторить экзамен": "Opakovat zkoušku",
+    "До допуска осталось ": "Zbývající lekce před zpřístupněním zkoušky: ",
+    " уроков.": ".",
+    "Экзамен сдан: ": "Zkouška splněna: ",
+    "Допуск открыт. Можно начинать экзамен.": "Máte přístup. Můžete zahájit zkoušku.",
+    "Вопрос ": "Otázka ",
+    " из 50 · отвечено ": " z 50 · zodpovězeno ",
+    "Выберите ответ, чтобы продолжить.": "Pro pokračování vyberte odpověď.",
+    "Отменить текущую попытку? Ответы этой попытки не сохранятся.": "Zrušit tento pokus? Odpovědi z tohoto pokusu se neuloží.",
+    "Ответьте на все 50 вопросов.": "Odpovězte na všech 50 otázek.",
+    "Экзамен сдан!": "Zkouška úspěšně splněna!",
+    "Экзамен не сдан": "Zkouška nesplněna",
+    "Результат: ": "Výsledek: ",
+    "% · ошибок: ": "% · chyby: ",
+    "Успешный результат сохранён в текущем браузере, если доступно локальное хранилище. Сертификат станет доступен после добавления генератора.": "Váš úspěšný výsledek je uložen v tomto prohlížeči, pokud je místní úložiště dostupné. Osvědčení bude dostupné po přidání generátoru.",
+    "Для сдачи необходимо не менее 45 верных ответов. Повторите указанные темы и попробуйте снова.": "Je potřeba alespoň 45 správných odpovědí. Zopakujte si uvedená témata a zkuste to znovu.",
+    "Темы для повторения": "Témata k opakování"
+  },
+  "exam": [
+    [
+      1,
+      "Před nástupem zjistíte, že podrážky vašich bot na povrchu kloužou. Co uděláte?",
+      "Informovat koordinátora a najít bezpečné řešení před nástupem",
+      "Zrychlit, aby se zkrátil kontakt s podlahou",
+      "Pokračovat, pokud publikum již čeká"
+    ],
+    [
+      1,
+      "Jak bezpečně provést otočku o 180 stupňů?",
+      "Zpomalit a vykročit novým směrem s kontrolovaným došlapem",
+      "Prudce otočit trup nad nehybným chodidlem",
+      "Přenést veškerou váhu na špičky a zkroutit koleno"
+    ],
+    [
+      1,
+      "Během přehlídky model před vámi náhle zpomalí. Co uděláte?",
+      "Plynule upravit tempo a zachovat odstup",
+      "Zrychlit a předběhnout jej v úzkém úseku",
+      "Zachovat dosavadní rychlost bez ohledu na rozestupy"
+    ],
+    [
+      1,
+      "Po pádu na mole pociťujete silnou bolest a závratě. Co uděláte?",
+      "Přerušit vystoupení a přivolat pomoc",
+      "Rychle vstát a dokončit výstup",
+      "Počkat na konec hudby a teprve potom oznámit bolest"
+    ],
+    [
+      2,
+      "Na portrétu pořízeném z příliš malé vzdálenosti vypadají bližší části obličeje větší. Co změníte nejdříve?",
+      "Zvětšit vzdálenost fotoaparátu a následně upravit výřez",
+      "Použít tmavší pozadí",
+      "Zvýšit kontrast při úpravách"
+    ],
+    [
+      2,
+      "Fotograf pořizuje snímky bundy pro katalog. Ruka modelu zakrývá zapínání. Jak snímek napravit?",
+      "Změnit polohu ruky, aby zapínání zůstalo viditelné",
+      "Přitlačit ruku silněji k zapínání",
+      "Změnit pouze výraz obličeje"
+    ],
+    [
+      2,
+      "Série má vyjadřovat tři různé nálady. Jak pracovat s mimikou?",
+      "Plynule měnit výrazy a mezi snímky se uvolnit",
+      "Zachovávat napjatý výraz po celou dobu fotografování",
+      "Vždy zachovávat stejný pohled"
+    ],
+    [
+      2,
+      "Režisér navrhne, abyste si sedli na neznámou dekorativní konstrukci. Co uděláte nejdříve?",
+      "Ověřit, zda je její použití povoleno a zda je stabilní",
+      "Opatrně se posadit bez kontroly",
+      "Požádat fotografa o rychlejší pořízení snímku"
+    ],
+    [
+      3,
+      "Bunda má vaši obvyklou velikost, ale omezuje ramena a paže. Čím se řídit při výběru?",
+      "Padnutím, volností pohybu a velikostní tabulkou značky",
+      "Ponechat tuto velikost, protože číslo je důležitější než padnutí",
+      "Zvolit ještě menší velikost pro výraznou siluetu"
+    ],
+    [
+      3,
+      "Jak prakticky začít budovat kapsulový šatník?",
+      "Vybrat kombinovatelné kusy pro skutečné situace a vyzkoušet kombinace",
+      "Kupovat pouze kusy z nejnovější kolekce",
+      "Vybrat mnoho samostatných kusů, které spolu neladí"
+    ],
+    [
+      3,
+      "Pozvánka uvádí black tie, ale povolené varianty oděvu nejsou jasné. Co uděláte?",
+      "Vyjasnit požadavky s pořadatelem",
+      "Předpokládat, že stačí jakýkoli černý oděv",
+      "Zvolit oblečení podle běžného kancelářského dress codu"
+    ],
+    [
+      3,
+      "Při katalogovém fotografování má outfit především prezentovat oděv klienta. Jak jej vybrat?",
+      "Zohlednit zadání, padnutí a viditelnost hlavního oděvu",
+      "Přidat co nejvíce výrazných doplňků",
+      "Vybrat pouze nejdražší kusy"
+    ],
+    [
+      4,
+      "Jak vytvořit monochromatický outfit s vizuální rozmanitostí?",
+      "Použít jeden odstín s obměnami světlosti a textury",
+      "Použít tři rovnoměrně vzdálené odstíny v barevném kruhu",
+      "Kombinovat pouze komplementární barvy"
+    ],
+    [
+      4,
+      "Kde nejspolehlivěji ověřit vláknové složení oděvu?",
+      "Na štítku oděvu se složením vláken",
+      "Podle ceny a názvu obchodu",
+      "Podle míry lesku látky"
+    ],
+    [
+      4,
+      "Jemný opakující se vzor způsobuje na zkušební fotografii moaré. Co uděláte?",
+      "Dohodnout s fotografem upravené podmínky a ověřit nový snímek",
+      "Pokračovat bez kontroly výsledku",
+      "Namočit látku k odstranění efektu"
+    ],
+    [
+      4,
+      "Jak vybrat šperky pro reklamu na šaty, jsou-li šaty hlavním objektem?",
+      "Vybrat je podle zadání a zajistit, aby nezakrývaly detaily",
+      "Zvolit největší šperk bez ohledu na úkol",
+      "Nosit všechny dostupné šperky"
+    ],
+    [
+      5,
+      "Jak připravit pleť před důležitým fotografováním?",
+      "Použít známé jemné čištění a vhodnou péči o pleť",
+      "Vyzkoušet několik nových účinných přípravků najednou",
+      "Vždy provést intenzivní peeling"
+    ],
+    [
+      5,
+      "Jak může vizážista bezpečněji používat společnou řasenku?",
+      "Použít nový jednorázový aplikátor a použitý znovu nenamáčet",
+      "Použít jeden aplikátor pro celý tým",
+      "Vrátit použitý aplikátor po otření kapesníkem"
+    ],
+    [
+      5,
+      "Barva make-upu se viditelně liší od krku. Co uděláte?",
+      "Ověřit odstín ve vhodném světle a rozetřít nebo opravit přechod",
+      "Nanést silnější vrstvu stejného odstínu",
+      "Ignorovat krk, pokud se pořizuje jen portrét"
+    ],
+    [
+      5,
+      "Jak určit intenzitu přehlídkového líčení?",
+      "Zohlednit osvětlení, koncept a zkušební snímek",
+      "Vždy nanést co nejsilnější vrstvu",
+      "Použít stejné rozložení pro všechny obličeje a přehlídky"
+    ],
+    [
+      6,
+      "Při dlouhém venkovním fotografování se očekává silné slunce. Jak se připravit?",
+      "Naplánovat stín, ochranný oděv, opalovací přípravek SPF 30+ a obnovování aplikace podle návodu",
+      "Nanést opalovací přípravek pouze jednou na celý den",
+      "Vyhýbat se přestávkám ve stínu"
+    ],
+    [
+      6,
+      "Stylista navrhne barvení vlasů, které nebylo součástí zadání. Co uděláte?",
+      "Předem projednat postup a svobodně rozhodnout o souhlasu",
+      "Automaticky souhlasit, protože práce již začala",
+      "Odložit jednání až po barvení"
+    ],
+    [
+      6,
+      "Jak se připravit na dlouhý pracovní den na nohou?",
+      "Naplánovat pravidelná jídla, vodu, odpočinek a pohodlnou obuv",
+      "Omezit pití, abyste méně často opouštěli pracoviště",
+      "Vynechávat jídla kvůli vzhledu"
+    ],
+    [
+      6,
+      "Kolega na pracovišti chce použít váš osobní hřeben. Jak zachovat hygienu?",
+      "Nesdílet jej bez řádného vyčištění a nabídnout čistou pomůcku",
+      "Předat hřeben bez čištění",
+      "Vyčistit jej až po použití celým týmem"
+    ],
+    [
+      7,
+      "Call sheet uvádí příchod modelu před zahájením fotografování. Proč?",
+      "Kvůli plánované přípravě, zkoušce oděvu nebo líčení",
+      "Protože čas příchodu vždy znamená konec směny",
+      "Protože model musí začít fotografovat bez pokynů"
+    ],
+    [
+      7,
+      "Model ve dvou videozáběrech zvedá produkt různýma rukama. V čem je problém?",
+      "Při střihu může být narušena kontinuita",
+      "Záběr se automaticky rozmaže",
+      "Osvětlení se automaticky změní"
+    ],
+    [
+      7,
+      "Partner nesouhlasí s navrhovaným dotykem v záběru. Co uděláte?",
+      "Dohodnout variantu realizace bez kontaktu",
+      "Provést činnost, protože ji režisér schválil",
+      "Zahájit záběr a souhlas projednat později"
+    ],
+    [
+      7,
+      "Na trase při fotografování mimo studio objevíte nebezpečné vybavení. Co uděláte?",
+      "Zastavit, informovat odpovědnou osobu a dohodnout bezpečnou trasu",
+      "Sami přemístit neznámé vybavení",
+      "Projít nebezpečný úsek rychleji"
+    ],
+    [
+      8,
+      "Které fotografie jsou nejvhodnější jako digitals?",
+      "Aktuální přirozené snímky bez filtrů měnících vzhled",
+      "Silně retušované snímky s efekty",
+      "Pouze staré editorialové fotografie"
+    ],
+    [
+      8,
+      "Jaké údaje jsou vhodné pro veřejnou comp card?",
+      "Profesní jméno, aktuální materiály a schválený profesní kontakt",
+      "Adresa bydliště a sken pasu",
+      "Hesla pro přístup k portfoliu"
+    ],
+    [
+      8,
+      "Co ověřit před odesláním self-tape?",
+      "Dodržení pokynů, rámování, zvuk a formát souboru",
+      "Co nejvyšší počet efektů",
+      "Veřejnou dostupnost každého záběru"
+    ],
+    [
+      8,
+      "Neznámý agent slibuje zaručenou smlouvu po okamžitém převodu peněz. Co uděláte?",
+      "Neplatit pod nátlakem a nezávisle ověřit organizaci",
+      "Převést peníze, dokud nabídka platí",
+      "Zaslat bankovní kód k potvrzení"
+    ],
+    [
+      9,
+      "Zjistíte, že se opozdíte na zkoušku oděvu. Jaká je profesionální reakce?",
+      "Předem informovat odpovědnou osobu a uvést realistický čas příchodu",
+      "Oznámit zpoždění až po zkoušce",
+      "Odeslat zprávu bez zmínky o možném zpoždění"
+    ],
+    [
+      9,
+      "Fotograf a návrhář dávají protichůdné pokyny. Jak postupovat?",
+      "Požádat odpovědnou osobu o koordinaci společného řešení",
+      "Splnit oba neslučitelné úkoly současně",
+      "Z vlastní iniciativy přestat komunikovat s celým týmem"
+    ],
+    [
+      9,
+      "Na mezinárodní prezentaci neznáte preference osoby při pozdravu. Jak začít?",
+      "Neutrálním zdvořilým pozdravem",
+      "Povinným fyzickým kontaktem",
+      "Vtipem o původu osoby"
+    ],
+    [
+      9,
+      "Můžete ihned zveřejnit fotografii nové kolekce ze zákulisí?",
+      "Pouze po ověření svolení a termínu zveřejnění",
+      "Ano, pokud jste ji pořídili vlastním telefonem",
+      "Ano, pokud neoznačíte návrháře"
+    ],
+    [
+      10,
+      "Honorář je 500, provize 20 % z této částky a nehrazené výdaje 30. Kolik zbývá před zdaněním?",
+      "370",
+      "400",
+      "470"
+    ],
+    [
+      10,
+      "Smlouva neurčuje dobu užití reklamního snímku. Co uděláte?",
+      "Vyjasnit a dohodnout dobu před podpisem",
+      "Předpokládat, že doba je automaticky jeden měsíc",
+      "Předpokládat, že klient snímek vůbec nesmí použít"
+    ],
+    [
+      10,
+      "Zahrnuje svolení k běžnému fotografování také vytvoření digitální repliky?",
+      "Ne automaticky: účely a podmínky tohoto užití je třeba vyjasnit samostatně",
+      "Vždy, pokud je fotografie digitální",
+      "Vždy, pokud klient za práci zaplatil"
+    ],
+    [
+      10,
+      "Co je nutné zohlednit při práci s nezletilým modelem?",
+      "Místní právní požadavky, zapojení zákonného zástupce a posílenou ochranu",
+      "Pouze souhlas fotografa",
+      "Pouze souhlas modelingové agentury"
+    ],
+    [
+      11,
+      "Při zkoušce oděvu se dlouhý lem zachytává o boty. Co uděláte?",
+      "Informovat garderobiéra a dohodnout bezpečnou úpravu",
+      "Sami odstřihnout část vzorku",
+      "Prověřit problém až během veřejné přehlídky"
+    ],
+    [
+      11,
+      "Jak organizovat rychlé převlékání bez zbytečného rizika?",
+      "Předem připravit outfity a před nástupem zkontrolovat zapínání",
+      "Nahradit přípravu maximální rychlostí",
+      "Vynechat kontrolu obuvi a doplňků"
+    ],
+    [
+      11,
+      "Zmeškali jste signál koordinátora k nástupu. Co uděláte?",
+      "Zůstat v bezpečném prostoru a vyjasnit další postup",
+      "Vyběhnout a dohnat skupinu",
+      "Zahájit novou chůzi z vlastní iniciativy"
+    ],
+    [
+      11,
+      "Můžete opustit místo ihned po posledním výstupu?",
+      "Nejdříve potvrdit ukončení práce a vrátit dohodnuté věci",
+      "Ano, i když máte stále na sobě oděv klienta",
+      "Ano, pokud jste nedostali pokyny k vrácení"
+    ],
+    [
+      12,
+      "Jak hodnotit cvičnou zkoušku kompletní chůze po mole?",
+      "Podle stability, opakovatelnosti trasy a souladu se zadáním",
+      "Podle tělesné hmotnosti účastníka",
+      "Podle rychlosti bez ohledu na techniku"
+    ],
+    [
+      12,
+      "Ve cvičném portfoliu chybí praktická fotografie. Jak zaznamenat výsledek?",
+      "Poctivě uvést, že dovednost nebyla hodnocena, a naplánovat nácvik",
+      "Označit dovednost za plně potvrzenou",
+      "Použít cizí fotografii bez svolení"
+    ],
+    [
+      12,
+      "Jak ověřit kvalitu závěrečného stylingu?",
+      "Podle padnutí, sladění detailů, pohodlí a souladu se zadáním",
+      "Podle počtu zakoupených věcí",
+      "Podle podobnosti s jiným modelem"
+    ],
+    [
+      12,
+      "Co potvrzuje osvědčení této online akademie?",
+      "Absolvování vzdělávacího kurzu a předepsané ověření znalostí",
+      "Státem uznávanou profesní kvalifikaci",
+      "Zaručené zaměstnání v modelingové agentuře"
+    ],
+    [
+      1,
+      "Po zastavení na mole máte zaujmout pózu. Jak zachovat stabilitu?",
+      "Plynule přenést váhu na stabilní oporu bez zamknutí kolen",
+      "Prudce zastavit a zadržet dech",
+      "Zaujmout bolestivé prohnutí zad kvůli vizuálnímu efektu"
+    ],
+    [
+      10,
+      "Při fotografování je navržena činnost mimo dohodnuté podmínky. Co uděláte?",
+      "Zastavit, vyjasnit nové podmínky a svobodně rozhodnout o souhlasu",
+      "Pokračovat a považovat předchozí souhlas za univerzální",
+      "Souhlasit, abyste se vyhnuli diskusi s týmem"
+    ]
+  ]
+}
