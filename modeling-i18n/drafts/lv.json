@@ -646,5 +646,371 @@
       "Turpināt, uzskatot iepriekšējo piekrišanu par vispārēju",
       "Piekrist, lai izvairītos no sarunas ar komandu"
     ]
+  ],
+  "photoLessons": [
+    [
+      "Kamera, leņķis un attālums",
+      "Kameras leņķis nosaka, kuras sejas un apģērba virsmas ir redzamas, bet attālums ietekmē perspektīvu. Fotografējot ļoti tuvu, deguns un tuvākās ķermeņa daļas var šķist lielākas. Neitrālam portretam sāciet ar kameru aptuveni acu augstumā un pietiekamā attālumā; kadrējumu pielāgojiet pēc attāluma izvēles. Augstus un zemus leņķus izmantojiet apzināti atbilstoši uzdevumam, nevis kā universālu izskata maiņas metodi.",
+      "Novietojiet tālruni uz stabila balsta. Uzņemiet trīs portretus ar vienādu izteiksmi: acu augstumā, nedaudz augstāk un zemāk. Salīdziniet divus kameras attālumus, nevērtējot izskatu kā labu vai sliktu. Atzīmējiet perspektīvas un apģērba redzamības izmaiņas.",
+      "Kas galvenokārt maina sejas perspektīvu?",
+      [
+        "Attālums starp kameru un modeli",
+        "Fona krāsa",
+        "Faila nosaukums"
+      ],
+      0
+    ],
+    [
+      "Pamatpozas pilnā augumā",
+      "Sāciet ar stabilu stāju, nenofiksētiem ceļgaliem un brīvu elpošanu. Pārnesiet daļu svara uz vienu kāju, otru atstājot brīvu nelielam solim vai dabiskam pagriezienam. Ķermeņa augšdaļas novietojums atkarīgs no apģērba: pretskats parāda simetriju, bet trīs ceturtdaļu pagrieziens atklāj apjomu. Neieņemiet sāpīgas pozas fotogrāfijas dēļ.",
+      "Uzņemiet trīs foto pilnā augumā: pretskatā, ar ķermeņa augšdaļu pagrieztu trīs ceturtdaļās un ar nelielu soli uz priekšu. Salīdziniet apģērba silueta redzamību un līdzsvaru.",
+      "Kā izvēlēties pozu apģērbu katalogam?",
+      [
+        "Vienmēr izliekt muguru pēc iespējas vairāk",
+        "Ņemt vērā apģērba redzamību, uzdevumu un stabilitāti",
+        "Vienmēr stāvēt uz vienas kājas"
+      ],
+      1
+    ],
+    [
+      "Rokas, plaukstas un mijiedarbība ar apģērbu",
+      "Rokām jāpapildina kompozīcija: viegli pieskarieties kabatai, atlokam vai jostai vai ļaujiet rokām dabiski atrasties gar sāniem. Izvairieties no ādas saspiešanas, pārmērīga pirkstu sasprindzinājuma un svarīgu apģērba detaļu aizsegšanas. Saskaņojiet roku novietojumu ar fotogrāfu un stilistu; nevelciet smalku audumu bez atļaujas.",
+      "Vienā pozā izmēģiniet trīs roku novietojumus: brīvi gar sāniem, viegli pieskaroties atlokam un ar vienu roku pie kabatas. Salīdziniet aksesuāru, roku un būtisko apģērba detaļu redzamību.",
+      "Kas jāpārbauda, pozējot ar rokām?",
+      [
+        "Tikai kadrā redzamo pirkstu skaits",
+        "Vai rokas vienmēr pilnīgi paslēptas",
+        "Vai rokas ir atslābinātas un neaizsedz svarīgas detaļas"
+      ],
+      2
+    ],
+    [
+      "Galvas, kakla un zoda novietojums",
+      "Turiet kaklu ērtā stāvoklī. Neliela galvas leņķa maiņa ietekmē žokļa līniju un gaismas sadalījumu. Vispirms skatieties pret kameru, tad nedaudz pagriezieties pret gaismas avotu. Pārmērīgi neizstiepiet kaklu un ilgstoši neatlieciet galvu. Ņemiet vērā apkakli, rotaslietas un kadra noskaņu.",
+      "Uzņemiet piecus portretus: taisni, nedaudz pa labi, nedaudz pa kreisi, ar zodu nedaudz augstāk un zemāk. Salīdziniet gaismu un apkakles redzamību; izslēdziet pozas, kas rada diskomfortu.",
+      "Kā droši mainīt galvas stāvokli?",
+      [
+        "Ar nelielām, ērtām kustībām bez sasprindzinājuma",
+        "Strauji atliecot galvu atpakaļ",
+        "Izstiepjot kaklu pēc iespējas tālāk"
+      ],
+      0
+    ],
+    [
+      "Skatiens un acu virziens",
+      "Skatienu var vērst tieši objektīvā, uz izvēlētu punktu ārpus kadra vai uz priekšmetu, ar kuru mijiedarbojaties. Tiešs acu kontakts veido saikni ar skatītāju, bet skatiens sāņus var palīdzēt stāstīt stāstu. Pirms uzņemšanas saskaņojiet skatiena punktu; neskatieties tieši spēcīgā gaismas avotā un atpūtieties, ja acis nogurst.",
+      "Izvēlieties trīs punktus: objektīvu, priekšmetu tā tuvumā un punktu sānos. Uzņemiet trīs attēlus vienā pozā, mainot tikai skatienu. Aprakstiet katra noskaņu.",
+      "Kā izvēlēties skatiena virzienu?",
+      [
+        "Vienmēr skatīties objektīvā",
+        "Atbilstoši kadra uzdevumam un fotogrāfa norādījumiem",
+        "Vienmēr skatīties tieši lampā"
+      ],
+      1
+    ],
+    [
+      "Mīmika un emocionāli tēli",
+      "Neitrāla izteiksme sākas ar atslābinātu žokli un pieri. Smaidam izmantojiet dabisku emocionālu impulsu, neturot smaidu līdz nogurumam. Modes redakciju fotogrāfijās var būt vajadzīgs miers, apņēmība, prieks vai pārdomas. Starp izteiksmēm pārejiet pakāpeniski un nepārspīlējiet, ja vien to neprasa mākslinieciskais uzdevums.",
+      "Uzņemiet četrus portretus: neitrālu, ar vieglu smaidu, pārliecinošu un domīgu. Starp kadriem atslābiniet seju. Katram izvēlieties noskaņu raksturojošu parakstu.",
+      "Kā pāriet no vienas sejas izteiksmes uz citu?",
+      [
+        "Spēcīgi sasprindzinot sejas muskuļus",
+        "Nekad neatslābinoties starp kadriem",
+        "Pakāpeniski, atslābinoties starp dubļiem"
+      ],
+      2
+    ],
+    [
+      "Sēdus pozas un atbalsta priekšmeti",
+      "Pārliecinieties, ka krēsls, sols vai cits priekšmets ir stabils un paredzēts svara noturēšanai. Apsēdieties kontrolēti, atbalstiet pēdas un saglabājiet ērtu muguras stāvokli. Mainiet ķermeņa augšdaļas pagriezienu un roku novietojumu, pārbaudot krokas un apģērba redzamību. Neatbalstieties pret trauslām dekorācijām un nekāpiet uz mēbelēm bez atļaujas.",
+      "Uz stabila krēsla izmēģiniet trīs variantus: taisni, nedaudz pagriežoties un ar apakšdelmu uz augšstilba. Pārbaudiet, kā kāju un roku stāvoklis ietekmē apģērba redzamību.",
+      "Kas jādara pirms rekvizīta izmantošanas?",
+      [
+        "Pārbaudīt stabilitāti un saskaņot izmantošanu",
+        "Uzkāpt uz tā iespaidīgas pozas dēļ",
+        "Pieņemt, ka katrs priekšmets ir drošs"
+      ],
+      0
+    ],
+    [
+      "Dinamiskā pozēšana",
+      "Dinamisku attēlu var iegūt ar nelielu soli, vienmērīgu pagriezienu, rokas vai auduma kustību. Saskaņojiet uzņemšanas brīdi un kustību robežas. Sāciet lēni; neskrieniet uz slidenas grīdas un neleciet bez sagatavošanās. Atkārtojama kustība palīdz fotogrāfam uztvert vajadzīgo brīdi.",
+      "Brīvā vietā speriet piecus lēnus soļus, apstājoties vienā punktā. Uzņemiet īsu video vai attēlu sēriju. Nosakiet posmu, kurā apģērbs ir vislabāk redzams un kustība joprojām kontrolēta.",
+      "Kas palīdz iegūt atkārtojamu dinamisku kadru?",
+      [
+        "Neparedzamas, straujas kustības",
+        "Saskaņots maršruts un kontrolēts temps",
+        "Kustēšanās, neņemot vērā telpu"
+      ],
+      1
+    ],
+    [
+      "Apgaismojums, ēnas un apģērba demonstrēšana",
+      "Maiga, izkliedēta gaisma mazina asas ēnas, bet virzīta gaisma izceļ formu un tekstūru. Ķermeņa vai sejas pagriešana attiecībā pret gaismu var atklāt vai paslēpt apģērba detaļu. Pārrunājiet vēlamo efektu ar fotogrāfu; patstāvīgi neregulējiet aprīkojumu. Uzmanieties no kabeļiem, statīviem un karsta aprīkojuma.",
+      "Izkliedētā dienasgaismā pie loga uzņemiet trīs foto: pret logu, sāniski un leņķī. Salīdziniet ēnas un auduma redzamību. Neskatieties tieši saulē.",
+      "Kas nosaka modeļa stāvokli attiecībā pret gaismu?",
+      [
+        "Tikai apavu krāsa",
+        "Noteikums vienmēr novērsties no loga",
+        "Uzņemšanas uzdevums, ēnas un detaļu redzamība"
+      ],
+      2
+    ],
+    [
+      "Izmēģinājuma fotosesija un profesionāla atgriezeniskā saite",
+      "Pirms uzņemšanas saskaņojiet attēlu nolūku, apģērbu, pieļaujamās pozas, publicēšanu un mijiedarbības robežas. Mainiet vienu pozas detaļu reizē, lai varētu salīdzināt rezultātus. Pēc tam vērtējiet tehniskos kritērijus: asumu, kompozīciju, atbilstību uzdevumam, apģērba redzamību un kustību dabiskumu. Atsakieties no uzdevumiem, kas pārkāpj saskaņotās robežas.",
+      "Sagatavojiet sešu attēlu minisēriju: portretu, trīs ceturtdaļu skatu, pilnu augumu, sēdus pozu, dinamisku kadru un apģērba detaļu. Izvēlieties trīs pēc tehniskajiem kritērijiem un pierakstiet divus konkrētus nākamā treniņa mērķus. Nepublicējiet citu cilvēku attēlus bez piekrišanas.",
+      "Kas ir konstruktīva atgriezeniskā saite?",
+      [
+        "Konkrētas piezīmes par pozu, apgaismojumu un uzdevumu",
+        "Aizskaroši spriedumi par ķermeni",
+        "Prasība pārkāpt saskaņotās robežas"
+      ],
+      0
+    ]
+  ],
+  "styleLessons": [
+    [
+      "Personīgais stils un tērpa nolūks",
+      "Stils ir izvēļu sistēma, nevis pienākums sekot tendencēm. Sāciet ar nolūku: ikdienas apģērbs, atlase, lietišķa tikšanās, modes skate vai svinības. Ņemiet vērā ģērbšanās kodu, klimatu, kustības, personīgās vēlmes un budžetu. Modeļa darbā priekšroka ir saskaņotajai radošajai koncepcijai, taču tā neatceļ drošību un personīgās robežas.",
+      "Izvēlieties trīs situācijas: atlasi, tikšanos ar klientu un vakara pasākumu. Katrai uzskaitiet apģērba, apavu un komforta prasības un divus piemērotus komplektus no jau pieejamām lietām.",
+      "Ar ko sākas tērpa izvēle?",
+      [
+        "Ar nolūka un apstākļu noteikšanu",
+        "Ar dārgākā zīmola iegādi",
+        "Ar jebkura moderna tēla kopēšanu"
+      ],
+      0
+    ],
+    [
+      "Apģērba piegulšana un izmēri",
+      "Laba piegulšana nozīmē, ka piegriezums atbilst ķermenim un apģērba nolūkam. Veiciet mērījumus ar elastīgu mērlenti, to nesavelkot, un izmantojiet konkrētā ražotāja izmēru tabulu. Pārbaudiet plecu šuves, kustību brīvību krūšu un gurnu zonā, jostasvietu un piedurkņu garumu. Dažādu zīmolu izmēri nav līdzvērtīgi; izvēlieties pēc piegulšanas, nevis etiķetes skaitļa.",
+      "Virs plāna apģērba izmēriet piedurknes garumu, krūšu, vidukļa un gurnu apkārtmēru vai izmantojiet labi pieguloša apģērba mērījumus. Salīdziniet tos ar viena zīmola tabulu. Pārbaudiet, vai varat ērti sēdēt, pacelt rokas un staigāt.",
+      "Kas ir svarīgākais izmēra izvēlē?",
+      [
+        "Vienmēr izvēlēties mazāku izmēru",
+        "Piegulšana, kustību brīvība un ražotāja izmēru tabula",
+        "Izmantot cita zīmola izmēru bez pielaikošanas"
+      ],
+      1
+    ],
+    [
+      "Siluets un vizuālās proporcijas",
+      "Siluets ir tērpa ārējā kontūra. Taisns, piegulošs, apjomīgs un A veida piegriezums rada atšķirīgu iespaidu. Virsdrēbju garums, vidukļa līnija, kabatu izvietojums un kontrastējošās robežas maina uztvertās tērpa proporcijas. Nav obligāta ideāla ķermeņa tipa: izvēlieties uzdevumam piemērotu efektu, nevērtējot cilvēka vērtību pēc ķermeņa uzbūves.",
+      "Salīdziniet divus tērpus ar dažādu ārējās kārtas garumu un vidukļa līnijas novietojumu. Fotografējiet vienādā attālumā. Aprakstiet kontūras izmaiņas, neizsakot spriedumus par ķermeni.",
+      "Kas ir siluets?",
+      [
+        "Apģērba izmēra nosaukums",
+        "Auduma cena",
+        "Tērpa ārējā kontūra"
+      ],
+      2
+    ],
+    [
+      "Garderobes pamatelementi un kapsulas garderobe",
+      "Kapsulas garderobe ir savstarpēji saderīgu apģērbu kopums konkrētām vajadzībām. Sāciet ar neitrālām vai iecienītām saderīgām krāsām, piemērotiem augšdaļas un apakšdaļas apģērbiem, vienu papildu kārtu un ērtiem apaviem. Lietu skaits atkarīgs no dzīvesveida, sezonas un veļas mazgāšanas iespējām. Nav jāpērk viss no jauna: vispirms pārskatiet esošo garderobi.",
+      "No esošajiem apģērbiem izvēlieties divas apakšdaļas, trīs augšdaļas un vienu papildu kārtu. Izveidojiet vismaz piecus patiešām valkājamus komplektus un atzīmējiet, kā īsti trūkst.",
+      "Kāds ir kapsulas garderobes nolūks?",
+      [
+        "Veidot saderīgus tērpus vajadzīgajām situācijām",
+        "Pirkt vienādas lietas no viena zīmola",
+        "Izslēgt visas spilgtās krāsas"
+      ],
+      0
+    ],
+    [
+      "Ikdienas stils un smart casual",
+      "Casual apģērbs ir brīvs un neformāls, savukārt smart casual apvieno komfortu ar koptu, pārdomātu izskatu. Piemēri ir tīras bikses vai piemēroti džinsi, krekls, trikotāža, žakete un pasākumam atbilstoši apavi. Konkrētie standarti atkarīgi no organizatora un kultūras; šaubu gadījumā iepriekš precizējiet gaidas. Pievērsiet uzmanību auduma, apavu un aizdaru stāvoklim.",
+      "Izveidojiet casual tērpu un pārveidojiet to par smart casual, nomainot vienu vai divus elementus. Paskaidrojiet, kā un kāpēc mainījusies formalitātes pakāpe.",
+      "Kas raksturo smart casual?",
+      [
+        "Obligāts smokings",
+        "Brīva komforta apvienojums ar koptu, atbilstošu izskatu",
+        "Pilnīgs noteikumu trūkums"
+      ],
+      1
+    ],
+    [
+      "Lietišķais un formālais ģērbšanās kods",
+      "Business formal parasti prasa strukturētāku, saskaņotāku tērpu nekā business casual. Black tie un white tie apzīmē atšķirīgas vakara formalitātes pakāpes, nevis vienkārši melnu vai baltu apģērbu. Vienmēr izlasiet ielūgumu un precizējiet saimnieka prasības. Ņemiet vērā kultūras normas un līdzvērtīgas alternatīvas, neuzspiežot dzimumu stereotipus.",
+      "Apskatiet trīs izdomātus ielūgumus: business casual, business formal un black tie. Aprakstiet piemērotu tērpu, apavus un vienu jautājumu organizatoram, kas palīdzētu izvairīties no kļūdas.",
+      "Kur pārbaudīt formālā apģērba prasības?",
+      [
+        "Tikai sociālajos tīklos",
+        "Pēc pasākuma logotipa krāsas",
+        "Ielūgumā un pie organizatora"
+      ],
+      2
+    ],
+    [
+      "Apģērba kārtas un sezonalitāte",
+      "Apģērba kārtas palīdz pielāgoties temperatūrai un mainīt siluetu. Pamata kārta nodrošina komfortu, vidējā var saglabāt siltumu, bet ārējā pēc vajadzības aizsargā no vēja un nokrišņiem. Pārbaudiet, vai kārtas neierobežo kustības un nerada nevēlamas krokas. Karstā laikā izvēlieties piemērotus vieglus materiālus un nepieļaujiet pārkaršanu izskata dēļ.",
+      "Izveidojiet tērpu vēsam rītam un siltākai dienai. Iekļaujiet noņemamu kārtu un pārbaudiet kustību brīvību katrā variantā.",
+      "Kāds ir sezonālās kārtošanas galvenais nolūks?",
+      [
+        "Pielāgoties apstākļiem un saglabāt komfortu",
+        "Vienmēr valkāt trīs biezas kārtas",
+        "Noslēpt jebkuru ķermeņa formu"
+      ],
+      0
+    ],
+    [
+      "Apavi un to saskaņošana ar tērpu",
+      "Apaviem jāatbilst aktivitātei, virsmai, ģērbšanās kodam un pēdas formai. Ilgi stāvot vai staigājot, svarīga stabilitāte un komforts; fotosesijā saskaņojiet vizuālo efektu ar stilistu. Pārbaudiet zoles, aizdares un iespējamās berzes vietas. Necietiet sāpes tērpa dēļ un uz ilgām skatēm ņemiet maiņas apavus.",
+      "Izvēlieties apavus pastaigu maršrutam, lietišķam pasākumam un studijas fotosesijai. Katram variantam pārbaudiet stabilitāti, saskaņu ar tērpu un piemērotību apstākļiem.",
+      "Kā izvēlēties apavus ilgam pasākumam?",
+      [
+        "Tikai pēc papēža augstuma",
+        "Pēc komforta, stabilitātes un pasākuma prasībām",
+        "Pēc cita cilvēka apavu izmēra"
+      ],
+      1
+    ],
+    [
+      "Pielaikošana, sagatavošana un apģērba kopšana",
+      "Pielaikojiet visu tērpu ar paredzētajiem apaviem un piemērotām apakškārtām. Pārbaudiet piegulšanu kustībā, necaurspīdīgumu attiecīgajā apgaismojumā, šuvju stāvokli, traipus un aizdares. Pirms kopšanas izlasiet etiķeti; neizmantojiet vienu universālu mazgāšanas vai gludināšanas temperatūru visiem audumiem. Citu cilvēku apģērbus un dizaineru paraugus pārveidojiet tikai ar atbildīgās personas atļauju.",
+      "Sagatavojiet vienu tērpu fotosesijai: apskatiet šuves, pārbaudiet kustības, notīriet apavus, izlasiet kopšanas etiķeti un izveidojiet rezerves piederumu sarakstu.",
+      "Kas jādara pirms nepazīstama auduma gludināšanas?",
+      [
+        "Vienmēr izmantot augstāko temperatūru",
+        "Ignorēt etiķetes simbolus",
+        "Pārbaudīt kopšanas norādījumus un piemērotu režīmu"
+      ],
+      2
+    ],
+    [
+      "Pilnīga tērpa veidošana un rezultāta vērtēšana",
+      "Veidojiet tērpu no nolūka līdz detaļām: paredzētā izmantošana, siluets, piegulšana, krāsa, apavi, aksesuāri un praktiskums. Viens izteiksmīgs akcents bieži palīdz saglabāt vizuālu skaidrību, taču nav obligāts. Modelim jāizceļ klienta apģērbs, nevis jāaizēno tas ar nesaistītām detaļām. Atgriezenisko saiti balstiet tērpa atbilstībā uzdevumam, nevis cilvēka izskatā.",
+      "Izveidojiet divus tēlus: neitrālu atlasei un izteiksmīgu modes redakcijas fotosesijai. Katram paskaidrojiet piecas izvēles un pārbaudiet piegulšanu, kustību brīvību un atbilstību uzdevumam. Pierakstiet vienu uzlabojumu.",
+      "Pēc kādiem kritērijiem vērtē gatavu profesionālu tērpu?",
+      [
+        "Atbilstības uzdevumam, piegulšanas un detaļu saskaņas",
+        "Tikai apģērba cenas",
+        "Cilvēka svara"
+      ],
+      0
+    ]
+  ],
+  "colorLessons": [
+    [
+      "Krāsu pamati: tonis, gaišums un piesātinājums",
+      "Krāsu raksturo tonis (piemēram, zils), gaišums (cik gaiša vai tumša tā ir) un piesātinājums (krāsas intensitāte). Apģērbā šīs īpašības mijiedarbojas. Divi zili apģērbi var atšķirties pēc gaišuma un piesātinājuma, radot ievērojamu kontrastu. Sāciet ar galveno apģērbu vai fotosesijas uzdevumu; pārējām krāsām jāpapildina iecerētais efekts. Apgaismojums, tekstūra un kamera maina krāsas uztveri.",
+      "Izvēlieties trīs lietas vienā tonī ar atšķirīgu gaišumu vai piesātinājumu. Izlieciet tās izkliedētā dienasgaismā un aprakstiet atšķirības. Tad salīdziniet mākslīgā apgaismojumā.",
+      "Ko raksturo krāsas piesātinājums?",
+      [
+        "Toņa intensitāti",
+        "Apģērba izmēru",
+        "Mazgāšanas temperatūru"
+      ],
+      0
+    ],
+    [
+      "Krāsu aplis un harmoniskas kombinācijas",
+      "Krāsu aplis palīdz plānot toņu attiecības. Tradicionālā mākslas mācību modelī blakus esošās krāsas sauc par radniecīgām, pretējās par komplementārām, bet trīs aptuveni vienādā attālumā esošas krāsas veido triādi. Piemēram, zils un zaļš veido radniecīgu paleti, zils un oranžs — kontrastu. Toņu izvietojums dažādos krāsu modeļos atšķiras, tāpēc vērtējiet reālus paraugus. Harmoniju ietekmē arī katras krāsas laukuma proporcija, gaišums, piesātinājums un radošais nolūks.",
+      "Ar apģērbiem vai krāsu kartītēm izveidojiet trīs paletes: radniecīgu, kontrastējošu un triādes. Katrā izvēlieties dominējošo krāsu un akcentu. Salīdziniet, kura piemērota atturīgam kataloga uzdevumam un kura izteiksmīgai fotosesijai.",
+      "Kā sauc krāsu aplī blakus esošās krāsas?",
+      [
+        "Ahromatiskas neatkarīgi no toņa",
+        "Radniecīgas",
+        "Obligāti komplementāras"
+      ],
+      1
+    ],
+    [
+      "Neitrālas paletes un monohromi tērpi",
+      "Balta, pelēka un melna ir ahromatiskas krāsas; bēšu, tumši zilu un dažus brūnos toņus bieži izmanto kā praktiskas neitrālās krāsas. Monohroms tērps veidots ap vienu toni ar gaišuma un piesātinājuma variācijām. Atšķirīgas tekstūras palīdz nošķirt kārtas. Tīri balti un ļoti tumši materiāli neatbilstošā ekspozīcijā fotogrāfijās var zaudēt detaļas, tādēļ pārbaudiet rezultātu ar fotogrāfu.",
+      "No pieejamām lietām izveidojiet neitrālu un atsevišķu monohromu tērpu. Nofotografējiet vienādā apgaismojumā un pārbaudiet, vai atšķiramas kārtas, šuves un būtiskās detaļas.",
+      "Uz kā balstās monohroms tērps?",
+      [
+        "Uz obligātu trīs kontrastējošu krāsu kombināciju",
+        "Tikai uz baltu apģērbu",
+        "Uz vienu toni ar pieļaujamām variācijām"
+      ],
+      2
+    ],
+    [
+      "Krāsu akcenti un personīgās paletes",
+      "Akcents ir pamanāma detaļa, kas virza uzmanību: šalle, soma, apavi vai apģērba elements. Attiecība 60/30/10 var kalpot par orientieri dominējošajai, sekundārajai un akcenta krāsai, taču nav stingrs noteikums. Krāsa sejas tuvumā ietekmē vizuālo iespaidu atkarībā no apgaismojuma un grima. Salīdzināt audumus pie sejas ir lietderīgāk nekā kategoriski apgalvot, ka kāds tonis cilvēkam ir aizliegts. Izvēlieties paleti atbilstoši vēlmēm un uzdevumam, neuzskatot ādu vai izskatu par trūkumu.",
+      "Vienādā izkliedētā apgaismojumā izmēģiniet divus toņus pie sejas un pievienojiet vienu krāsu akcentu. Pārbaudiet, kurš variants labāk atspoguļo iecerēto noskaņu. Pierakstiet novērojumus, nevērtējot izskatu.",
+      "Kāpēc lieto krāsu akcentu?",
+      [
+        "Lai virzītu uzmanību un papildinātu tērpa koncepciju",
+        "Lai vienmēr paslēptu seju",
+        "Lai visi elementi būtu vienādi spilgti"
+      ],
+      0
+    ],
+    [
+      "Dabiskās šķiedras un audumu īpašības",
+      "Kokvilna parasti labi uzsūc mitrumu un piemērota daudziem ikdienas apģērbiem; linu bieži izvēlas siltam laikam, ņemot vērā tā burzīšanos. Vilnu izmanto dažādas siltumizolācijas apģērbiem, savukārt zīdam var būt raksturīgs spīdums un plūstošs kritums. Īpašības atkarīgas ne tikai no šķiedras, bet arī no pinuma, blīvuma, apdares un maisījuma sastāva. Nenosakiet sastāvu pēc izskata vai bīstamiem mājas testiem: izlasiet etiķeti.",
+      "Atrodiet trīs apģērbus ar dažādiem norādītiem šķiedru sastāviem. Salīdziniet blīvumu, lokanību, tekstūru un kopšanas norādījumus. Atzīmējiet katram piemēroto sezonu un fotosesijas veidu.",
+      "Kas jāpārbauda, lai noteiktu auduma sastāvu?",
+      [
+        "Tikai krāsa",
+        "Apģērba šķiedru sastāva etiķete",
+        "Auduma smarža aizdedzinot"
+      ],
+      1
+    ],
+    [
+      "Reģenerētās un sintētiskās šķiedras",
+      "Viskoze, modāls un liocels ir no pārstrādātas celulozes iegūtas šķiedras; poliesters, poliamīds un elastāns ir izplatītas sintētiskās šķiedras. Elastānu bieži pievieno elastībai, bet poliesters var palīdzēt saglabāt formu un ātri žūt, lai gan īpašības atkarīgas no auduma konstrukcijas. Jauktu šķiedru audumi apvieno dažādas īpašības. Neuzskatiet sintētiskus vai dabiskus materiālus automātiski par labākiem: vērtējiet komfortu, nolūku, izturību un kopšanas norādījumus.",
+      "Salīdziniet divu jauktu šķiedru apģērbu etiķetes. Saudzīgi pārbaudiet elastību, nebojājot audumu, un apsveriet piemērotību kustībām uz modes mēles. Nestiepiet dizaineru paraugus bez atļaujas.",
+      "Kāpēc bieži pievieno elastānu?",
+      [
+        "Lai garantētu ūdensnecaurlaidību",
+        "Lai audums vienmēr būtu smagāks",
+        "Lai palielinātu apģērba elastību"
+      ],
+      2
+    ],
+    [
+      "Tekstūra, auduma kritums un uzvedība kameras priekšā",
+      "Tekstūra ir uztveramā auduma virsma, bet kritums raksturo, kā audums sava svara ietekmē veido krokas. Matētas un spīdīgas virsmas atšķirīgi atstaro gaismu; blīvs audums var saglabāt formu, plūstošs — uzsvērt kustību. Smalki atkārtojošies raksti digitālās fotogrāfijās dažreiz rada muarē. Pārbaudiet audumu kustībā un izmēģinājuma kadrā, īpaši spēcīgā gaismā vai kontrastainu rakstu gadījumā. Nepakļaujiet materiālus mitrumam vai pārmērīgam karstumam bez saskaņošanas.",
+      "Izvēlieties matētu, spīdīgu un maigi krītošu apģērbu. Katru nofotografējiet vienādā apgaismojumā statiskā pozā un ar nelielu kustību. Salīdziniet atspīdumus, krokas un detaļu redzamību.",
+      "Kā atklāt nevēlamu atspīdumu vai muarē?",
+      [
+        "Uzņemt izmēģinājuma kadru fotosesijas apstākļos",
+        "Vērtēt tikai auduma cenu",
+        "Pārbaudīt tikai etiķetes izmēru"
+      ],
+      0
+    ],
+    [
+      "Rotaslietas un mēroga saskaņošana",
+      "Auskariem, gredzeniem, pulksteņiem, aprocēm un kaklarotām jāpapildina kompozīcija, netraucējot kustībām vai apģērba demonstrēšanai. Izvēlieties mērogu un novietojumu atbilstoši uzdevumam: liela rota var būt galvenais objekts, bet minimālistiska — papildināt tērpu. Pārbaudiet aizdares, saskari ar ādu un aizķeršanās risku. Ja rotas pieder klientam, saskaņojiet pielaikošanu, nostiprināšanu, uzskaiti un atdošanu. Noņemiet rotu, ja tā kairina ādu.",
+      "Izveidojiet divus viena tērpa variantus: ar vienu izteiksmīgu rotu un ar vairākām nelielām rotām. Pārbaudiet apkakles un aizdares redzamību un kustību brīvību; nosakiet, kurš variants piemērots apģērbu katalogam un kurš rotaslietu reklāmai.",
+      "Kas svarīgi jāpārbauda pirms rotaslietu valkāšanas uz modes mēles?",
+      [
+        "Tikai to cena",
+        "Aizdares, drošība un atbilstība uzdevumam",
+        "Vai visas rotas ir vienāda izmēra"
+      ],
+      1
+    ],
+    [
+      "Somas, jostas, šalles un galvassegas",
+      "Aksesuāri kalpo praktiskiem vai kompozicionāliem nolūkiem. Josta var izcelt vidukļa līniju, šalle pievienot krāsu un tekstūru, soma papildināt tērpa nolūku, bet galvassega noslēgt siluetu. Skates laikā aksesuāru novietojumam jāļauj skatītājiem saskatīt reklamēto priekšmetu, neierobežojot kustības. Nesavelciet jostas vai šalles līdz diskomfortam; pārbaudiet aizdares un saskaņojiet novietojumu ar stilistu.",
+      "Izvēlieties divus aksesuāru komplektus vienam tērpam: lietišķai tikšanās reizei un modes redakcijas fotosesijai. Veiciet izmēģinājuma gājienu un uzņemiet foto. Nosakiet, kuri aksesuāri patiešām atbilst nolūkam.",
+      "Kā novērtēt aksesuāra piemērotību?",
+      [
+        "Pēc logotipu skaita",
+        "Prasot, lai visi materiāli sakristu",
+        "Pēc funkcijas, drošības un atbilstības tērpam"
+      ],
+      2
+    ],
+    [
+      "Noslēguma stilizācija: palete, tekstūras un aksesuāri",
+      "Strādājiet secīgi: izlasiet uzdevumu, izvēlieties galveno apģērbu, nosakiet paleti, pārbaudiet materiālus, pievienojiet piemērotus aksesuārus un uzņemiet izmēģinājuma kadru. Ņemiet vērā pasākuma apstākļus, kultūras kontekstu, atļautās darbības un budžetu. Pirms skates pārbaudiet tērpa pilnīgumu un aizdares; pēc fotosesijas atdodiet citu mantas saskaņotā stāvoklī. Izvēles paskaidrojiet ar profesionāliem kritērijiem, nevis spriedumiem par modeļa ķermeni.",
+      "No pieejamām lietām izveidojiet divus tērpus: atturīgam katalogam un izteiksmīgam modes attēlam. Katram izveidojiet paleti, pierakstiet divu audumu sastāvu, izvēlieties aksesuāru un paskaidrojiet tā funkciju. Pārbaudiet rezultātu kustībā un fotogrāfijā.",
+      "Kas ietilpst tērpa noslēguma pārbaudē?",
+      [
+        "Atbilstība uzdevumam, krāsa, tekstūra, drošība un izmēģinājuma kadrs",
+        "Tikai aksesuāru skaits",
+        "Tikai zīmolu reputācija"
+      ],
+      0
+    ]
   ]
 }
