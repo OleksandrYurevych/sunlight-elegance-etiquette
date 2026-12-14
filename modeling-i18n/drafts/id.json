@@ -294,5 +294,479 @@
       ],
       0
     ]
+  ],
+  "exam": [
+    [
+      1,
+      "Sebelum memasuki runway, Anda menyadari bahwa sol sepatu Anda licin di permukaannya. Apa yang harus dilakukan?",
+      "Beri tahu koordinator dan cari solusi yang aman sebelum masuk",
+      "Tingkatkan kecepatan untuk mengurangi kontak dengan lantai",
+      "Lanjutkan jika penonton sudah menunggu"
+    ],
+    [
+      1,
+      "Bagaimana melakukan putaran 180 derajat dengan aman?",
+      "Perlambat langkah dan melangkahlah ke arah baru sambil mengendalikan pijakan",
+      "Putar badan secara tajam dengan telapak kaki tetap diam",
+      "Pindahkan seluruh berat badan ke ujung kaki dan puntir lutut"
+    ],
+    [
+      1,
+      "Saat peragaan busana, model di depan tiba-tiba melambat. Apa yang harus dilakukan?",
+      "Sesuaikan tempo secara mulus dan pertahankan jarak",
+      "Percepat langkah dan salip model tersebut di bagian yang sempit",
+      "Pertahankan kecepatan sebelumnya tanpa memperhatikan jarak"
+    ],
+    [
+      1,
+      "Setelah jatuh di runway, Anda mengalami nyeri hebat dan pusing. Apa yang harus dilakukan?",
+      "Hentikan peragaan dan panggil bantuan",
+      "Segera bangkit dan selesaikan penampilan",
+      "Tunggu musik berakhir sebelum melaporkan rasa sakit"
+    ],
+    [
+      2,
+      "Dalam potret yang diambil terlalu dekat, bagian wajah yang lebih dekat terlihat lebih besar. Apa yang harus diubah terlebih dahulu?",
+      "Jauhkan kamera, lalu sesuaikan pembingkaian",
+      "Gunakan latar belakang yang lebih gelap",
+      "Tingkatkan kontras saat menyunting foto"
+    ],
+    [
+      2,
+      "Fotografer sedang memotret jaket untuk katalog. Tangan model menutupi pengencang jaket. Bagaimana memperbaiki foto tersebut?",
+      "Ubah posisi tangan agar pengencang tetap terlihat",
+      "Tekan tangan lebih kuat pada pengencang",
+      "Ubah ekspresi wajah saja"
+    ],
+    [
+      2,
+      "Serangkaian foto perlu menyampaikan tiga suasana hati berbeda. Bagaimana mengatur ekspresi wajah?",
+      "Ubah ekspresi secara mulus dan rileks di antara pengambilan gambar",
+      "Pertahankan ekspresi tegang sepanjang pemotretan",
+      "Selalu pertahankan arah pandangan yang sama"
+    ],
+    [
+      2,
+      "Sutradara mengusulkan agar Anda duduk di atas struktur dekoratif yang tidak dikenal. Apa yang harus dilakukan terlebih dahulu?",
+      "Periksa apakah penggunaannya diizinkan dan apakah struktur tersebut stabil",
+      "Duduk dengan hati-hati tanpa memeriksa",
+      "Minta fotografer mengambil gambar lebih cepat"
+    ],
+    [
+      3,
+      "Label jaket menunjukkan ukuran yang biasa Anda gunakan, tetapi jaket membatasi gerakan bahu dan lengan. Apa yang harus menjadi dasar pilihan Anda?",
+      "Kesesuaian ukuran, kebebasan bergerak, dan tabel ukuran merek",
+      "Pertahankan ukuran itu karena angka lebih penting daripada kesesuaian",
+      "Pilih ukuran yang lebih kecil lagi untuk siluet yang tegas"
+    ],
+    [
+      3,
+      "Apa cara praktis untuk mulai menyusun lemari pakaian kapsul?",
+      "Pilih pakaian yang dapat dipadukan untuk situasi nyata dan uji kombinasinya",
+      "Beli hanya pakaian dari koleksi terbaru",
+      "Pilih banyak pakaian terpisah yang tidak dapat dipadukan"
+    ],
+    [
+      3,
+      "Undangan mencantumkan black tie, tetapi pilihan busana yang diperbolehkan tidak jelas. Apa yang harus dilakukan?",
+      "Klarifikasi persyaratan dengan penyelenggara",
+      "Anggap semua pakaian hitam sudah memadai",
+      "Pilih pakaian berdasarkan aturan berpakaian kantor biasa"
+    ],
+    [
+      3,
+      "Untuk pemotretan katalog, padu padan harus terutama menampilkan pakaian klien. Bagaimana memilihnya?",
+      "Pertimbangkan arahan kerja, kesesuaian ukuran, dan visibilitas pakaian utama",
+      "Tambahkan sebanyak mungkin aksesori berwarna cerah",
+      "Pilih hanya barang yang paling mahal"
+    ],
+    [
+      4,
+      "Bagaimana membuat padu padan monokrom sambil mempertahankan variasi visual?",
+      "Gunakan satu rona dengan variasi tingkat kecerahan dan tekstur",
+      "Gunakan tiga rona dengan jarak yang sama pada roda warna",
+      "Padukan hanya warna komplementer"
+    ],
+    [
+      4,
+      "Di mana tempat paling andal untuk memeriksa komposisi serat suatu pakaian?",
+      "Label komposisi serat pakaian",
+      "Harga dan nama toko",
+      "Tingkat kilau kain"
+    ],
+    [
+      4,
+      "Pola kecil yang berulang menimbulkan efek moiré pada foto uji. Apa yang harus dilakukan?",
+      "Sepakati penyesuaian kondisi dengan fotografer dan periksa foto baru",
+      "Lanjutkan pemotretan tanpa memeriksa hasilnya",
+      "Basahi kain untuk menghilangkan efek tersebut"
+    ],
+    [
+      4,
+      "Bagaimana memilih perhiasan untuk iklan gaun ketika gaun merupakan objek utama?",
+      "Pilih perhiasan sesuai arahan kerja dan pastikan tidak menutupi detail",
+      "Pilih perhiasan terbesar tanpa memperhatikan tugas",
+      "Kenakan semua perhiasan yang tersedia"
+    ],
+    [
+      5,
+      "Bagaimana mempersiapkan kulit sebelum pemotretan penting?",
+      "Gunakan pembersih lembut yang sudah dikenal dan perawatan kulit yang sesuai",
+      "Uji beberapa produk aktif baru sekaligus",
+      "Selalu lakukan eksfoliasi intensif"
+    ],
+    [
+      5,
+      "Bagaimana penata rias dapat menggunakan maskara bersama dengan lebih aman?",
+      "Gunakan aplikator sekali pakai yang baru tanpa mencelupkan kembali aplikator bekas",
+      "Gunakan satu aplikator untuk seluruh tim",
+      "Masukkan kembali aplikator bekas setelah dilap dengan tisu"
+    ],
+    [
+      5,
+      "Warna alas bedak terlihat berbeda dari warna leher. Apa yang harus dilakukan?",
+      "Periksa rona dalam cahaya yang sesuai, lalu baurkan atau koreksi peralihan warnanya",
+      "Oleskan lapisan lebih tebal dengan rona yang sama",
+      "Abaikan leher jika hanya mengambil potret"
+    ],
+    [
+      5,
+      "Bagaimana menentukan intensitas riasan runway?",
+      "Pertimbangkan pencahayaan, konsep, dan foto uji",
+      "Selalu aplikasikan lapisan setebal mungkin",
+      "Gunakan susunan yang sama untuk setiap wajah dan peragaan"
+    ],
+    [
+      6,
+      "Sinar matahari terik diperkirakan selama pemotretan luar ruangan yang panjang. Bagaimana mempersiapkan diri?",
+      "Rencanakan tempat teduh, pakaian pelindung, tabir surya SPF 30+, dan pemakaian ulang sesuai petunjuk",
+      "Gunakan tabir surya sekali saja untuk sepanjang hari",
+      "Hindari istirahat di tempat teduh"
+    ],
+    [
+      6,
+      "Penata gaya mengusulkan pewarnaan rambut yang tidak tercantum dalam arahan kerja. Apa yang harus dilakukan?",
+      "Diskusikan prosedur terlebih dahulu dan putuskan secara bebas apakah akan menyetujuinya",
+      "Otomatis setuju karena pekerjaan sudah dimulai",
+      "Tunda pembahasan hingga pewarnaan selesai"
+    ],
+    [
+      6,
+      "Bagaimana mempersiapkan hari kerja yang panjang dengan banyak berdiri?",
+      "Rencanakan makan teratur, air minum, istirahat, dan sepatu nyaman",
+      "Batasi minum agar lebih jarang meninggalkan lokasi",
+      "Lewatkan makan demi penampilan"
+    ],
+    [
+      6,
+      "Di lokasi pemotretan, rekan kerja meminta menggunakan sisir pribadi Anda. Bagaimana menjaga kebersihan?",
+      "Jangan berbagi tanpa pembersihan yang tepat dan tawarkan alat bersih",
+      "Serahkan sisir tanpa membersihkannya",
+      "Bersihkan hanya setelah seluruh tim menggunakannya"
+    ],
+    [
+      7,
+      "Lembar jadwal kerja menyebutkan bahwa model harus datang sebelum pemotretan dimulai. Mengapa?",
+      "Untuk persiapan, pengepasan busana, atau tata rias yang dijadwalkan",
+      "Karena waktu kedatangan selalu berarti akhir giliran kerja",
+      "Karena model harus mulai berpose tanpa instruksi"
+    ],
+    [
+      7,
+      "Model mengambil produk dengan tangan berbeda dalam dua pengambilan video. Apa masalahnya?",
+      "Kesinambungan gambar dapat terganggu saat penyuntingan",
+      "Gambar otomatis menjadi buram",
+      "Pencahayaan otomatis berubah"
+    ],
+    [
+      7,
+      "Pasangan model tidak menyetujui sentuhan yang diusulkan dalam suatu adegan. Apa yang harus dilakukan?",
+      "Sepakati versi adegan tanpa kontak fisik",
+      "Lakukan tindakan karena sutradara telah menyetujuinya",
+      "Mulai pengambilan gambar dan bahas persetujuan sesudahnya"
+    ],
+    [
+      7,
+      "Peralatan berbahaya ditemukan di rute saat pemotretan di luar studio. Apa yang harus dilakukan?",
+      "Berhenti, beri tahu penanggung jawab, dan sepakati rute aman",
+      "Pindahkan sendiri peralatan yang tidak dikenal",
+      "Berjalan lebih cepat melewati bagian berbahaya"
+    ],
+    [
+      8,
+      "Foto seperti apa yang paling sesuai untuk digitals?",
+      "Foto alami terkini tanpa filter yang mengubah penampilan",
+      "Foto dengan retus berlebihan dan efek",
+      "Hanya foto editorial lama"
+    ],
+    [
+      8,
+      "Informasi apa yang sesuai untuk comp card yang dipublikasikan?",
+      "Nama profesional, materi terkini, dan kontak profesional yang diizinkan",
+      "Alamat rumah dan pindai paspor",
+      "Kata sandi untuk mengakses portofolio"
+    ],
+    [
+      8,
+      "Apa yang harus diperiksa sebelum mengirim self-tape?",
+      "Kesesuaian dengan instruksi, pembingkaian, audio, dan format berkas",
+      "Jumlah efek sebanyak mungkin",
+      "Ketersediaan publik setiap rekaman"
+    ],
+    [
+      8,
+      "Agen yang tidak dikenal menjanjikan kontrak terjamin setelah uang segera ditransfer. Apa yang harus dilakukan?",
+      "Jangan membayar di bawah tekanan dan verifikasi organisasi secara independen",
+      "Transfer uang selagi tawaran tersedia",
+      "Kirim kode perbankan untuk konfirmasi"
+    ],
+    [
+      9,
+      "Anda menyadari akan terlambat untuk pengepasan busana. Apa respons profesional?",
+      "Beri tahu penanggung jawab sebelumnya dan sampaikan perkiraan waktu kedatangan yang realistis",
+      "Laporkan hanya setelah pengepasan selesai",
+      "Kirim pesan tanpa menyebutkan kemungkinan keterlambatan"
+    ],
+    [
+      9,
+      "Fotografer dan perancang busana memberikan instruksi yang bertentangan. Apa tindakan terbaik?",
+      "Minta penanggung jawab mengoordinasikan satu solusi",
+      "Laksanakan kedua tugas yang tidak sesuai secara bersamaan",
+      "Hentikan komunikasi dengan seluruh tim atas inisiatif sendiri"
+    ],
+    [
+      9,
+      "Dalam sebuah presentasi internasional, Anda tidak mengetahui preferensi salam seseorang. Bagaimana memulainya?",
+      "Dengan salam yang netral dan sopan",
+      "Dengan kontak fisik wajib",
+      "Dengan lelucon tentang asal-usul orang tersebut"
+    ],
+    [
+      9,
+      "Bolehkah Anda langsung memublikasikan foto belakang panggung koleksi baru?",
+      "Hanya setelah memeriksa izin dan waktu publikasi",
+      "Ya, jika foto diambil dengan ponsel sendiri",
+      "Ya, jika Anda tidak menandai perancang busana"
+    ],
+    [
+      10,
+      "Honorarium 500, komisi 20% dari jumlah itu, dan pengeluaran yang tidak diganti 30. Berapa sisanya sebelum pajak?",
+      "370",
+      "400",
+      "470"
+    ],
+    [
+      10,
+      "Kontrak tidak menentukan jangka waktu penggunaan gambar iklan. Apa yang harus dilakukan?",
+      "Klarifikasi dan sepakati jangka waktu sebelum menandatangani",
+      "Anggap jangka waktunya otomatis satu bulan",
+      "Anggap klien sama sekali tidak boleh menggunakan gambar"
+    ],
+    [
+      10,
+      "Apakah izin untuk pemotretan biasa mencakup pembuatan replika digital?",
+      "Tidak otomatis: tujuan dan ketentuan penggunaan tersebut harus diklarifikasi secara terpisah",
+      "Selalu, jika fotonya digital",
+      "Selalu, jika klien sudah membayar pekerjaan"
+    ],
+    [
+      10,
+      "Apa yang harus dipertimbangkan ketika bekerja dengan model di bawah umur?",
+      "Persyaratan hukum setempat, keterlibatan wali sah, dan perlindungan tambahan",
+      "Hanya persetujuan fotografer",
+      "Hanya persetujuan agensi model"
+    ],
+    [
+      11,
+      "Saat pengepasan, kelim panjang tersangkut pada sepatu. Apa yang harus dilakukan?",
+      "Beri tahu petugas busana dan sepakati penyesuaian yang aman",
+      "Potong sendiri busana sampel",
+      "Periksa masalahnya hanya saat peragaan di depan publik"
+    ],
+    [
+      11,
+      "Bagaimana mengatur pergantian busana yang cepat tanpa risiko yang tidak perlu?",
+      "Tata busana sebelumnya dan periksa pengencang sebelum masuk ke runway",
+      "Ganti persiapan dengan kecepatan maksimum",
+      "Lewatkan pemeriksaan sepatu dan aksesori"
+    ],
+    [
+      11,
+      "Anda melewatkan isyarat masuk dari koordinator. Apa yang harus dilakukan?",
+      "Tetap di area aman dan klarifikasi langkah selanjutnya",
+      "Berlari keluar dan mengejar kelompok",
+      "Mulai berjalan kembali atas inisiatif sendiri"
+    ],
+    [
+      11,
+      "Bolehkah Anda meninggalkan tempat acara segera setelah penampilan terakhir?",
+      "Konfirmasikan dahulu bahwa pekerjaan selesai dan kembalikan barang yang disepakati",
+      "Ya, meskipun masih mengenakan busana klien",
+      "Ya, jika tidak menerima instruksi pengembalian"
+    ],
+    [
+      12,
+      "Bagaimana menilai latihan berjalan di runway secara lengkap?",
+      "Berdasarkan stabilitas, kemampuan mengulang rute, dan kesesuaian dengan arahan kerja",
+      "Berdasarkan berat badan peserta",
+      "Berdasarkan kecepatan tanpa memperhatikan teknik"
+    ],
+    [
+      12,
+      "Portofolio latihan belum memiliki foto praktik yang diperlukan. Bagaimana mencatat hasilnya?",
+      "Catat dengan jujur bahwa keterampilan belum dinilai dan rencanakan latihan",
+      "Tandai keterampilan sebagai telah terkonfirmasi sepenuhnya",
+      "Gunakan foto orang lain tanpa izin"
+    ],
+    [
+      12,
+      "Bagaimana memeriksa kualitas penataan gaya akhir?",
+      "Berdasarkan kesesuaian ukuran, keserasian detail, kenyamanan, dan kesesuaian dengan arahan kerja",
+      "Berdasarkan jumlah barang yang dibeli",
+      "Berdasarkan kemiripan dengan model lain"
+    ],
+    [
+      12,
+      "Apa yang dikonfirmasi oleh sertifikat akademi daring ini?",
+      "Penyelesaian kursus pendidikan dan penilaian pengetahuan yang ditentukan",
+      "Kualifikasi profesional yang diakui negara",
+      "Jaminan pekerjaan di agensi model"
+    ],
+    [
+      1,
+      "Setelah berhenti di runway, Anda perlu berpose. Bagaimana mempertahankan stabilitas?",
+      "Pindahkan berat badan secara mulus ke tumpuan yang stabil tanpa mengunci lutut",
+      "Berhenti mendadak dan tahan napas",
+      "Lengkungkan punggung hingga terasa sakit demi efek visual"
+    ],
+    [
+      10,
+      "Selama pemotretan, diusulkan tindakan di luar ketentuan yang telah disepakati. Apa yang harus dilakukan?",
+      "Berhenti, klarifikasi ketentuan baru, dan putuskan secara bebas apakah akan menyetujuinya",
+      "Lanjutkan dengan menganggap persetujuan sebelumnya berlaku untuk segala hal",
+      "Setuju untuk menghindari diskusi dengan tim"
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Kamera, sudut, dan jarak",
+      "Sudut kamera menentukan bagian wajah dan pakaian yang terlihat, sedangkan jarak memengaruhi perspektif. Saat memotret dari jarak sangat dekat, hidung dan bagian tubuh yang lebih dekat dapat tampak lebih besar. Untuk potret netral, mulailah dengan kamera kira-kira setinggi mata dan pada jarak yang memadai; sesuaikan pemotongan gambar setelah memilih jarak. Gunakan sudut tinggi dan rendah secara sengaja sesuai arahan kerja, bukan sebagai metode universal untuk mengubah penampilan.",
+      "Letakkan ponsel pada penyangga yang stabil. Ambil tiga potret dengan ekspresi yang sama: setinggi mata, sedikit lebih tinggi, dan sedikit lebih rendah. Bandingkan dua jarak kamera tanpa menilai penampilan sebagai baik atau buruk. Catat perubahan perspektif dan visibilitas pakaian.",
+      "Apa yang terutama mengubah perspektif wajah?",
+      [
+        "Jarak antara kamera dan model",
+        "Warna latar belakang",
+        "Nama berkas"
+      ],
+      0
+    ],
+    [
+      "Pose dasar seluruh tubuh",
+      "Mulailah dengan sikap berdiri stabil, lutut rileks, dan pernapasan bebas. Pindahkan sebagian berat badan ke satu kaki, biarkan kaki lainnya siap untuk langkah kecil atau putaran alami. Posisi badan bergantung pada busana: sikap menghadap ke depan menunjukkan simetri, sedangkan putaran tiga perempat memperlihatkan volume. Jangan mengambil posisi yang menyakitkan demi foto.",
+      "Ambil tiga foto seluruh tubuh: menghadap ke depan, dengan badan berputar tiga perempat, dan dengan satu langkah kecil ke depan. Bandingkan visibilitas siluet pakaian dan keseimbangan.",
+      "Bagaimana memilih pose untuk katalog pakaian?",
+      [
+        "Selalu lengkungkan punggung sejauh mungkin",
+        "Pertimbangkan visibilitas pakaian, arahan kerja, dan stabilitas",
+        "Selalu berdiri dengan satu kaki"
+      ],
+      1
+    ],
+    [
+      "Lengan, tangan, dan interaksi dengan busana",
+      "Tangan harus mendukung komposisi: sentuh dengan ringan saku, kelepak kerah, atau ikat pinggang, atau biarkan tangan berada secara alami di sisi tubuh. Hindari menekan kulit, ketegangan jari berlebihan, dan menutupi detail penting pakaian. Sepakati penempatan tangan dengan fotografer dan penata gaya; jangan menarik kain halus tanpa izin.",
+      "Dalam sikap berdiri yang sama, coba tiga posisi tangan: rileks ke bawah, menyentuh ringan kelepak kerah, dan satu tangan dekat saku. Bandingkan visibilitas aksesori, tangan, dan detail utama busana.",
+      "Apa yang harus diperiksa saat mengatur pose tangan?",
+      [
+        "Hanya jumlah jari dalam bingkai",
+        "Bahwa tangan selalu sepenuhnya tersembunyi",
+        "Bahwa tangan rileks dan tidak menutupi detail utama"
+      ],
+      2
+    ],
+    [
+      "Posisi kepala, leher, dan dagu",
+      "Pertahankan leher dalam posisi nyaman. Perubahan kecil sudut kepala memengaruhi garis rahang dan distribusi cahaya. Pertama hadaplah ke kamera, kemudian putar sedikit ke arah sumber cahaya. Jangan meregangkan leher secara berlebihan atau menengadahkan kepala terlalu lama. Pertimbangkan kerah, perhiasan, dan suasana foto.",
+      "Ambil lima potret: menghadap lurus, sedikit ke kanan, sedikit ke kiri, dagu sedikit lebih tinggi, dan dagu sedikit lebih rendah. Bandingkan cahaya dan visibilitas kerah; hindari posisi yang menimbulkan ketidaknyamanan.",
+      "Bagaimana mengubah posisi kepala dengan aman?",
+      [
+        "Dengan gerakan kecil yang nyaman tanpa ketegangan",
+        "Dengan menengadahkan kepala secara tajam",
+        "Dengan meregangkan leher sejauh mungkin"
+      ],
+      0
+    ],
+    [
+      "Arah pandangan dan mata",
+      "Pandangan dapat diarahkan langsung ke lensa, ke titik pilihan di luar bingkai, atau ke objek yang sedang Anda gunakan. Kontak mata langsung membangun hubungan dengan penonton, sedangkan melihat ke samping dapat membantu menyampaikan cerita. Sepakati titik pandang sebelum pemotretan; jangan menatap langsung sumber cahaya kuat dan beristirahatlah jika mata lelah.",
+      "Pilih tiga titik: lensa, objek di dekat lensa, dan titik di samping. Ambil tiga gambar dengan pose yang sama, hanya dengan mengubah arah pandangan. Jelaskan suasana setiap gambar.",
+      "Bagaimana memilih arah pandangan?",
+      [
+        "Selalu melihat ke lensa",
+        "Sesuai arahan foto dan petunjuk fotografer",
+        "Selalu menatap langsung ke lampu"
+      ],
+      1
+    ],
+    [
+      "Ekspresi wajah dan tampilan emosional",
+      "Ekspresi netral dimulai dengan merilekskan rahang dan dahi. Untuk tersenyum, gunakan pemicu emosi alami tanpa menahan senyum hingga lelah. Fotografi editorial dapat memerlukan ketenangan, keteguhan, kegembiraan, atau perenungan. Beralihlah secara bertahap dari satu ekspresi ke ekspresi lainnya dan hindari ekspresi berlebihan kecuali diperlukan oleh arahan artistik.",
+      "Ambil empat potret: netral, senyum tipis, percaya diri, dan penuh perenungan. Rilekskan wajah di antara pengambilan gambar. Pilih keterangan foto yang menyampaikan setiap suasana hati.",
+      "Bagaimana beralih di antara ekspresi?",
+      [
+        "Tegangkan otot wajah dengan kuat",
+        "Jangan pernah rileks di antara pengambilan gambar",
+        "Secara bertahap, dengan rileks di antara pengambilan gambar"
+      ],
+      2
+    ],
+    [
+      "Pose duduk dan benda penopang",
+      "Pastikan kursi, bangku, atau benda lain stabil dan memang dirancang untuk menahan berat badan. Duduklah dengan gerakan terkendali, topangkan kaki, dan pertahankan punggung dalam posisi nyaman. Variasikan putaran badan dan posisi lengan sambil memeriksa lipatan dan visibilitas busana. Jangan bersandar pada dekorasi yang rapuh atau naik ke atas perabot tanpa izin.",
+      "Di kursi yang stabil, coba tiga variasi: menghadap lurus, sedikit berputar, dan dengan lengan bawah bertumpu pada paha. Periksa bagaimana posisi kaki dan lengan memengaruhi visibilitas pakaian.",
+      "Apa yang harus dilakukan sebelum menggunakan properti?",
+      [
+        "Periksa stabilitas dan sepakati penggunaannya",
+        "Berdiri di atasnya untuk mendapatkan pose mencolok",
+        "Anggap semua benda aman"
+      ],
+      0
+    ],
+    [
+      "Pose dinamis",
+      "Gambar dinamis dapat dihasilkan dengan langkah kecil, putaran mulus, gerakan lengan, atau gerakan kain. Sepakati momen pengambilan gambar dan batas gerakan. Mulailah perlahan; jangan berlari di lantai licin atau melompat tanpa persiapan. Gerakan yang dapat diulang membantu fotografer menangkap momen yang tepat.",
+      "Di area kosong, ambil lima langkah perlahan dan berhenti pada titik yang sama. Rekam video pendek atau rangkaian gambar. Identifikasi tahap ketika busana paling terlihat sementara gerakan tetap terkendali.",
+      "Apa yang membantu menghasilkan gambar dinamis yang dapat diulang?",
+      [
+        "Gerakan mendadak yang tidak dapat diprediksi",
+        "Rute yang disepakati dan tempo terkendali",
+        "Bergerak tanpa memperhatikan ruang"
+      ],
+      1
+    ],
+    [
+      "Pencahayaan, bayangan, dan penyajian busana",
+      "Cahaya lembut yang tersebar mengurangi bayangan tajam, sedangkan cahaya terarah menegaskan bentuk dan tekstur. Memutar badan atau wajah terhadap cahaya dapat memperlihatkan atau menyembunyikan detail pakaian. Diskusikan efek yang diinginkan dengan fotografer; jangan menyesuaikan peralatan sendiri. Waspadai kabel, penyangga, dan peralatan panas.",
+      "Dalam cahaya siang yang tersebar di dekat jendela, ambil tiga foto: menghadap jendela, menyamping, dan membentuk sudut. Bandingkan bayangan dan visibilitas kain. Jangan menatap matahari secara langsung.",
+      "Apa yang menentukan posisi model terhadap cahaya?",
+      [
+        "Hanya warna sepatu",
+        "Aturan tetap untuk selalu membelakangi jendela",
+        "Arahan pemotretan, bayangan, dan visibilitas detail"
+      ],
+      2
+    ],
+    [
+      "Pemotretan uji dan umpan balik profesional",
+      "Sebelum pemotretan, sepakati tujuan gambar, pakaian, pose yang dapat diterima, publikasi, dan batas interaksi. Ubah satu detail pose setiap kali agar hasilnya dapat dibandingkan. Setelah itu nilai kriteria teknis: ketajaman, komposisi, kesesuaian dengan arahan kerja, visibilitas pakaian, dan gerakan alami. Tolak tugas yang melanggar batasan yang telah disepakati.",
+      "Siapkan rangkaian kecil enam gambar: potret, tiga perempat, seluruh tubuh, duduk, dinamis, dan detail pakaian. Pilih tiga gambar berdasarkan kriteria teknis dan catat dua tujuan khusus untuk latihan berikutnya. Jangan memublikasikan gambar orang lain tanpa persetujuan.",
+      "Apa yang termasuk umpan balik konstruktif?",
+      [
+        "Komentar spesifik tentang pose, pencahayaan, dan arahan kerja",
+        "Penilaian yang menghina tubuh",
+        "Tuntutan untuk melanggar batasan yang disepakati"
+      ],
+      0
+    ]
   ]
 }
