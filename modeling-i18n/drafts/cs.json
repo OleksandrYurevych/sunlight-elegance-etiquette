@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "language": "cs",
+  "modules": [
+    "Přehlídkové molo a chůze",
+    "Fotografické pózování a mimika",
+    "Styl a šatník",
+    "Barvy, látky a doplňky",
+    "Líčení",
+    "Osobní péče a hygiena",
+    "Práce při fotografování a natáčení",
+    "Portfolio a castingy",
+    "Profesionální etiketa",
+    "Bezpečnost a smlouvy",
+    "Práce na módních přehlídkách",
+    "Závěrečný praktický výcvik"
+  ],
+  "lessons": [
+    [
+      "Držení těla a neutrální postoj",
+      "Postavte se stabilně s chodidly přibližně na šířku boků a nezamknutými koleny. Mírně se vytáhněte za temenem hlavy, uvolněte ramena a držte bradu rovnoběžně s podlahou. Neprohýbejte bedra ani nevtahujte břicho až do nepohodlí. Držení těla má umožňovat volné dýchání a pohyb.",
+      "Před zrcadlem vydržte 20 sekund v neutrálním postoji, poté udělejte pět běžných kroků a vraťte se do postoje. Opakujte třikrát. Při bolesti přestaňte.",
+      "Co je základem stabilního postoje?",
+      [
+        "Uvolněná ramena a stabilní opora",
+        "Přehnané prohnutí beder",
+        "Zcela propnutá kolena"
+      ],
+      0
+    ],
+    [
+      "Základy chůze po přehlídkovém mole",
+      "Začněte v pohodlné obuvi na rovné neklouzavé podlaze. Dívejte se dopředu, používejte přirozenou délku kroku a plynule přenášejte váhu. Chodidla se mohou přibližovat ke středové čáře, ale nemusí se křížit: stabilita je důležitější než vizuální efekt. Pohyb paží závisí na zadání režiséra.",
+      "Vyznačte na podlaze rovnou čáru. Třikrát po ní ujděte 5–6 metrů pohodlným tempem; natočte se zepředu a posuďte stabilitu.",
+      "Co je při učení chůze nejdůležitější?",
+      [
+        "Co nejdelší krok",
+        "Stabilita a plynulé přenášení váhy",
+        "Neustálé křížení chodidel"
+      ],
+      1
+    ],
+    [
+      "Rytmus a tempo",
+      "Tempo přehlídky určují hudba, režisér a rozestupy mezi účastníky. Nejprve cvičte bez hudby, poté v pravidelném rytmu. Nezrychlujte, abyste dohnali jiného účastníka: zachovávejte bezpečný odstup a tempo upravujte postupně.",
+      "Ujděte stejnou vzdálenost dvěma pohodlnými rychlostmi. Zaznamenejte, při kterém tempu je chůze nejrovnoměrnější.",
+      "Jak máte během přehlídky upravovat tempo?",
+      [
+        "Prudce zrychlit",
+        "Dívat se pouze na chodidla",
+        "Postupně a při zachování bezpečných rozestupů"
+      ],
+      2
+    ],
+    [
+      "Paže, ramena a pohled",
+      "Nechte paže pohybovat se přirozeně nebo je držte v poloze vyžadované stylingem. Vyhněte se napjatým zápěstím a sevřeným pěstím, pokud nejsou součástí uměleckého zadání. Dívejte se na zvolený bod a periferním viděním zároveň sledujte případné překážky.",
+      "Natočte dvě chůze: jednu s přirozeným pohybem paží a druhou s pažemi uvolněnými podél těla. Porovnejte napětí ramen.",
+      "Kam máte směřovat pohled?",
+      [
+        "Dopředu při zachování přehledu o okolí",
+        "Neustále na podlahu",
+        "Pouze na diváky po stranách"
+      ],
+      0
+    ],
+    [
+      "Zastavení a závěrečná póza",
+      "Před značkou postupně zkracujte krok, přeneste váhu na stabilní oporu a zaujměte určenou pózu. Nezamkněte kolena ani nezadržujte dech. Póza má prezentovat oděv bez nutnosti bolestivého prohnutí zad. Její délku dohodněte s režisérem.",
+      "Vyznačte cílový bod. Dojděte k němu, zastavte na dvě sekundy a opusťte pózu. Opakujte pětkrát v pohodlné obuvi.",
+      "Co určuje závěrečnou pózu?",
+      [
+        "Povinné hluboké prohnutí zad",
+        "Zadání přehlídky, oděv a stabilita",
+        "Co nejdelší zastavení"
+      ],
+      1
+    ],
+    [
+      "Otočky a změny směru",
+      "Před otočkou zpomalte, zajistěte stabilní došlap a vykročte do nového směru. Nekruťte kolenem nad nehybným chodidlem. Otočky na podpatcích se učte až tehdy, když je zvládáte jistě v obuvi bez podpatků.",
+      "Proveďte tři pomalé otočky o 90 a 180 stupňů na každou stranu s dostatkem volného prostoru.",
+      "Jaký je bezpečnější způsob nácviku otočky?",
+      [
+        "Maximální rychlostí",
+        "Prudkým zkroucením kolena",
+        "Pomalu, pomocí kroků a kontrolované opory"
+      ],
+      2
+    ],
+    [
+      "Obuv a podpatky",
+      "Obuv má dobře sedět, bezpečně držet chodidlo a mít nepoškozené podrážky. Začněte v ploché nebo nízké stabilní obuvi. Zvyšování výšky podpatků je dobrovolné. Zkontrolujte povrch a překážky; při bolesti či nestabilitě zastavte a vyměňte obuv.",
+      "Prohlédněte podrážky a zapínání a udělejte několik kroků poblíž stabilní opory. Pokud ztrácíte rovnováhu, nepřecházejte k náročnější obuvi.",
+      "Kdy můžete zvýšit obtížnost cvičení?",
+      [
+        "Když je základní chůze stabilní a bezbolestná",
+        "I když boty kloužou",
+        "Ihned v nejvyšších podpatcích"
+      ],
+      0
+    ],
+    [
+      "Pád na přehlídkovém mole",
+      "Při pádu má bezpečnost přednost před pokračováním přehlídky. Nevyskakujte automaticky na nohy. Zhodnoťte svůj stav; po úderu do hlavy, při silné bolesti, závrati, podezření na poranění krku nebo neschopnosti zatížit končetinu se nepokoušejte pokračovat a přivolejte pomoc. Pokud nejsou známky zranění a cítíte se stabilně, klidně vstaňte, případně s pomocí personálu, a řiďte se jeho pokyny. Netrénujte úmyslné pády.",
+      "Bez skutečného pádu si slovně nacvičte situaci: zastavte, zhodnoťte svůj stav, požádejte o pomoc a informujte odpovědnou osobu. Proberte, kde se nachází personál místa konání.",
+      "Co máte udělat nejdříve po pádu?",
+      [
+        "Ihned vyskočit na nohy",
+        "Zhodnotit svůj stav a v případě potřeby přivolat pomoc",
+        "Skrýt bolest a dokončit přehlídku"
+      ],
+      1
+    ],
+    [
+      "Problémy s oděvem a rekvizitami",
+      "Před nástupem zkontrolujte zapínání, délku lemu a volnost pohybu. Pokud se oděv zachytí, netahejte za něj silou: zastavte a opatrně jej uvolněte nebo požádejte personál o pomoc. Hrozí-li pád či nechtěné odhalení těla, přerušte chůzi a postupujte podle dohodnutého signálu.",
+      "V běžném bezpečném oděvu nacvičte zastavení a signalizaci žádosti o pomoc. S partnerem proberte, jak opustit molo, pokud se poškodí bota.",
+      "Co máte udělat, pokud se zachytí lem oděvu?",
+      [
+        "Pokračovat silou",
+        "Překážku ignorovat",
+        "Zastavit a bezpečně odstranit překážku nebo požádat o pomoc"
+      ],
+      2
+    ],
+    [
+      "Kompletní zkouška přehlídkové chůze",
+      "Dohodněte trasu, značky, rozestupy, tempo, pózu a odchod do zákulisí. Nejprve projděte trasu bez diváků. Po natočení zhodnoťte držení těla, rytmus, stabilitu, otočky a prezentaci oděvu. Nehodnoťte své tělo podle hmotnosti či výšky, ale posuzujte získané dovednosti.",
+      "Proveďte celou chůzi v pohodlné obuvi: nástup, chůze, zastavení, póza, otočka a odchod. Zaznamenejte výsledek a určete dvě dovednosti ke zlepšení.",
+      "Co se hodnotí při závěrečné zkoušce?",
+      [
+        "Kontrola pohybu, bezpečnost a splnění zadání",
+        "Hmotnost a výška účastníka",
+        "Pouze rychlost chůze"
+      ],
+      0
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Fotoaparát, úhel a vzdálenost",
+      "Úhel fotoaparátu určuje, které části obličeje a oděvu jsou viditelné, zatímco vzdálenost ovlivňuje perspektivu. Při fotografování z velké blízkosti mohou nos a bližší části těla působit větší. U neutrálního portrétu začněte s fotoaparátem přibližně v úrovni očí a v dostatečné vzdálenosti; výřez upravte až po volbě vzdálenosti. Nadhled a podhled používejte záměrně podle zadání, nikoli jako univerzální prostředek ke změně vzhledu.",
+      "Umístěte telefon na stabilní oporu. Pořiďte tři portréty se stejným výrazem: v úrovni očí, mírně shora a mírně zdola. Porovnejte dvě vzdálenosti fotoaparátu bez hodnocení vzhledu jako dobrého či špatného. Zaznamenejte změny perspektivy a viditelnosti oděvu.",
+      "Co především mění perspektivu obličeje?",
+      [
+        "Vzdálenost mezi fotoaparátem a modelem",
+        "Barva pozadí",
+        "Název souboru"
+      ],
+      0
+    ],
+    [
+      "Základní pózy celé postavy",
+      "Začněte stabilním postojem s mírně uvolněnými koleny a volným dýcháním. Přeneste část váhy na jednu nohu, aby druhá zůstala volná pro malý krok nebo přirozenou otočku. Poloha trupu závisí na oděvu: čelní postoj ukazuje symetrii, zatímco natočení do tříčtvrtečního úhlu odhaluje objem. Nezaujímejte bolestivé polohy kvůli fotografii.",
+      "Pořiďte tři snímky celé postavy: čelně, s trupem natočeným do tříčtvrtečního úhlu a s malým krokem vpřed. Porovnejte viditelnost siluety oděvu a rovnováhu.",
+      "Jak vybrat pózu pro katalog oděvů?",
+      [
+        "Vždy se maximálně prohnout",
+        "Zohlednit viditelnost oděvu, zadání a stabilitu",
+        "Vždy stát na jedné noze"
+      ],
+      1
+    ],
+    [
+      "Paže, ruce a práce s oděvem",
+      "Ruce mají podpořit kompozici: lehce se dotýkejte kapsy, klopy či pásku nebo je nechte přirozeně podél těla. Vyhněte se mačkání kůže, nadměrnému napětí prstů a zakrývání důležitých detailů oděvu. Umístění rukou dohodněte s fotografem a stylistou; bez svolení netahejte za jemnou látku.",
+      "Ve stejném postoji vyzkoušejte tři polohy rukou: volně spuštěné, lehký dotyk klopy a jednu ruku poblíž kapsy. Porovnejte viditelnost doplňků, rukou a klíčových detailů oděvu.",
+      "Co máte kontrolovat při pózování rukou?",
+      [
+        "Pouze počet prstů v záběru",
+        "Aby byly ruce vždy zcela skryté",
+        "Aby byly ruce uvolněné a nezakrývaly klíčové detaily"
+      ],
+      2
+    ],
+    [
+      "Poloha hlavy, krku a brady",
+      "Držte krk v pohodlné poloze. Malá změna úhlu hlavy ovlivňuje linii čelisti a rozložení světla. Nejprve se otočte k fotoaparátu, poté mírně ke zdroji světla. Nepřetěžujte krk ani dlouho nezaklánějte hlavu. Zohledněte límec, šperky a náladu snímku.",
+      "Pořiďte pět portrétů: přímo vpřed, mírně doprava, mírně doleva, s bradou trochu výše a trochu níže. Porovnejte světlo a viditelnost límce; vynechte polohy způsobující nepohodlí.",
+      "Jak bezpečně měnit polohu hlavy?",
+      [
+        "Malými pohodlnými pohyby bez napětí",
+        "Prudkým záklonem hlavy",
+        "Maximálním natažením krku"
+      ],
+      0
+    ],
+    [
+      "Pohled a směr očí",
+      "Pohled může směřovat přímo do objektivu, ke zvolenému bodu mimo záběr nebo k předmětu, s nímž pracujete. Přímý oční kontakt vytváří spojení s divákem, zatímco pohled stranou může pomoci vyprávět příběh. Před fotografováním dohodněte bod, na který se budete dívat; nedívejte se přímo do silného zdroje světla a při únavě očí odpočívejte.",
+      "Vyberte tři body: objektiv, předmět v jeho blízkosti a bod stranou. Pořiďte tři snímky se stejnou pózou a měňte pouze pohled. Popište náladu každého snímku.",
+      "Jak vybrat směr pohledu?",
+      [
+        "Vždy se dívat do objektivu",
+        "Podle zadání snímku a pokynů fotografa",
+        "Vždy se dívat přímo do lampy"
+      ],
+      1
+    ],
+    [
+      "Mimika a vyjadřování emocí",
+      "Neutrální výraz začíná uvolněním čelisti a čela. K úsměvu využijte přirozený emocionální podnět a nedržte jej až do únavy. Editorialová fotografie může vyžadovat klid, odhodlání, radost nebo zamyšlení. Mezi výrazy přecházejte postupně a vyhněte se přehánění, pokud je umělecké zadání nevyžaduje.",
+      "Pořiďte čtyři portréty: neutrální, s lehkým úsměvem, sebevědomý a zamyšlený. Mezi snímky uvolněte obličej. Ke každému zvolte popisek vystihující náladu.",
+      "Jak přecházet mezi výrazy?",
+      [
+        "Silně napínat obličejové svaly",
+        "Mezi snímky nikdy neuvolňovat obličej",
+        "Postupně, s uvolněním mezi záběry"
+      ],
+      2
+    ],
+    [
+      "Pózy vsedě a opěrné předměty",
+      "Ujistěte se, že židle, lavice nebo jiný předmět jsou stabilní a určené k nesení váhy. Sedněte si kontrolovaně, opřete chodidla a udržujte záda v pohodlné poloze. Měňte natočení trupu a polohu paží a sledujte záhyby i viditelnost oděvu. Neopírejte se o křehké kulisy ani nelezte na nábytek bez svolení.",
+      "Na stabilní židli vyzkoušejte tři varianty: čelně, mírně natočení a s předloktím opřeným o stehno. Zkontrolujte, jak poloha nohou a paží ovlivňuje viditelnost oděvu.",
+      "Co máte udělat před použitím rekvizity?",
+      [
+        "Zkontrolovat stabilitu a dohodnout její použití",
+        "Postavit se na ni kvůli výrazné póze",
+        "Předpokládat, že každý předmět je bezpečný"
+      ],
+      0
+    ],
+    [
+      "Dynamické pózování",
+      "Dynamického snímku lze dosáhnout malým krokem, plynulou otočkou, pohybem paže nebo látky. Dohodněte okamžik zachycení a hranice pohybu. Začněte pomalu; neběhejte po kluzké podlaze ani neskákejte bez přípravy. Opakovatelný pohyb pomáhá fotografovi zachytit správný okamžik.",
+      "Ve volném prostoru udělejte pět pomalých kroků se zastavením na stejném místě. Natočte krátké video nebo sérii snímků. Určete fázi, v níž je oděv nejlépe viditelný a pohyb zůstává kontrolovaný.",
+      "Co pomáhá vytvořit opakovatelný dynamický snímek?",
+      [
+        "Nepředvídatelné prudké pohyby",
+        "Dohodnutá trasa a kontrolované tempo",
+        "Pohyb bez ohledu na prostor"
+      ],
+      1
+    ],
+    [
+      "Osvětlení, stíny a prezentace oděvu",
+      "Měkké rozptýlené světlo omezuje ostré stíny, zatímco směrové světlo zdůrazňuje tvar a texturu. Natočení těla či obličeje vůči světlu může odhalit nebo zakrýt detail oděvu. Požadovaný efekt proberte s fotografem; sami neupravujte techniku. Dávejte pozor na kabely, stojany a horká zařízení.",
+      "V rozptýleném denním světle u okna pořiďte tři snímky: čelem k oknu, bokem a šikmo. Porovnejte stíny a viditelnost látky. Nedívejte se přímo do slunce.",
+      "Co určuje polohu modelu vůči světlu?",
+      [
+        "Pouze barva obuvi",
+        "Pevné pravidlo být vždy otočen zády k oknu",
+        "Zadání fotografování, stíny a viditelnost detailů"
+      ],
+      2
+    ],
+    [
+      "Zkušební fotografování a profesionální zpětná vazba",
+      "Před fotografováním se dohodněte na účelu snímků, oděvu, přijatelných pózách, zveřejnění a hranicích interakce. Měňte vždy jen jeden detail pózy, abyste mohli porovnat výsledky. Následně hodnoťte technická kritéria: ostrost, kompozici, soulad se zadáním, viditelnost oděvu a přirozený pohyb. Odmítněte úkoly porušující dohodnuté hranice.",
+      "Připravte minisérii šesti snímků: portrét, tříčtvrteční úhel, celá postava, póza vsedě, dynamický snímek a detail oděvu. Vyberte tři podle technických kritérií a zaznamenejte dva konkrétní cíle pro další cvičení. Nezveřejňujte snímky jiných lidí bez souhlasu.",
+      "Co se považuje za konstruktivní zpětnou vazbu?",
+      [
+        "Konkrétní připomínky k póze, osvětlení a zadání",
+        "Urážlivé hodnocení těla",
+        "Požadavek porušit dohodnuté hranice"
+      ],
+      0
+    ]
+  ]
+}
