@@ -1,0 +1,1992 @@
+{
+  "version": 1,
+  "language": "hu",
+  "modules": [
+    "Kifutó és kifutós járás",
+    "Fotópózok és arckifejezések",
+    "Stílus és ruhatár",
+    "Színek, textilek és kiegészítők",
+    "Smink",
+    "Személyes ápolás és higiénia",
+    "Munka fotózásokon és forgatásokon",
+    "Portfólió és castingok",
+    "Szakmai etikett",
+    "Biztonság és szerződések",
+    "Munka divatbemutatókon",
+    "Záró gyakorlati képzés"
+  ],
+  "lessons": [
+    [
+      "Testtartás és semleges állás",
+      "Állj stabil alátámasztással, lábfejeid körülbelül csípőszélességben legyenek, térdedet ne feszítsd hátra. Finoman nyújtózz a fejtetőddel, lazítsd el a válladat, és tartsd az álladat párhuzamosan a padlóval. Ne homorítsd túl a derekadat, és ne húzd be a hasadat kellemetlenségig. A testtartás tegye lehetővé a szabad légzést és mozgást.",
+      "Tükör előtt tartsd a semleges állást 20 másodpercig, majd tegyél öt hétköznapi lépést, és térj vissza az állásba. Ismételd meg háromszor. Fájdalom esetén állj meg.",
+      "Mi a stabil állás alapja?",
+      [
+        "Laza vállak és stabil alátámasztás",
+        "Túlzott derékhomorítás",
+        "Teljesen hátrafeszített térdek"
+      ],
+      0
+    ],
+    [
+      "A kifutós járás alapjai",
+      "Kezdj kényelmes cipőben, sík, csúszásmentes padlón. Nézz előre, természetes lépéshosszal haladj, és egyenletesen helyezd át a testsúlyodat. A lábfejek közelíthetnek a középvonalhoz, de nem kell keresztezniük egymást: a stabilitás fontosabb a látványhatásnál. A karmozgás a rendező instrukcióitól függ.",
+      "Jelölj ki egy egyenes vonalat a padlón. Haladj rajta 5–6 métert háromszor kényelmes tempóban; készíts magadról felvételt elölről, és értékeld a stabilitást.",
+      "Mi a legfontosabb a járás tanulásakor?",
+      [
+        "A lehető leghosszabb lépés",
+        "Stabilitás és egyenletes súlyáthelyezés",
+        "A lábfejek állandó keresztezése"
+      ],
+      1
+    ],
+    [
+      "Ritmus és tempó",
+      "A bemutató tempóját a zene, a rendező és a résztvevők közötti távolság határozza meg. Először zene nélkül, majd egyenletes ritmusra gyakorolj. Ne gyorsíts azért, hogy utolérj egy másik résztvevőt: tarts biztonságos távolságot, és fokozatosan igazítsd a tempódat.",
+      "Tedd meg ugyanazt a távolságot két kényelmes sebességgel. Jegyezd fel, melyik tempó teszi a járást a legegyenletesebbé.",
+      "Hogyan igazítsd a tempódat a bemutatón?",
+      [
+        "Hirtelen gyorsítással",
+        "Kizárólag a lábadat figyelve",
+        "Fokozatosan, biztonságos távolságot tartva"
+      ],
+      2
+    ],
+    [
+      "Karok, vállak és tekintet",
+      "Hagyd természetesen mozogni a karodat, vagy tartsd a megjelenéshez szükséges helyzetben. Kerüld a feszes csuklót és az ökölbe szorított kezet, kivéve, ha ezek a művészi koncepció részei. Nézz egy kiválasztott pontra, miközben a perifériás látásoddal figyeled az akadályokat.",
+      "Rögzíts két járást: az egyiket természetes karmozgással, a másikat lazán a test mellett tartott karokkal. Hasonlítsd össze a vállak feszültségét.",
+      "Merre irányítsd a tekintetedet?",
+      [
+        "Előre, a környezetet is figyelve",
+        "Folyamatosan a padlóra",
+        "Csak az oldalt ülő nézőkre"
+      ],
+      0
+    ],
+    [
+      "Megállás és zárópóz",
+      "A jelölés előtt fokozatosan rövidítsd a lépéseidet, helyezd át a testsúlyodat stabil alátámasztásra, majd vedd fel a kijelölt pózt. Ne feszítsd hátra a térdedet, és ne tartsd vissza a lélegzetedet. A póz fájdalmas homorítás nélkül mutassa be a ruhát. Időtartamát egyeztesd a rendezővel.",
+      "Jelöld ki a végpontot. Sétálj oda, állj meg két másodpercre, majd lépj ki a pózból. Ismételd meg ötször kényelmes cipőben.",
+      "Mi határozza meg a zárópózt?",
+      [
+        "Kötelező mély homorítás",
+        "A bemutató feladata, a ruházat és a stabilitás",
+        "A lehető leghosszabb megállás"
+      ],
+      1
+    ],
+    [
+      "Fordulatok és irányváltások",
+      "Fordulás előtt lassíts, biztosíts stabil talajfogást, és lépj az új irányba. Ne csavard a térdedet mozdulatlan lábfej fölött. Magas sarkú cipőben csak akkor tanulj fordulni, ha lapos cipőben már magabiztosan végzed.",
+      "Végezz három lassú, 90 és 180 fokos fordulatot mindkét irányba, elegendő szabad helyet biztosítva.",
+      "Hogyan biztonságosabb megtanulni a fordulatot?",
+      [
+        "Maximális sebességgel",
+        "A térd hirtelen megcsavarásával",
+        "Lassan, lépésekkel és ellenőrzött alátámasztással"
+      ],
+      2
+    ],
+    [
+      "Cipők és magas sarkú lábbelik",
+      "A cipő megfelelő méretű legyen, biztonságosan tartsa a lábat, és ép talppal rendelkezzen. Kezdj lapos vagy alacsony, stabil cipőben. A sarokmagasság növelése választható. Ellenőrizd a felületet és az akadályokat; fájdalom vagy bizonytalanság esetén állj meg és válts cipőt.",
+      "Vizsgáld meg a talpakat és a rögzítéseket, majd tegyél néhány lépést stabil támasz közelében. Ha elveszíted az egyensúlyodat, ne térj át nehezebb lábbelire.",
+      "Mikor nehezítheted a gyakorlatot?",
+      [
+        "Ha az alapjárás stabil és fájdalommentes",
+        "Akkor is, ha a cipő csúszik",
+        "Azonnal, a legmagasabb sarokkal"
+      ],
+      0
+    ],
+    [
+      "Elesés a kifutón",
+      "Eleséskor a biztonság elsőbbséget élvez a bemutató folytatásával szemben. Ne pattanj fel automatikusan. Mérd fel az állapotodat; fejütés, erős fájdalom, szédülés, feltételezett nyaksérülés vagy terhelési képtelenség esetén ne próbáld folytatni, hanem kérj segítséget. Ha nincs sérülésre utaló jel, és stabilnak érzed magad, nyugodtan állj fel, szükség esetén a személyzet segítségével, és kövesd az utasításaikat. Ne gyakorolj szándékos eséseket.",
+      "Elesés nélkül gyakorolj egy szóbeli helyzetet: megállás, állapotfelmérés, segítségkérés és a felelős személy értesítése. Beszéljétek meg, hol található a helyszín személyzete.",
+      "Mi az első teendő elesés után?",
+      [
+        "Azonnal felpattanni",
+        "Felmérni az állapotodat és szükség esetén segítséget kérni",
+        "Elrejteni a fájdalmat és befejezni a bemutatót"
+      ],
+      1
+    ],
+    [
+      "Ruházati és kellékproblémák",
+      "Belépés előtt ellenőrizd a rögzítéseket, a szegély hosszát és a mozgásszabadságot. Ha a ruha beakad, ne húzd erővel: állj meg, óvatosan szabadítsd ki, vagy kérd a személyzet segítségét. Ha elesés vagy nem kívánt testfeltárás veszélye áll fenn, szakítsd meg a járást és kövesd a megbeszélt jelzést.",
+      "Hétköznapi, biztonságos ruhában gyakorold a megállást és a segítségkérő jelzést. Egy partnerrel beszéljétek meg, hogyan hagyható el a kifutó, ha eltörik egy cipő.",
+      "Mit tegyél, ha beakad a ruhaszegély?",
+      [
+        "Erővel haladj tovább",
+        "Hagyd figyelmen kívül az akadályt",
+        "Állj meg, és biztonságosan hárítsd el az akadályt, vagy kérj segítséget"
+      ],
+      2
+    ],
+    [
+      "Teljes kifutópróba",
+      "Egyeztesd az útvonalat, jelöléseket, távolságokat, tempót, pózt és a kulisszák mögé vezető kijáratot. Először nézők nélkül járd be az útvonalat. A felvétel után értékeld a testtartást, ritmust, stabilitást, fordulatokat és a ruha bemutatását. Ne a testsúly vagy testmagasság alapján értékeld a testedet, hanem a megtanult készségeket.",
+      "Végezd el a teljes járást kényelmes cipőben: indulás, járás, megállás, póz, fordulat és távozás. Rögzítsd az eredményt, és jelölj ki két fejlesztendő készséget.",
+      "Mit értékelünk a zárópróbán?",
+      [
+        "Mozgáskontroll, biztonság és a feladat teljesítése",
+        "A résztvevő testsúlya és magassága",
+        "Kizárólag a járás sebessége"
+      ],
+      0
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Kamera, szög és távolság",
+      "A kamera szöge meghatározza, hogy az arc és a ruházat mely felületei láthatók, míg a távolság a perspektívát befolyásolja. Nagyon közeli felvételeken az orr és a közelebbi testrészek nagyobbnak tűnhetnek. Semleges portréhoz a kamerát kezdetben körülbelül szemmagasságban és megfelelő távolságban helyezd el; a képkivágást a távolság kiválasztása után állítsd be. A magas és alacsony kameraállást tudatosan, a feladatnak megfelelően alkalmazd, ne a külső megváltoztatásának általános módszereként.",
+      "Helyezd a telefonodat stabil tartóra. Készíts három azonos arckifejezésű portrét: szemmagasságból, kissé magasabbról és kissé alacsonyabbról. Hasonlíts össze két kameratávolságot anélkül, hogy a megjelenést jónak vagy rossznak minősítenéd. Jegyezd fel a perspektíva és a ruházat láthatóságának változásait.",
+      "Mi változtatja meg elsősorban az arc perspektíváját?",
+      [
+        "A kamera és a modell közötti távolság",
+        "A háttér színe",
+        "A fájl neve"
+      ],
+      0
+    ],
+    [
+      "Alapvető egész alakos pózok",
+      "Kezdj stabil állással, lazán tartott térddel és szabad légzéssel. Helyezz át valamennyi testsúlyt az egyik lábadra, hogy a másik szabadon maradjon egy kis lépéshez vagy természetes fordulathoz. A törzs helyzete a ruhától függ: a szemből felvett állás a szimmetriát, a háromnegyedes fordulat a térbeliséget mutatja meg. Fénykép kedvéért ne vegyél fel fájdalmas testhelyzetet.",
+      "Készíts három egész alakos fényképet: szemből, háromnegyedes törzsfordulattal és egy kis előrelépéssel. Hasonlítsd össze a ruha sziluettjének láthatóságát és az egyensúlyt.",
+      "Hogyan válassz pózt ruhakatalógushoz?",
+      [
+        "Mindig a lehető legmélyebben homoríts",
+        "Vedd figyelembe a ruha láthatóságát, a feladatot és a stabilitást",
+        "Mindig egy lábon állj"
+      ],
+      1
+    ],
+    [
+      "Karok, kezek és a ruhával való interakció",
+      "A kezek támogassák a kompozíciót: finoman érints meg egy zsebet, hajtókát vagy övet, vagy hagyd őket természetesen a tested mellett. Kerüld a bőr összenyomását, az ujjak túlzott feszítését és a ruha fontos részleteinek eltakarását. A kéztartást egyeztesd a fotóssal és a stylisttal; engedély nélkül ne húzz érzékeny anyagot.",
+      "Azonos testhelyzetben próbálj ki három kéztartást: lazán leengedve, a hajtókát finoman érintve és az egyik kezet zseb közelében tartva. Hasonlítsd össze a kiegészítők, kezek és fontos ruharészletek láthatóságát.",
+      "Mit ellenőrizz a kezek pózolásakor?",
+      [
+        "Csak a képen látható ujjak számát",
+        "Hogy a kezek mindig teljesen el legyenek rejtve",
+        "Hogy a kezek lazák legyenek és ne takarják el a fontos részleteket"
+      ],
+      2
+    ],
+    [
+      "A fej, nyak és áll helyzete",
+      "Tartsd a nyakadat kényelmes helyzetben. A fej szögének kis változása befolyásolja az állkapocs vonalát és a fény eloszlását. Először fordulj a kamera felé, majd kissé a fényforrás irányába. Ne nyújtsd túl a nyakadat, és ne hajtsd hosszú időre hátra a fejedet. Vedd figyelembe a gallért, az ékszereket és a felvétel hangulatát.",
+      "Készíts öt portrét: egyenesen előre, kissé jobbra, kissé balra, valamivel magasabb és alacsonyabb álltartással. Hasonlítsd össze a fényt és a gallér láthatóságát; hagyd ki a kellemetlenséget okozó helyzeteket.",
+      "Hogyan változtatható biztonságosan a fejtartás?",
+      [
+        "Kis, kényelmes, feszültségmentes mozdulatokkal",
+        "A fej hirtelen hátrahajtásával",
+        "A nyak maximális kinyújtásával"
+      ],
+      0
+    ],
+    [
+      "Tekintet és a szem iránya",
+      "A tekintet irányulhat közvetlenül az objektívbe, a képen kívüli kijelölt pontra vagy egy használatban lévő tárgyra. A közvetlen szemkontaktus kapcsolatot teremt a nézővel, az oldalra nézés pedig segíthet a történetmesélésben. Fotózás előtt egyeztesd a nézési pontot; ne nézz közvetlenül erős fényforrásba, és szemfáradtság esetén tarts szünetet.",
+      "Válassz három pontot: az objektívet, egy közeli tárgyat és egy oldalsó pontot. Készíts három képet azonos pózban, csak a tekintetet változtatva. Írd le mindegyik hangulatát.",
+      "Hogyan válaszd meg a tekintet irányát?",
+      [
+        "Mindig az objektívbe nézz",
+        "A felvételi feladat és a fotós instrukciói szerint",
+        "Mindig közvetlenül a lámpába nézz"
+      ],
+      1
+    ],
+    [
+      "Arckifejezések és érzelmi megjelenés",
+      "A semleges arckifejezés az állkapocs és a homlok ellazításával kezdődik. Mosolyhoz használj természetes érzelmi ingert, és ne tartsd fenn a mosolyt elfáradásig. A divatszerkesztőségi fotózás nyugalmat, határozottságot, örömöt vagy elgondolkodást kívánhat. Fokozatosan válts az arckifejezések között, és kerüld a túlzást, hacsak a művészi feladat nem kívánja meg.",
+      "Készíts négy portrét: semleges, enyhén mosolygó, magabiztos és elgondolkodó. A felvételek között lazítsd el az arcodat. Mindegyikhez válassz a hangulatot kifejező képaláírást.",
+      "Hogyan válts az arckifejezések között?",
+      [
+        "Az arcizmok erős megfeszítésével",
+        "A felvételek között soha ne lazíts",
+        "Fokozatosan, a felvételek között ellazulva"
+      ],
+      2
+    ],
+    [
+      "Ülő pózok és támasztó tárgyak",
+      "Győződj meg arról, hogy a szék, pad vagy egyéb tárgy stabil és terhelésre alkalmas. Kontrolláltan ülj le, támaszd meg a lábadat, és tartsd a hátadat kényelmesen. Változtasd a törzs fordulatát és a karok helyzetét, közben figyeld a redőket és a ruha láthatóságát. Engedély nélkül ne támaszkodj törékeny díszletre, és ne mássz fel bútorra.",
+      "Stabil széken próbálj ki három változatot: szemből, kissé elfordulva és az alkart a combra támasztva. Ellenőrizd, hogyan befolyásolja a lábak és karok helyzete a ruházat láthatóságát.",
+      "Mit tegyél kellék használata előtt?",
+      [
+        "Ellenőrizd a stabilitást és egyeztesd a használatot",
+        "Állj rá egy látványos pózért",
+        "Feltételezd, hogy minden tárgy biztonságos"
+      ],
+      0
+    ],
+    [
+      "Dinamikus pózolás",
+      "Dinamikus kép készülhet kis lépéssel, egyenletes fordulattal, karmozdulattal vagy az anyag mozgásával. Egyeztesd a rögzítés pillanatát és a mozgás határait. Kezdj lassan; ne fuss csúszós padlón, és előkészítés nélkül ne ugorj. Az ismételhető mozgás segíti a fotóst a megfelelő pillanat megörökítésében.",
+      "Szabad területen tegyél öt lassú lépést, ugyanazon a ponton megállva. Rögzíts rövid videót vagy képsorozatot. Határozd meg, melyik szakaszban látható legjobban a ruha, miközben a mozgás kontrollált marad.",
+      "Mi segíti az ismételhető dinamikus felvételt?",
+      [
+        "Kiszámíthatatlan, hirtelen mozdulatok",
+        "Egyeztetett útvonal és kontrollált tempó",
+        "A tér figyelmen kívül hagyásával végzett mozgás"
+      ],
+      1
+    ],
+    [
+      "Világítás, árnyékok és a ruha bemutatása",
+      "A lágy, szórt fény csökkenti a kemény árnyékokat, az irányított fény pedig kiemeli a formát és a textúrát. A test vagy az arc fényhez viszonyított fordítása feltárhat vagy eltakarhat egy ruharészletet. Egyeztesd a kívánt hatást a fotóssal; a felszerelést ne állítsd át magad. Figyelj a kábelekre, állványokra és forró eszközökre.",
+      "Ablak közelében, szórt nappali fényben készíts három fényképet: az ablak felé fordulva, oldalról és ferdén. Hasonlítsd össze az árnyékokat és az anyag láthatóságát. Ne nézz közvetlenül a napba.",
+      "Mi határozza meg a modell fényhez viszonyított helyzetét?",
+      [
+        "Csak a cipő színe",
+        "Az a szabály, hogy mindig háttal kell állni az ablaknak",
+        "A fotózási feladat, az árnyékok és a részletek láthatósága"
+      ],
+      2
+    ],
+    [
+      "Próbafotózás és szakmai visszajelzés",
+      "Fotózás előtt egyezzetek meg a képek céljáról, a ruházatról, az elfogadható pózokról, a közzétételről és az interakció határairól. Egyszerre csak a póz egy részletét változtasd, hogy összehasonlíthasd az eredményeket. Ezután műszaki szempontokat értékelj: élesség, kompozíció, a feladatnak való megfelelés, a ruha láthatósága és természetes mozgás. Utasítsd vissza a megbeszélt határokat sértő feladatokat.",
+      "Készíts hat képből álló minisorozatot: portré, háromnegyedes, egész alakos, ülő, dinamikus és ruharészlet. Műszaki szempontok alapján válassz ki hármat, és rögzíts két konkrét célt a következő gyakorlásra. Mások képeit hozzájárulás nélkül ne tedd közzé.",
+      "Mi számít konstruktív visszajelzésnek?",
+      [
+        "Konkrét észrevételek a pózról, világításról és feladatról",
+        "A testet sértő minősítések",
+        "A megbeszélt határok megsértésének követelése"
+      ],
+      0
+    ]
+  ],
+  "styleLessons": [
+    [
+      "Személyes stílus és az öltözék célja",
+      "A stílus döntések rendszere, nem a trendek követésének kötelezettsége. Indulj ki a célból: hétköznapi viselet, casting, üzleti találkozó, divatbemutató vagy ünnepség. Vedd figyelembe az öltözködési előírást, az időjárást, a mozgást, a személyes preferenciákat és a költségkeretet. A modellmunkában az egyeztetett kreatív koncepció élvez elsőbbséget, de nem írhatja felül a biztonságot vagy a személyes határokat.",
+      "Válassz három helyzetet: casting, találkozó egy ügyféllel és esti rendezvény. Mindegyikhez sorold fel a ruházat, a cipő és a kényelem követelményeit, valamint két megfelelő összeállítást a meglévő ruháidból.",
+      "Mivel kezdődik az öltözék kiválasztása?",
+      [
+        "A cél és a körülmények meghatározásával",
+        "A legdrágább márka megvásárlásával",
+        "Bármely divatos megjelenés lemásolásával"
+      ],
+      0
+    ],
+    [
+      "A ruházat illeszkedése és méretei",
+      "A jó illeszkedés azt jelenti, hogy a szabás megfelel a testnek és a ruha rendeltetésének. Mérj rugalmas mérőszalaggal, anélkül hogy megszorítanád, és nézd meg az adott gyártó mérettáblázatát. Ellenőrizd a vállvarrásokat, a mellkas és a csípő körüli mozgásszabadságot, a derékrész helyzetét és az ujjak hosszát. A különböző márkák méretei nem azonosak; az illeszkedés alapján válassz, ne a címkén lévő szám alapján.",
+      "Mérd meg az ujjhosszt, a mellkas-, derék- és csípőbőséget könnyű ruhán keresztül, vagy használd egy jól illeszkedő ruhadarab méreteit. Hasonlítsd össze egy márka mérettáblázatával. Ellenőrizd, hogy kényelmesen tudsz-e ülni, kart emelni és járni.",
+      "Mi a legfontosabb a méret kiválasztásakor?",
+      [
+        "Mindig kisebb méretet választani",
+        "Az illeszkedés, mozgásszabadság és a gyártó mérettáblázata",
+        "Más márka méretét próba nélkül alkalmazni"
+      ],
+      1
+    ],
+    [
+      "Sziluett és vizuális arányok",
+      "A sziluett az öltözék külső körvonala. Az egyenes, testhezálló, bő és A-vonalú szabások különböző benyomást keltenek. A felsőruházat hossza, a derékvonal, a zsebek helye és a kontrasztos határvonalak módosítják az öltözék érzékelt arányait. Nincs kötelező ideális testalkat: a feladatot szolgáló hatást válaszd, anélkül hogy egy ember értékét a testalkata alapján ítélnéd meg.",
+      "Hasonlíts össze két öltözéket eltérő hosszúságú külső réteggel és derékvonallal. Készíts képeket azonos távolságból. Írd le a körvonal változását a test minősítése nélkül.",
+      "Mi a sziluett?",
+      [
+        "Egy ruhaméret elnevezése",
+        "Az anyag ára",
+        "Az öltözék külső körvonala"
+      ],
+      2
+    ],
+    [
+      "Alapruhatár és kapszularuhatár",
+      "A kapszularuhatár egymással kombinálható, konkrét igényeknek megfelelő ruhadarabok együttese. Kezdj semleges vagy kedvelt, egymáshoz illő színekkel, megfelelő alsó- és felsőrészekkel, egy kiegészítő réteggel és kényelmes cipővel. A darabszám az életmódtól, az évszaktól és a mosási lehetőségektől függ. Nem kell mindent újonnan megvásárolnod: először tekintsd át a meglévő ruhatáradat.",
+      "Válassz két alsórészt, három felsőrészt és egy további réteget a meglévő ruháidból. Állíts össze legalább öt valóban hordható kombinációt, és jegyezd fel, mi hiányzik ténylegesen.",
+      "Mi a kapszularuhatár célja?",
+      [
+        "Egymással kombinálható összeállítások létrehozása a szükséges helyzetekhez",
+        "Azonos darabok vásárlása egyetlen márkától",
+        "Minden élénk szín kizárása"
+      ],
+      0
+    ],
+    [
+      "Casual és smart casual",
+      "A casual öltözködés kötetlen, a smart casual pedig a kényelmet rendezett, átgondolt megjelenéssel ötvözi. Például tiszta nadrág vagy megfelelő farmer, ing, kötött felső, blézer és az eseményhez illő cipő tartozhat ide. A konkrét elvárások a szervezőtől és a kultúrától függenek; kétség esetén előre tisztázd őket. Figyelj az anyag, a cipő és a rögzítések állapotára.",
+      "Állíts össze egy casual öltözéket, majd egy vagy két darab cseréjével alakítsd smart casual viseletté. Magyarázd el, hogyan és miért változott a formalitás mértéke.",
+      "Mi jellemzi a smart casual stílust?",
+      [
+        "Kötelező szmoking",
+        "A kötetlen kényelem és a rendezett, megfelelő megjelenés ötvözése",
+        "A szabályok teljes hiánya"
+      ],
+      1
+    ],
+    [
+      "Üzleti és formális öltözködési előírások",
+      "A business formal rendszerint strukturáltabb és összehangoltabb öltözéket kíván, mint a business casual. A black tie és white tie az esti formalitás eltérő szintjeit jelölik, nem pusztán fekete vagy fehér ruhát. Mindig nézd meg a meghívót, és tisztázd a házigazda elvárásait. Vedd figyelembe a kulturális normákat és az egyenértékű alternatívákat, nemi sztereotípiák erőltetése nélkül.",
+      "Vizsgálj meg három képzeletbeli meghívót: business casual, business formal és black tie. Írj le megfelelő öltözéket, cipőt és egy kérdést a szervezőnek, amely segíthet elkerülni a hibát.",
+      "Hol ellenőrizd a formális öltözködési követelményeket?",
+      [
+        "Kizárólag a közösségi médiában",
+        "Az esemény logójának színe alapján",
+        "A meghívóban és a szervezőnél"
+      ],
+      2
+    ],
+    [
+      "Réteges és szezonális öltözködés",
+      "A rétegek segítenek a hőmérséklethez igazítani a ruházatot és megváltoztatni a sziluettet. Az alapréteg kényelmet biztosít, a középső réteg megtarthatja a meleget, a külső pedig szükség szerint véd a széltől és csapadéktól. Ellenőrizd, hogy a rétegek nem korlátozzák-e a mozgást, és nem hoznak-e létre nem kívánt redőket. Melegben válassz megfelelő könnyű anyagokat, és ne hevülj túl a megjelenés kedvéért.",
+      "Állíts össze öltözéket hűvös reggelre és melegebb nappalra. Legyen benne levehető réteg, és ellenőrizd a mozgásszabadságot mindkét változatban.",
+      "Mi a szezonális rétegezés fő célja?",
+      [
+        "Alkalmazkodás a körülményekhez és a kényelem megőrzése",
+        "Mindig három vastag réteg viselése",
+        "Minden testforma elrejtése"
+      ],
+      0
+    ],
+    [
+      "Lábbeli és az öltözék összehangolása",
+      "A lábbeli feleljen meg a tevékenységnek, a felületnek, az öltözködési előírásnak és a láb formájának. Hosszú állásnál vagy járásnál a stabilitás és a kényelem fontos; fotózásnál egyeztesd a vizuális hatást a stylisttal. Ellenőrizd a talpat, a rögzítéseket és a kidörzsölődés veszélyét. Ne viselj el fájdalmat egy öltözékért, és hosszú bemutatókra vigyél tartalék cipőt.",
+      "Válassz cipőt egy gyalogos útvonalhoz, üzleti rendezvényhez és stúdiófotózáshoz. Ellenőrizd mindegyik stabilitását, az öltözékhez illeszkedését és a körülményeknek való megfelelését.",
+      "Hogyan válassz cipőt hosszú rendezvényre?",
+      [
+        "Csak a sarokmagasság alapján",
+        "A kényelem, stabilitás és a rendezvény követelményei alapján",
+        "Valaki más cipőmérete alapján"
+      ],
+      1
+    ],
+    [
+      "Próba, előkészítés és ruházatápolás",
+      "Próbáld fel a teljes öltözéket a tervezett cipővel és megfelelő alsó rétegekkel. Ellenőrizd az illeszkedést mozgás közben, az átlátszatlanságot a megfelelő világításnál, a varrások állapotát, a foltokat és a rögzítéseket. Kezelés előtt olvasd el az ápolási címkét; ne alkalmazz minden anyagra azonos mosási vagy vasalási hőmérsékletet. Mások ruháit vagy tervezői mintadarabokat csak a felelős személy engedélyével módosíts.",
+      "Készíts elő egy öltözéket fotózásra: vizsgáld meg a varrásokat, próbáld ki a mozgást, tisztítsd meg a cipőt, olvasd el az ápolási címkét, és készíts listát a tartalék kellékekről.",
+      "Mit tegyél ismeretlen anyag vasalása előtt?",
+      [
+        "Mindig a legmagasabb hőmérsékletet használd",
+        "Hagyd figyelmen kívül a címke jeleit",
+        "Ellenőrizd az ápolási utasításokat és a megfelelő beállítást"
+      ],
+      2
+    ],
+    [
+      "Teljes öltözék kialakítása és az eredmény értékelése",
+      "Az öltözéket a céltól a részletekig építsd fel: rendeltetés, sziluett, illeszkedés, szín, cipő, kiegészítők és praktikusság. Egy hangsúlyos elem gyakran segít a vizuális áttekinthetőség megőrzésében, de nem kötelező. A modell feladata az ügyfél ruhadarabjának bemutatása, nem annak elhomályosítása oda nem illő részletekkel. A visszajelzés az öltözék feladatnak való megfelelésére irányuljon, ne az ember megjelenésére.",
+      "Készíts két öltözéket: semleges castingmegjelenést és kifejező divatszerkesztőségi megjelenést. Mindegyiknél indokolj öt választást, és ellenőrizd az illeszkedést, a mozgásszabadságot és a feladatnak való megfelelést. Jegyezz fel egy fejlesztési lehetőséget.",
+      "Milyen szempontok alapján értékeljük a kész szakmai öltözéket?",
+      [
+        "A feladathoz illeszkedés, a szabás és a részletek összhangja",
+        "Csak a ruházat ára",
+        "Az ember testsúlya"
+      ],
+      0
+    ]
+  ],
+  "colorLessons": [
+    [
+      "Színtani alapok: színárnyalat, világosság és telítettség",
+      "A színt a színárnyalat (például kék), a világosság (mennyire világos vagy sötét) és a telítettség (a szín intenzitása) jellemzi. Ezek a tulajdonságok együtt érvényesülnek a ruházatban. Két kék ruhadarab világossága és telítettsége eltérhet, és észrevehető kontrasztot alkothat. Indulj ki a fő ruhadarabból vagy a fotózási feladatból; a többi szín támogassa a kívánt hatást. A világítás, a textúra és a kamera megváltoztatja a színérzékelést.",
+      "Válassz három azonos színárnyalatú, de eltérő világosságú vagy telítettségű tárgyat. Helyezd el őket szórt nappali fényben, és írd le a különbségeket. Ezután hasonlítsd össze őket mesterséges megvilágításban.",
+      "Mit ír le a színtelítettség?",
+      [
+        "A színárnyalat intenzitását",
+        "A ruha méretét",
+        "A mosási hőmérsékletet"
+      ],
+      0
+    ],
+    [
+      "Színkör és harmonikus kombinációk",
+      "A színkör segít a színárnyalatok közötti kapcsolatok megtervezésében. A hagyományos művészeti oktatási modellben a szomszédos színeket analógnak, a szemköztieket komplementernek, három nagyjából egyenlő távolságra lévő színt pedig triádnak nevezünk. Analóg paletta például a kék és a zöld, kontrasztos a kék és a narancs. A színárnyalatok helye színmodellenként eltérhet, ezért a tényleges mintákat értékeld. A harmónia függ az egyes színek relatív felületétől, világosságától, telítettségétől és a kreatív céltól is.",
+      "Ruhákkal vagy színkártyákkal készíts három palettát: analóg, kontrasztos és triádikus palettát. Mindegyikhez válassz domináns és hangsúlyos színt. Hasonlítsd össze, melyik illik egy visszafogott katalógusfeladathoz és melyik egy kifejező fotózáshoz.",
+      "Hogyan nevezzük a színkörben egymás mellett található színeket?",
+      [
+        "Színárnyalattól függetlenül akromatikusnak",
+        "Analóg színeknek",
+        "Szükségszerűen komplementernek"
+      ],
+      1
+    ],
+    [
+      "Semleges paletták és monokróm öltözékek",
+      "A fehér, a szürke és a fekete akromatikus színek; a bézst, a tengerészkéket és néhány barna árnyalatot gyakran praktikus semleges színként használják. A monokróm öltözék egyetlen színárnyalatra épül, eltérő világossággal és telítettséggel. A különböző textúrák segítenek megkülönböztetni a rétegeket. A tiszta fehér és nagyon sötét anyagok nem megfelelő expozíció esetén részleteket veszíthetnek a fényképen, ezért ellenőrizd az eredményt a fotóssal.",
+      "A rendelkezésre álló darabokból állíts össze egy semleges és egy külön monokróm öltözéket. Azonos világításban fényképezd le őket, és ellenőrizd, hogy megkülönböztethetők-e a rétegek, varrások és fő részletek.",
+      "Mire épül a monokróm öltözék?",
+      [
+        "Három kontrasztos szín kötelező kombinációjára",
+        "Kizárólag fehér ruhára",
+        "Egy színárnyalatra, megengedett változatokkal"
+      ],
+      2
+    ],
+    [
+      "Színhangsúlyok és személyes paletták",
+      "A hangsúly feltűnő, figyelemirányító részlet: sál, táska, cipő vagy ruházati elem. A 60/30/10 arány támpontként szolgálhat a domináns, másodlagos és hangsúlyos színekhez, de nem szigorú szabály. Az arc közelében lévő szín a megvilágítástól és a sminktől függően befolyásolja a vizuális benyomást. Az anyagok arc melletti összehasonlítása hasznosabb, mint kategorikusan kijelenteni, hogy valakinek tilos egy árnyalat. A palettát személyes preferenciák és a feladat szerint válaszd, anélkül hogy a bőrt vagy a megjelenést hibának tekintenéd.",
+      "Azonos szórt fényben próbálj ki két különböző színárnyalatot az arcod közelében, és adj hozzá egy színhangsúlyt. Ellenőrizd, melyik változat közvetíti jobban a kívánt hangulatot. Jegyezd fel a megfigyeléseket a megjelenés minősítése nélkül.",
+      "Miért használunk színhangsúlyt?",
+      [
+        "A figyelem irányítására és az öltözék koncepciójának támogatására",
+        "Az arc minden esetben történő elrejtésére",
+        "Hogy minden elem egyformán élénk legyen"
+      ],
+      0
+    ],
+    [
+      "Természetes szálak és az anyagok tulajdonságai",
+      "A pamut általában jól felszívja a nedvességet, és sok hétköznapi ruhadarabhoz megfelelő; a lent gyakran meleg időben választják, figyelembe véve gyűrődésre való hajlamát. A gyapjú különböző hőszigetelésű ruhákhoz használható, a selyem pedig jellegzetes fényt és lágy esést adhat. A tulajdonságok nemcsak a száltól, hanem a szövéstől, sűrűségtől, kikészítéstől és a keverék összetételétől is függenek. Ne próbáld megjelenés vagy veszélyes otthoni tesztek alapján meghatározni az összetételt: olvasd el a címkét.",
+      "Keress három eltérő feltüntetett szálösszetételű ruhát. Hasonlítsd össze sűrűségüket, hajlékonyságukat, textúrájukat és ápolási utasításaikat. Jegyezd fel, melyik évszakhoz és fotózástípushoz illik mindegyik.",
+      "Mit ellenőrizz az anyag összetételének meghatározásához?",
+      [
+        "Csak a színét",
+        "A ruhadarab szálösszetételi címkéjét",
+        "Az anyag szagát meggyújtás után"
+      ],
+      1
+    ],
+    [
+      "Regenerált és szintetikus szálak",
+      "A viszkóz, a modál és a lyocell feldolgozott cellulózból származó szálak; a poliészter, a poliamid és az elasztán gyakori szintetikus szálak. Az elasztánt gyakran a nyújthatóság miatt adják hozzá, míg a poliészter segítheti az alaktartást és a gyors száradást, bár a tulajdonságok az anyag szerkezetétől függenek. A kevert textilek különféle tulajdonságokat egyesítenek. Ne feltételezd, hogy bármely szintetikus vagy természetes anyag automatikusan jobb: vedd figyelembe a kényelmet, rendeltetést, tartósságot és ápolási utasításokat.",
+      "Hasonlítsd össze két kevert szálas ruhadarab címkéjét. Óvatosan ellenőrizd a nyújthatóságot az anyag károsítása nélkül, és mérlegeld, alkalmasak-e kifutós mozgáshoz. Tervezői mintadarabokat ne nyújts engedély nélkül.",
+      "Miért adnak gyakran elasztánt az anyaghoz?",
+      [
+        "A vízhatlanság garantálásához",
+        "Hogy minden esetben nehezebb legyen az anyag",
+        "A ruha nyújthatóságának növeléséhez"
+      ],
+      2
+    ],
+    [
+      "Textúra, esés és az anyag viselkedése a kamera előtt",
+      "A textúra az anyag érzékelt felülete, az esés pedig azt írja le, hogyan képez redőket saját súlya alatt. A matt és fényes felületek eltérően verik vissza a fényt; a sűrű anyagok megtarthatják formájukat, a lágy esésű anyagok kiemelhetik a mozgást. A finom ismétlődő minták néha moaréhatást okoznak a digitális fényképeken. Ellenőrizd az anyagot mozgásban és próbafelvételen, különösen erős világításnál vagy kontrasztos mintáknál. Megállapodás nélkül ne tedd ki az anyagokat nedvességnek vagy túlzott hőnek.",
+      "Válassz egy matt, egy fényes és egy lágy esésű ruhadarabot. Fényképezd le mindegyiket azonos megvilágításban, statikus pózban és kis mozdulat közben. Hasonlítsd össze a csúcsfényeket, redőket és a részletek láthatóságát.",
+      "Hogyan ismerheted fel a nem kívánt csillogást vagy moaréhatást?",
+      [
+        "Próbafelvétellel a fotózás körülményei között",
+        "Csak az anyag ára alapján",
+        "Csak a címkén lévő méret ellenőrzésével"
+      ],
+      0
+    ],
+    [
+      "Ékszerek és méretarányok összehangolása",
+      "A fülbevalók, gyűrűk, órák, karkötők és nyakláncok támogassák a kompozíciót anélkül, hogy akadályoznák a mozgást vagy a ruha bemutatását. Méretüket és helyzetüket a feladat szerint válaszd: nagy ékszer lehet a fő tárgy, egy minimalista darab pedig kiegészítheti az öltözéket. Ellenőrizd a kapcsokat, a bőrrel való érintkezést és az anyagba akadás veszélyét. Ha az ékszer az ügyfélé, egyeztess a próbáról, rögzítésről, nyilvántartásról és visszaadásról. Bőrirritáció esetén vedd le az ékszert.",
+      "Készíts két változatot ugyanahhoz az öltözékhez: egy feltűnő ékszerrel és több apró darabbal. Ellenőrizd a gallér és a rögzítések láthatóságát, valamint a mozgásszabadságot; döntsd el, melyik illik ruhakatalógushoz, és melyik ékszerreklámhoz.",
+      "Mit fontos ellenőrizni ékszer kifutón történő viselése előtt?",
+      [
+        "Csak az árát",
+        "A kapcsokat, a biztonságot és a feladatnak való megfelelést",
+        "Hogy minden darab azonos méretű-e"
+      ],
+      1
+    ],
+    [
+      "Táskák, övek, sálak és fejfedők",
+      "A kiegészítők gyakorlati vagy kompozíciós célokat szolgálnak. Az öv meghatározhatja a derékvonalat, a sál színt és textúrát adhat, a táska támogathatja az öltözék célját, a fejfedő pedig teljessé teheti a sziluettet. Bemutatón a kiegészítők elhelyezése tegye láthatóvá a reklámozott tárgyat a mozgás korlátozása nélkül. Ne szorítsd meg az övet vagy a sálat kellemetlenségig; ellenőrizd a rögzítéseket, és egyeztesd az elhelyezést a stylisttal.",
+      "Egy öltözékhez válassz két kiegészítőkészletet: üzleti találkozóra és divatszerkesztőségi fotózásra. Végezz próbajárást és készíts fényképet. Határozd meg, mely kiegészítők támogatják valóban a célt.",
+      "Hogyan értékeld egy kiegészítő megfelelőségét?",
+      [
+        "A logók száma alapján",
+        "Minden anyag egyezésének megkövetelésével",
+        "A funkció, biztonság és az öltözékhez illeszkedés alapján"
+      ],
+      2
+    ],
+    [
+      "Záró styling: paletta, textúrák és kiegészítők",
+      "Haladj sorrendben: olvasd el a feladatot, válaszd ki a fő ruhadarabot, határozd meg a palettát, ellenőrizd az anyagokat, adj hozzá megfelelő kiegészítőket, és készíts próbafelvételt. Vedd figyelembe az esemény körülményeit, kulturális hátterét, a megengedett tevékenységeket és a költségkeretet. Bemutató előtt ellenőrizd az öltözék teljességét és rögzítéseit; fotózás után add vissza mások tárgyait a megbeszélt állapotban. A döntéseidet szakmai szempontokkal indokold, ne a modell testének minősítésével.",
+      "A meglévő darabokból készíts két öltözéket: egy visszafogott katalógushoz és egy kifejező divatképhez. Mindegyikhez készíts palettát, jegyezd fel két anyag összetételét, válassz kiegészítőt, és magyarázd el funkcióját. Ellenőrizd az eredményt mozgásban és fényképen.",
+      "Mi tartozik az öltözék végső ellenőrzéséhez?",
+      [
+        "A feladatnak való megfelelés, a szín, textúra, biztonság és próbafelvétel",
+        "Csak a kiegészítők száma",
+        "Csak a márkák hírneve"
+      ],
+      0
+    ]
+  ],
+  "makeupLessons": [
+    [
+      "A bőr előkészítése sminkelés előtt",
+      "Kezdés előtt egyeztessetek a megjelenésről, a termékek összetevőiről, az ismert kozmetikai reakciókról és a modell korlátairól. Moss kezet, finoman tisztítsd meg a bőrt ismert termékkel, vigyél fel megfelelő hidratálót, és hagyd felszívódni. Szükség esetén használj primert: ez nem helyettesíti a bőrápolást, és nem minden megjelenéshez nélkülözhetetlen. Fotózás előtt közvetlenül ne kísérletezz új, agresszív bőrápolókkal. Megfelelő szakmai tanács nélkül ne vigyél fel dekoratív kozmetikumot sérült vagy irritált területre. Égő érzés esetén hagyd abba a termék használatát.",
+      "Saját arcodon vagy gyakorló arctérképen tervezd meg a nappali fotózás előkészítését. Ellenőrizd termékeid címkéit és felhasználhatósági idejét; határozd meg a szükséges és elhagyható lépéseket.",
+      "Hogyan készítsd elő a bőrt sminkelés előtt?",
+      [
+        "Gyengéd tisztítással, megfelelő hidratálással és tiszta kézzel",
+        "A bemutató előtti kötelező intenzív hámlasztással",
+        "Minden új termék egyidejű felvitelével"
+      ],
+      0
+    ],
+    [
+      "Eszközök, munkaterület és higiénia",
+      "Oszd fel a munkafelületet tiszta és használt eszközök számára kijelölt részre. A modellek között tisztítsd meg az ecseteket és újrahasználható eszközöket a gyártói utasítások és a szakmai higiéniai eljárások szerint. Szempillaspirálhoz és ajaktermékekhez használj egyszer használatos applikátorokat, és a használt applikátort ne mártsd vissza a közös tartályba. Krémes termékeket tiszta spatulával helyezz külön palettára. Ne ossz meg személyes szemkozmetikumokat, és ne használj megváltozott szagú vagy állagú terméket. A modell beleegyezésével dolgozz.",
+      "Készíts elő tiszta munkafelületet, jelölj ki helyet a használt eszközöknek, és rendezd funkció szerint az ecseteket. Gyakorló palettán mutasd be a krémes termék biztonságos adagolását anélkül, hogy használt eszközzel ismét érintenéd az eredeti tartályt.",
+      "Hogyan használható biztonságosabban közös szempillaspirál több modellen?",
+      [
+        "Egy kefével mindenkin",
+        "Új, egyszer használatos applikátorral, visszamártás nélkül",
+        "A használt applikátor letörlésével és visszahelyezésével"
+      ],
+      1
+    ],
+    [
+      "Alapozó és árnyalatválasztás",
+      "Az alapozó vizuálisan egységesíti a bőrszínt, de nem szükséges teljesen elfednie a természetes textúrát. Az árnyalatot az arc, a nyak és a látható bőrfelületek figyelembevételével válaszd, az átmenetet semleges megvilágításban ellenőrizve. A bőrszín alaptónusa és világossága külön tulajdonság. Kis mennyiséget vigyél fel vékony rétegekben az arc közepétől kifelé, eldolgozva a széleket. A fedés a feladattól és a modell preferenciáitól függ. Kerüld a látható vonalat az állkapocs mentén.",
+      "Saját bőrödön, ha a terméket már jól tolerálod, vagy gyakorló arctérképen hasonlíts össze két hasonló árnyalatot. Vigyél fel vékony mintákat, és azonos megvilágításban értékeld őket. Gyakorold a szélek eldolgozását a sablonon.",
+      "Hol érdemes ellenőrizni az alapozó átmenetét?",
+      [
+        "Csak az üveg kupakján",
+        "Csak a kézfejen",
+        "Az arc és a nyak találkozásánál, megfelelő fényben"
+      ],
+      2
+    ],
+    [
+      "Korrektor, színkorrekció és fixálás",
+      "Helyileg használj korrektort, ha a feladat további fedést igényel. Színkorrektort takarékosan, csak a szükséges helyeken alkalmazz, az árnyalatot a bőrtónus mélységéhez és a konkrét színeltéréshez igazítva. Ne fedd be szükségtelenül az egész arcot vastag réteggel. Vékony púderréteget vigyél fel oda, ahol csökkenteni kell a fénylést vagy rögzíteni a krémes termékeket. Fotózásnál próbafelvétellel ellenőrizd a hatást: a túl sok termék kiemelheti a textúrát és a redőket.",
+      "Vigyél fel kis mennyiségű korrektort a gyakorló sablon korlátozott területére, dolgozd el a széleket, és hasonlíts össze vékony és vastag púderréteget. Írd le a különbségeket közvetlen és oldalirányú fényben.",
+      "Hogyan használd a korrektort?",
+      [
+        "Helyileg, a szükséges mennyiségben, eldolgozott szélekkel",
+        "Kötelező vastag rétegben az egész arcon",
+        "Kizárólag az összes bőrápoló helyettesítésére"
+      ],
+      0
+    ],
+    [
+      "Pirosító, kontúrozás és highlighter",
+      "A kontúrozás a világosság különbségeivel vizuális mélységet teremt, a highlighter visszavert fénnyel emel ki területeket, a pirosító pedig színhangsúlyt ad. Az elhelyezés az arcformától, megvilágítástól, kreatív koncepciótól és személyes preferenciáktól függ. Nincs mindenkire érvényes egyetlen helyes elrendezés. Egyszerre kevés terméket vegyél fel, dolgozd el a széleket, és ellenőrizd az arcot szemből és oldalról. A csillogó termékek erősíthetik a fényvisszaverődést a kifutón vagy vaku mellett, ezért teszteld őket előre.",
+      "Papír arctérképen jelölj meg három területet: szemléltető árnyékot, színhangsúlyt és kiemelést. Készíts két változatot, finom nappali és kifejezőbb színpadi megjelenést. Magyarázd el az elhelyezés különbségeit.",
+      "Mi határozza meg a kontúrok elhelyezését?",
+      [
+        "Minden arcra kötelezően azonos elrendezés",
+        "A művészi cél, az arcvonások és a világítás",
+        "Csak a termék ára"
+      ],
+      1
+    ],
+    [
+      "Szemsmink és szemöldökformázás",
+      "Kezdj az egyeztetett formával és tiszta eszközökkel. Finom megjelenéshez használj semleges árnyalatot a szemhéjon és mélyebb árnyalatot a külső részen, az átmenetet egyenletesen eldolgozva. A szemöldököt a szőrszálak természetes növekedési iránya és a feladat szerint formázd. Csak szemkörnyékre szánt termékeket használj. Irritált szemre ne vigyél fel kozmetikumot, és ne használj más személyes termékeit. A műszempilla választható: a ragasztó és a felhelyezés során kövesd az utasításokat, kellemetlen reakció esetén állj le.",
+      "Szemrajzon készíts finom átmenetet két árnyalat között és a szőrnövekedés irányát követő szemöldökformát. Hasonlíts össze semleges és kontrasztosabb változatot; indokold, melyik illik jobban nappali portréhoz.",
+      "Milyen termékek használhatók a szem közelében?",
+      [
+        "Bármilyen testfesték",
+        "Bármilyen dekorációs csillámpor",
+        "Az erre a területre szánt termékek"
+      ],
+      2
+    ],
+    [
+      "Ajaksmink és a megjelenés egyensúlya",
+      "Először vizsgáld meg, hogyan illeszkedik az ajakszín a paletta többi részéhez. Szükség esetén vigyél fel ismert hidratáló ajakápolót, majd óvatosan itasd fel a felesleget. Ha a megjelenés kívánja, ajakceruzával határozd meg a körvonalat és segítsd a szín tartósságát. A rúzst vagy szájfényt tiszta eszközzel vidd fel, több modell esetén külön palettára adagolva. Élénk árnyalat lehet önálló hangsúly, de kifejező szem- és ajaksmink is kombinálható, ha a kreatív feladat ezt kívánja.",
+      "Ajaksablonon készíts három változatot: semleges, telített matt és mérsékelten fényes. Mindegyikhez párosíts szemléltető szemsminket, és határozz meg megfelelő fotózási helyzetet.",
+      "Hogyan válaszd ki az ajakszín intenzitását?",
+      [
+        "Az átfogó koncepció, paletta és a modell preferenciái alapján",
+        "Mindig a táska színe szerint",
+        "Mindig teljesen színtelen terméket választva"
+      ],
+      0
+    ],
+    [
+      "Nappali, üzleti és természetes férfismink",
+      "A nappali és üzleti smink gyakran kevés termékre, természetes textúrára és a nem kívánt fénylés szabályozására épül. Természetes férfias kameramegjelenéshez a modell beleegyezésével helyi tónuskorrekció, könnyű púder és rendezett szemöldök alkalmazható. Ezek a technikák bármely nemű ember számára megfelelőek; az intenzitást a feladat, nem a nem határozza meg. Arcszőrzetnél kerüld az alapozó látható felhalmozódását a szálakon, és ellenőrizd a nyakhoz vezető átmenetet. A smink nem feltétele az ápolt megjelenésnek.",
+      "Készíts két megjelenési sablont: nappali üzleti portrét és természetes férfi katalógusfotózást. Válaszd ki a minimálisan szükséges termékeket, a korrekciós területeket és a természetes eredmény szempontjait.",
+      "Mi a legfontosabb a természetes kamerasminknél?",
+      [
+        "A bőr kötelező teljes fedése",
+        "A feladatnak való megfelelés és a láthatatlan átmenetek",
+        "Mindenkinél a lehető legélénkebb hangsúlyok"
+      ],
+      1
+    ],
+    [
+      "Esti, kifutós és kamerához igazított smink",
+      "Az esti megjelenés erősebb kontrasztot vagy kifejező hangsúlyokat tartalmazhat. A kifutós sminket hangold össze a tervezővel, a nézési távolsággal, világítással és művészi koncepcióval. A közelképek gondos eldolgozást igényelnek; a színpadi fény változtathat a színek és kiemelések megjelenésén. Ne alkalmazz automatikusan erősebb sminket: először a tényleges körülmények között ellenőrizd próbafelvételen. Belépés előtt készíts elő egyéni javítótermékeket; ne vigyél fel szemkörnyéki terméket kapkodva vagy mozgás közben.",
+      "Papír arctérképen készíts három megjelenést: esti, kifutós és közelképes. Mindegyikhez határozd meg a fő hangsúlyt, a fedés mértékét és a megfelelő fényben végzett ellenőrzés tervét.",
+      "Hogyan határozd meg a kifutós smink intenzitását?",
+      [
+        "Mindig kétszerezd meg a kozmetikum mennyiségét",
+        "Kizárólag a nappali fényre támaszkodj",
+        "Vedd figyelembe a koncepciót, világítást és próbafelvételeket"
+      ],
+      2
+    ],
+    [
+      "A smink befejezése, eltávolítása és zárógyakorlat",
+      "Fotózás előtt ellenőrizd a megjelenést a megadott világításban, az alapozó széleit, a szempillavonal tisztaságát, az ajkak állapotát és a részletek láthatóságát. Kérdezd meg a modellt a kényelméről. Bemutató közben tiszta eszközzel csak a szükséges területeken javíts. Munka után megfelelő termékkel, az utasítások szerint távolítsd el a kozmetikumot, érzékeny területek dörzsölése nélkül; tisztítsd meg az eszközöket, dobd ki az egyszer használatos kellékeket, és hagyd tisztán a munkaterületet. Erős vagy tartós reakciónál hagyd abba a termék használatát, és szükség esetén kérj orvosi segítséget. A technikát, higiéniát és a megjelenési célhoz való illeszkedést értékeld, ne az ember külsejét.",
+      "Készíts teljes sminktervet katalógushoz vagy kifutóhoz: feladat, tiszta eszközök, öt egymást követő szakasz, fényellenőrzés, javítás, eltávolítás és takarítás. Végezd el arctérképen vagy saját magadon ismert termékekkel. Határozz meg két fejlesztést.",
+      "Mi része a munka szakmai befejezésének?",
+      [
+        "A megjelenés és a modell kényelmének ellenőrzése, biztonságos eltávolítás és higiénia",
+        "Csak az eredmény lefényképezése",
+        "A használt eszközök meghagyása a következő modellnek"
+      ],
+      0
+    ]
+  ],
+  "groomingLessons": [
+    [
+      "Mindennapi higiénia és szakmai felkészülés",
+      "A személyes higiénia támogatja a modell és a csapat kényelmét a szoros együttműködés során. Zuhanyozz rendszeresen, cserélj alsóneműt és ruhát szennyeződés vagy intenzív aktivitás után, és moss kezet arcápolás előtt és mosdóhasználat után. Dezodort tolerálhatóság és a helyszín követelményei szerint válassz; az erős illatok zavarhatják az illatokra érzékeny kollégákat. Ne fedd el a szennyeződést parfümmel. Fertőző betegség tüneteinél értesítsd a szervezőt és egyezzetek meg új időpontban a csapatot érintő kockázat eltitkolása helyett.",
+      "Készíts személyes fotózási ellenőrzőlistát: tiszta ruha, tartalék alsónemű, ápolószerek, papír zsebkendő és tiszta fésű. Döntsd el, mi szükséges otthon, és mi közvetlenül indulás előtt.",
+      "Mi a legfontosabb a csapatmunkára való felkészüléskor?",
+      [
+        "Tisztaság, kényelem és mások tisztelete",
+        "A lehető legerősebb parfüm",
+        "Személyes ápolóeszközök megosztása"
+      ],
+      0
+    ],
+    [
+      "Alapvető arcápolás",
+      "Az alapvető bőrápolás gyengéd tisztítást, szükség szerinti hidratálást és UV-sugárzásnak való kitettségnél fényvédelmet foglal magában. A termékeket tolerálhatóság alapján válaszd, ne csak reklámállítások szerint. Ne dörzsöld a bőrödet kipirosodásig, és fontos fotózás előtt közvetlenül ne vezess be több új aktív hatóanyagú terméket. Tartós irritáció, kiütés vagy fájdalmas bőrelváltozás esetén fordulj bőrgyógyászhoz. A természetes textúra, pórusok és egyéni vonások nem szakmai hiányosságok.",
+      "Írd le a szokásos reggeli és esti rutinodat. Ellenőrizd termékeid felhasználhatósági idejét, és jegyezd fel a kellemetlenséget okozókat. Készíts egyszerű fotózási tervet ismeretlen eljárások bevezetése nélkül.",
+      "Mit tegyél, ha a kozmetikum tartós irritációt okoz?",
+      [
+        "Használd gyakrabban a terméket",
+        "Hagyd abba a gyanús termék használatát, szükség esetén fordulj orvoshoz",
+        "Takard el az irritációt vastag sminkkel és folytasd"
+      ],
+      1
+    ],
+    [
+      "Fényvédelem és szabadtéri munka",
+      "Szabadtéri fotózásnál vedd figyelembe az UV-sugárzást, meleget, hideget, szelet és a munka időtartamát. Használj árnyékot, megfelelő ruházatot, és a fedetlen bőrön legalább SPF 30-as, széles spektrumú fényvédőt az utasításai szerint. Hosszabb napozásnál általában körülbelül kétóránként, valamint erős izzadás vagy úszás után szükséges az újbóli felvitel a címke utasításai szerint. Egyeztesd a szüneteket és a védelmi lehetőségeket a stylisttal. Ne törekedj leégésre vagy barnulásra a megjelenés kedvéért.",
+      "Tervezz háromórás szabadtéri fotózást: árnyék, ivóvíz, szünetekhez való ruházat és fényvédő újrakenése. Dolgozz ki alternatívát szélsőséges időjárásra.",
+      "Hogyan szervezd meg a védelmet hosszú napsütéses fotózásnál?",
+      [
+        "Egyszer kend fel a fényvédőt egész napra",
+        "Kerüld az árnyékot a barnulásért",
+        "Kombináld a fényvédőt, árnyékot, ruházatot és újbóli felvitelt"
+      ],
+      2
+    ],
+    [
+      "Haj- és fejbőrápolás",
+      "A hajmosás gyakorisága a fejbőr állapotától, hajtípustól, aktivitástól és a használt termékektől függ. A sampont főként a fejbőrre, a balzsamot az utasítások és a haj igényei szerint alkalmazd. Finoman bontsd ki a hajat, olyan területen kezdve, ahol a legkisebb a húzás, a haj textúráját figyelembe véve. Göndör hajhoz más technikák lehetnek előnyösek, mint egyeneshez. Megfelelő tisztítás nélkül ne ossz meg fésűt. Tartós viszketés, fájdalom vagy fejbőrsérülés esetén fordulj szakemberhez.",
+      "Készíts személyes hajápoló készletet. Termékutasítások alapján hasonlíts össze két hajtípus ápolási igényeit, és tervezd meg a természetes textúra megőrzését fotózáskor.",
+      "Mi határozza meg a hajmosás gyakoriságát?",
+      [
+        "A fejbőr és a haj igényei, valamint az életmód",
+        "Egyetemes szabály minden modellnek",
+        "Csak a haj hossza"
+      ],
+      0
+    ],
+    [
+      "Hajformázás, hővédelem és együttműködés a stylisttal",
+      "Formázás előtt egyeztessetek a kívánt eredményről, hajállapotról és megengedett eljárásokról. Hajszárító, hajvasaló vagy hajsütő használatakor válassz a hajtípushoz illő mérsékelt hőmérsékletet, és kövesd az eszköz és hővédő termék utasításait. Ne érintsd a bőrt forró eszközzel, és hagyományos hajvasalót ne használj nedves hajon. Kerüld a túl szoros frizurákat és a tartós, fájdalmas húzást. Hajvágás, festés és más jelentős változtatás a modell előzetes önkéntes beleegyezését igényli.",
+      "Papíron dolgozz ki két frizuratervet: semleges casting- és kifejező kifutós megjelenést. Határozd meg a szükséges kellékeket, a forró eszközök biztonságos alternatíváit és az egyeztetést igénylő eljárásokat.",
+      "Mi szükséges a modell frizurájának jelentős megváltoztatása előtt?",
+      [
+        "Csak bármely alkalmazott szóbeli utasítása",
+        "A modell előzetes önkéntes beleegyezése",
+        "Semmi, ha a fotózás már megkezdődött"
+      ],
+      1
+    ],
+    [
+      "Kéz-, köröm- és lábápolás",
+      "A tiszta kéz és rendezett körmök különösen fontosak a reklámközelképeknél. A körömhosszt és formázást egyeztessétek a feladat szerint; természetes, lakkozatlan körmök is elfogadhatók. Ne vágd mélyen a körömágybőrt, és ne használj nem megfelelően tisztított eszközöket. Fájdalmas vagy gyanús körömelváltozásokat ne fedj el lakkal szakember felkeresése helyett. Kifutós munkához ellenőrizd a láb kidörzsölődését és a cipő kényelmét, készíts elő tiszta zoknit és tartalék cipőt.",
+      "Vizsgáld meg a kezedet, körmödet és cipődet. Készíts biztonságos ápolókészletet, és tervezz két körömmegjelenést eltérő reklámfeladatokhoz. Ne végezz sérülést okozó eljárásokat.",
+      "Mit tegyél, ha a cipő kidörzsöli a lábadat bemutató előtt?",
+      [
+        "Hagyd figyelmen kívül a fájdalmat az esemény végéig",
+        "Válassz még szűkebb cipőt",
+        "Értesítsd a felelőst, és cseréld ki vagy biztonságosan igazítsd meg a cipőt"
+      ],
+      2
+    ],
+    [
+      "Szájhigiénia és friss lehelet",
+      "Moss fogat rendszeresen naponta kétszer fluoridos fogkrémmel, és megfelelő módszerrel tisztítsd a fogközöket. Hosszú munkanapokra vigyél ivóvizet, és tartsd fenn a szokásos étkezési rutinodat. A leheletfrissítők nem helyettesítik a napi higiéniát vagy a fogászati problémák kezelését. Sürgős fotózás miatt ne használj agresszív házi fehérítőkeverékeket. Tartós rossz lehelet, vérzés vagy fájdalom esetén fordulj fogorvoshoz. A fogazat állapota nem ok senki megalázására.",
+      "Állíts össze kompakt személyes készletet hosszú munkanapra, és rögzítsd reggeli és esti higiéniai rutinodat. Gondold át, hol használhatod saját kellékeidet a munkaterület tisztaságának veszélyeztetése nélkül.",
+      "Mi a fenntartható szájhigiénia alapja?",
+      [
+        "Rendszeres fogmosás, fogköztisztítás és szükséges fogászati ellátás",
+        "Csak rágógumi",
+        "Napi agresszív fogfehérítés"
+      ],
+      0
+    ],
+    [
+      "Illatok, testápolás és a határok tisztelete",
+      "A testápoló termékeket tolerálhatóság és munkakörülmények szerint válaszd. Az illat legyen mérsékelt vagy hiányozzon, ha a helyszín illatmentes környezetet kíván. A testszőrzet eltávolítása személyes döntés; a megjelenés konkrét követelményeit előre, kényszer nélkül kell egyeztetni. Fotózás előtt közvetlenül ne vállalj ismeretlen, potenciálisan sérülést okozó eljárást. Az átöltözést és testápolók alkalmazását a magánszféra és a modell beleegyezésének tiszteletben tartásával szervezd. Minden nem kívánt érintés megállítható.",
+      "Vizsgálj két helyzetet: fotózás kis, illatmentes stúdióban és privát helyet igénylő ruhapróba. Dolgozz ki tiszteletteljes mondatokat a feltételek egyeztetéséhez és a nem kívánt eljárások visszautasításához.",
+      "Hogyan egyeztess személyes határokat érintő ápolási eljárást?",
+      [
+        "Alapértelmezetten feltételezd a beleegyezést",
+        "Előre beszéljétek meg a feltételeket, és szerezz önkéntes beleegyezést",
+        "Követeld a befejezést a kellemetlenségtől függetlenül"
+      ],
+      1
+    ],
+    [
+      "Alvás, regeneráció és táplálkozás a munkanapon",
+      "A megfelelő alvás, rendszeres hétköznapi étkezések, ivóvíz és szünetek fontosak a jó minőségű munkához. A hosszú, állva töltött nap pihenési lehetőséget, melegben pedig hűtést és vízhez való hozzáférést igényel. Casting miatt ne alkalmazz koplalást, kiszárítást, hashajtókat, vízhajtókat vagy szélsőséges testsúlyváltoztatási módszereket. Egyeztesd az étkezési és pihenési lehetőségeket a szervezővel; erős gyengeség, szédülés vagy egyéb aggasztó tünet esetén hagyd abba a munkát és kérj segítséget. Az egészséget nem szabad a megjelenésért feláldozni.",
+      "Készíts reális fotózási napirendet a szokásos étkezésekkel, vízzel, pihenőidőkkel és utazási útvonallal. Határozd meg, kit értesítesz rosszullét esetén. A gyakorlatban ne állíts fel fogyási célokat.",
+      "Hogyan készülj hosszú munkanapra?",
+      [
+        "Szándékosan korlátozd az ivást",
+        "Hagyj ki minden étkezést",
+        "Biztosíts megfelelő alvást, étkezést, vizet és szüneteket"
+      ],
+      2
+    ],
+    [
+      "A modell személyes készlete és végső felkészülése",
+      "Oszd három szakaszra a felkészülést: előző nap erősítsd meg a feladatot, időpontot, feltételeket és szükséges tárgyakat; reggel kövesd ismert ápolási rutinodat, ellenőrizd ruházatodat és személyes készletedet; a helyszínen egyeztess a frizuráról, sminkről, átöltözési helyről és szünetekről. A készlet tartalmazhat tiszta fésűt, személyes higiéniai termékeket, vizet, tartalék ruhát és cipőt, zsebkendőt és egyéni kellékeket. Ne használj gyógyszert vagy mások termékeit szükség és megfelelő utasítás nélkül. Munka után távolítsd el a sminket, tisztítsd meg a kellékeket, töltsd fel készletedet és pihenj.",
+      "Készíts ellenőrzőlistát katalógusfotózáshoz és szabadtéri divatbemutatóhoz. Oszd otthoni előkészületekre, a táska tartalmára, helyszíni tevékenységekre és munka utáni ápolásra. Ellenőrizd, hogy szerepel-e a magánszféra, biztonság, higiénia és regeneráció.",
+      "Hogyan értékelhető a modell általános felkészültsége?",
+      [
+        "A megbeszélt feladat teljesítése, higiénia, kényelem és biztonság alapján",
+        "Csak a megjelenés és testsúly alapján",
+        "A birtokolt drága kozmetikumok száma alapján"
+      ],
+      0
+    ]
+  ],
+  "productionLessons": [
+    [
+      "A fotózások típusai és a modell szerepe",
+      "A katalógusfotózás a ruhadarabokat és illeszkedésüket mutatja be, a reklám a márka ígéretét közvetíti, a divatszerkesztőségi fotózás vizuális történetet mesél, a beauty fotózás pedig az arcra, sminkre vagy termékre összpontosít. A videó ismételhető mozgásokat és időzítést is igényel. Ezek a célok átfedhetik egymást. Kezdés előtt tisztázd, mit reklámoznak, hol használják az anyagot, és milyen felvételeket várnak. Ne feltételezd, hogy egyetlen látványos póz minden formátumhoz megfelel.",
+      "Válassz egy ruhadarabot a ruhatáradból. Írj le három különböző képet katalógushoz, reklámkampányhoz és divatszerkesztőségi történethez. Mindegyiknél határozd meg a célt, a modell helyzetét és a ruha láthatóságát.",
+      "Mi a fő támpont a póz kiválasztásakor?",
+      [
+        "A fotózás célja és az egyeztetett feladat",
+        "A modell követőinek száma",
+        "Ugyanaz a póz minden projekthez"
+      ],
+      0
+    ],
+    [
+      "Brief, moodboard és projekt-előkészítés",
+      "A brief a projekt célját, közönségét, formátumát, követelményeit és korlátait írja le. A moodboard színpalettára, világításra, hangulatra és kompozícióra vonatkozó referenciákkal közvetíti a vizuális irányt. A referenciák nem jelentenek automatikus beleegyezést bármely pózba, öltözékbe vagy fizikai érintkezésbe. Erősítsd meg a helyszínt, érkezési időt, felelős kapcsolattartót, ruhatárat, ruhapróba feltételeit, képfelhasználást és munkahatárokat. Engedély nélkül ne tegyél közzé bizalmas projektanyagokat.",
+      "Írj briefet egy képzeletbeli kabátreklámhoz: célközönség, három szükséges felvétel, stílus, helyszín, időzítés, korlátozások és kérdések az ügyfélhez. Készíts rövid írásos moodboardot a palettáról és világításról.",
+      "Mit tegyél, ha egy követelmény kétértelmű?",
+      [
+        "Folytatás előtt tisztázd a felelős személlyel",
+        "Önállóan ígérj meg bármilyen eredményt",
+        "Tekintsd a referenciát bármely tevékenység engedélyének"
+      ],
+      0
+    ],
+    [
+      "A produkciós csapat és a szerepek megosztása",
+      "A fotós felel a vizuális döntésekért és a képrögzítésért, a rendező a videó megvalósítását irányítja, a stylist a ruhákról és kiegészítőkről gondoskodik, a smink- és hajszakemberek pedig elkészítik az egyeztetett megjelenést. A producer vagy koordinátor szervezi a folyamatot, az asszisztensek segítenek a felszereléssel. Kis projektekben egy személy több szerepet is betölthet. A modell tudja, ki ad kreatív instrukciókat és ki felel a biztonságért. Ellentmondó utasításoknál nyugodtan kérj összehangolt döntést, ahelyett hogy magad avatkoznál be a technikai felszerelésbe.",
+      "Rajzolj csapatábrát egy öt fős reklámfotózáshoz. Határozd meg, kihez fordulj ruhaprobléma, forgatókönyv-változás, veszélyes kellék és időbeosztási kérdés esetén.",
+      "Kihez fordulj ellentmondó utasításoknál?",
+      [
+        "Egy véletlenszerű nézőhöz",
+        "A megvalósításért felelős személyhez vagy koordinátorhoz a megoldás egyeztetésére",
+        "Senkihez; kövesd egyszerre az összes utasítást"
+      ],
+      1
+    ],
+    [
+      "Időzítés, call sheet és helyszíni fegyelem",
+      "A call sheet olyan munkadokumentum, amely az ütemtervet, címet, elérhetőségeket, résztvevők érkezési időpontjait és szervezési információkat tartalmazza; tartalma a projekttől függ. A modell érkezési ideje megelőzheti a fotózás kezdetét az előkészületek miatt. Számolj utazási tartalékidővel, a késést mielőbb jelezd, és tudd meg, hol öltözhetsz át és tárolhatod a tárgyaidat. Személyes elérhetőségeket tartalmazó dokumentumot ne ossz meg engedély nélkül. Az időbeosztás betartása nem követeli meg az egyeztetett szünetek, víz vagy biztonságos feltételek feladását.",
+      "Készíts gyakorló call sheetet valódi személyes adatok nélkül: érkezés, ruhapróba, smink, három fotózási blokk, ebéd, szünetek és befejezés. Az utazást figyelembe véve számítsd ki az indulási időt.",
+      "Mit jelent a call time a call sheetben?",
+      [
+        "Mindig a fotózás befejezési idejét",
+        "A modell fényképközzétételének időpontját",
+        "A résztvevő projektben meghatározott érkezési vagy készenléti idejét"
+      ],
+      2
+    ],
+    [
+      "Katalógusfotózás és ruhabemutatás",
+      "A katalógusfotózás pontos ruhabemutatást, egységes kompozíciót és jól látható részleteket igényel. Egyeztessétek a szabványos helyzeteket: elölnézet, hátulnézet, oldalnézet és háromnegyedes nézet, ha az ügyfél kéri. A feladatban szereplő indok nélkül ne takard el kezeddel a zsebeket, rögzítéseket vagy mintákat. Öltözékcsere után várd meg a stylist ellenőrzését. Maradj ugyanazon a jelölésen, hogy a sorozatok összehasonlíthatók legyenek. Ha a ruha rosszul illeszkedik vagy korlátozza a mozgást, szólj a stylistnak, ne próbáld mindenáron elrejteni a problémát.",
+      "Készíts négy felvételt egy kabátról vagy ingről egységes távolsággal és világítással. Ellenőrizd az ujjak, gallér, rögzítések és sziluett láthatóságát; ismételd meg a képet, ha a kéz eltakar egy részletet.",
+      "Mi különösen fontos a katalógussorozatnál?",
+      [
+        "A ruha egyértelmű bemutatása és ismételhető felvételek",
+        "Minden képen a lehető legbonyolultabb póz",
+        "Minden rögzítés elrejtése"
+      ],
+      0
+    ],
+    [
+      "Reklám- és divatszerkesztőségi fotózás: történet és érzelem",
+      "A reklámmegjelenés általában a márka üzenetét közvetíti, a divatszerkesztőségi megjelenés pedig kísérleti és atmoszférikus lehet. Először határozd meg a kép által közvetítendő érzelmet, cselekvést vagy helyzetet. Apró változtatásokat végezz a tekintetben, gesztusokban és testhelyzetben; ne másold szó szerint a referenciát, ha ütközik a feladattal vagy határaiddal. Termékkel végzett munkánál tisztázd a helyzetét és irányát, különösen, ha a logónak vagy csomagolásnak látszania kell. Ne tulajdoníts a terméknek olyan jellemzőket, amelyek nem szerepelnek a jóváhagyott forgatókönyvben.",
+      "Fotózz le két változatot egy képzeletbeli táskareklámhoz: nyugodt üzleti és dinamikus városi megjelenést. Változtasd a gesztust, tekintetet és a táska helyzetét, miközben a táska látható marad. Magyarázd el mindkét változat üzenetét.",
+      "Hogyan választunk érzelmi megjelenést reklámhoz?",
+      [
+        "A jóváhagyott márkaüzenet és a felvétel célja szerint",
+        "Mindig a legnépszerűbb internetes póz alapján",
+        "Csak a stúdió falának színe szerint"
+      ],
+      0
+    ],
+    [
+      "Videóforgatás, jelölések és folytonosság",
+      "Videónál figyelni kell a mozgás kezdetére és végére, a kamerához viszonyított helyzetre, tempóra és a felvételek közötti ismételhetőségre. A padlójelölés segít visszatérni a kijelölt helyre, a folytonosság pedig észrevehető ugrások nélküli vágást tesz lehetővé, például ha ugyanazzal a kézzel emeled fel a táskát és ugyanabba az irányba fordulsz. Figyeld az indító és leállító jelzéseket. Tisztázd, a kamerába kell-e nézned. Ne keresztezd a mozgó felszerelés útját, és ne helyezd át a kábeleket.",
+      "Rögzíts három rövid felvételt: közelíts egy jelöléshez, emelj fel egy tárgyat ugyanazzal a kézzel, fordulj meg és állj meg. Hasonlítsd össze a tempót és a mozgássorrendet. Ismételd meg a felvételt, ha a cselekvések jelentősen eltérnek.",
+      "Miért szükséges a folytonosság?",
+      [
+        "Hogy a modell soha ne mozogjon",
+        "Hogy különböző felvételek anyaga egységesen összevágható legyen",
+        "Hogy a kamera csak egyszer rögzítsen"
+      ],
+      1
+    ],
+    [
+      "Munka partnerekkel, csoportkompozíció és beleegyezés",
+      "Csoportos fotózásnál egyeztessétek a távolságokat, tekintetirányokat, cselekvéssorrendet és minden résztvevő helyzetét. Rendezői követelmény nélkül ne takard el a partneredet vagy a reklámozott terméket. Az érintést, fizikai támaszt, közeli pózokat és ruhaigazítást előre beszéljétek meg minden résztvevővel; a beleegyezés visszavonható. Ha valaki elutasítja, ajánlj érintkezés nélküli alternatívát. Ne improvizálj emeléseket, kaszkadőrmutatványokat vagy potenciálisan veszélyes cselekvéseket.",
+      "Beleegyező partnerrel vagy ábrán tervezz három biztonságos csoportkompozíciót: két ember egymás mellett, három alak átlósan és tárggyal való interakció fizikai érintkezés nélkül. Írd le a távolságokat és tekintetirányokat.",
+      "Mit tegyél, ha a partnered nem egyezik bele az érintésbe?",
+      [
+        "Győzködd a felvétel megkezdése után",
+        "Tekintsd a rendező jóváhagyását a partner beleegyezésének",
+        "Tartsd tiszteletben az elutasítást, és egyeztess alternatív elrendezést"
+      ],
+      2
+    ],
+    [
+      "Helyszíni fotózás, felszerelés és váratlan helyzetek",
+      "Külső helyszíni fotózás előtt tisztázd a várható körülményeket, közlekedést, mosdók, víz és menedék elérhetőségét, valamint a biztonságért felelős személyt. Megfelelő kockázatkezelés nélkül ne állj forgalmi sávban, instabil díszleten, tetőn vagy csúszós felületen a felvétel kedvéért; a veszélyes beállítás képzett szakembereket és engedélyt igényel, és a modell visszautasíthatja. Kerüld a védetlen kábeleket és forró eszközöket. Ha romlik az időjárás vagy az állapotod, illetve veszély keletkezik, állítsd le a munkát és értesítsd a koordinátort. A helyszín biztosítson privát átöltözési lehetőséget.",
+      "Vizsgálj meg egy képzeletbeli, erős szélben zajló szabadtéri fotózást. Sorold fel a kockázatokat, biztonságos alternatívákat, pihenőhelyeket és a leállítás feltételeit. A veszélyes helyzetet ne idézd elő gyakorlatban.",
+      "Mit tegyél, ha veszélyt észlelsz a helyszínen?",
+      [
+        "Állj meg, értesítsd a felelőst és válassz biztonságos alternatívát",
+        "Folytasd az időbeosztás kedvéért",
+        "Helyezd át magad az ismeretlen felszerelést"
+      ],
+      0
+    ],
+    [
+      "Projektzárás, anyagválogatás és szakmai visszajelzés",
+      "Fotózás után erősítsd meg, hogy minden egyeztetett felvétel elkészült, add vissza a ruhákat és kellékeket a felelősnek, ellenőrizd tárgyaidat és a fizetési feltételeket. Egyeztessétek, mikor és milyen formában kaphatod meg az anyagokat, megengedett-e a portfólióhasználat, és kit kell feltüntetni közzétételkor. Engedély nélkül ne publikálj nyers vagy bizalmas anyagot. A visszajelzés a feladat teljesítéséről, a mozgások ismételhetőségéről, kommunikációról és biztonságról szóljon. Rögzítsd a visszajelzést és egy konkrét készséget a következő gyakorlásra.",
+      "Szervezz gyakorló minifotózást egy ruhadarabhoz: brief, ütemterv, négy fénykép és rövid videófelvétel. Utána tölts ki ellenőrzőlistát a tárgyak visszaadásáról, közzétételi jogokról és három szakmai önértékelési szempontról. Mások részvételekor előre kérj beleegyezést.",
+      "Mit tisztázz a portfólióképek közzététele előtt?",
+      [
+        "Csak a kedvelések számát",
+        "Az anyag megengedett felhasználását és egyeztetett közzétételi feltételeit",
+        "Csak a fájl nevét"
+      ],
+      1
+    ]
+  ],
+  "portfolioLessons": [
+    [
+      "Szakmai portfólió: cél és felépítés",
+      "A portfólió megmutatja, milyen feladatokat képes elvégezni a modell, nem pusztán vonzó fényképek gyűjteménye. Válassz aktuális portrét, egész alakos képet, többféle arckifejezést és pózt, ruhafotókat és a kívánt munkatípusok példáit. Kezdőknek elegendő egy kis, jó minőségű válogatás; a pontos darabszám az ügynökség és ügyfél követelményeitől függ. Távolítsd el az elavult, ismétlődő és túlzottan retusált képeket. Csak olyan anyagot használj, amelynek közzétételére engedélyed van.",
+      "Saját, engedélyezett képeid vagy jövőbeli felvételek listája alapján tervezz nyolcképes portfóliót. Írd le, melyik kép milyen készséget mutat. Jelölj meg két hiányzó formátumot, amely drága felszerelés nélkül elkészíthető.",
+      "Milyen szempontok vezessék a portfólióválogatást?",
+      [
+        "Aktualitás, minőség és bemutatott készség",
+        "Csak a fényképek száma",
+        "Csak a fotózás költsége"
+      ],
+      0
+    ],
+    [
+      "Digitals: természetes modellfotók",
+      "A digitals, a modellgyakorlatban polaroidnak is nevezett képek az aktuális megjelenést mutatják erős szerkesztés vagy bonyolult beállítás nélkül. Gyakran szemből készült portrét, profilt, háromnegyedes és egész alakos nézetet kérnek semleges háttér előtt. Egyenletes fényben, az egyeztetett követelményeknek megfelelő kényelmes ruhában fotózz, az arcvonásokat vagy arányokat módosító szűrők nélkül. Egyeztesd a pontos formátumokat a címzettel. Ne küldj intim képeket vagy határaidat sértő anyagokat; kiskorúaknál külön védelem és törvényes képviselő bevonása szükséges.",
+      "Készíts biztonságos négyképes digitalssorozatot hétköznapi, nem átlátszó ruhában, egyszínű fal előtt. Használj stabil kameratartót és egységes világítást. Ellenőrizd az élességet, aktualitást és a megjelenést módosító szűrők hiányát.",
+      "Mi a digitals fő célja?",
+      [
+        "Erősen módosított, retusált kép készítése",
+        "Az aktuális megjelenés és alapvető nézetek bemutatása",
+        "A ruhák árának bemutatása"
+      ],
+      1
+    ],
+    [
+      "Comp card és rövid szakmai profil",
+      "A comp card kompakt modellbemutató kártya, általában névvel, néhány képpel és a munkához szükséges információkkal. Területtől függően szerepelhet rajta a testmagasság, ruhaméretek, cipőméret, munkavégzés városa és szakmai elérhetőség. Aktuális adatokat adj meg szándékos torzítás nélkül. Ne tedd közzé lakcímedet, okmányszámodat vagy szükségtelen személyes információkat. Nyilvános kártyán szakmai vagy ellenőrzött képviselői elérhetőséget használj. A formátumkövetelmények eltérnek.",
+      "Vázolj fel papíron egy kártyát: név vagy szakmai név, négy kép helye, kitalált méretek és szakmai elérhetőség. A gyakorlathoz kitalált elérhetőséget használj. Döntsd el, mire van szüksége az ügyfélnek, és mi maradjon privát.",
+      "Mi ne szerepeljen nyilvános comp cardon?",
+      [
+        "Szakmai név",
+        "Engedélyezett szakmai elérhetőség",
+        "Lakcím és személyazonosító okmány száma"
+      ],
+      2
+    ],
+    [
+      "Modellbemutatkozás és self-tape",
+      "A self-tape a castingutasítások alapján önállóan készített videó. Először olvasd el a követelményeket: időtartam, képkivágás, nézetek, szöveg és beküldési mód. Készíts elő csendes helyet, stabil kamerát, megfelelő fényt és semleges hátteret. Mutatkozz be világosan, túlzott effektek és kéretlen információ nélkül. Ha járást vagy cselekvést kérnek, tedd szabaddá a teret, és rögzíts több biztonságos felvételt. Ellenőrizd a hangot, képkivágást és fájlnevet.",
+      "Rögzíts 30–45 másodperces gyakorlóvideót: bemutatkozás, készségek rövid leírása és nyugodt egész alakos fordulat, ha a képkivágás lehetővé teszi. Ellenőrizd a beszéd érthetőségét és a kamera stabilitását. Ne tedd közzé szükségtelenül.",
+      "Mit ellenőrizz self-tape beküldése előtt?",
+      [
+        "Az utasítások betartását, valamint a hang- és képminőséget",
+        "A vizuális effektek számát",
+        "Bizalmas dokumentumok jelenlétét a képen"
+      ],
+      0
+    ],
+    [
+      "Modellügynökségek keresése és ellenőrzése",
+      "Határozd meg az ügynökség specializációját: kifutó, kereskedelmi reklám, katalógus, színészet vagy egyéb projektek. Nézd át hivatalos weboldalát, valódi elérhetőségeit, cégadatait, képviselt modelljeit és lezárt projektjeit. Az üzeneteket hivatalos csatornákon ellenőrizd, különösen a közösségi médiában kapott meghívásokat. Ne támaszkodj kizárólag a követőszámra, hírnév ígéretére vagy mások munkájáról készült képekre. Az együttműködési feltételek és jutalékok legyenek világosak aláírás előtt; a követelmények és szabályok országonként eltérnek.",
+      "Készíts ellenőrző táblázatot három képzeletbeli ügynökségről: specializáció, hivatalos elérhetőség, ellenőrizhető projektek, szerződési feltételek, fizetési átláthatóság és castingbiztonság. Jelöld a független megerősítést igénylő adatokat.",
+      "Hogyan ellenőrizhető legjobban egy ügynökségi meghívás?",
+      [
+        "Bízz meg minden vonzó logóval rendelkező fiókban",
+        "Ellenőrizd a személyazonosságot és feltételeket független hivatalos elérhetőségeken",
+        "Azonnal küldj okmányokat egy ismeretlen személynek"
+      ],
+      1
+    ],
+    [
+      "Castingjelentkezés és szakmai levelezés",
+      "Jelentkezés előtt ellenőrizd a projektleírást, dátumot, helyszínt, szükséges készségeket, fizetési feltételeket és tervezett képfelhasználást. Hivatalos csatornán csak a kért anyagokat küldd el, mellékeld aktuális portfóliódat, és röviden mutatkozz be. Ne állíts olyan tapasztalatot, amellyel nem rendelkezel. Ha a feltételek nem világosak, tegyél fel konkrét kérdéseket. Ismeretlen címzettnek ne adj útlevéladatokat, banki kódokat vagy egyéb érzékeny információkat; a szerződéshez valóban szükséges adatokat ellenőrzött, biztonságos csatornán add meg.",
+      "Írj gyakorló jelentkezést ruhakatalógus-castingra: tárgy, bemutatkozás, elérhetőség időben, engedélyezett portfóliólink és két feltételekre vonatkozó kérdés. Ellenőrizd a tömörséget és a szükségtelen személyes adatok hiányát.",
+      "Mitől szakmai a jelentkezés?",
+      [
+        "Nem ellenőrzött eredmények hosszú listájától",
+        "Minden személyes okmány azonnali elküldésétől",
+        "A követelmények teljesítésétől, aktuális anyagoktól és világos kommunikációtól"
+      ],
+      2
+    ],
+    [
+      "Felkészülés személyes és távoli castingra",
+      "Erősítsd meg az időpontot, címet vagy találkozólinket, a felelős nevét és a ruházati követelményeket. Személyes castingra válassz kényelmes öltözéket, amely szükség esetén lehetővé teszi az illeszkedés és mozgás értékelését; csak az egyeztetett tárgyakat vidd. Távoli castingnál ellenőrizd az internetet, hangot, fényt és tartalék kapcsolattartási módot. Tervezz biztonságos útvonalat, és tájékoztass megbízható személyt az ismeretlen helyszínről. Kiskorúak a vonatkozó szabályok szerint, törvényes képviselő kíséretében vesznek részt. Veszélyes feladat elutasítása elfogadható.",
+      "Készíts két ellenőrzőlistát: személyes castinghoz és videótalálkozóhoz. Szerepeljen a szervező ellenőrzése, utazás vagy technikai előkészítés, ruházat, okmányok csak igazolt szükség esetén, elérhetőségek és a késéskor követendő eljárás.",
+      "Mit kell megerősíteni személyes casting előtt?",
+      [
+        "A szervezőt, helyszínt, időpontot és részvételi feltételeket",
+        "Csak a falak színét",
+        "Csak a jelentkezők számát"
+      ],
+      0
+    ],
+    [
+      "Önbemutatás és castingfeladat teljesítése",
+      "Üdvözöld a csapatot, mutatkozz be, és figyelmesen hallgasd meg a feladatot. A készségekre, rendelkezésre állásra és tapasztalatra vonatkozó kérdésekre konkrétan válaszolj; nem világos utasításnál kérj pontosítást. Mutass be járást, pózokat vagy rövid cselekvést az egyeztetett formátumban, veszélyes mutatványok és biztonságot érintő korlátok elrejtése nélkül. Nyugodtan fogadd a korrekciókat. A casting adott projektre való alkalmasságot értékel, így az elutasítás nem a megjelenésed vagy szakmai lehetőségeid általános megítélése.",
+      "Végezz ötperces gyakorló castingot megbízható partnerrel vagy kamera előtt: bemutatkozás, két póz, járás és válasz a rendelkezésre állásról. Kérj vagy rögzíts visszajelzést a beszéd érthetőségéről, feladatteljesítésről és nyugodt fellépésről.",
+      "Mit tegyél, ha a castingutasítás nem világos?",
+      [
+        "Tegyél úgy, mintha minden világos lenne",
+        "Udvariasan kérj pontosítást, majd végezd el az egyeztetett feladatot",
+        "Fogadj el bármilyen cselekvést, hogy kiválasszanak"
+      ],
+      1
+    ],
+    [
+      "Kockázatos ajánlatok, fizetések és személyes biztonság",
+      "Légy óvatos az azonnali fizetésért cserébe garantált hírnévvel vagy munkával, olvasatlan szerződés aláírására irányuló nyomással, a szeretteid előtti titkolózás követelésével, intim anyagok kérésével és ellenőrizetlen privát helyszínre szóló meghívásokkal. Egyes szolgáltatások, például fotózás vagy képzés lehetnek fizetősek, de költségük, választható jellegük, szolgáltatójuk és feltételeik legyenek átláthatók; a díj önmagában sem jogszerűséget, sem csalást nem bizonyít. Ellenőrizd a szerződéseket és független elérhetőségeket, ne fizess nyomás alatt, és ne ossz meg ellenőrző kódokat. Fenyegetés esetén távozz és kérj segítséget. Kiskorúaknál különösen szigorú védelem szükséges.",
+      "Vizsgálj három képzeletbeli üzenetet: sürgős átutalás után ígért szerződés, ellenőrizhető nyilvános címre szóló meghívás és titkos találkozó kérése. Azonosítsd a figyelmeztető jeleket, és írj biztonságos választ, amely ellenőrizhető részleteket kér vagy elutasítja az ajánlatot.",
+      "Mit tegyél, ha garantált munkáért azonnali átutalást kérnek?",
+      [
+        "Utald át a pénzt, hogy ne maradj le",
+        "Küldd el a banki alkalmazás jelszavát",
+        "Ne fizess nyomás alatt; ellenőrizd a szervezetet és a feltételeket"
+      ],
+      2
+    ],
+    [
+      "Fejlődési stratégia, castingeredmények és portfóliófrissítés",
+      "Vezess munkanaplót: jelentkezés dátuma, projekt, követelmények, válasz, egyeztetett feltételek és következő lépés. Biztonságosan tárold az információkat, és töröld az érzékeny anyagok szükségtelen másolatait. Elutasítás után megfelelő helyzetben udvariasan kérhetsz konkrét visszajelzést, de ne követelj magyarázatot vagy ismételt választ. Jelentős változás után frissítsd a digitals képeket és munkaadatokat; új képet akkor adj hozzá, ha bővíti a bemutatott készségeket. Rendszeres gyakorlással, változatos feladatokkal és biztonságos körülményekkel tervezz fejlődést, ne szélsőséges testi változásokkal.",
+      "Készíts négyhetes fejlődési tervet: képek frissítése, self-tape gyakorlása, comp card elkészítése és néhány célzott jelentkezés ellenőrzött címzettekhez. Határozz meg mérhető minőségi szempontokat, amelyek nem kapcsolódnak testsúlyhoz vagy garantált munkához.",
+      "Hogyan értékeld a kezdő modell fejlődését?",
+      [
+        "A készségek minősége, aktuális anyagok és reális terv teljesítése alapján",
+        "Minden szerződés megszerzése alapján",
+        "A testméretek napi változása alapján"
+      ],
+      0
+    ]
+  ],
+  "etiquetteLessons": [
+    [
+      "Szakmai etikett és a modell szerepe",
+      "A szakmai etikett kiszámítható, tiszteletteljes és felelősségteljes viselkedést jelent, amely segíti a csapatot a megbeszélt munka elvégzésében. A modell nemcsak önmagát, hanem a szerződés keretein belül az ügyfél kreatív koncepcióját is képviseli. Üdvözöld a kollégákat, tisztázd, ki a felelős, tartsd be a helyszín egyeztetett szabályait, és tiszteld mindenki munkáját, beosztásától függetlenül. Az udvariasság nem jelent feltétlen engedelmességet: a modell visszautasíthatja a veszélyes, megalázó vagy nem egyeztetett feladatokat. Jobb elismerni a hibát és konkrét megoldást javasolni, mint eltitkolni.",
+      "Írj öt szabályt az első munkanap szakmai viselkedésére. Szerepjátékban gyakorold a koordinátorral való találkozást, a feladat pontosítását és saját hibád nyugodt jelzését.",
+      "Mi a szakmai etikett alapja?",
+      [
+        "Felelősség, tisztelet és az egyeztetett feltételek betartása",
+        "Feltétlen engedelmesség minden követelésnek",
+        "Felsőbbrendűség mutatása a kollégákkal szemben"
+      ],
+      0
+    ],
+    [
+      "Kommunikáció, üdvözlés és bemutatkozás",
+      "Beszélj érthetően, a helyzethez illő hangnemben, és használd a másik személy által kedvelt megszólítást. Találkozáskor mutatkozz be, szükség esetén ismertesd a szerepedet. Ne szakíts félbe másokat, és ne gúnyold a kiejtésüket vagy hibáikat. Kerüld a túlzott bizalmaskodást és a kéretlen megjegyzéseket a külsőről. A kézfogás, az arcpuszi és más fizikai üdvözlések kultúrától és személyes beleegyezéstől függenek; ismeretlen preferenciák esetén a semleges szóbeli köszönés megfelelő. Ismeretlen nyelven történő kommunikációnál kérj ismétlést vagy fordítást.",
+      "Rögzíts három bemutatkozást: ügyfélnek, új produkciós csapatnak és nemzetközi rendezvényen. Ellenőrizd az érthetőséget, hosszúságot és tiszteletteljes hangnemet.",
+      "Hogyan üdvözölj valakit, akinek nem ismered a preferenciáit?",
+      [
+        "Azonnal öleld meg",
+        "Kezdj semleges, udvarias köszönéssel",
+        "Követeld a saját szokásaid követését"
+      ],
+      1
+    ],
+    [
+      "Üzleti levelezés és megállapodások megerősítése",
+      "Írj világos tárgyú üzeneteket rövid háttérrel és konkrét kéréssel. Erősítsd meg a dátumot, távoli munkánál az időzónát, a címet, a koordinátor elérhetőségét, az egyeztetett feladatokat és rendelkezésre állást. A jelentős változtatásokat írásban dokumentáld az egyeztetett csatornán. Ne küldj percenként ismétlődő üzeneteket; sürgős ügyekben használd a kijelölt kapcsolattartási módot. Ne adj ki kollégáid személyes elérhetőségeit vagy bizalmas projektinformációkat. Ha nem fogadhatsz el egy meghívást, udvariasan utasítsd vissza kitalált kifogások nélkül.",
+      "Írj három rövid üzenetet: részvétel megerősítése, nem egyértelmű követelmény tisztázása és késés jelzése. Add meg a szükséges részleteket magánjellegű információk felfedése nélkül.",
+      "Hogyan dokumentáld a feltételek jelentős változásait?",
+      [
+        "Csak a kollégák pletykáin keresztül",
+        "Egyáltalán ne dokumentáld",
+        "Írásban, az egyeztetett munkacsatornán"
+      ],
+      2
+    ],
+    [
+      "Pontosság és munkaidő-szervezés",
+      "A pontosság azt jelenti, hogy az egyeztetett időben készen állsz, nem csupán megérkezel az épületbe. Erősítsd meg, mikor kell jelen lenned, és mennyi idő jut ruhapróbára vagy előkészületekre. Számolj utazási tartalékidővel, és korán jelezd a késést. Ne vállalj két összeegyeztethetetlen projektet; vedd figyelembe az utazást, átöltözést és pihenést. Ha változik az ütemterv, tisztázd az új feltételeket, időtartamot és szüneteket. A csapat időbeosztásának tisztelete nem szünteti meg a biztonságos pihenés és étkezés szükségességét.",
+      "Készíts ütemtervet két képzeletbeli, egy napra eső projekthez, utazási és előkészületi idővel. Azonosíts egy időpontütközést, és írj megfelelő üzenetet az új ütemterv egyeztetéséhez.",
+      "Mit tegyél, ha várhatóan késni fogsz?",
+      [
+        "A lehető leghamarabb értesítsd a felelőst, és adj reális időbecslést",
+        "Ne válaszolj, amíg meg nem érkezel",
+        "Hibáztasd a kollégákat a körülmények ismertetése nélkül"
+      ],
+      0
+    ],
+    [
+      "Kommunikáció ügyfelekkel, tervezőkkel és fotósokkal",
+      "Először tisztázd a személy szerepét és a munka egyeztetett célját. Az ügyfél határozza meg a kívánt eredményt, a tervező és a stylist a ruhabemutatás módját, a fotós vagy rendező pedig a projekten belüli megvalósítást irányítja. Ellentmondó instrukcióknál kérd a felelős személyt a megoldás összehangolására. Adj tényszerű visszajelzést: például a szegély korlátozza a lépésedet, vagy egy adott szög eltakarja a ruhát. Más szakemberek nevében ne ígérj eredményeket. Tisztelettel kommunikálj, megőrizve a jogot a feladathatárok tisztázására és a nem egyeztetett cselekvések visszautasítására.",
+      "Gyakorolj szerepjátékban egy helyzetet, amikor a tervező hosszú lépést, a fotós statikus pózt kér. Fogalmazz meg pontosító kérdést a koordinátornak, és javasold a két feladat egymás utáni elvégzését.",
+      "Hogyan kezeld a szakemberek ellentmondó utasításait?",
+      [
+        "Kövesd a leghíresebb személy utasítását",
+        "Kérd, hogy egyezzenek meg összehangolt megoldásban",
+        "Hagyd figyelmen kívül mindkét feladatot"
+      ],
+      1
+    ],
+    [
+      "Konstruktív visszajelzés és konfliktuskezelés",
+      "Különítsd el a megfigyelhető cselekvéseket a személy minősítésétől. Az, hogy a következő felvételen lassabb megállás szükséges, hasznosabb a sértegetésnél. Hallgasd meg a visszajelzést, tisztázd a várt eredményt, és szükség esetén ismételd meg a feladatot. Vita esetén írd le a konkrét problémát, következményeit és egy lehetséges megoldást. Ne válaszolj fenyegetéssel vagy nyilvános megalázással. Zaklatás, fenyegetés vagy diszkrimináció esetén a biztonság elsőbbséget élvez a kibéküléssel szemben: szakítsd meg az interakciót, fordulj a felelőshöz vagy külső segítséghez, és ha biztonságos, őrizd meg a releváns információkat.",
+      "Fogalmazz át három durva kijelentést konkrét, a feladat végrehajtására vonatkozó visszajelzéssé. Készíts nyugodt választ a konstruktív kritikára és külön mondatot az elfogadhatatlan viselkedés megállítására.",
+      "Milyen a konstruktív visszajelzés?",
+      [
+        "Valaki külsejének sértegetése",
+        "Munka elvesztésével való fenyegetés bármely kérdés miatt",
+        "Konkrét megfigyelés egy cselekvésről és világos fejlesztési szempont"
+      ],
+      2
+    ],
+    [
+      "Társasági események, prezentációk és kapcsolatépítés",
+      "Rendezvény előtt ellenőrizd a formátumot, öltözködési előírást, belépési szabályokat és fotózási feltételeket. Találkozáskor mutatkozz be, és érdeklődj a másik szakmai munkája iránt anélkül, hogy minden beszélgetést kitartó munkakéréssé alakítanál. Ne sajátítsd ki a vendégek figyelmét; udvariasan zárd le a beszélgetéseket. Az elérhetőségek cseréje önkéntes legyen. Prezentációkon tiszteld a programot, előadókat és fotózási szabályokat. Az alkoholfogyasztás nem szakmai kötelezettség; magyarázat nélkül visszautasíthatod. Ne terjessz pletykákat vagy magánjellegű információkat.",
+      "Készíts rövid bemutatkozást divatprezentációra, két semleges szakmai kérdést és udvarias beszélgetészárást. Gyakorold az elérhetőségek beleegyezésen alapuló cseréjét.",
+      "Hogyan cseréljetek szakmai elérhetőséget?",
+      [
+        "Kérdezd meg, megfelelő-e a kapcsolatcsere, és tiszteld az elutasítást",
+        "Fényképezd le engedély nélkül a másik telefonját",
+        "Követeld minden vendég személyes telefonszámát"
+      ],
+      0
+    ],
+    [
+      "Kultúrák közötti kommunikáció és befogadás",
+      "A megszólítás, személyes távolság, gesztusok, ruházat és vendéglátási szokások országonként, közösségenként és személyenként eltérhetnek. Ne következtess valaki preferenciáira származása, vallása vagy megjelenése alapján. Ismerd meg az adott helyszín szabályait, tisztázd a nevek kiejtését, és használj tiszteletteljes megszólítást. Nyelvi akadálynál beszélj érthetően, ellenőrizd a megértést, és szükség esetén vegyél igénybe tolmácsot. Vedd figyelembe az akadálymentességet és a kollégák egyeztetett igényeit, egészségükről szóló nyilvános feltételezések nélkül.",
+      "Vizsgálj meg egy képzeletbeli nemzetközi fotózást, ahol a résztvevők különböző nyelveken beszélnek, és eltérő üdvözlést kedvelnek. Javasolj semleges kezdést, az utasítások fordítási módját és a megértés ellenőrzését.",
+      "Hogyan tudhatod meg valaki kedvelt megszólítását?",
+      [
+        "Találd ki a nemzetisége alapján",
+        "Udvariasan kérdezd meg őt",
+        "Használj megalázó becenevet"
+      ],
+      1
+    ],
+    [
+      "Közösségi média, bizalmasság és hírnév",
+      "A személyes és szakmai tartalmat lehetőség szerint praktikusan és biztonságosan különítsd el. Kulisszák mögötti képek, kollekcióanyagok, kollégák arcai vagy kereskedelmi termékek közzététele előtt ellenőrizd az engedélyeket és az esetleges időzítési korlátozásokat. Az egyeztetett feltételek szerint tüntesd fel a közreműködőket. Engedély nélkül ne publikálj munkadokumentumokat, elérhetőségeket vagy privát helyszín címét. Ne vásárolj hamis értékeléseket, és ne állíts meg nem történt együttműködéseket. Javítsd a hibás bejegyzéseket, és szükség esetén értesítsd az érintetteket; a bejegyzés törlése nem garantálja az összes másolat eltűnését.",
+      "Írj három gyakorló bejegyzést: engedélyezett projektbejelentést, köszönetet a csapatnak és portfóliófrissítést. Mindegyiknél határozd meg, kinek az engedélye szükséges, mit kell kihagyni, és mikor lehetséges a közzététel.",
+      "Mit tegyél bizalmas kulisszák mögötti képek közzététele előtt?",
+      [
+        "Publikáld a versenytársak előtt",
+        "Rejtsd el a fotós nevét, és publikáld",
+        "Ellenőrizd az engedélyeket, időzítést és projektkorlátozásokat"
+      ],
+      2
+    ],
+    [
+      "Zárógyakorlat: szakmai munkanap",
+      "A szakmai hírnév következetes felkészüléssel, világos kommunikációval, az egyeztetett feladatok teljesítésével, a határok tiszteletével, az anyagok gondos kezelésével és megfelelő projektzárással épül. A munkanap előtt ellenőrizd a briefet, ütemtervet, elérhetőségeket és készleted teljességét; a helyszínen tisztázd a változásokat és tartsd be a biztonsági szabályokat; utána add vissza a kellékeket, erősítsd meg a fizetési feltételeket és ellenőrizd a publikálási engedélyeket. Ne ígérj garantált castingeredményt vagy reklámkampány-sikert. Megfigyelhető készségek alapján értékeld a munkádat, ne népszerűség vagy megjelenés szerint.",
+      "Szimulálj teljes munkanapot: foglalás megerősítése, bemutatkozás, feladat átvétele, változás egyeztetése, visszajelzés fogadása és projektzárás. Készíts tízpontos ellenőrzőlistát, és értékeld a kommunikáció érthetőségét, megbízhatóságot és a határok tiszteletét.",
+      "Mi jelzi a tartós szakmai hírnevet?",
+      [
+        "A megállapodások megbízható teljesítése, tisztelet és felelős kommunikáció",
+        "Követőszám a viselkedéstől függetlenül",
+        "Hajlandóság minden követelés elfogadására"
+      ],
+      0
+    ]
+  ],
+  "safetyLessons": [
+    [
+      "Ügyfelek ellenőrzése és biztonság a munka előtt",
+      "Projekt elfogadása előtt tisztázd, ki az ügyfél, a közvetítő és a helyszíni felelős. Független hivatalos csatornán ellenőrizd az elérhetőségeket, és erősítsd meg a címet, a munka jellegét, fizetést, csapattagokat és átöltözési feltételeket. Ne támaszkodj garantált karrier ígéretére vagy vonzó profilra. Ismeretlen helyszínhez tervezz közlekedést, önálló távozási lehetőséget és kapcsolattartást megbízható személlyel. Ellenőrizetlen címzettnek ne küldj jelszót, banki kódot vagy okmányt. Ha a szervező nem hajlandó tisztázni a lényeges feltételeket, észszerű az ajánlat visszautasítása.",
+      "Vizsgálj meg egy ismeretlen fióktól érkező képzeletbeli fotózási meghívót. Sorolj fel hat ellenőrzést, kérdéseket a szervezőhöz és feltételeket, amelyek esetén elutasítanád a találkozót.",
+      "Mit tegyél ismeretlen ügyfél ajánlatának elfogadása előtt?",
+      [
+        "Függetlenül ellenőrizd a szervezetet, elérhetőségeket és munkafeltételeket",
+        "Utalj pénzt elkötelezettséged bizonyítására",
+        "Küldj el minden okmányt a feltételek tisztázása előtt"
+      ],
+      0
+    ],
+    [
+      "Modellszerződés: felek, hatókör és kötelezettségek",
+      "A szerződésből legyen világos, kik a felek, milyen szolgáltatásokat és eredményeket várnak, mikor és hol történik a munka, mik a felek kötelességei, fizetési és megszüntetési feltételei. Különböztesd meg az ügynökségi megállapodást az adott projektre szóló szerződéstől; a modell jogállása és dokumentációs követelményei az országtól és a tényleges jogviszonytól függenek. Olvasd el az összes mellékletet, ne írj alá üresen hagyott mezőket, és nyomás alatt ne fogadj el homályos rendelkezéseket. Kérd a végleges szöveg másolatát és időt az átnézésére. Jelentős kötelezettségvállalásnál vagy homályos szerződésnél fordulj független helyi ügyvédhez. A lecke szerződésolvasást tanít, nem helyettesíti a jogi tanácsadást.",
+      "Képzeletbeli szerződésben keresd meg a nyolc elemet: felek, hatókör, helyszín, dátumok, fizetés, képfelhasználási jogok, lemondás és vitarendezés. Azonosítsd a hiányzó információkat és készíts kérdéseket.",
+      "Mit tegyél, ha a szerződési feltételek nem világosak?",
+      [
+        "Írd alá a mellékletek elolvasása nélkül",
+        "Aláírás előtt kérj pontosítást és átnézési időt",
+        "Kizárólag szóbeli ígéretekre támaszkodj"
+      ],
+      1
+    ],
+    [
+      "Díjak, jutalékok és munkaköltségek",
+      "Tisztázd az összeget, pénznemet, díjazási egységet (óra, műszak vagy projekt), fizetési dátumot és módot, túlóra feltételeit, utazási és egyéb egyeztetett költségeket. Az ügynökségi jutalék legyen átlátható: százalék, számítási alap és levonást végző fél. Tisztázd, milyen adók és kötelező befizetések alkalmazhatók; a szabályok joghatóság és munkavállalói jogállás szerint eltérnek. Különítsd el a fotózás díját az anyag felhasználásáért járó esetleges külön díjtól. A levonások azonosítása előtt ne tekintsd nettó jövedelemnek az ígért összeget. Garantált munkáért kért azonnali előleg komoly ok az ajánlat független ellenőrzésére.",
+      "Számítsd ki a gyakorlópéldát: 500 egység díj, a teljes összeg 20%-a jutalék és 30 egység egyeztetett, meg nem térített költség. Adók és további levonások előtt 370 marad. Határozd meg a végső összeghez szükséges további feltételeket.",
+      "Milyen információk szükségesek a díjazás értékeléséhez?",
+      [
+        "Csak a meghirdetett összeg",
+        "Az ügynökség követőszáma",
+        "Díjtétel, jutalék, költségek, fizetési dátumok és alkalmazandó levonások"
+      ],
+      2
+    ],
+    [
+      "Fénykép-, videó- és képmásfelhasználási jogok",
+      "A fénykép szerzői joga és a modell képmásának felhasználási engedélye külön kérdés. A kép jogtulajdonosát az alkalmazandó jog és megállapodások határozzák meg, míg a modell képmásfelhasználási beleegyezése külön dokumentálható. Ne feltételezd, hogy a fotózáson való részvétel automatikusan engedélyezi más fényképeinek portfóliódban történő közzétételét, vagy korlátlan arcfelhasználást biztosít az ügyfélnek. Tisztázd a megengedett felhasználásokat, médiumokat, területeket, időtartamot, kereskedelmi célt, képmódosításokat és publikálási engedélyeket. Vitatott vagy nem világos rendelkezéseknél kérj független jogi tanácsot.",
+      "Készíts gyakorlótáblázatot egy reklámfotóhoz: weboldal, közösségi média, nyomtatott reklám, kültéri reklám és portfólióhasználat. Mindegyikhez azonosítsd az ellenőrizendő engedélyeket és korlátozásokat.",
+      "A fotózáson való részvétel automatikusan biztosítja a fénykép szerzői jogát?",
+      [
+        "Nem; a jogtulajdont és engedélyezett felhasználást külön kell tisztázni",
+        "Igen, minden fotózásnál",
+        "Igen, ha a modell a kép közepén van"
+      ],
+      0
+    ],
+    [
+      "Licenc, kizárólagosság és digitális másolatok",
+      "A licenc meghatározza az anyag megengedett felhasználását, a kizárólagosság pedig korlátozhatja a versenytársakkal végzett munkát. Ellenőrizd a termékkategóriákat, időtartamot, területet, kivételeket és a korlátozásokért járó díjazást. Külön egyeztessetek a retusálásról, digitális másolatokról, szintetikus képekről, hangklónozásról, az anyag MI-rendszerek tanítására történő használatáról és harmadik félnek való fájlátadásról. A szokásos reklámfotózási engedélyt ne tekintsd automatikus beleegyezésnek ezekbe a felhasználásokba. Kérj egyértelmű feltételeket az új célokra, tárolásra és jövőbeli felhasználás megszüntetésének lehetőségére; a jogkövetkezmények a megállapodástól és alkalmazandó jogtól függenek.",
+      "Hasonlíts össze két képzeletbeli ajánlatot: három hónapra korlátozott reklámkampányt és digitális képmás határozatlan idejű felhasználásának engedélyét. Rögzítsd a kockázati eltéréseket és a területre, célokra, átadásra, díjazásra és megszüntetésre vonatkozó kérdéseket.",
+      "Mit kell tisztázni digitális másolat készítésének elfogadása előtt?",
+      [
+        "Csak a képernyő felbontását",
+        "Célokat, időtartamot, megengedett felhasználásokat, átadást és díjazást",
+        "Csak az eredeti fényképen lévő ruha színét"
+      ],
+      1
+    ],
+    [
+      "Lemondás, átütemezés és az elvégzett munka dokumentálása",
+      "Előre állapodjatok meg a lemondás és átütemezés következményeiről: értesítési határidők, esetleges kompenzáció, költségtérítés, lefoglalt dátumok és ütemtervváltoztatási eljárás. Ne feltételezd, hogy ugyanaz a kompenzáció minden országban vagy szerződésben érvényes. Vezess nyilvántartást a tényleges munkaórákról, megállapodott változásokról és költségekről, a bizonyítékokat biztonságosan tárolva. Fizetési vita esetén küldj nyugodt írásbeli megkeresést az egyeztetett feltételekre hivatkozva. Ne írj alá át nem vett pénz átvételéről szóló igazolást. Ha a vita nem rendeződik, tájékozódj a jogszerű helyi jogorvoslati lehetőségekről.",
+      "Vizsgálj egy helyzetet, amikor az ügyfél a jegyvásárlásod után elhalasztja a fotózást. Sorold fel a dokumentumokat és pontosító kérdéseket, majd írj rövid semleges üzenetet az átütemezésről és költségtérítésről.",
+      "Mi segít igazolni az elvégzett munkát és egyeztetett változásokat?",
+      [
+        "Csak szóbeli pletykák",
+        "Az összes levelezés törlése",
+        "Megállapodások, munkaidő-nyilvántartás és releváns projektbizonyítékok"
+      ],
+      2
+    ],
+    [
+      "Beleegyezés, személyes határok és elfogadhatatlan viselkedés",
+      "Munkakezdés előtt egyeztessétek a ruházatot, pózokat, fizikai érintkezést, átöltözési feltételeket és képtartalmat. Egy cselekvésbe való beleegyezés nem jelent beleegyezést másikba; a változásokat előre beszéljétek meg. Nem kívánt érintés, fenyegetés, kényszerítés vagy zaklatás esetén szakítsd meg az interakciót, és lehetőség szerint menj biztonságos helyre. Fordulj a koordinátorhoz, megbízható személyhez vagy illetékes helyi szolgálatokhoz; közvetlen veszélyben használd a helyi segélyhívót. Ne követeld az érintettől, hogy egyedül szembesítse az elkövetőt. A munka megszakításának következményeit és a már létrehozott anyag jogait külön, az alkalmazandó szabályok szerint kell értékelni.",
+      "Készíts három mondatot munkahelyi helyzetekhez: határok tisztázása, nem egyeztetett póz elutasítása és nem kívánt érintés megszüntetésének kérése. Írj le biztonságos távozási tervet fizikai konfrontáció eljátszása nélkül.",
+      "Mit tegyél, ha valaki nem egyeztetett cselekvésre próbál kényszeríteni egy modellt?",
+      [
+        "Szakítsd meg az interakciót, menj biztonságos helyre és kérj segítséget",
+        "Viseld el a szerződés megőrzéséért",
+        "Feltételezd az automatikus beleegyezést"
+      ],
+      0
+    ],
+    [
+      "Kiskorú modellek védelme",
+      "A kiskorúak részvétele különleges védelmet igényel. A korhatárok, engedélyek, megengedett munkaidő, kíséret, szünetek és egyéb kötelezettségek az ország jogszabályaitól függenek. A szervező és a törvényes képviselő előre ellenőrizze a projekt jogszerűségét és biztonságát, és biztosítsa, hogy a gyermek megértse a feltételeket. Ne küldj intim anyagot, ne egyezz bele titkos találkozóba megbízható felnőtt nélkül, és ne titkold el előle a szervező követelményeit. A résztvevő jelezheti kellemetlenségét és segítséget kaphat; a felnőtt beleegyezése nem teszi elfogadhatóvá a veszélyes vagy kizsákmányoló cselekvéseket.",
+      "Készíts gyakorló ellenőrzőlistát törvényes képviselőnek: ügyfél ellenőrzése, helyi jogi követelmények, projekttartalom, kíséret, privát átöltözés, pihenés, kommunikáció és közzétételi engedélyek.",
+      "Mi szükséges kiskorú modell munkájának megszervezéséhez?",
+      [
+        "Titkos találkozó kíséret nélkül",
+        "A helyi követelmények ellenőrzése és fokozott védelem a törvényes képviselő bevonásával",
+        "Szünetek feladása az időbeosztás kedvéért"
+      ],
+      1
+    ],
+    [
+      "Csalás, személyes adatok és digitális biztonság",
+      "Csalárd ajánlat valódi ügynökségnek adhatja ki magát, sürgős fizetésért szerződést ígérhet, ellenőrző kódot kérhet vagy hamis oldalra irányíthat. A weboldal és feladó címét a kapott linkektől függetlenül ellenőrizd; munkafiókjaidban engedélyezd a többtényezős hitelesítést, és használj egyedi jelszavakat. Csak szükséges adatot adj meg ellenőrzött csatornán, és okmányokat ne helyezz nyilvános portfólióba. Csalás gyanújánál állítsd le az átutalásokat, hivatalos elérhetőségen fordulj bankodhoz vagy a platformhoz, és szükség esetén jelentsd az ügyet illetékes hatóságnál. Ha biztonságos, őrizd meg a releváns üzeneteket.",
+      "Elemezz képzeletbeli e-mailt, amely fizetés után szerződést ígér és SMS-kódot kér. Azonosítsd a figyelmeztető jeleket, írd le a független ellenőrzési lépéseket és a már elküldött fizetés esetén követendő eljárást. Ne nyiss meg gyanús linkeket.",
+      "Mit tegyél, ha egy ismeretlen toborzó banki SMS-kódot kér?",
+      [
+        "Add meg a munka ígéretének kézhezvétele után",
+        "Tedd közzé nyilvános csoportban",
+        "Ne add meg a kódot; hivatalos csatornán ellenőrizd az ajánlatot"
+      ],
+      2
+    ],
+    [
+      "Végső szerződésellenőrzés és a szakmai érdekek védelmének terve",
+      "Projekt elfogadása előtt ellenőrizd a felek személyazonosságát, munkaleírást, határokat, helyszínt, ütemtervet, fizetést, költségeket, anyagjogokat, kizárólagosságot, lemondást és vitarendezési eljárást. Külön értékeld az egészséget, magánszférát és digitális képmást érintő kockázatokat. Határozd meg, mely feltételeket szabályozza a helyi jog, és melyekről állapodnak meg a felek; ellenőrzés nélkül ne vonj le általános következtetéseket. Jelentős változásnál kérj írásbeli megállapodást. Közvetlen veszélyben a biztonság elsőbbséget élvez a tárgyalással szemben. Őrizd meg a dokumentumokat és segítségnyújtó elérhetőségeket, jelentős jogi kérdéseknél fordulj képzett szakemberhez.",
+      "Vizsgálj meg egy gyakorló reklámfotózási szerződést: egy munkanap, fix díj, meghatározatlan képfelhasználási időtartam és kizárólagosság meghatározott versenytársak nélkül. Azonosítsd a hiányosságokat, készíts hat kérdést és határozd meg az aláírás előtt tisztázandó feltételeket.",
+      "Mi a legszakszerűbb megközelítés szerződés aláírása előtt?",
+      [
+        "Ellenőrizd a lényeges feltételeket, kockázatokat és alkalmazandó szabályokat, és tisztázd a hiányokat",
+        "Fogadj el mindent az első projekt megszerzéséhez",
+        "Csak az ígért összeget vedd figyelembe"
+      ],
+      0
+    ]
+  ],
+  "showLessons": [
+    [
+      "Divatbemutatók formátumai és a modell felelőssége",
+      "A kollekció bemutatható hagyományos kifutós bemutatón, álló modellekkel rendezett prezentáción, koreografált mozgásokkal vagy digitális közvetítésben. Divathéten egy csapat több bemutatón is dolgozhat, de minden helyszínnek saját ütemterve és szabályai vannak. A modell feladata az egyeztetett megjelenés bemutatása, a rendezői instrukciók követése, a ruhák védelme és a biztonságos munkakörülmények fenntartása. Erősítsd meg a formátumot, a közönséget, a belépések számát, az időtartamot és a rendezésért felelős személyt. Ne alkalmazd automatikusan egy korábbi bemutató szabályait egy új eseményre.",
+      "Dolgozz ki három bemutatási formátumot egy képzeletbeli kollekcióhoz: hagyományos kifutó, statikus prezentáció és videóbemutató. Mindegyiknél írd le a modell szerepét, a mozgás korlátait és a szükséges próbákat.",
+      "Mi határozza meg a modell feladatait egy adott bemutatón?",
+      [
+        "Az egyeztetett formátum, feladat és az esemény rendezése",
+        "Csak a tervező hírneve",
+        "Egyetlen forgatókönyv minden divathétre"
+      ],
+      0
+    ],
+    [
+      "A bemutató szervezése: ütemterv és felelős személyek",
+      "Munka előtt erősítsd meg az érkezési időt, akkreditációt, ruhapróbát, sminket, próbát, fellépési sorrendet és hozzávetőleges befejezési időt. A bemutató rendezője meghatározza a rendezést, a modellkoordinátor irányítja a fellépési sorrendet, a stylistok és öltöztetők kezelik az öltözékeket, a technikai csapat pedig a világításért, hangért és helyszíni szerkezetekért felel. A munkakörök elnevezése eltérhet. Tisztázd, ki engedélyezi a belépést, és kit kell értesíteni veszélyről, késésről vagy ruhaproblémáról. Megállapodás nélkül ne hagyd el a munkaterületet, kivéve, ha biztonságod érdekében azonnali intézkedés szükséges.",
+      "Készíts ütemtervet egy képzeletbeli bemutatóhoz, amely tartalmazza az érkezést, ruhapróbát, előkészületeket, technikai próbát, szünetet, bemutatót és lezárást. Nevezd meg az egyes szakaszok felelőseit, és számolj a változtatások idejével.",
+      "Kinek kell megerősítenie a következő belépésre való felkészültséget?",
+      [
+        "Az esemény bármely vendégének",
+        "A kijelölt koordinátornak vagy más, belépésekért felelős személynek",
+        "A modellnek, a zenére vonatkozó saját feltételezése alapján"
+      ],
+      1
+    ],
+    [
+      "Kollekciópróba és együttműködés a tervezővel",
+      "A ruhapróbán ellenőrzik az illeszkedést, hosszt, rögzítéseket, a cipő megfelelőségét és a ruha viselkedését mozgás közben. Vedd fel az öltözéket az utasítások szerint, és jelezd a légzés, lépéshossz vagy látás bármely korlátozását, valamint a fájdalmat. Egyeztesd az alsó rétegeket és az átöltözés privát körülményeit. A mintadarabot ne módosítsd magad: az igazítást, tűzést és javítást felhatalmazott szakember végzi. Jegyezd fel az öltözék számát és a megbeszélt felöltözési módot. Tisztázd, engedélyezett-e a ruhapróba fotózása, mivel a kollekció a bemutató előtt bizalmas lehet.",
+      "Saját ruháiddal ellenőrizz egy öltözéket állás, normál lépés, megállás és fordulat közben. Jegyezz fel öt észrevételt az illeszkedésről és mozgásról. Készíts kérdéseket az öltöztetőnek a szegélyhosszról, rögzítésekről, cipőkről és kiegészítőkről.",
+      "Mit tegyél, ha a ruha akadályozza a biztonságos mozgást?",
+      [
+        "Vágd le magad az anyagot",
+        "Titkold el a problémát a belépésig",
+        "Jelezd az öltöztetőnek, és egyeztess biztonságos megoldást"
+      ],
+      2
+    ],
+    [
+      "Technikai próba és a kifutó elrendezése",
+      "A technikai próbán ismerd meg az útvonalat, felületet, lépcsőket, lejtőket, fordulatokat, várakozóhelyeket és a kulisszák mögötti kijáratot. Egyeztessétek az indítójelzést, jelöléseket, póz időtartamát és az egymással szemben haladó modellek mozgásszabályait. Ellenőrizd, hogyan hatnak a világítás változásai az akadályok láthatóságára; ne támaszkodj kizárólag a zene ritmusára. Az első próbát stabil cipőben végezd, és csak a körülmények ellenőrzése után használd a mintaruhát és a bemutató cipőjét. Csúszós felület vagy kétes stabilitású szerkezet esetén értesítsd a technikai felelőst.",
+      "Sík padlón jelölj ki biztonságos gyakorló útvonalat: kezdőpont, két ellenőrzési pont, fordulat és kijárat. Haladj végig rajta lassan, majd a megbeszélt jelzés alapján. Határozd meg azokat a helyeket, ahol távolságot kell tartani.",
+      "Mit kell ellenőrizni a bemutató cipőjében végzett próba előtt?",
+      [
+        "A felületet, útvonalat, a cipő stabilitását és a jelzéseket",
+        "Csak a zene hangerejét",
+        "Csak a nézők számát"
+      ],
+      0
+    ],
+    [
+      "Fellépési sorrend és együttműködés a koordinátorral",
+      "Minden öltözékhez tartozhat szám, modellnév, fellépési pozíció és különleges mozgási instrukció. A sorrend néha közvetlenül a bemutató előtt változik; kövesd az aktuális listát és a koordinátor utasításait. Megerősítés nélkül ne lépj be, akkor sem, ha egy korábbi próbáról ismert zenét hallasz. Ha elmulasztasz egy jelzést, ne fuss a csoport után: maradj biztonságos helyen, és tisztázd a további teendőket. Ha megszakad a kapcsolat a koordinátorral, alkalmazd az előre megbeszélt tartalék eljárást. Ne okozz torlódást a bejáratnál.",
+      "Készíts táblázatot hat képzeletbeli belépésről az öltözékek számaival és jelzéseivel. Cserélj fel két számot, és gyakorold a módosított utasítás fogadását anélkül, hogy megerősítés előtt belépnél az útvonalra.",
+      "Mit tegyél, ha elmulasztod a belépési jelzést?",
+      [
+        "Azonnal fuss a kifutóra",
+        "Veszélyhelyzet előidézése nélkül tisztázd a következő lépéseket a koordinátorral",
+        "Előzz meg más modelleket egy szűk szakaszon"
+      ],
+      1
+    ],
+    [
+      "Kulisszák mögött: ruhatárolás, magánszféra és fegyelem",
+      "A kulisszák mögötti terület gyakran szűkös, és több szakember dolgozik ott egyszerre. Tartsd tárgyaidat a kijelölt helyeken, ne zárd el a közlekedőket, ne mozgasd mások öltözékeit, és ne érj a felszereléshez. Használd a kijelölt privát átöltözőhelyet; az öltöztetők hozzáférését és segítségét a modellel egyeztetni kell. Ne fényképezz átöltöző személyeket vagy bizalmas öltözékeket engedély nélkül. Tisztázd a vendégek és a sajtó belépési szabályait. Tarts rendet, de veszélyes tárgyak technikai eltávolítását ne végezd magad: értesítsd a felelőst.",
+      "Rajzolj képzeletbeli backstage-alaprajzot: ruhaállványok, tiszta terület, privát átöltözőhely, várakozóhely, kifutóbejárat és kijárat. Jelöld a szabadon tartandó területeket és a fotózási tilalom helyeit.",
+      "Mit kell tiszteletben tartani az átöltözőhelyen?",
+      [
+        "Bármely vendég korlátlan videózását",
+        "Tárgyak tárolását a menekülési útvonalakon",
+        "A magánszférát, beleegyezést és belépési szabályokat"
+      ],
+      2
+    ],
+    [
+      "Gyors átöltözés és az öltözék teljességének ellenőrzése",
+      "A gyors átöltözés előkészítést igényel, nem veszélyes kapkodást. Rendezd a következő öltözéket a megbeszélt sorrendbe, és ellenőrizd számát, cipőjét, kiegészítőit és rögzítéseit. Tisztázd, milyen segítséget nyújt az öltöztető, és előre egyeztessétek a megengedett fizikai érintkezést. Úgy vedd le és fel a ruhákat, hogy ne sérüljön az anyag, ne veszítsd el az egyensúlyodat, és ne sérülj meg tűktől vagy rögzítésektől. Belépés előtt a felelős ellenőrzi a teljességet. Ha az átöltözés nem fejeződött be, vagy az öltözék nincs biztonságosan rögzítve, értesítsd a koordinátort a veszélyes állapotban történő belépés helyett.",
+      "Készíts elő két hétköznapi öltözéket, és végezz három nyugodt átöltözést. Használj hatpontos ellenőrzőlistát sebességrekord célkitűzése nélkül. Jobb szervezéssel csökkentsd a felesleges lépéseket, ne hirtelen mozdulatokkal.",
+      "Mi a legjobb módja az átöltözési idő csökkentésének?",
+      [
+        "Az öltözékek és a cselekvéssorrend előzetes megszervezése",
+        "Futás rögzítetlen cipőben",
+        "A rögzítések ellenőrzésének kihagyása"
+      ],
+      0
+    ],
+    [
+      "Csoportos belépések, finálé és kifutós együttműködés",
+      "A csoportos belépések egyeztetett távolságokat, pozíciókat és közös tempót igényelnek. Ne közelíts annyira az előtted haladó modellhez, hogy rálépj a szegélyére vagy akadályozd a fordulatát. Kereszteződő útvonalakon kövesd a kijelölt irányt. A finálé lehet csoportos járás, alakzat, a tervező meghajlása vagy statikus prezentáció; formátumát a rendezés határozza meg. Ne improvizálj fizikai érintkezést, és feladatbeli indok nélkül ne takard el a fő ruhadarabot. Ha egy másik résztvevő lassít, tarts biztonságos távolságot, és kövesd a csapat instrukcióit.",
+      "Önként részt vevő partnerekkel vagy padlójelölésekkel gyakorold három résztvevő egymást követő belépését, a biztonságos távolságokat és a záró alakzatot. Ellenőrizd, hogy az útvonalak nem keresztezik-e váratlanul egymást.",
+      "Mit tegyél, ha az előtted haladó modell lassít?",
+      [
+        "Az útvonal figyelembevétele nélkül előzd meg",
+        "Tarts távolságot, és igazítsd a tempódat az egyeztetett szabályokhoz",
+        "Lökd meg, hogy gyorsabban járjon"
+      ],
+      1
+    ],
+    [
+      "Váratlan helyzetek a bemutató során",
+      "A cipővel, rögzítésekkel, zenével, világítással vagy akadályokkal kapcsolatos problémák biztonsági értékelést igényelnek. Technikai szünetnél kövesd az előre egyeztetett jelzést; ha a mozgás folytatása nem biztonságos, állj meg és fordulj a személyzethez. Eleséskor ne állj fel automatikusan: mérd fel az állapotodat és kérj segítséget; súlyos sérülés jeleinél ne folytasd a fellépést. Tűz, szerkezeti összeomlás vagy más közvetlen veszély esetén kövesd a biztonsági személyzet utasításait és a megállapított evakuálási eljárást. Ne térj vissza veszélyes területre a tárgyaidért. Valódi rendezvényhelyszínen ne szimulálj vészhelyzetet.",
+      "Papíron vizsgálj négy helyzetet: eltört rögzítés, világítási hiba, elmulasztott zenei jelzés és erős fájdalmat jelző elesett modell. Mindegyiknél határozd meg az első biztonságos lépést, a felelőst és a munka újrakezdésének feltételét.",
+      "Mi élvez elsőbbséget váratlan veszélyhelyzetben?",
+      [
+        "A bemutató mindenáron történő folytatása",
+        "Egy látványos póz fenntartása",
+        "Az emberek biztonsága és az időben történő segítségkérés"
+      ],
+      2
+    ],
+    [
+      "A bemutató lezárása és zárópróba",
+      "Az utolsó belépésed után tisztázd a koordinátorral, hogy befejeződött-e a munkád. Vedd le és add vissza a ruhákat, cipőket és kiegészítőket a megbeszélt sorrendben; az észlelt sérüléseket jelezd, ne próbáld elrejteni. Ellenőrizd személyes tárgyaidat, dokumentáld az egyeztetett munkaidőt, és tisztázd a fizetési feltételeket és képközzétételi engedélyeket. Köszönd meg a csapat munkáját, és rögzíts konkrét észrevételeket az időzítésről, útvonalról, ruhabemutatásról és átöltözésekről. A szakmai eredményt a feladat teljesítése és a biztonság határozza meg, nem a fájdalomtűrés vagy a bemutató népszerűsége.",
+      "Szervezz gyakorló próbát két öltözékkel: regisztráció, ruhapróba, útvonal, egyeztetett jelzés, két belépés, átöltözés, finálé és a tárgyak visszaadása. Értékeld az egyes szakaszokat 1-től 5-ig három szempont szerint: előkészítés, pontosság és biztonság. Határozz meg két konkrét fejlesztést.",
+      "Mit tegyél az utolsó belépés után?",
+      [
+        "Erősítsd meg a munka befejezését, add vissza a tárgyakat és tisztázd a szervezési kérdéseket",
+        "Megállapodás nélkül távozz mások kiegészítőivel",
+        "Engedély nélkül publikálj bizalmas anyagot"
+      ],
+      0
+    ]
+  ],
+  "finalLessons": [
+    [
+      "Egyéni szakmai készségtérkép",
+      "A zárógyakorlat a megtanult készségeket munkafeladatok sorozatává egyesíti. Készíts kompetenciatérképet a kifutós járásról, pózolásról, stylingról, megjelenés előkészítéséről, kommunikációról, brief szerinti munkáról, portfólióról és biztonságról. Minden területhez határozz meg megfigyelhető kritériumot, például stabil megállást a jelölésnél, a ruha láthatóságát vagy a feltételek pontos megerősítését. Rögzítsd az eredményt önállóan teljesítve, további gyakorlás szükséges vagy nem értékelt megjelöléssel. Az önértékelés nem helyettesíti képzett oktató értékelését, és nem alapulhat magasságon, testsúlyon vagy mások megjelenésével való összehasonlításon.",
+      "Készíts táblázatot nyolc kompetenciáról. Mindegyikhez adj meg egy gyakorlatot, teljesítési kritériumot és aktuális magabiztossági szintet. Válassz két kompetenciát további gyakorlásra a záróvizsga előtt.",
+      "Melyik kritérium alkalmas a kifutós járás értékelésére?",
+      [
+        "Stabil járás és kontrollált megállás a jelölésnél",
+        "A test megfelelése egy önkényes ideálnak",
+        "A közösségimédia-követők száma"
+      ],
+      0
+    ],
+    [
+      "Gyakorlati projekt: teljes kifutós fellépés",
+      "Készíts elő sík, csúszásmentes felületet, kényelmes cipőt, szabad útvonalat, valamint az indulás, póz és távozás jelöléseit. Egyeztess szimulált zenei jelzést, tempót és megállási időt. Végezd el a teljes járást természetes légzéssel, stabil talajfogással és kontrollált fordulattal. Utána lehetőség szerint nézd vissza a felvételt, és hasonlítsd össze az útvonalat a terveddel. Értékeld az ismételhetőséget, ruhabemutatást és biztonságot. Ne gyakorolj szándékos eséseket, és ne használj instabil cipőt a nehézség növelésére. Fájdalom vagy szédülés esetén állj meg.",
+      "Végezz három járást ugyanazon a biztonságos útvonalon. Mindegyik után jegyezd fel, megfelelő volt-e az indulás, tempó, távolság, megállás, fordulat és távozás. A következő járásnál csak egy technikai elemet változtass.",
+      "Mi jelzi a teljes kifutós fellépésre való felkészültséget?",
+      [
+        "Maximális sebesség a körülményektől függetlenül",
+        "Az útvonal ismételhetősége, a feladat végrehajtása és stabilitás",
+        "A fájdalom ellenére történő mozgás képessége"
+      ],
+      1
+    ],
+    [
+      "Gyakorlati projekt: katalógusportfólió",
+      "Válassz egy ruhadarabot, és írj rövid briefet a bemutatandó részletekről és szükséges nézetekről. Helyezd a kamerát stabil tartóra, és a sorozat során tartsd egységesen a fényt, távolságot és hátteret. Készíts szemből, háromnegyedes nézetből, profilból vagy hátulról felvételt a feladat szerint, továbbá egy ruharészletet. Ne takard el kézzel a fontos jellemzőket. Válogatáskor ellenőrizd az élességet, az anyag láthatóságát, a pontos nézeteket és a torzító szűrők hiányát. Saját anyagot használj, vagy előre szerezz engedélyt.",
+      "Készíts négy katalógusképet és egy részletfotót a rendelkezésre álló ruhákkal. Készíts táblázatot az eredmények és a brief összehasonlítására; jelölj meg két sikeres felvételt és egy megismétlendőt. Mások képeit engedély nélkül ne publikáld.",
+      "Hogyan ellenőrizhető a katalógussorozat minősége?",
+      [
+        "A ruházat ára alapján",
+        "A szerkesztési effektek száma alapján",
+        "A ruha láthatósága, élesség és a briefnek való megfelelés alapján"
+      ],
+      2
+    ],
+    [
+      "Gyakorlati projekt: három megjelenés stylingja",
+      "Készíts három különböző briefet: semleges casting, üzleti prezentáció és kifejező divatszerkesztőségi fotózás. A ruhákat a cél, mozgásszabadság, illeszkedés, fényviszonyok és hőmérséklet alapján válaszd. Készíts palettát, ellenőrizd az anyagok textúráját, és adj hozzá olyan kiegészítőket, amelyek nem zavarják a feladatot. Új tárgyak vásárlása nem szükséges: használd a rendelkezésre álló ruhákat vagy vázlatokat. Ellenőrizd az öltözékeket mozgásban és ülve; szokatlan megjelenésnél külön értékeld a rögzítéseket és cipőt. Döntéseidet szakmai szempontokkal indokold.",
+      "Készíts három öltözéket vagy három részletes megjelenési tervet. Mindegyiknél add meg a célt, fő ruhadarabot, palettát, lábbelit, kiegészítőt és a kényelem ellenőrzését. Hasonlítsd össze, mennyire teljesítik a megoldások saját briefjüket.",
+      "Mit értékelünk a záró stylingnál?",
+      [
+        "A feladatnak való megfelelést, a részletek összhangját, illeszkedést és biztonságot",
+        "Csak a márka árát",
+        "Egyetlen divattrend kötelező követését"
+      ],
+      0
+    ],
+    [
+      "Gyakorlati projekt: smink és megjelenés előkészítése",
+      "Válassz nappali portrét vagy képzeletbeli színpadi megjelenést, és egyeztess a kívánt eredményről, világításról, palettáról és fedésről. Tervezd meg a bőrelőkészítés, eszközhigiénia, termékfelvitel és fixálás, megjelenés-ellenőrzés és sminkeltávolítás sorrendjét. Használj papír arctérképet, vagy saját magadon ismert, jól tolerált termékeket. Fotózás előtt közvetlenül ne tesztelj agresszív termékeket, és ne ossz meg személyes applikátorokat. Kellemetlenségnél állítsd le a felvitelt. A technikát, tisztaságot és feladatnak való megfelelést értékeld, ne az arc vonzerejét.",
+      "Készíts terveket két megjelenéshez, nappalihoz és kifutóshoz. Határozd meg a szükséges eszközöket, munkasorrendet, színhangsúlyokat és világítás melletti ellenőrzés módjait. Rögzítsd az eszközök tisztítási és tárolási szabályait.",
+      "Hogyan értékelhető a gyakorló smink eredménye?",
+      [
+        "A felvitt termékek száma alapján",
+        "A higiénia, technika, kényelem és megjelenéshez való megfelelés alapján",
+        "Más személy külsejéhez való hasonlóság alapján"
+      ],
+      1
+    ],
+    [
+      "Gyakorlati projekt: videófelvétel és brief szerinti munka",
+      "Készíts rövid reklámforgatókönyvet hétköznapi tárgyhoz: kezdőpozíció, cselekvés, termékbemutatás és megállás. Tisztázd a képkivágást, kameraelhelyezést, időtartamot és tekintetirányt. Minden felvételnél őrizd meg a cselekvések sorrendjét, a használt kezet és a tárgy helyzetét, hogy a felvételek egységesen összevághatók legyenek. Ne alkalmazz veszélyes mozgásokat vagy alátámasztatlan termékállításokat. Partner részvételekor előre egyeztessétek az interakciót és a filmezést. Rögzítés után értékeld a hangot, ritmust és a cselekvés egyértelműségét.",
+      "Rögzíts három biztonságos, 10–20 másodperces videófelvételt egy egyszerű cselekvéssel. Hasonlítsd össze a kezdést, befejezést, tárgypozíciót és tempót. Válaszd a legmegfelelőbb felvételt, és indokold a döntésed.",
+      "Miért kell megőrizni a cselekvéssorrendet a felvételek között?",
+      [
+        "Minden kreatív döntés megszüntetéséhez",
+        "A fájlok számának növeléséhez",
+        "A vágás során szükséges folytonosság biztosításához"
+      ],
+      2
+    ],
+    [
+      "Gyakorlati projekt: felkészülés és részvétel castingen",
+      "Készíts gyakorló jelentkezést aktuális digitals képekkel vagy tervezett fotók listájával, rövid bemutatkozással, rendelkezésre állással és szükséges szakmai információkkal, túlzott személyes adatok nélkül. Tanulmányozd a képzeletbeli briefet, ellenőrizd a feltételezett szervezőt, és készíts kérdéseket a díjazásról, helyszínről, időpontokról és képjogokról. Gyakorold a bemutatkozást, nyugodt járást és két egyszerű instrukció végrehajtását. Ha egy feladat túllépi a megbeszélt határokat, udvariasan ajánlj alternatívát vagy utasítsd vissza. A felkészülés minőségét értékeld, ne a szerződés megszerzését.",
+      "Készíts jelentkezési mintát képzeletbeli elérhetőségekkel, és rögzíts rövid gyakorló self-tape-et. Végezz próbacastingot megbízható résztvevővel vagy egyedül a kamera előtt. Értékeld a bemutatkozás érthetőségét, felvétel minőségét és a briefnek való megfelelést.",
+      "Mi a gyakorló casting szakmai eredménye?",
+      [
+        "Előkészített jelentkezés, világos kommunikáció és biztonságos feladatteljesítés",
+        "Valódi szerződés garantált megszerzése",
+        "A szervező minden követelésének elfogadása"
+      ],
+      0
+    ],
+    [
+      "Helyzetgyakorlatok: biztonság, határok és szerződések",
+      "A szakmai felkészültséghez hozzátartozik a feltételek változásakor szükséges döntéshozatal. Ismeretlen ügyfélnél először ellenőrizd a személyazonosságot és elérhetőségeket; nem világos szerződésnél aláírás előtt kérj pontosítást; nem kívánt érintésnél szakítsd meg az interakciót és kérj segítséget; sérülés vagy veszély esetén helyezd előtérbe a biztonságot. Különítsd el az anyag szerzői jogát a képmás használatának engedélyétől. Ne fogadj el kiterjesztett képfelhasználást vagy digitális másolatot a feltételek megértése nélkül. Konkrét jogi kérdések esetén ellenőrizd az alkalmazandó jogot, és szükség esetén konzultálj szakemberrel.",
+      "Írásban elemezz négy helyzetet: sürgős előleg garantált munkáért, szerződés képfelhasználási időtartam nélkül, a fotózás határainak hirtelen megváltoztatása és erős fájdalommal járó elesés. Mindegyiknél azonosítsd az első biztonságos lépést, a felelőst és a szükséges pontosítást. Veszélyes helyzeteket ne idézz elő fizikailag.",
+      "Mit tegyél, ha a szerződés nem határozza meg a képmásfelhasználás időtartamát?",
+      [
+        "Írd alá, feltételezve az alapértelmezett korlátlan időtartamot",
+        "Aláírás előtt tisztázd és egyeztesd az időtartamot, szükség esetén jogi tanáccsal",
+        "Töröld a szerződés másolatát, és támaszkodj ígéretekre"
+      ],
+      1
+    ],
+    [
+      "Átfogó szakmai munkanappróba",
+      "Egyesítsd a tanultakat gyakorló munkanappá: nézd át a briefet és az ütemtervet, válassz ruhákat, készítsd elő a készletedet, egyeztess határokat, próbáld a belépést, készíts katalógusfotókat vagy videót, majd megfelelően zárd le a projektet. Előre számolj az előkészület és pihenés idejével. Ha mások részt vesznek, egyeztessétek a szerepeket és az önkéntes részvételt. Ellenőrizd a helyszín biztonságát, a magánszférát és a filmezési engedélyt. Utána add vissza a kellékeket, rendezd a munkaterületet, és készíts írásos visszajelzést a megfigyelhető cselekvésekről.",
+      "Tervezz legfeljebb 90 perces gyakorlást szünettel. Végezd el a rendelkezésre álló biztonságos szakaszokat, vagy írásban elemezd a nem elérhetőeket. Értékeld az előkészítést, brief teljesítését, kommunikációt és biztonságot; rögzítsd, mit végeztél el ténylegesen, és mit tanulmányoztál csupán.",
+      "Mit tegyél, ha a gyakorlati felszerelés nem áll rendelkezésre?",
+      [
+        "Állítsd, hogy a gyakorlati értékelés teljes egészében megtörtént",
+        "Improvizálj veszélyes helyettesítővel",
+        "Tanulmányozz biztonságos alternatívát, és őszintén rögzítsd a nem értékelt készségeket"
+      ],
+      2
+    ],
+    [
+      "Záró önértékelés és vizsgafelkészülés",
+      "Ismételd át mind a tizenkét modul anyagát. Ellenőrizd, hogy el tudod-e magyarázni a stabil járást, pózolási elveket, ruha- és színválasztást, kozmetikai higiéniát, brief szerinti munkát, portfóliókészítést, szakmai etikettet, szerződési feltételeket és biztonságos viselkedést a divatbemutatókon. Térj vissza azokhoz a témákhoz, amelyekben hibáztál, és saját szavaiddal magyarázd el a helyes megközelítést. A záró elméleti vizsga az ismereteket méri, míg az online kurzus gyakorlati feladatairól a résztvevők maguk számolnak be. A kurzus elvégzéséről szóló tanúsítvány nem államilag elismert képesítés, foglalkoztatási garancia vagy személyes gyakorlati értékelés igazolása. A kurzus után folytasd a készségek fejlesztését biztonságos körülmények között.",
+      "Térj vissza a modul első leckéjének készségtérképéhez, és frissítsd az értékeléseidet. Határozz meg három erősséget, három ismétlendő témát és gyakorlási tervet a következő hónapra. A záróvizsga előtt ellenőrizd, hogy valóban tanulmányoztad-e az összes leckét.",
+      "Mit igazol az online akadémia tanúsítványa a követelmények teljesítése után?",
+      [
+        "Az oktatási program és az előírt tudásfelmérés teljesítését",
+        "Garantált szakmai szerződést",
+        "Államilag elismert képesítést és minden gyakorlati készség független értékelését"
+      ],
+      0
+    ]
+  ],
+  "ui": {
+    "Школа подготовки моделей · Подиум · Стиль · Профессиональный этикет": "Modelliskola · Kifutó · Stílus · Szakmai etikett",
+    "Для мужчин и женщин. Первый выпуск: русский язык. Остальные переводы будут добавлены по мере наполнения.": "Férfiaknak és nőknek. A fordítások fokozatosan készülnek el.",
+    "Мой прогресс": "Saját előrehaladásom",
+    "Прогресс сохраняется только в этом браузере. Практические задания отмечаются самостоятельно; это не очная оценка навыков.": "Az előrehaladás csak ebben a böngészőben tárolódik. A gyakorlati feladatok teljesítéséről a résztvevők maguk számolnak be; ez nem személyes készségfelmérés.",
+    "Браузер не разрешает сохранение прогресса: результаты будут доступны до закрытия страницы.": "A böngésző nem teszi lehetővé az előrehaladás mentését: az eredmények az oldal bezárásáig érhetők el.",
+    "Учебная программа": "Tananyag",
+    "Модуль 1 · Подиум и дефиле": "1. modul · Kifutó és kifutós járás",
+    "Цель: освоить устойчивую походку, безопасные повороты, позирование и действия при непредвиденных ситуациях.": "Cél: stabil járás, biztonságos fordulatok, pózolás és váratlan helyzetek kezelésének fejlesztése.",
+    "Старт": "Indulás",
+    "Проход": "Járás",
+    "Поза / поворот": "Póz / fordulat",
+    "Возвращение / выход": "Visszatérés / távozás",
+    "Модуль 2 · Фотопозирование и мимика": "2. modul · Fotópózok és arckifejezések",
+    "Цель: освоить работу с камерой, взглядом, выражением лица, светом и демонстрацией одежды.": "Cél: munka a kamerával, tekintettel, arckifejezésekkel, világítással és ruhabemutatással.",
+    "Анфас": "Szemből",
+    "Три четверти": "Háromnegyedes nézet",
+    "Профиль": "Profil",
+    "Положение модели": "A modell helyzete",
+    "Модуль 3 · Стиль и гардероб": "3. modul · Stílus és ruhatár",
+    "Цель: научиться подбирать одежду по назначению, посадке, дресс-коду и условиям съёмки, собирать совместимые комплекты без навязанных стандартов внешности.": "Cél: ruhák kiválasztása cél, illeszkedés, öltözködési előírás és fotózási körülmények alapján, valamint összehangolt öltözékek kialakítása kötelező külső elvárások nélkül.",
+    "Задача": "Cél",
+    "Посадка": "Illeszkedés",
+    "Комплект": "Öltözék",
+    "Проверка": "Ellenőrzés",
+    "Модуль 4 · Цвет, ткани и аксессуары": "4. modul · Színek, textilek és kiegészítők",
+    "Цель: создавать согласованные палитры, выбирать материалы по свойствам и назначению, безопасно работать с украшениями и аксессуарами.": "Cél: összehangolt paletták készítése, anyagok kiválasztása tulajdonságaik és céljuk szerint, ékszerek és kiegészítők biztonságos kezelése.",
+    "Близкие": "Analóg színek",
+    "Контраст": "Kontraszt",
+    "Монохром": "Monokróm",
+    "Модуль 5 · Макияж": "5. modul · Smink",
+    "Цель: освоить подготовку кожи, чистые инструменты, нанесение косметики и адаптацию образа к камере, подиуму и дневному освещению.": "Cél: a bőrelőkészítés, tiszta eszközhasználat, kozmetikumok felvitele és a megjelenés kamerához, kifutóhoz és nappali fényhez igazításának elsajátítása.",
+    "Световой акцент": "Kiemelés",
+    "Румяна / цвет": "Pirosító / szín",
+    "Условная тень": "Árnyék",
+    "Пример, не универсальное правило": "Példa, nem általános szabály",
+    "Модуль 6 · Уход и гигиена": "6. modul · Személyes ápolás és higiénia",
+    "Цель: освоить безопасную ежедневную подготовку, уход за собой и восстановление в условиях профессиональной работы модели.": "Cél: a biztonságos napi felkészülés, személyes ápolás és regeneráció elsajátítása a szakmai modellmunka során.",
+    "Дома": "Otthon",
+    "Гигиена": "Higiénia",
+    "Личный набор": "Személyes készlet",
+    "На площадке": "A helyszínen",
+    "Согласование": "Egyeztetés",
+    "Вода и отдых": "Víz és pihenés",
+    "После работы": "Munka után",
+    "Снятие макияжа": "Sminkeltávolítás",
+    "Восстановление": "Regeneráció",
+    "Модуль 7 · Работа на съёмках": "7. modul · Munka fotózásokon és forgatásokon",
+    "Цель: понимать задачи фотосъёмок и видео, работать по брифу, взаимодействовать с командой и безопасно выполнять профессиональные задания.": "Cél: a fotós és videós feladatok megértése, brief követése, csapatmunka és szakmai feladatok biztonságos teljesítése.",
+    "Бриф": "Brief",
+    "Цель / границы": "Cél / határok",
+    "Подготовка": "Előkészítés",
+    "Образ / время": "Megjelenés / időzítés",
+    "Съёмка": "Fotózás",
+    "Кадр / дубль": "Képkivágás / felvétel",
+    "Завершение": "Lezárás",
+    "Вещи / права": "Tárgyak / jogok",
+    "Модуль 8 · Портфолио и кастинги": "8. modul · Portfólió és castingok",
+    "Цель: подготовить профессиональные материалы, пройти кастинг, проверить агентство и выстроить безопасную стратегию развития.": "Cél: szakmai anyagok készítése, castingokon való részvétel, ügynökségek ellenőrzése és biztonságos fejlődési stratégia kialakítása.",
+    "Портфолио": "Portfólió",
+    "Агентство": "Ügynökség",
+    "Заявка": "Jelentkezés",
+    "Кастинг": "Casting",
+    "Обратная связь": "Visszajelzés",
+    "Модуль 9 · Профессиональный этикет": "9. modul · Szakmai etikett",
+    "Цель: освоить культуру речи, деловое общение, профессиональное поведение и уважительное взаимодействие с международной командой.": "Cél: kommunikációs készségek, üzleti etikett, szakmai viselkedés és nemzetközi csapatokkal való tiszteletteljes együttműködés fejlesztése.",
+    "Выслушать": "Figyelj",
+    "Задание": "Feladat",
+    "Уточнить": "Tisztázd",
+    "Условия": "Feltételek",
+    "Согласовать": "Egyeztess",
+    "Границы": "Határok",
+    "Выполнить": "Teljesítsd",
+    "И подтвердить": "És erősítsd meg",
+    "Модуль 10 · Безопасность и договоры": "10. modul · Biztonság és szerződések",
+    "Цель: понимать ключевые условия модельных контрактов, проверять заказчиков, защищать личные границы и осознанно согласовывать права на образ.": "Cél: a modellszerződések alapvető feltételeinek megértése, ügyfelek ellenőrzése, személyes határok védelme és tájékozott megállapodások a képjogokról.",
+    "Стороны": "Felek",
+    "Работа": "Munka",
+    "Границы / срок": "Hatókör / időtartam",
+    "Оплата": "Fizetés",
+    "Расходы": "Költségek",
+    "Права": "Jogok",
+    "Лицензия": "Licenc",
+    "Дополнительные материалы": "További olvasnivaló",
+    "Общие принципы, не юридическая консультация. Источники о мошенничестве могут описывать правила отдельных стран.": "Általános elvek, nem jogi tanácsadás. A csalásmegelőzési források egyes országok szabályait ismertethetik.",
+    "FTC (США): признаки мошенничества в модельной индустрии": "FTC (USA): modellügynökségi csalások jelei",
+    "WIPO: общие сведения об авторском праве": "WIPO: szerzői jogi áttekintés",
+    "Ontario (Канада): пример местного регулирования агентств": "Ontario (Kanada): példa helyi ügynökségi szabályozásra",
+    "Модуль 11 · Работа на показах": "11. modul · Munka divatbemutatókon",
+    "Цель: освоить организацию модного показа, взаимодействие с командой, технические репетиции, смену образов и безопасные действия на подиуме и за кулисами.": "Cél: a divatbemutatók szervezésének, csapatmunkának, technikai próbáknak, átöltözésnek és a kifutón, illetve kulisszák mögött tanúsított biztonságos viselkedésnek a megértése.",
+    "Примерка": "Ruhapróba",
+    "Репетиция": "Próba",
+    "Маршрут": "Útvonal",
+    "Выход": "Belépés",
+    "Сигнал": "Jelzés",
+    "Финал": "Finálé",
+    "Возврат вещей": "Tárgyak visszaadása",
+    "Модуль 12 · Итоговая практика": "12. modul · Záró gyakorlati képzés",
+    "Цель: объединить навыки всех модулей в безопасные практические проекты, выполнить самооценку и подготовиться к итоговому экзамену.": "Cél: az összes modul egyesítése biztonságos gyakorlati projektekben, önértékelés és felkészülés a záróvizsgára.",
+    "План": "Terv",
+    "Критерии": "Kritériumok",
+    "Практика": "Gyakorlat",
+    "Безопасность": "Biztonság",
+    "Результат": "Eredmény",
+    "Повторение": "Ismétlés",
+    "Экзамен": "Vizsga",
+    "Итоговый экзамен и сертификат": "Záróvizsga és tanúsítvány",
+    "50 вопросов по всем 12 модулям. Для допуска завершите 120 уроков. Проходной результат — 45 из 50 (90%). Время не ограничено. Порядок вопросов и вариантов перемешивается при каждой попытке. После неудачной попытки можно повторить экзамен.": "50 kérdés mind a 12 modulból. A vizsgához végezd el mind a 120 leckét. A sikeres vizsga feltétele 50-ből 45 helyes válasz (90%). Nincs időkorlát. A kérdések és válaszlehetőségek minden próbálkozáskor véletlenszerű sorrendbe kerülnek. Sikertelen próbálkozás után megismételheted a vizsgát.",
+    "Это проверка теоретических знаний в браузере, а не государственная квалификация или очная практическая аттестация. Результат сохраняется локально; он не является защищённой записью об аттестации.": "Ez böngészőben végzett elméleti tudásfelmérés, nem államilag elismert képesítés vagy személyes készségfelmérés. Az eredmények helyben tárolódnak, és nem alkotnak biztonságos tanúsítvány-nyilvántartást.",
+    "Начать экзамен": "Vizsga indítása",
+    "🔒 Получить сертификат": "🔒 Tanúsítvány megszerzése",
+    "Генератор именного сертификата будет добавлен следующим этапом.": "A személyre szabott tanúsítványgenerátor a lokalizáció után kerül beépítésre.",
+    "← Назад": "← Vissza",
+    "Далее →": "Tovább →",
+    "Завершить экзамен": "Vizsga befejezése",
+    "Отменить попытку": "Próbálkozás megszakítása",
+    "Схема выхода: старт, проход, остановка и поворот, выход": "Kifutó útvonala: indulás, járás, megállás és fordulat, távozás",
+    "Схема трёх направлений съёмки: прямо, три четверти и профиль": "Három felvételi szög: szemből, háromnegyedes nézet és profil",
+    "Схема подбора образа: задача, посадка, комплект, проверка": "Öltözékválasztás: cél, illeszkedés, öltözék és ellenőrzés",
+    "Примеры близких, контрастных и монохромных палитр": "Példák analóg, kontrasztos és monokróm palettákra",
+    "Условная карта лица: световые, цветовые и теневые акценты; расположение адаптируется к образу": "Szemléltető arctérkép: kiemelések, szín és árnyékok; az elhelyezés a megjelenéstől függ",
+    "Три этапа подготовки модели: дома, на площадке, после работы": "Három előkészítési szakasz: otthon, a helyszínen és munka után",
+    "Рабочий процесс съёмки: бриф, подготовка, съёмка, завершение": "A fotózás munkafolyamata: brief, előkészítés, fotózás és lezárás",
+    "Путь к кастингу: портфолио, проверка агентства, заявка и кастинг": "Út a castingig: portfólió, ügynökség ellenőrzése, jelentkezés és casting",
+    "Профессиональное общение: выслушать, уточнить, согласовать, выполнить": "Szakmai kommunikáció: figyelj, tisztázd, egyeztess és teljesíts",
+    "Проверка договора: стороны, работа, оплата, права": "Szerződés ellenőrzése: felek, munka, fizetés és jogok",
+    "Этапы показа: примерка, репетиция, выход и завершение": "A bemutató szakaszai: ruhapróba, próba, belépés és lezárás",
+    "Итоговая практика: план, выполнение, проверка, повторение": "Zárógyakorlat: tervezés, végrehajtás, értékelés és ismétlés",
+    " / 120 уроков курса · ": " / 120 tananyag lecke · ",
+    " пройдено": " teljesítve",
+    "В разработке · 10 уроков": "Fejlesztés alatt · 10 lecke",
+    "Изучить модуль": "Modul tanulmányozása",
+    " · ✓ Пройдено": " · ✓ Teljesítve",
+    " Я выполнил(а) практическое задание или разобрал(а) безопасный сценарий.": " Elvégeztem a gyakorlati feladatot, vagy tanulmányoztam egy biztonságos helyzetet.",
+    "Урок пройден": "Lecke teljesítve",
+    "Проверить и завершить урок": "Ellenőrzés és lecke befejezése",
+    "Выберите ответ.": "Válassz választ.",
+    "Ответ неверный. Перечитайте материал и попробуйте ещё раз.": "Helytelen. Ismételd át az anyagot, és próbáld újra.",
+    "Подтвердите выполнение практического задания.": "Erősítsd meg a gyakorlati feladat teljesítését.",
+    "Верно! Урок завершён.": "Helyes! Lecke teljesítve.",
+    "Повторить экзамен": "Vizsga megismétlése",
+    "До допуска осталось ": "A vizsga megkezdéséhez hátralévő leckék: ",
+    " уроков.": ".",
+    "Экзамен сдан: ": "Sikeres vizsga: ",
+    "Допуск открыт. Можно начинать экзамен.": "Jogosult vagy a vizsgára. Megkezdheted.",
+    "Вопрос ": "Kérdés ",
+    " из 50 · отвечено ": " / 50 · megválaszolva: ",
+    "Выберите ответ, чтобы продолжить.": "A folytatáshoz válassz választ.",
+    "Отменить текущую попытку? Ответы этой попытки не сохранятся.": "Megszakítod ezt a próbálkozást? A próbálkozás válaszai nem lesznek mentve.",
+    "Ответьте на все 50 вопросов.": "Válaszolj mind az 50 kérdésre.",
+    "Экзамен сдан!": "Sikeres vizsga!",
+    "Экзамен не сдан": "Sikertelen vizsga",
+    "Результат: ": "Eredmény: ",
+    "% · ошибок: ": "% · hibák: ",
+    "Успешный результат сохранён в текущем браузере, если доступно локальное хранилище. Сертификат станет доступен после добавления генератора.": "Sikeres eredményed ebben a böngészőben tárolódik, ha a helyi tárolás elérhető. A tanúsítvány a generátor hozzáadása után lesz elérhető.",
+    "Для сдачи необходимо не менее 45 верных ответов. Повторите указанные темы и попробуйте снова.": "Legalább 45 helyes válasz szükséges. Ismételd át a felsorolt témákat, és próbáld újra.",
+    "Темы для повторения": "Ismétlendő témák"
+  },
+  "exam": [
+    [
+      1,
+      "Belépés előtt észreveszed, hogy cipőd talpa csúszik a felületen. Mit tegyél?",
+      "Értesítsd a koordinátort, és belépés előtt találjatok biztonságos megoldást",
+      "Gyorsíts, hogy csökkentsd a padlóval való érintkezést",
+      "Folytasd, ha a közönség már vár"
+    ],
+    [
+      1,
+      "Hogyan végezhető biztonságosan egy 180 fokos fordulat?",
+      "Lassíts, és stabil talajfogással lépj az új irányba",
+      "Hirtelen csavard el a törzsedet mozdulatlan lábfejen",
+      "Helyezd teljes testsúlyodat a lábujjakra, és csavard a térdedet"
+    ],
+    [
+      1,
+      "A bemutatón az előtted haladó modell hirtelen lelassít. Mit tegyél?",
+      "Fokozatosan igazítsd a tempót, és tarts távolságot",
+      "Gyorsíts, és előzd meg a szűk szakaszon",
+      "Tartsd a korábbi sebességet a távolságtól függetlenül"
+    ],
+    [
+      1,
+      "A kifutón történt elesés után erős fájdalmat és szédülést érzel. Mit tegyél?",
+      "Szakítsd meg a fellépést, és kérj segítséget",
+      "Gyorsan állj fel, és fejezd be a fellépést",
+      "Várd meg a zene végét, mielőtt jelzed a fájdalmat"
+    ],
+    [
+      2,
+      "Túl közelről készült portrén az arc közelebbi részei nagyobbnak látszanak. Mit változtass először?",
+      "Növeld a kameratávolságot, majd igazítsd a képkivágást",
+      "Használj sötétebb hátteret",
+      "Növeld a kontrasztot szerkesztéskor"
+    ],
+    [
+      2,
+      "A fotós egy kabátot fényképez katalógushoz. A modell keze eltakarja a rögzítést. Hogyan javítható a kép?",
+      "Változtasd meg a kéz helyzetét, hogy a rögzítés látható legyen",
+      "Szorítsd erősebben a kezet a rögzítéshez",
+      "Csak az arckifejezést változtasd meg"
+    ],
+    [
+      2,
+      "A képsorozatnak három különböző hangulatot kell közvetítenie. Hogyan dolgozz az arckifejezésekkel?",
+      "Fokozatosan válts kifejezést, és lazíts a felvételek között",
+      "Tarts feszült arckifejezést a teljes fotózás alatt",
+      "Mindig tartsd ugyanazt a tekintetet"
+    ],
+    [
+      2,
+      "A rendező azt javasolja, hogy ülj egy ismeretlen dekorációs szerkezetre. Mit tegyél először?",
+      "Ellenőrizd, hogy engedélyezett-e a használata, és stabil-e",
+      "Óvatosan ülj le ellenőrzés nélkül",
+      "Kérd a fotóst, hogy gyorsabban készítse el a képet"
+    ],
+    [
+      3,
+      "A kabát címkéje a szokásos méretedet jelzi, de korlátozza a vállad és karod mozgását. Mi alapján válassz?",
+      "Illeszkedés, mozgásszabadság és a márka mérettáblázata alapján",
+      "Tartsd meg ezt a méretet, mert a szám fontosabb az illeszkedésnél",
+      "Válassz még kisebb méretet a határozott sziluettért"
+    ],
+    [
+      3,
+      "Hogyan érdemes elkezdeni egy kapszularuhatár kialakítását?",
+      "Válassz egymással kombinálható darabokat valódi helyzetekhez, és próbáld ki az összeállításokat",
+      "Csak a legújabb kollekció darabjait vásárold",
+      "Válassz sok különálló, egymáshoz nem illő darabot"
+    ],
+    [
+      3,
+      "A meghívón black tie szerepel, de a megengedett ruházati lehetőségek nem egyértelműek. Mit tegyél?",
+      "Tisztázd a követelményeket a szervezővel",
+      "Feltételezd, hogy bármilyen fekete ruha elegendő",
+      "A szokásos irodai öltözködési szabály szerint válassz"
+    ],
+    [
+      3,
+      "Katalógusfotózáson az öltözéknek elsősorban az ügyfél ruhadarabját kell bemutatnia. Hogyan válaszd ki?",
+      "Vedd figyelembe a briefet, illeszkedést és a fő ruhadarab láthatóságát",
+      "Adj hozzá a lehető legtöbb élénk kiegészítőt",
+      "Csak a legdrágább darabokat válaszd"
+    ],
+    [
+      4,
+      "Hogyan készíthetsz vizuálisan változatos monokróm öltözéket?",
+      "Használj egy színárnyalatot változó világossággal és textúrával",
+      "Használj három egyenlő távolságra lévő árnyalatot a színkörön",
+      "Csak komplementer színeket kombinálj"
+    ],
+    [
+      4,
+      "Hol ellenőrizhető legmegbízhatóbban a ruhadarab szálösszetétele?",
+      "A ruhadarab szálösszetételi címkéjén",
+      "Az ár és az üzlet neve alapján",
+      "Az anyag fényessége alapján"
+    ],
+    [
+      4,
+      "Finom ismétlődő minta moaréhatást okoz a próbafelvételen. Mit tegyél?",
+      "Egyeztess módosított körülményeket a fotóssal, és ellenőrizz új felvételt",
+      "Folytasd a fotózást az eredmény ellenőrzése nélkül",
+      "Nedvesítsd meg az anyagot a hatás megszüntetéséhez"
+    ],
+    [
+      4,
+      "Hogyan válassz ékszert ruhareklámhoz, ha a ruha a fő tárgy?",
+      "A brief szerint válassz ékszert, amely nem takarja el a részleteket",
+      "A feladattól függetlenül a legnagyobb darabot válaszd",
+      "Viselj minden elérhető ékszert"
+    ],
+    [
+      5,
+      "Hogyan készítsd elő a bőrödet fontos fotózás előtt?",
+      "Ismert, gyengéd tisztítással és megfelelő bőrápolással",
+      "Tesztelj egyszerre több új aktív hatóanyagú terméket",
+      "Mindig végezz intenzív hámlasztást"
+    ],
+    [
+      5,
+      "Hogyan használhat közös szempillaspirált biztonságosabban a sminkes?",
+      "Új, egyszer használatos applikátorral, a használt visszamártása nélkül",
+      "Egyetlen applikátorral az egész csapatnál",
+      "A használt applikátor zsebkendős letörlése és visszahelyezése után"
+    ],
+    [
+      5,
+      "Az alapozó színe láthatóan eltér a nyakétól. Mit tegyél?",
+      "Megfelelő fényben ellenőrizd az árnyalatot, és dolgozd el vagy javítsd az átmenetet",
+      "Vigyél fel vastagabb réteget ugyanabból az árnyalatból",
+      "Hagyd figyelmen kívül a nyakat, ha csak portré készül"
+    ],
+    [
+      5,
+      "Hogyan határozd meg a kifutós smink intenzitását?",
+      "Vedd figyelembe a világítást, koncepciót és próbafelvételt",
+      "Mindig a lehető legvastagabb réteget alkalmazd",
+      "Minden archoz és bemutatóhoz ugyanazt az elrendezést használd"
+    ],
+    [
+      6,
+      "Hosszú szabadtéri fotózásra erős napsütés várható. Hogyan készülj?",
+      "Tervezz árnyékot, védőruházatot, SPF 30+ fényvédőt és utasítás szerinti újrakenést",
+      "Csak egyszer kend fel a fényvédőt egész napra",
+      "Kerüld az árnyékban töltött szüneteket"
+    ],
+    [
+      6,
+      "A stylist a briefben nem szereplő hajfestést javasol. Mit tegyél?",
+      "Előre beszéljétek meg az eljárást, és szabadon dönts a beleegyezésről",
+      "Automatikusan egyezz bele, mert a munka megkezdődött",
+      "Halaszd a megbeszélést a festés utánra"
+    ],
+    [
+      6,
+      "Hogyan készülj hosszú, állva töltött munkanapra?",
+      "Tervezz rendszeres étkezést, vizet, pihenést és kényelmes cipőt",
+      "Korlátozd az ivást, hogy ritkábban hagyd el a helyszínt",
+      "A megjelenés kedvéért hagyj ki étkezéseket"
+    ],
+    [
+      6,
+      "A helyszínen egy kolléga kölcsönkéri a személyes fésűdet. Hogyan őrizd meg a higiéniát?",
+      "Megfelelő tisztítás nélkül ne oszd meg, és ajánlj tiszta eszközt",
+      "Add át a fésűt tisztítás nélkül",
+      "Csak az egész csapat használata után tisztítsd meg"
+    ],
+    [
+      7,
+      "A call sheet szerint a modell a fotózás kezdete előtt érkezik. Miért?",
+      "A tervezett előkészületek, ruhapróba vagy smink miatt",
+      "Mert az érkezési idő mindig a műszak végét jelenti",
+      "Mert a modellnek instrukciók nélkül kell elkezdenie a fotózást"
+    ],
+    [
+      7,
+      "A modell két videófelvételen eltérő kézzel emeli fel a terméket. Mi a probléma?",
+      "A vágásnál megszakadhat a folytonosság",
+      "A felvétel automatikusan elmosódik",
+      "A világítás automatikusan megváltozik"
+    ],
+    [
+      7,
+      "A partner nem egyezik bele a felvételhez javasolt érintésbe. Mit tegyél?",
+      "Egyeztessetek érintkezés nélküli megoldást",
+      "Végezd el a cselekvést, mert a rendező jóváhagyta",
+      "Kezdd el a felvételt, és utána beszéljétek meg a beleegyezést"
+    ],
+    [
+      7,
+      "Külső helyszíni fotózáskor veszélyes felszerelést találsz az útvonalon. Mit tegyél?",
+      "Állj meg, értesítsd a felelőst, és egyeztess biztonságos útvonalat",
+      "Rendezd át magad az ismeretlen felszerelést",
+      "Gyorsabban haladj át a veszélyes szakaszon"
+    ],
+    [
+      8,
+      "Mely fényképek a legalkalmasabbak digitals képeknek?",
+      "Aktuális, természetes képek a megjelenést módosító szűrők nélkül",
+      "Erősen retusált, effektezett képek",
+      "Csak régi divatszerkesztőségi képek"
+    ],
+    [
+      8,
+      "Milyen információ megfelelő nyilvános comp cardon?",
+      "Szakmai név, aktuális anyagok és engedélyezett szakmai elérhetőség",
+      "Lakcím és útlevél másolata",
+      "Portfólió-hozzáférési jelszavak"
+    ],
+    [
+      8,
+      "Mit ellenőrizz self-tape beküldése előtt?",
+      "Az instrukciók betartását, képkivágást, hangot és fájlformátumot",
+      "A lehető legtöbb effektet",
+      "Minden felvétel nyilvános elérhetőségét"
+    ],
+    [
+      8,
+      "Ismeretlen ügynök garantált szerződést ígér azonnali átutalás után. Mit tegyél?",
+      "Ne fizess nyomás alatt, és függetlenül ellenőrizd a szervezetet",
+      "Utalj pénzt, amíg elérhető az ajánlat",
+      "Küldj banki kódot megerősítéshez"
+    ],
+    [
+      9,
+      "Rájössz, hogy késni fogsz a ruhapróbáról. Mi a szakmai reakció?",
+      "Előre értesítsd a felelőst, és adj reális érkezési időt",
+      "Csak a ruhapróba után jelezd",
+      "Küldj üzenetet a lehetséges késés említése nélkül"
+    ],
+    [
+      9,
+      "A fotós és a tervező ellentmondó instrukciókat ad. Mi a legjobb megoldás?",
+      "Kérd a felelőst, hogy hangoljon össze egyetlen megoldást",
+      "Végezd egyszerre mindkét összeegyeztethetetlen feladatot",
+      "Saját döntésedből szakítsd meg a kommunikációt az egész csapattal"
+    ],
+    [
+      9,
+      "Nemzetközi prezentáción nem ismered valaki üdvözlési preferenciáit. Hogyan kezdj?",
+      "Semleges, udvarias köszönéssel",
+      "Kötelező fizikai érintkezéssel",
+      "A személy származásáról szóló viccel"
+    ],
+    [
+      9,
+      "Azonnal közzétehetsz egy kulisszák mögötti képet az új kollekcióról?",
+      "Csak az engedélyek és a közzétételi időzítés ellenőrzése után",
+      "Igen, ha saját telefonnal készítetted",
+      "Igen, ha nem jelölöd meg a tervezőt"
+    ],
+    [
+      10,
+      "A díj 500, a jutalék ennek 20%-a, a meg nem térített költség 30. Mennyi marad adózás előtt?",
+      "370",
+      "400",
+      "470"
+    ],
+    [
+      10,
+      "A szerződés nem határozza meg a reklámkép felhasználási időtartamát. Mit tegyél?",
+      "Aláírás előtt tisztázd és egyeztesd az időtartamot",
+      "Feltételezd, hogy automatikusan egy hónap",
+      "Feltételezd, hogy az ügyfél egyáltalán nem használhatja a képet"
+    ],
+    [
+      10,
+      "A szokásos fotózáshoz adott engedély magában foglalja a digitális másolat létrehozását?",
+      "Nem automatikusan: külön tisztázni kell a felhasználás céljait és feltételeit",
+      "Mindig, ha a fénykép digitális",
+      "Mindig, ha az ügyfél fizetett a munkáért"
+    ],
+    [
+      10,
+      "Mit kell figyelembe venni kiskorú modell alkalmazásánál?",
+      "Helyi jogi követelményeket, törvényes képviselő bevonását és fokozott védelmet",
+      "Csak a fotós beleegyezését",
+      "Csak a modellügynökség beleegyezését"
+    ],
+    [
+      11,
+      "Ruhapróbán a hosszú szegély beakad a cipőbe. Mit tegyél?",
+      "Jelezd az öltöztetőnek, és egyeztess biztonságos igazítást",
+      "Vágd le magad a mintadarabot",
+      "Csak a nyilvános bemutatón ellenőrizd a problémát"
+    ],
+    [
+      11,
+      "Hogyan szervezhető gyors átöltözés szükségtelen kockázat nélkül?",
+      "Előre készítsd ki az öltözékeket, és belépés előtt ellenőrizd a rögzítéseket",
+      "Helyettesítsd az előkészítést maximális sebességgel",
+      "Hagyd ki a lábbeli és kiegészítők ellenőrzését"
+    ],
+    [
+      11,
+      "Elmulasztottad a koordinátor belépési jelzését. Mit tegyél?",
+      "Maradj biztonságos helyen, és tisztázd a következő lépéseket",
+      "Fuss ki, és érd utol a csoportot",
+      "Saját kezdeményezésre kezdj új járást"
+    ],
+    [
+      11,
+      "Az utolsó fellépés után azonnal távozhatsz a helyszínről?",
+      "Előbb erősítsd meg a munka befejezését, és add vissza az egyeztetett tárgyakat",
+      "Igen, akkor is, ha még az ügyfél ruháját viseled",
+      "Igen, ha nem kaptál visszaadási instrukciót"
+    ],
+    [
+      12,
+      "Hogyan értékelhető a teljes kifutós járás gyakorló próbája?",
+      "Stabilitás, útvonal ismételhetősége és a briefnek való megfelelés alapján",
+      "A résztvevő testsúlya alapján",
+      "Sebesség alapján, a technikától függetlenül"
+    ],
+    [
+      12,
+      "A gyakorló portfólióból hiányzik egy gyakorlati fénykép. Hogyan rögzítsd az eredményt?",
+      "Őszintén rögzítsd, hogy a készség nem került értékelésre, és tervezz gyakorlást",
+      "Jelöld a készséget teljesen igazoltnak",
+      "Használj engedély nélkül más fényképét"
+    ],
+    [
+      12,
+      "Hogyan ellenőrizhető a záró styling minősége?",
+      "Illeszkedés, részletek összhangja, kényelem és a briefnek való megfelelés alapján",
+      "A megvásárolt darabok száma alapján",
+      "Másik modellhez való hasonlóság alapján"
+    ],
+    [
+      12,
+      "Mit igazol az online akadémia tanúsítványa?",
+      "Az oktatási kurzus és az előírt tudásfelmérés teljesítését",
+      "Államilag elismert szakmai képesítést",
+      "Garantált munkát modellügynökségnél"
+    ],
+    [
+      1,
+      "A kifutón történő megállás után pózolnod kell. Hogyan őrizd meg a stabilitást?",
+      "Egyenletesen helyezd át testsúlyodat stabil alátámasztásra a térd hátrafeszítése nélkül",
+      "Hirtelen állj meg, és tartsd vissza a lélegzetedet",
+      "Vegyél fel fájdalmas homorítást a látvány kedvéért"
+    ],
+    [
+      10,
+      "Fotózás során az egyeztetett feltételeken kívüli cselekvést javasolnak. Mit tegyél?",
+      "Állj meg, tisztázd az új feltételeket, és szabadon dönts a beleegyezésről",
+      "Folytasd, a korábbi beleegyezést általánosnak tekintve",
+      "Egyezz bele, hogy elkerüld a csapattal való megbeszélést"
+    ]
+  ]
+}
