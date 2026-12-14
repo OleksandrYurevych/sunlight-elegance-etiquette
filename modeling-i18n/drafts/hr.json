@@ -990,5 +990,249 @@
       ],
       0
     ]
+  ],
+  "etiquetteLessons": [
+    [
+      "Profesionalni bonton i uloga modela",
+      "Profesionalni bonton podrazumijeva predvidljivo, obzirno i odgovorno ponašanje koje timu pomaže obaviti dogovoreni posao. Model predstavlja ne samo sebe nego i kreativni koncept klijenta u okviru ugovora. Pozdravite kolege, utvrdite tko je odgovoran, poštujte dogovorena pravila prostora i uvažavajte svačiji rad bez obzira na položaj. Pristojnost ne znači bezuvjetnu poslušnost: model može odbiti nesigurne, ponižavajuće ili nedogovorene zadatke. Bolje je priznati pogrešku i predložiti konkretan ispravak nego je prikrivati.",
+      "Napišite pet pravila profesionalnog ponašanja prvog radnog dana. Odglumite susret s koordinatorom, razjašnjavanje zadatka i mirno prijavljivanje vlastite pogreške.",
+      "Što je temelj profesionalnog bontona?",
+      [
+        "Odgovornost, poštovanje i pridržavanje dogovorenih uvjeta",
+        "Bezuvjetna poslušnost svakom zahtjevu",
+        "Pokazivanje nadmoći nad kolegama"
+      ],
+      0
+    ],
+    [
+      "Komunikacija, pozdravljanje i predstavljanje",
+      "Govorite jasno, tonom primjerenim situaciji i oblikom obraćanja koji osoba preferira. Pri susretu predstavite sebe i prema potrebi svoju ulogu. Nemojte prekidati sugovornika niti ismijavati njegov naglasak ili pogreške. Izbjegavajte pretjeranu prisnost i netražene komentare o izgledu. Rukovanje, poljupci u obraz i drugi fizički pozdravi ovise o kulturi i osobnom pristanku; ako ne poznajete sklonosti osobe, prikladan je neutralan usmeni pozdrav. Pri komunikaciji na nepoznatom jeziku zatražite ponavljanje ili prijevod.",
+      "Snimite tri predstavljanja: klijentu, novom produkcijskom timu i na međunarodnom događaju. Provjerite jasnoću, trajanje i pristojan ton.",
+      "Kako pozdraviti osobu čije sklonosti ne poznajete?",
+      [
+        "Odmah je zagrliti",
+        "Početi neutralnim, pristojnim pozdravom",
+        "Zahtijevati da slijedi vaše običaje"
+      ],
+      1
+    ],
+    [
+      "Poslovna korespondencija i potvrđivanje dogovora",
+      "Pišite poruke s jasnim predmetom, kratkim kontekstom i konkretnim zahtjevom. Potvrdite datum, vremensku zonu za rad na daljinu, adresu, kontakt koordinatora, dogovorene zadatke i dostupnost. Znatne promjene dokumentirajte pisanim putem preko dogovorenog kanala. Nemojte slati ponovljene poruke svake minute; za hitne stvari koristite određeni način kontakta. Nemojte otkrivati osobne kontakte kolega ili povjerljive informacije o projektu. Ako ne možete prihvatiti poziv, pristojno ga odbijte bez izmišljanja izgovora.",
+      "Napišite tri kratke poruke: potvrdu sudjelovanja, razjašnjenje nejasnog zahtjeva i prijavu kašnjenja. Uključite potrebne pojedinosti bez otkrivanja privatnih informacija.",
+      "Kako dokumentirati znatne promjene uvjeta?",
+      [
+        "Samo putem glasina kolega",
+        "Uopće ih ne treba dokumentirati",
+        "Pisanim putem preko dogovorenog radnog kanala"
+      ],
+      2
+    ],
+    [
+      "Točnost i upravljanje radnim vremenom",
+      "Točnost znači biti spreman u dogovoreno vrijeme, a ne samo stići u zgradu. Potvrdite kada trebate biti prisutni i koliko je vremena predviđeno za probu ili pripremu. Predvidite dodatno vrijeme za put i rano prijavite kašnjenje. Nemojte prihvaćati dva neusklađena projekta; uzmite u obzir putovanje, presvlačenje i odmor. Ako se raspored promijeni, razjasnite nove uvjete, trajanje i dostupnost stanki. Poštovanje rasporeda tima ne ukida potrebu za sigurnim odmorom i obrocima.",
+      "Napravite raspored dvaju izmišljenih projekata istog dana, uz vrijeme za putovanje i pripremu. Prepoznajte preklapanje termina i napišite prikladnu poruku za dogovaranje izmijenjenog rasporeda.",
+      "Što učiniti ako očekujete kašnjenje?",
+      [
+        "Što ranije obavijestiti odgovornu osobu i navesti realnu procjenu vremena",
+        "Ne odgovarati dok ne stignete",
+        "Okriviti kolege bez objašnjavanja okolnosti"
+      ],
+      0
+    ],
+    [
+      "Komunikacija s klijentima, dizajnerima i fotografima",
+      "Najprije utvrdite ulogu osobe i dogovorenu svrhu rada. Klijent određuje željeni rezultat, dizajner i stilist način prikaza odjeće, a fotograf ili redatelj usmjerava režiju u okviru projekta. Ako su upute proturječne, zatražite od odgovorne osobe da uskladi rješenje. Dajte činjenične povratne informacije: primjerice, porub ograničava korak ili određeni kut zaklanja odjeću. Nemojte obećavati rezultate u ime drugih stručnjaka. Komunicirajte s poštovanjem, zadržavajući pravo da razjasnite granice zadatka i odbijete nedogovorene radnje.",
+      "Odglumite situaciju u kojoj dizajner traži dug korak, a fotograf statičnu pozu. Oblikujte pitanje za koordinatora i predložite izvođenje dvaju zadataka redom.",
+      "Kako postupati s proturječnim uputama stručnjaka?",
+      [
+        "Slijediti uputu najpoznatije osobe",
+        "Zatražiti usklađeno rješenje",
+        "Zanemariti oba zadatka"
+      ],
+      1
+    ],
+    [
+      "Konstruktivne povratne informacije i rješavanje sukoba",
+      "Odvojite uočljive radnje od ocjena osobe. „Sljedeća snimka zahtijeva sporije zaustavljanje” korisnije je od uvreda. Saslušajte povratne informacije, razjasnite očekivani rezultat i prema potrebi ponovite zadatak. Ako dođe do spora, opišite konkretan problem, njegove posljedice i moguće rješenje. Nemojte odgovarati prijetnjama ili javnim ponižavanjem. U slučaju uznemiravanja, prijetnji ili diskriminacije sigurnost ima prednost pred pomirenjem: prekinite interakciju, obratite se odgovornoj osobi ili vanjskoj podršci i sačuvajte relevantne informacije ako je to sigurno.",
+      "Preoblikujte tri grube izjave u konkretne povratne informacije o izvršenju zadatka. Pripremite miran odgovor na konstruktivnu kritiku i zasebnu rečenicu za zaustavljanje neprihvatljivog ponašanja.",
+      "Kako izgledaju konstruktivne povratne informacije?",
+      [
+        "Uvreda nečijeg izgleda",
+        "Prijetnja gubitkom posla zbog postavljanja bilo kojeg pitanja",
+        "Konkretno zapažanje o radnji i jasan kriterij poboljšanja"
+      ],
+      2
+    ],
+    [
+      "Društveni događaji, prezentacije i profesionalni kontakti",
+      "Prije događaja provjerite format, pravila odijevanja, pristupa i fotografiranja. Pri upoznavanju predstavite se i pokažite zanimanje za profesionalni rad sugovornika, bez pretvaranja svakog razgovora u uporno traženje posla. Nemojte prisvajati svu pozornost gostiju; pristojno završavajte razgovore. Razmjena kontakata mora biti dobrovoljna. Na prezentacijama poštujte program, govornike i pravila fotografiranja. Konzumiranje alkohola nije profesionalna obveza; možete ga odbiti bez objašnjenja. Nemojte širiti tračeve ili privatne informacije.",
+      "Pripremite kratko predstavljanje za modnu prezentaciju, dva neutralna profesionalna pitanja i pristojan način završavanja razgovora. Vježbajte razmjenu kontakata uz pristanak.",
+      "Kako razmjenjivati profesionalne kontakte?",
+      [
+        "Pitati odgovara li osobi razmjena i poštovati odbijanje",
+        "Fotografirati nečiji telefon bez dopuštenja",
+        "Zahtijevati osobni broj svakog gosta"
+      ],
+      0
+    ],
+    [
+      "Međukulturna komunikacija i uključivost",
+      "Oblici obraćanja, osobni prostor, geste, odjeća i običaji gostoprimstva mogu se razlikovati među državama, zajednicama i pojedincima. Nemojte pretpostavljati sklonosti osobe prema podrijetlu, vjeri ili izgledu. Upoznajte pravila konkretnog prostora, razjasnite izgovor imena i koristite obzirne oblike obraćanja. Kada postoji jezična prepreka, govorite jasno, provjerite razumijevanje i prema potrebi koristite tumača. Uzmite u obzir pristupačnost i dogovorene potrebe kolega bez javnog nagađanja o njihovu zdravlju.",
+      "Razmotrite izmišljeno međunarodno snimanje čiji sudionici govore različitim jezicima i preferiraju različite pozdrave. Predložite neutralan početak, način prevođenja uputa i provjeru razumijevanja.",
+      "Kako utvrditi koji oblik obraćanja osoba preferira?",
+      [
+        "Pogoditi prema nacionalnosti",
+        "Pristojno pitati samu osobu",
+        "Upotrijebiti ponižavajući nadimak"
+      ],
+      1
+    ],
+    [
+      "Društvene mreže, povjerljivost i ugled",
+      "Odvojite osobni i profesionalni sadržaj koliko je praktično i sigurno. Prije objavljivanja fotografija iza pozornice, materijala kolekcije, lica kolega ili komercijalnih proizvoda provjerite dopuštenja i moguća vremenska ograničenja. Navedite autore prema dogovorenim uvjetima. Nemojte objavljivati radne dokumente, kontakte ili lokaciju privatnog prostora bez dopuštenja. Nemojte kupovati lažne recenzije ni tvrditi da ste sudjelovali u suradnjama koje se nisu dogodile. Ispravite pogrešne objave i prema potrebi obavijestite pogođene sudionike; brisanje objave ne jamči nestanak svih kopija.",
+      "Napišite tri probne objave: odobrenu najavu projekta, zahvalu timu i ažuriranje portfelja. Za svaku odredite čije je dopuštenje potrebno, koje podatke izostaviti i kada je objavljivanje dopušteno.",
+      "Što učiniti prije objavljivanja povjerljivih snimaka iza pozornice?",
+      [
+        "Objaviti ih prije konkurenata",
+        "Sakriti ime fotografa i objaviti ih",
+        "Provjeriti dopuštenja, vrijeme objave i ograničenja projekta"
+      ],
+      2
+    ],
+    [
+      "Završna vježba: profesionalni radni dan",
+      "Profesionalni ugled gradi se dosljednom pripremom, jasnom komunikacijom, izvršavanjem dogovorenih zadataka, poštovanjem granica, brigom o materijalima i prikladnim završetkom projekta. Prije radnog dana provjerite brief, raspored, kontakte i cjelovitost svojeg pribora; na setu razjasnite promjene i slijedite sigurnosna pravila; nakon rada vratite rekvizite, potvrdite uvjete plaćanja i provjerite dopuštenja za objavljivanje. Nemojte obećavati zajamčene rezultate audicije ili reklamne kampanje. Procjenjujte svoj rad prema uočljivim vještinama, a ne popularnosti ili izgledu.",
+      "Simulirajte cijeli radni dan: potvrdite angažman, predstavite se, primite zadatak, dogovorite promjenu, primite povratne informacije i završite projekt. Napravite kontrolni popis od deset radnji i procijenite jasnoću komunikacije, pouzdanost i poštovanje granica.",
+      "Što pokazuje održiv profesionalni ugled?",
+      [
+        "Pouzdano ispunjavanje dogovora, poštovanje i odgovorna komunikacija",
+        "Broj pratitelja bez obzira na ponašanje",
+        "Spremnost na prihvaćanje svakog zahtjeva"
+      ],
+      0
+    ]
+  ],
+  "safetyLessons": [
+    [
+      "Provjera klijenata i sigurnost prije rada",
+      "Prije prihvaćanja projekta utvrdite tko su klijent, posrednik i odgovorna osoba na lokaciji. Provjerite kontakte preko neovisnog službenog kanala i potvrdite adresu, prirodu rada, plaćanje, članove tima i uvjete presvlačenja. Nemojte se oslanjati na obećanja zajamčene karijere ili privlačan profil. Za nepoznatu lokaciju isplanirajte prijevoz, mogućnost samostalnog odlaska i kontakt s osobom od povjerenja. Nemojte slati lozinke, bankovne kodove ili dokumente neprovjerenom primatelju. Ako organizator odbija objasniti bitne uvjete, razumno je odbiti ponudu.",
+      "Pregledajte izmišljeni poziv za snimanje s nepoznatog profila. Navedite šest provjera, pitanja za organizatora i uvjete pod kojima biste odbili susret.",
+      "Što učiniti prije prihvaćanja ponude nepoznatog klijenta?",
+      [
+        "Neovisno provjeriti organizaciju, kontakte i uvjete rada",
+        "Uplatiti novac radi dokazivanja predanosti",
+        "Poslati sve dokumente prije utvrđivanja uvjeta"
+      ],
+      0
+    ],
+    [
+      "Manekenski ugovor: strane, opseg i obveze",
+      "Ugovor treba jasno utvrditi tko ga sklapa, koje se usluge i rezultati očekuju, kada i gdje se rad obavlja, obveze strana, plaćanje i uvjete raskida. Razlikujte ugovor s agencijom od ugovora za konkretan projekt; pravni status modela i zahtjevi dokumentacije ovise o državi i stvarnom pravnom odnosu. Pročitajte sve priloge, nemojte potpisivati prazna polja ni prihvaćati nejasne odredbe pod pritiskom. Zatražite primjerak konačnog teksta i vrijeme za pregled. Kod znatnih obveza ili nejasnih ugovora obratite se neovisnom lokalnom odvjetniku. Ova lekcija uči čitanju ugovora, a ne zamjenjuje pravni savjet.",
+      "U izmišljenom ugovoru pronađite osam elemenata: strane, opseg, lokaciju, datume, plaćanje, prava uporabe slika, otkazivanje i rješavanje sporova. Utvrdite informacije koje nedostaju i pripremite pitanja.",
+      "Što učiniti ako su ugovorni uvjeti nejasni?",
+      [
+        "Potpisati bez čitanja priloga",
+        "Zatražiti razjašnjenje i vrijeme za pregled prije potpisivanja",
+        "Osloniti se samo na usmena obećanja"
+      ],
+      1
+    ],
+    [
+      "Honorari, provizije i troškovi rada",
+      "Razjasnite iznos, valutu, jedinicu plaćanja (sat, smjena ili projekt), datum i način plaćanja, prekovremeni rad, putne i druge dogovorene troškove. Provizija agencije treba biti transparentna: postotak, osnovica izračuna i tko je odbija. Utvrdite koji se porezi i obvezna davanja mogu primjenjivati; pravila ovise o jurisdikciji i statusu radnika. Razlikujte honorar za snimanje od moguće zasebne naknade za uporabu materijala. Nemojte obećani iznos smatrati neto prihodom prije utvrđivanja odbitaka. Zahtjev za trenutačnu uplatu predujma radi zajamčenog posla ozbiljan je razlog za neovisnu provjeru ponude.",
+      "Izračunajte primjer: honorar od 500 jedinica, provizija od 20% ukupnog iznosa i dogovoreni troškovi od 30 koji se ne nadoknađuju. Prije poreza i ostalih odbitaka ostaje 370. Odredite dodatne uvjete potrebne za utvrđivanje konačnog iznosa.",
+      "Koje su informacije potrebne za procjenu naknade?",
+      [
+        "Samo oglašeni iznos",
+        "Broj pratitelja agencije",
+        "Stopa plaćanja, provizija, troškovi, datumi plaćanja i primjenjivi odbici"
+      ],
+      2
+    ],
+    [
+      "Prava uporabe fotografija, videa i lika modela",
+      "Autorsko pravo na fotografiju i dopuštenje za uporabu lika modela odvojena su pitanja. Nositelj prava na sliku određuje se prema primjenjivom pravu i dogovorima, dok se pristanak modela na uporabu njegova lika može zasebno dokumentirati. Nemojte pretpostavljati da vam sudjelovanje u snimanju automatski dopušta objavljivanje tuđih fotografija u portfelju ili klijentu neograničenu uporabu vašeg lica. Razjasnite dopuštene uporabe, medije, teritorije, rok, komercijalnu svrhu, izmjene slika i dopuštenja za objavljivanje. Kod spornih ili nejasnih odredbi potražite neovisan pravni savjet.",
+      "Pripremite probnu tablicu za reklamnu fotografiju: internetska stranica, društvene mreže, tiskano oglašavanje, vanjsko oglašavanje i uporaba u portfelju. Za svaku utvrdite dopuštenja i ograničenja koja treba provjeriti.",
+      "Daje li sudjelovanje u snimanju automatski autorsko pravo na fotografiju?",
+      [
+        "Ne; nositelj prava i dopuštena uporaba utvrđuju se zasebno",
+        "Da, pri svakom fotografiranju",
+        "Da, ako je model u sredini kadra"
+      ],
+      0
+    ],
+    [
+      "Licenciranje, ekskluzivnost i digitalne replike",
+      "Licencija određuje dopuštene uporabe materijala, dok ekskluzivnost može ograničiti rad s konkurentima. Provjerite kategorije proizvoda, trajanje, teritorij, iznimke i naknadu za ograničenja. Zasebno razgovarajte o retuširanju, digitalnim replikama, sintetičkim slikama, kloniranju glasa, obučavanju sustava umjetne inteligencije na materijalu i prijenosu datoteka trećim osobama. Nemojte automatski izjednačavati dopuštenje za običnu reklamnu fotografiju s pristankom na te uporabe. Zatražite jasne uvjete o novim svrhama, čuvanju i mogućnosti prekida buduće uporabe; pravne posljedice ovise o dogovoru i primjenjivom pravu.",
+      "Usporedite dvije izmišljene ponude: ograničenu tromjesečnu reklamnu kampanju i dopuštenje za vremenski neograničenu uporabu digitalnog lika. Zabilježite razlike u riziku i pitanja o teritoriju, svrhama, prijenosu, naknadi i prestanku uporabe.",
+      "Što razjasniti prije pristanka na izradu digitalne replike?",
+      [
+        "Samo razlučivost zaslona",
+        "Svrhe, trajanje, dopuštene uporabe, prijenos i naknadu",
+        "Samo boju odjeće na izvornoj fotografiji"
+      ],
+      1
+    ],
+    [
+      "Otkazivanje, promjena termina i dokumentiranje obavljenog rada",
+      "Unaprijed dogovorite posljedice otkazivanja i promjene termina: rokove obavještavanja, moguću naknadu, povrat troškova, rezervirane datume i postupak izmjene rasporeda. Nemojte pretpostavljati da jedan način naknade vrijedi u svakoj državi ili ugovoru. Vodite evidenciju stvarno odrađenih sati, dogovorenih promjena i troškova te sigurno čuvajte dokaze. Ako je plaćanje sporno, pošaljite miran pisani upit pozivajući se na dogovorene uvjete. Nemojte potpisivati potvrdu primitka novca koji niste primili. Ako spor ostane neriješen, istražite zakonite lokalne načine pravne zaštite.",
+      "Razmotrite situaciju u kojoj klijent odgađa snimanje nakon što kupite kartu. Navedite dokumente i pitanja za razjašnjenje, zatim napišite kratku neutralnu poruku o novom terminu i povratu troškova.",
+      "Što pomaže utvrđivanju obavljenog rada i dogovorenih promjena?",
+      [
+        "Samo usmene glasine",
+        "Brisanje cjelokupne korespondencije",
+        "Dogovori, evidencija radnog vremena i relevantni dokazi o projektu"
+      ],
+      2
+    ],
+    [
+      "Pristanak, osobne granice i neprihvatljivo ponašanje",
+      "Prije početka rada dogovorite odjeću, poze, fizički kontakt, uvjete presvlačenja i sadržaj slika. Pristanak na jednu radnju ne podrazumijeva pristanak na drugu; o promjenama razgovarajte unaprijed. U slučaju neželjenog dodira, prijetnji, prisile ili uznemiravanja prekinite interakciju i po mogućnosti otiđite na sigurno mjesto. Obratite se koordinatoru, osobi od povjerenja ili nadležnim lokalnim službama; u neposrednoj opasnosti nazovite lokalni broj hitnih službi. Nemojte zahtijevati da se pogođena osoba samostalno suoči s počiniteljem. Posljedice prekida rada i prava na već izrađeni materijal treba razmatrati odvojeno prema primjenjivim pravilima.",
+      "Pripremite tri rečenice za radne situacije: razjašnjavanje granica, odbijanje nedogovorene poze i zahtjev za prestanak neželjenog dodira. Opišite siguran plan napuštanja lokacije bez odigravanja fizičkog sukoba.",
+      "Što učiniti ako netko pokušava prisiliti model na nedogovorenu radnju?",
+      [
+        "Prekinuti interakciju, otići na sigurno mjesto i potražiti pomoć",
+        "Istrpjeti to radi očuvanja ugovora",
+        "Pretpostaviti da je pristanak automatski dan"
+      ],
+      0
+    ],
+    [
+      "Zaštita maloljetnih modela",
+      "Sudjelovanje maloljetnika zahtijeva posebnu zaštitu. Dobna ograničenja, dozvole, dopušteno radno vrijeme, pratnja, stanke i druge obveze ovise o zakonima države. Organizator i zakonski zastupnik trebaju unaprijed provjeriti zakonitost i sigurnost projekta te osigurati da dijete razumije uvjete. Nemojte slati intimne materijale, pristajati na tajne sastanke bez odrasle osobe od povjerenja ili prikrivati od nje zahtjeve organizatora. Sudionik može prijaviti nelagodu i dobiti pomoć; pristanak odrasle osobe ne čini opasne ili izrabljivačke radnje prihvatljivima.",
+      "Napravite probni kontrolni popis za zakonskog zastupnika: provjera klijenta, lokalni pravni zahtjevi, sadržaj projekta, pratnja, privatni uvjeti presvlačenja, odmor, komunikacija i dopuštenja za objavljivanje.",
+      "Što je potrebno pri organiziranju rada maloljetnog modela?",
+      [
+        "Tajni sastanak bez pratnje",
+        "Provjera lokalnih zahtjeva i pojačane mjere zaštite uz sudjelovanje zakonskog zastupnika",
+        "Odricanje od stanki radi rasporeda"
+      ],
+      1
+    ],
+    [
+      "Prijevare, osobni podaci i digitalna sigurnost",
+      "Prijevarna ponuda može se predstavljati kao stvarna agencija, obećavati ugovor u zamjenu za hitnu uplatu, tražiti verifikacijske kodove ili usmjeravati na lažnu stranicu. Provjeravajte adrese internetskih stranica i pošiljatelja neovisno o dostavljenim poveznicama; uključite višefaktorsku autentifikaciju radnih računa i koristite jedinstvene lozinke. Dostavljajte samo potrebne informacije provjerenim kanalima i nemojte stavljati dokumente u javni portfelj. Ako sumnjate na prijevaru, prekinite uplate, obratite se banci ili platformi preko službenih kontakata i prema potrebi prijavite slučaj nadležnom tijelu. Sačuvajte relevantne poruke ako je to sigurno.",
+      "Analizirajte izmišljenu poruku e-pošte koja obećava ugovor nakon plaćanja i traži SMS kod. Prepoznajte znakove upozorenja, zapišite korake neovisne provjere i objasnite što učiniti ako je uplata već poslana. Nemojte otvarati sumnjive poveznice.",
+      "Što učiniti ako nepoznati posrednik zatraži kod iz bankovnog SMS-a?",
+      [
+        "Dati ga nakon obećanja posla",
+        "Objaviti ga u javnoj grupi",
+        "Ne dati kod; provjeriti ponudu službenim kanalom"
+      ],
+      2
+    ],
+    [
+      "Završni pregled ugovora i plan zaštite profesionalnih interesa",
+      "Prije prihvaćanja projekta provjerite identitet strana, opis rada, granice, lokaciju, raspored, plaćanje, troškove, prava na materijal, ekskluzivnost, otkazivanje i postupak rješavanja sporova. Zasebno procijenite rizike za zdravlje, privatnost i digitalni lik. Utvrdite koje uvjete uređuje lokalno pravo, a koje dogovaraju strane; nemojte donositi univerzalne zaključke bez provjere. Ako se uvjeti znatno promijene, zatražite pisani dogovor. U neposrednoj opasnosti sigurnost ima prednost pred pregovorima. Čuvajte dokumente i kontakte za podršku, a za važna pravna pitanja potražite kvalificiranog stručnjaka.",
+      "Pregledajte probni ugovor za reklamno snimanje: jedan radni dan, fiksni honorar, neodređen rok uporabe slika i ekskluzivnost bez definiranih konkurenata. Utvrdite nedostatke, pripremite šest pitanja i odredite koje uvjete treba razjasniti prije potpisivanja.",
+      "Koji je najprofesionalniji pristup prije potpisivanja ugovora?",
+      [
+        "Provjeriti bitne uvjete, rizike i primjenjiva pravila te razjasniti nedostatke",
+        "Prihvatiti sve radi dobivanja prvog projekta",
+        "Razmotriti samo obećani iznos"
+      ],
+      0
+    ]
   ]
 }
