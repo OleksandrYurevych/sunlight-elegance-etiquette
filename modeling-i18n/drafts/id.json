@@ -1012,5 +1012,127 @@
       ],
       0
     ]
+  ],
+  "makeupLessons": [
+    [
+      "Mempersiapkan kulit sebelum merias",
+      "Sebelum memulai, sepakati tampilan, bahan produk, reaksi terhadap kosmetik yang sudah diketahui, dan batasan model. Cuci tangan, bersihkan kulit dengan lembut menggunakan produk yang sudah dikenal, aplikasikan pelembap yang sesuai, lalu biarkan meresap. Gunakan primer jika diperlukan: primer tidak menggantikan perawatan kulit dan tidak wajib untuk setiap tampilan. Jangan mencoba produk perawatan kulit baru yang keras tepat sebelum pemotretan. Jangan mengaplikasikan kosmetik dekoratif pada bagian kulit yang rusak atau mengalami iritasi tanpa saran profesional yang sesuai. Hentikan penggunaan produk jika menimbulkan sensasi terbakar.",
+      "Pada wajah sendiri atau bagan wajah untuk latihan, rencanakan persiapan pemotretan siang hari. Periksa label dan masa pakai produk; tentukan langkah yang diperlukan dan langkah yang dapat dilewati.",
+      "Bagaimana mempersiapkan kulit sebelum merias?",
+      [
+        "Pembersihan lembut, pelembapan yang sesuai, dan tangan bersih",
+        "Eksfoliasi intensif yang wajib sebelum peragaan",
+        "Mengaplikasikan semua produk baru sekaligus"
+      ],
+      0
+    ],
+    [
+      "Alat, ruang kerja, dan kebersihan",
+      "Bagi permukaan kerja menjadi area bersih dan area perlengkapan bekas pakai. Bersihkan kuas dan alat yang dapat digunakan kembali setiap kali berganti model sesuai petunjuk produsen dan praktik kebersihan profesional. Gunakan aplikator sekali pakai untuk maskara dan produk bibir tanpa mencelupkan kembali aplikator bekas ke dalam wadah bersama. Pindahkan produk berbentuk krim ke palet terpisah menggunakan spatula bersih. Jangan berbagi produk mata pribadi atau menggunakan kosmetik yang bau atau teksturnya telah berubah. Bekerjalah dengan persetujuan model.",
+      "Siapkan permukaan kerja bersih, tentukan tempat untuk alat bekas pakai, dan susun kuas berdasarkan fungsinya. Pada palet latihan, peragakan cara mengambil produk krim dengan aman tanpa menyentuhkan kembali alat bekas ke wadah aslinya.",
+      "Apa cara yang lebih aman untuk menggunakan maskara bersama pada beberapa model?",
+      [
+        "Satu kuas untuk semua orang",
+        "Aplikator sekali pakai yang baru tanpa pencelupan ulang",
+        "Mengelap aplikator bekas dengan tisu lalu memasukkannya kembali ke wadah"
+      ],
+      1
+    ],
+    [
+      "Alas bedak dan pencocokan rona",
+      "Alas bedak meratakan tampilan warna kulit secara visual, tetapi tidak harus menyembunyikan seluruh tekstur alami kulit. Pilih rona dengan mempertimbangkan wajah, leher, dan kulit yang terbuka, lalu periksa peralihan warna dalam pencahayaan netral. Undertone atau rona dasar kulit berbeda dari tingkat kecerahan. Aplikasikan sedikit produk dalam lapisan tipis dari tengah wajah ke arah luar, kemudian baurkan tepinya. Tingkat daya tutup bergantung pada arahan kerja dan preferensi model. Hindari garis yang terlihat jelas di sepanjang rahang.",
+      "Pada kulit sendiri jika produk sudah diketahui cocok, atau pada bagan wajah latihan, bandingkan dua rona yang serupa. Aplikasikan sampel tipis dan nilai dalam pencahayaan identik. Berlatihlah membaurkan tepinya pada bagan.",
+      "Di mana sebaiknya peralihan warna alas bedak diperiksa?",
+      [
+        "Hanya pada tutup botol",
+        "Hanya pada punggung tangan",
+        "Pada pertemuan wajah dan leher dalam pencahayaan yang sesuai"
+      ],
+      2
+    ],
+    [
+      "Concealer, koreksi warna, dan penguncian riasan",
+      "Gunakan concealer pada area tertentu jika arahan kerja memerlukan daya tutup tambahan. Aplikasikan korektor warna secukupnya dan hanya di tempat yang diperlukan, dengan memilih rona berdasarkan kedalaman warna kulit dan perbedaan warna yang ingin dikoreksi. Jangan menutupi seluruh wajah dengan lapisan tebal tanpa alasan. Aplikasikan bedak tipis pada area yang perlu dikurangi kilaunya atau pada produk krim yang perlu dikunci. Untuk pemotretan, periksa efeknya dengan foto uji: produk berlebihan dapat menonjolkan tekstur dan lipatan.",
+      "Aplikasikan sedikit concealer pada area terbatas di bagan latihan, baurkan tepinya, lalu bandingkan lapisan bedak tipis dengan lapisan tebal. Jelaskan perbedaannya dalam pencahayaan langsung dan dari samping.",
+      "Bagaimana sebaiknya concealer digunakan?",
+      [
+        "Pada area tertentu, dalam jumlah yang diperlukan, dengan tepi yang dibaurkan",
+        "Dalam lapisan tebal yang wajib di seluruh wajah",
+        "Hanya sebagai pengganti semua produk perawatan kulit"
+      ],
+      0
+    ],
+    [
+      "Perona pipi, kontur, dan highlighter",
+      "Kontur menggunakan perbedaan tingkat kecerahan untuk menciptakan kedalaman visual, highlighter menonjolkan area melalui pantulan cahaya, dan perona pipi menambahkan aksen warna. Penempatan bergantung pada bentuk wajah, pencahayaan, konsep kreatif, dan preferensi pribadi. Tidak ada satu susunan yang benar untuk semua orang. Ambil sedikit produk setiap kali, baurkan tepinya, dan periksa wajah dari depan serta samping. Produk berkilau dapat meningkatkan silau di runway atau di bawah lampu kilat, jadi ujilah terlebih dahulu.",
+      "Tandai tiga area pada bagan wajah di atas kertas: contoh bayangan, aksen warna, dan sorotan. Buat dua versi, tampilan siang yang lembut dan tampilan panggung yang lebih ekspresif. Jelaskan alasan perbedaan penempatannya.",
+      "Apa yang menentukan penempatan kontur?",
+      [
+        "Susunan identik yang wajib bagi setiap wajah",
+        "Tujuan artistik, karakteristik wajah, dan pencahayaan",
+        "Hanya harga produk"
+      ],
+      1
+    ],
+    [
+      "Riasan mata dan penataan alis",
+      "Mulailah dengan bentuk yang disepakati dan alat bersih. Untuk tampilan lembut, gunakan rona netral pada kelopak mata dan rona lebih gelap di bagian luar, lalu baurkan peralihannya secara halus. Tata alis sesuai arah pertumbuhan rambut alami dan arahan kerja. Gunakan hanya produk yang diperuntukkan bagi area mata. Jangan mengaplikasikan kosmetik pada mata yang mengalami iritasi atau menggunakan produk pribadi orang lain. Bulu mata palsu bersifat opsional: perekat dan cara pemasangan harus sesuai petunjuk, dan prosedur harus dihentikan jika terjadi reaksi yang tidak menyenangkan.",
+      "Pada bagan mata, gambarlah peralihan lembut antara dua rona dan bentuk alis yang mengikuti arah pertumbuhan rambut. Bandingkan versi netral dengan versi berkontras lebih tinggi; jelaskan mana yang lebih cocok untuk potret siang hari.",
+      "Produk apa yang boleh digunakan di sekitar mata?",
+      [
+        "Sembarang cat tubuh",
+        "Sembarang glitter untuk kerajinan",
+        "Produk yang diperuntukkan bagi area tersebut"
+      ],
+      2
+    ],
+    [
+      "Riasan bibir dan keseimbangan tampilan",
+      "Pertama, nilai keserasian warna bibir dengan palet lainnya. Jika perlu, aplikasikan pelembap bibir yang sudah dikenal, lalu serap kelebihannya dengan lembut. Gunakan pensil bibir untuk mempertegas garis luar dan membantu mempertahankan warna jika tampilan memerlukannya. Aplikasikan lipstik atau lip gloss dengan alat bersih, dan pindahkan produk ke palet terpisah saat bekerja dengan beberapa model. Rona cerah dapat menjadi aksen tersendiri, tetapi riasan mata dan bibir yang ekspresif juga dapat dipadukan jika arahan kreatif menghendakinya.",
+      "Buat tiga versi pada bagan bibir: netral, matte dengan warna pekat, dan cukup mengilap. Padukan masing-masing dengan contoh riasan mata dan tentukan skenario pemotretan yang sesuai.",
+      "Bagaimana memilih intensitas warna bibir?",
+      [
+        "Sesuai konsep keseluruhan, palet, dan preferensi model",
+        "Selalu berdasarkan warna tas",
+        "Selalu memilih produk yang sepenuhnya tidak berwarna"
+      ],
+      0
+    ],
+    [
+      "Riasan siang, bisnis, dan riasan alami untuk pria",
+      "Riasan siang dan bisnis sering mengandalkan sedikit produk, tekstur alami, dan pengendalian kilau yang tidak diinginkan. Untuk tampilan pria yang alami di depan kamera, koreksi warna pada area tertentu, bedak tipis, dan penataan alis yang rapi dapat digunakan dengan persetujuan model. Teknik ini sesuai untuk semua gender; arahan kerja, bukan gender, menentukan intensitasnya. Jika terdapat rambut wajah, hindari penumpukan alas bedak yang terlihat pada rambut dan periksa peralihan warna ke leher. Riasan bukan syarat untuk memiliki penampilan terawat.",
+      "Buat dua bagan tampilan: potret bisnis siang hari dan pemotretan katalog pria dengan tampilan alami. Pilih produk minimum yang diperlukan, area koreksi, dan kriteria hasil yang alami.",
+      "Apa yang paling penting dalam riasan alami untuk kamera?",
+      [
+        "Daya tutup penuh pada kulit yang wajib",
+        "Kesesuaian dengan arahan kerja dan peralihan warna yang halus",
+        "Aksen secerah mungkin untuk semua orang"
+      ],
+      1
+    ],
+    [
+      "Riasan malam, runway, dan kamera",
+      "Tampilan malam dapat mencakup kontras yang lebih kuat atau aksen ekspresif. Koordinasikan riasan runway dengan perancang busana, dengan mempertimbangkan jarak pandang, pencahayaan, dan konsep artistik. Pengambilan gambar jarak dekat memerlukan pembauran yang teliti; pencahayaan panggung dapat mengubah tampilan warna dan sorotan. Jangan otomatis mengaplikasikan riasan lebih tebal: periksa dahulu dalam foto uji pada kondisi sebenarnya. Siapkan produk koreksi riasan pribadi sebelum memasuki runway; jangan mengaplikasikan produk di dekat mata dengan tergesa-gesa atau sambil bergerak.",
+      "Buat tiga tampilan pada bagan wajah di atas kertas: malam, runway, dan pengambilan gambar jarak dekat. Untuk masing-masing, tentukan aksen utama, tingkat daya tutup, dan rencana pemeriksaan dalam pencahayaan yang sesuai.",
+      "Bagaimana menentukan intensitas riasan runway?",
+      [
+        "Selalu menggandakan jumlah kosmetik",
+        "Hanya mengandalkan cahaya siang",
+        "Mempertimbangkan konsep, pencahayaan, dan foto uji"
+      ],
+      2
+    ],
+    [
+      "Penyelesaian riasan, pembersihan, dan praktik akhir",
+      "Sebelum pemotretan, periksa tampilan dalam pencahayaan yang ditentukan, tepi alas bedak, kebersihan garis bulu mata, kondisi bibir, dan visibilitas detail. Tanyakan kenyamanan model. Selama peragaan, koreksi hanya area yang diperlukan menggunakan alat bersih. Setelah bekerja, bersihkan kosmetik menggunakan produk yang sesuai dengan petunjuknya tanpa menggosok area sensitif; bersihkan alat, buang perlengkapan sekali pakai, dan tinggalkan ruang kerja dalam keadaan bersih. Jika reaksi cukup berat atau berlanjut, hentikan penggunaan produk dan cari bantuan medis sesuai kebutuhan. Nilai teknik, kebersihan, dan kesesuaian dengan tampilan, bukan penampilan pribadi seseorang.",
+      "Siapkan rencana riasan lengkap untuk katalog atau peragaan runway: arahan kerja, alat bersih, lima tahap berurutan, pemeriksaan pencahayaan, koreksi riasan, pembersihan kosmetik, dan perapian ruang kerja. Laksanakan pada bagan wajah atau pada diri sendiri menggunakan produk yang sudah dikenal. Identifikasi dua perbaikan.",
+      "Apa yang termasuk penyelesaian pekerjaan secara profesional?",
+      [
+        "Memeriksa tampilan, kenyamanan model, pembersihan yang aman, dan kebersihan",
+        "Hanya memotret hasilnya",
+        "Meninggalkan alat bekas pakai untuk model berikutnya"
+      ],
+      0
+    ]
   ]
 }
