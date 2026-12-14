@@ -1378,5 +1378,371 @@
       ],
       1
     ]
+  ],
+  "portfolioLessons": [
+    [
+      "Profesionālais portfolio: nolūks un struktūra",
+      "Portfolio parāda uzdevumus, ko modelis spēj veikt, nevis tikai pievilcīgu fotogrāfiju kopumu. Izvēlieties aktuālu portretu, foto pilnā augumā, vairākas atšķirīgas izteiksmes un pozas, apģērbu foto un vēlamo darba veidu piemērus. Iesācējam pietiek ar nelielu kvalitatīvu izlasi; precīzs skaits atkarīgs no aģentūras un klienta prasībām. Izņemiet novecojušus, atkārtojošus un pārmērīgi retušētus attēlus. Izmantojiet tikai materiālus, kurus drīkstat publicēt.",
+      "Izmantojot savus atļautos foto vai nākotnē plānoto kadru sarakstu, izplānojiet astoņu attēlu portfolio. Pierakstiet, kādu prasmi demonstrē katrs attēls. Nosakiet divus trūkstošos formātus, kurus var uzņemt bez dārga aprīkojuma.",
+      "Pēc kādiem kritērijiem jāatlasa portfolio materiāli?",
+      [
+        "Aktualitāte, kvalitāte un demonstrētā prasme",
+        "Tikai fotogrāfiju skaits",
+        "Tikai fotosesijas izmaksas"
+      ],
+      0
+    ],
+    [
+      "Digitals: dabiski modeļa foto",
+      "Digitals jeb polaroīdi modeļu praksē parāda aktuālo izskatu bez pārmērīgas pēcapstrādes un sarežģīta iestudējuma. Bieži pieprasa portretu pretskatā, profilā, trīs ceturtdaļās un foto pilnā augumā uz neitrāla fona. Fotografējieties vienmērīgā apgaismojumā, ērtā apģērbā atbilstoši saskaņotajām prasībām, bez filtriem, kas maina sejas vaibstus vai proporcijas. Precīzus formātus saskaņojiet ar saņēmēju. Nesūtiet intīmus foto vai materiālus, kas pārkāpj jūsu robežas; nepilngadīgajiem nepieciešama īpaša aizsardzība un likumiskā pārstāvja iesaiste.",
+      "Izveidojiet drošu četru dabisku foto komplektu parastā, necaurspīdīgā apģērbā pie vienkrāsainas sienas. Izmantojiet stabilu kameras balstu un vienādu apgaismojumu. Pārbaudiet asumu, aktualitāti un to, ka nav izskatu mainošu filtru.",
+      "Kāds ir digitals galvenais nolūks?",
+      [
+        "Radīt stipri pārveidotu, retušētu attēlu",
+        "Parādīt aktuālo izskatu un pamata rakursus",
+        "Demonstrēt apģērba cenas"
+      ],
+      1
+    ],
+    [
+      "Modeļa vizītkarte un īss profesionālais profils",
+      "Comp card ir kompakta modeļa prezentācijas kartīte, kurā parasti ir vārds, vairāki attēli un darbam nepieciešamā informācija. Atkarībā no jomas tajā var norādīt augumu, apģērba izmērus, apavu izmēru, darba pilsētu un profesionālos kontaktus. Sniedziet aktuālu informāciju bez apzinātiem sagrozījumiem. Nepublicējiet mājas adresi, dokumenta numuru vai nevajadzīgus personas datus. Publiskā kartītē izmantojiet profesionālo kontaktu vai pārbaudīta pārstāvja kontaktinformāciju. Formāta prasības atšķiras.",
+      "Uz papīra ieskicējiet kartīti: vārds vai profesionālais vārds, vieta četriem attēliem, izdomāti izmēri un profesionālais kontakts. Uzdevumam izmantojiet izdomātu kontaktinformāciju. Nosakiet, kas vajadzīgs klientam un kam jāpaliek privātam.",
+      "Ko nevajadzētu iekļaut publiskā modeļa vizītkartē?",
+      [
+        "Profesionālo vārdu",
+        "Apstiprinātu profesionālo kontaktu",
+        "Mājas adresi un personu apliecinoša dokumenta numuru"
+      ],
+      2
+    ],
+    [
+      "Modeļa pašprezentācija un pašfilmēti atlases video",
+      "Self-tape ir paša ierakstīts video atbilstoši atlases norādījumiem. Vispirms izlasiet prasības: ilgums, kadrējums, rakursi, teksts un iesniegšanas veids. Sagatavojiet klusu vietu, stabilu kameru, pietiekamu gaismu un neitrālu fonu. Iepazīstiniet ar sevi skaidri, bez pārmērīgiem efektiem un neprasītas informācijas. Ja jādemonstrē gaita vai darbība, atbrīvojiet telpu un ierakstiet vairākus drošus dublus. Pārbaudiet skaņu, kadrējumu un faila nosaukumu.",
+      "Ierakstiet 30–45 sekunžu mācību video: iepazīstināšana ar sevi, īss prasmju apraksts un mierīgs pagrieziens pilnā augumā, ja kadrējums to ļauj. Pārskatiet ierakstu, novērtējot runas skaidrību un kameras stabilitāti. Nepublicējiet to bez vajadzības.",
+      "Kas jāpārbauda pirms self-tape iesniegšanas?",
+      [
+        "Atbilstība norādījumiem, skaņas un attēla kvalitāte",
+        "Vizuālo efektu skaits",
+        "Konfidenciālu dokumentu klātbūtne kadrā"
+      ],
+      0
+    ],
+    [
+      "Modeļu aģentūru meklēšana un pārbaude",
+      "Noskaidrojiet aģentūras specializāciju: modes skates, komercreklāma, katalogi, aktierdarbs vai citi projekti. Pārskatiet oficiālo vietni, īstos kontaktus, uzņēmuma datus, pārstāvētos modeļus un pabeigtos projektus. Pārbaudiet ziņojumus oficiālos kanālos, īpaši sociālajos tīklos saņemtos ielūgumus. Nepaļaujieties tikai uz sekotāju skaitu, slavas solījumiem vai svešu darbu fotogrāfijām. Sadarbības nosacījumiem un komisijām jābūt skaidrām pirms parakstīšanas; prasības un noteikumi dažādās valstīs atšķiras.",
+      "Izveidojiet trīs izdomātu aģentūru pārbaudes tabulu: specializācija, oficiālais kontakts, pārbaudāmi projekti, līguma noteikumi, maksājumu pārredzamība un atlases drošība. Nosakiet informāciju, kas neatkarīgi jāapstiprina.",
+      "Kā vislabāk pārbaudīt aģentūras ielūgumu?",
+      [
+        "Uzticēties jebkuram kontam ar pievilcīgu logotipu",
+        "Pārbaudīt identitāti un nosacījumus neatkarīgos oficiālos kontaktos",
+        "Nekavējoties sūtīt dokumentus nepazīstamai personai"
+      ],
+      1
+    ],
+    [
+      "Pieteikumi atlasēm un profesionālā sarakste",
+      "Pirms pieteikšanās pārbaudiet projekta aprakstu, datumu, vietu, vajadzīgās prasmes, samaksas nosacījumus un paredzēto attēlu izmantošanu. Oficiālā kanālā nosūtiet tikai prasītos materiālus, pievienojiet aktuālu portfolio un īsi iepazīstiniet ar sevi. Neapgalvojiet, ka jums ir pieredze, kuras nav. Ja nosacījumi neskaidri, uzdodiet konkrētus jautājumus. Nesniedziet pases datus, bankas kodus vai citu sensitīvu informāciju nepazīstamiem saņēmējiem; līgumam patiešām nepieciešamie dati jāsniedz pārbaudītā drošā kanālā.",
+      "Uzrakstiet mācību pieteikumu apģērbu kataloga atlasei: temats, iepazīstināšana, pieejamība, saite uz atļautu portfolio un divi jautājumi par nosacījumiem. Pārbaudiet, vai tas ir īss un nesatur nevajadzīgus personas datus.",
+      "Kas raksturo profesionālu pieteikumu?",
+      [
+        "Garš nepārbaudītu sasniegumu saraksts",
+        "Visu personas dokumentu tūlītēja nosūtīšana",
+        "Atbilstība prasībām, aktuāli materiāli un skaidra saziņa"
+      ],
+      2
+    ],
+    [
+      "Sagatavošanās klātienes un attālinātām atlasēm",
+      "Apstipriniet laiku, adresi vai tikšanās saiti, atbildīgās personas vārdu un apģērba prasības. Klātienes atlasei izvēlieties ērtu tērpu, kas vajadzības gadījumā ļauj novērtēt piegulšanu un kustības; ņemiet līdzi tikai saskaņotās lietas. Attālinātai atlasei pārbaudiet internetu, skaņu, gaismu un rezerves saziņas veidu. Izplānojiet drošu maršrutu un informējiet uzticamu personu par nepazīstamu norises vietu. Nepilngadīgie piedalās saskaņā ar piemērojamiem noteikumiem un likumiskā pārstāvja pavadībā. No nedroša uzdevuma drīkst atteikties.",
+      "Izveidojiet divus kontrolsarakstus: klātienes atlasei un video tikšanās reizei. Iekļaujiet organizatora pārbaudi, ceļu vai tehnisko sagatavošanu, apģērbu, dokumentus tikai pierādāmas vajadzības gadījumā, kontaktus un rīcību kavēšanās gadījumā.",
+      "Kas jāapstiprina pirms klātienes atlases?",
+      [
+        "Organizators, vieta, laiks un dalības nosacījumi",
+        "Tikai sienu krāsa",
+        "Tikai pretendentu skaits"
+      ],
+      0
+    ],
+    [
+      "Pašprezentācija un atlases uzdevuma izpilde",
+      "Sveiciniet komandu, iepazīstiniet ar sevi un uzmanīgi uzklausiet uzdevumu. Uz jautājumiem par prasmēm, pieejamību un pieredzi atbildiet konkrēti; neskaidrus norādījumus lūdziet precizēt. Demonstrējiet gaitu, pozas vai īsu darbību saskaņotā formātā bez bīstamiem trikiem un neslēpjot drošībai svarīgus ierobežojumus. Mierīgi pieņemiet labojumus. Atlasē vērtē piemērotību konkrētam projektam, tāpēc atteikums nav vispārējs spriedums par jūsu izskatu vai profesionālo potenciālu.",
+      "Veiciet piecu minūšu mācību atlasi ar uzticamu partneri vai kameru: iepazīstināšana, divas pozas, gaita un atbilde par pieejamību. Lūdziet vai pierakstiet atsauksmes par runas skaidrību, uzdevuma izpildi un savaldību.",
+      "Ko darīt, ja atlases norādījums ir neskaidrs?",
+      [
+        "Izlikties, ka viss ir skaidrs",
+        "Pieklājīgi lūgt precizējumu, pēc tam izpildīt saskaņoto uzdevumu",
+        "Piekrist jebkurai darbībai, lai tiktu izvēlēts"
+      ],
+      1
+    ],
+    [
+      "Riskanti piedāvājumi, maksājumi un personīgā drošība",
+      "Uzmanieties no slavas vai darba garantijām apmaiņā pret tūlītēju maksājumu, spiediena parakstīt neizlasītu līgumu, prasībām slēpt informāciju no tuviniekiem, intīmu materiālu pieprasījumiem vai ielūgumiem uz nepārbaudītu privātu vietu. Atsevišķi pakalpojumi, piemēram, fotografēšana vai apmācība, var būt maksas, bet izmaksām, brīvprātīgumam, pakalpojuma sniedzējam un nosacījumiem jābūt pārredzamiem; maksa pati par sevi nepierāda ne likumību, ne krāpšanu. Pārbaudiet līgumus un neatkarīgus kontaktus, nemaksājiet spiediena ietekmē un neizpaudiet apstiprinājuma kodus. Draudu gadījumā dodieties prom un meklējiet palīdzību. Nepilngadīgo aizsardzības prasības ir īpaši stingras.",
+      "Izskatiet trīs izdomātus ziņojumus: solītu līgumu pēc steidzama pārskaitījuma, ielūgumu ar pārbaudāmu publisku adresi un lūgumu slepeni tikties. Nosakiet brīdinājuma pazīmes un uzrakstiet drošu atbildi ar pārbaudāmas informācijas pieprasījumu vai atteikumu.",
+      "Kā rīkoties, ja apmaiņā pret garantētu darbu prasa tūlītēju pārskaitījumu?",
+      [
+        "Pārskaitīt naudu, lai nepalaistu garām iespēju",
+        "Nosūtīt bankas lietotnes paroli",
+        "Nemaksāt spiediena ietekmē; pārbaudīt organizāciju un nosacījumus"
+      ],
+      2
+    ],
+    [
+      "Attīstības stratēģija, atlases rezultāti un portfolio atjaunošana",
+      "Veidojiet darba žurnālu: pieteikuma datums, projekts, prasības, atbilde, saskaņotie nosacījumi un nākamais solis. Glabājiet informāciju droši un dzēsiet nevajadzīgas sensitīvu materiālu kopijas. Pēc atteikuma piemērotā situācijā varat pieklājīgi lūgt konkrētu atgriezenisko saiti, bet nepieprasiet paskaidrojumus vai atkārtotas atbildes. Pēc būtiskām pārmaiņām atjaunojiet dabiskos foto un darba informāciju; pievienojiet jaunus foto, kad tie paplašina demonstrēto prasmju klāstu. Plānojiet attīstību ar regulāru praksi, dažādiem uzdevumiem un drošiem apstākļiem, nevis ekstrēmām ķermeņa pārmaiņām.",
+      "Izveidojiet četru nedēļu attīstības plānu: atjaunot foto, vingrināties self-tape, sagatavot vizītkarti un nosūtīt vairākus mērķētus pieteikumus pārbaudītiem saņēmējiem. Nosakiet izmērāmus kvalitātes kritērijus, kas nav saistīti ar svaru vai garantētu nodarbinātību.",
+      "Kā vērtēt iesācēja modeļa attīstību?",
+      [
+        "Pēc prasmju kvalitātes, aktuāliem materiāliem un reālistiska plāna izpildes",
+        "Pēc katra līguma iegūšanas",
+        "Pēc ķermeņa izmēru ikdienas izmaiņām"
+      ],
+      0
+    ]
+  ],
+  "etiquetteLessons": [
+    [
+      "Profesionālā etiķete un modeļa loma",
+      "Profesionālā etiķete nozīmē paredzamu, cieņpilnu un atbildīgu uzvedību, kas palīdz komandai veikt saskaņoto darbu. Modelis pārstāv ne tikai sevi, bet arī klienta radošo koncepciju līguma ietvaros. Sveiciniet kolēģus, noskaidrojiet atbildīgo personu, ievērojiet saskaņotos norises vietas noteikumus un cieniet ikviena darbu neatkarīgi no amata. Pieklājība nenozīmē bezierunu paklausību: modelis drīkst atteikties no nedrošiem, pazemojošiem vai nesaskaņotiem uzdevumiem. Labāk atzīt kļūdu un piedāvāt konkrētu labojumu, nevis to slēpt.",
+      "Uzrakstiet piecus profesionālās uzvedības noteikumus pirmajai darba dienai. Izspēlējiet tikšanos ar koordinatoru, uzdevuma precizēšanu un mierīgu ziņošanu par savu kļūdu.",
+      "Kas ir profesionālās etiķetes pamats?",
+      [
+        "Atbildība, cieņa un saskaņoto nosacījumu ievērošana",
+        "Bezierunu paklausība katrai prasībai",
+        "Pārākuma demonstrēšana pār kolēģiem"
+      ],
+      0
+    ],
+    [
+      "Saziņa, sveicināšanās un iepazīstināšana",
+      "Runājiet skaidri, izmantojiet situācijai piemērotu toni un cilvēka vēlamo uzrunas formu. Iepazīstoties nosauciet savu vārdu un vajadzības gadījumā lomu. Nepārtrauciet un neizsmejiet cita cilvēka akcentu vai kļūdas. Izvairieties no pārmērīgas familiaritātes un nelūgtiem komentāriem par izskatu. Rokasspiedieni, skūpsti uz vaiga un citi fiziski sveicieni atkarīgi no kultūras un personīgās piekrišanas; ja vēlmes nav zināmas, piemērots ir neitrāls mutisks sveiciens. Sazinoties nepazīstamā valodā, lūdziet atkārtot vai iztulkot.",
+      "Ierakstiet trīs iepazīstināšanas variantus: klientam, jaunai uzņemšanas komandai un starptautiskā pasākumā. Pārbaudiet skaidrību, ilgumu un cieņpilnu toni.",
+      "Kā sveicināt cilvēku, kura vēlmes nav zināmas?",
+      [
+        "Nekavējoties apskaut",
+        "Sākt ar neitrālu, pieklājīgu sveicienu",
+        "Pieprasīt ievērot jūsu paražas"
+      ],
+      1
+    ],
+    [
+      "Lietišķā sarakste un vienošanos apstiprināšana",
+      "Rakstiet ziņojumus ar skaidru tematu, īsu kontekstu un konkrētu lūgumu. Apstipriniet datumu, attālinātā darba laika joslu, adresi, koordinatora kontaktu, saskaņotos uzdevumus un pieejamību. Būtiskas izmaiņas dokumentējiet rakstiski saskaņotā kanālā. Nesūtiet atkārtotus ziņojumus katru minūti; steidzamiem jautājumiem izmantojiet norādīto saziņas veidu. Neizpaudiet kolēģu personīgos kontaktus vai konfidenciālu projekta informāciju. Ja nevarat pieņemt ielūgumu, pieklājīgi atsakieties, neizdomājot atrunas.",
+      "Uzrakstiet trīs īsus ziņojumus: dalības apstiprinājumu, neskaidras prasības precizējumu un ziņu par kavēšanos. Iekļaujiet nepieciešamo informāciju, neizpaužot privātus datus.",
+      "Kā dokumentēt būtiskas nosacījumu izmaiņas?",
+      [
+        "Tikai ar kolēģu baumām",
+        "Tās vispār nedokumentēt",
+        "Rakstiski saskaņotā darba kanālā"
+      ],
+      2
+    ],
+    [
+      "Punktualitāte un darba laika plānošana",
+      "Punktualitāte nozīmē būt gatavam saskaņotajā laikā, nevis tikai ierasties ēkā. Apstipriniet, kad jāierodas un cik laika paredzēts pielaikošanai vai sagatavošanai. Ieplānojiet papildu laiku ceļam un laikus ziņojiet par kavēšanos. Neuzņemieties divus savstarpēji nesaderīgus projektus; ņemiet vērā ceļu, tērpu maiņu un atpūtu. Ja grafiks mainās, precizējiet jaunos nosacījumus, ilgumu un pārtraukumu pieejamību. Cieņa pret komandas grafiku neatceļ vajadzību pēc drošas atpūtas un maltītēm.",
+      "Izveidojiet grafiku diviem izdomātiem projektiem vienā dienā, ņemot vērā ceļu un sagatavošanos. Nosakiet grafika konfliktu un uzrakstiet piemērotu ziņojumu pārskatīta grafika saskaņošanai.",
+      "Kā rīkoties, ja paredzat kavēšanos?",
+      [
+        "Pēc iespējas agrāk informēt atbildīgo personu un norādīt reālistisku ierašanās laiku",
+        "Neatbildēt līdz ierašanās brīdim",
+        "Vainot kolēģus, nepaskaidrojot apstākļus"
+      ],
+      0
+    ],
+    [
+      "Saziņa ar klientiem, dizaineriem un fotogrāfiem",
+      "Vispirms noskaidrojiet cilvēka lomu un saskaņoto darba nolūku. Klients nosaka vēlamo rezultātu, dizainers un stilists — apģērba demonstrēšanas veidu, bet fotogrāfs vai režisors vada iestudējumu projekta ietvaros. Ja norādījumi ir pretrunīgi, lūdziet atbildīgo personu saskaņot risinājumu. Sniedziet faktisku atgriezenisko saiti: piemēram, apakšmala ierobežo soli vai konkrēts leņķis aizsedz apģērbu. Nesoliet rezultātus citu profesionāļu vārdā. Sazinieties cieņpilni, saglabājot tiesības precizēt uzdevuma robežas un atteikties no nesaskaņotām darbībām.",
+      "Izspēlējiet situāciju, kad dizainers prasa garu soli, bet fotogrāfs — statisku pozu. Formulējiet precizējošu jautājumu koordinatoram un piedāvājiet abus uzdevumus izpildīt secīgi.",
+      "Kā rīkoties ar profesionāļu pretrunīgiem norādījumiem?",
+      [
+        "Ievērot slavenākās personas norādījumu",
+        "Lūgt vienoties par saskaņotu risinājumu",
+        "Ignorēt abus uzdevumus"
+      ],
+      1
+    ],
+    [
+      "Konstruktīva atgriezeniskā saite un konfliktu risināšana",
+      "Nošķiriet novērojamas darbības no spriedumiem par cilvēku. Frāze «Nākamajā dublī jāapstājas lēnāk» ir noderīgāka par apvainojumiem. Uzklausiet atsauksmes, precizējiet gaidāmo rezultātu un vajadzības gadījumā atkārtojiet uzdevumu. Strīda gadījumā aprakstiet konkrēto problēmu, tās sekas un iespējamo risinājumu. Neatbildiet ar draudiem vai publisku pazemošanu. Uzmākšanās, draudu vai diskriminācijas gadījumā drošība ir svarīgāka par izlīgumu: pārtrauciet mijiedarbību, vērsieties pie atbildīgās personas vai ārēja atbalsta un, ja tas ir droši, saglabājiet būtisko informāciju.",
+      "Pārfrāzējiet trīs skarbus izteikumus kā konkrētas atsauksmes par uzdevuma izpildi. Sagatavojiet mierīgu atbildi konstruktīvai kritikai un atsevišķu frāzi nepieņemamas uzvedības apturēšanai.",
+      "Kā izskatās konstruktīva atgriezeniskā saite?",
+      [
+        "Apvainojums par cilvēka izskatu",
+        "Draudi zaudēt darbu par jebkuru jautājumu",
+        "Konkrēts novērojums par darbību un skaidrs uzlabojuma kritērijs"
+      ],
+      2
+    ],
+    [
+      "Sabiedriskie pasākumi, prezentācijas un profesionālie kontakti",
+      "Pirms pasākuma pārbaudiet formātu, ģērbšanās kodu, piekļuves un fotografēšanas noteikumus. Iepazīstoties nosauciet savu vārdu un interesējieties par cilvēka profesionālo darbu, nepārvēršot katru sarunu neatlaidīgā darba lūgumā. Nepiesavinieties viesu uzmanību; pieklājīgi noslēdziet sarunas. Kontaktinformācijas apmaiņai jābūt brīvprātīgai. Prezentācijās cieniet programmu, runātājus un fotografēšanas noteikumus. Alkohola lietošana nav profesionāls pienākums; varat atteikties bez paskaidrojuma. Neizplatiet baumas vai privātu informāciju.",
+      "Sagatavojiet īsu iepazīstināšanu modes prezentācijai, divus neitrālus profesionālus jautājumus un pieklājīgu sarunas noslēgumu. Vingrinieties apmainīties ar kontaktiem, saņemot piekrišanu.",
+      "Kā apmainīties ar profesionālajiem kontaktiem?",
+      [
+        "Pajautāt, vai kontaktu apmaiņa ir ērta, un cienīt atteikumu",
+        "Bez atļaujas fotografēt cilvēka tālruni",
+        "Pieprasīt katra viesa personīgo numuru"
+      ],
+      0
+    ],
+    [
+      "Starpkultūru saziņa un iekļaušana",
+      "Uzrunas formas, personīgā distance, žesti, apģērbs un viesmīlības paražas var atšķirties dažādās valstīs, kopienās un cilvēkiem individuāli. Neizdariet pieņēmumus par cilvēka vēlmēm, balstoties uz izcelsmi, reliģiju vai izskatu. Iepazīstiet konkrētās vietas noteikumus, precizējiet vārda izrunu un lietojiet cieņpilnu uzrunu. Valodas barjeras gadījumā runājiet skaidri, pārbaudiet sapratni un vajadzības gadījumā izmantojiet tulku. Ņemiet vērā piekļūstamību un saskaņotās kolēģu vajadzības, publiski neizdarot pieņēmumus par viņu veselību.",
+      "Apsveriet izdomātu starptautisku fotosesiju, kuras dalībnieki runā dažādās valodās un dod priekšroku atšķirīgiem sveicieniem. Piedāvājiet neitrālu sākumu, norādījumu tulkošanas metodi un sapratnes apstiprināšanas veidu.",
+      "Kā noskaidrot cilvēka vēlamo uzrunas formu?",
+      [
+        "Uzminēt pēc tautības",
+        "Pieklājīgi pajautāt pašam cilvēkam",
+        "Izmantot pazemojošu iesauku"
+      ],
+      1
+    ],
+    [
+      "Sociālie tīkli, konfidencialitāte un reputācija",
+      "Cik praktiski un droši iespējams, nošķiriet personīgo un profesionālo saturu. Pirms aizkulišu foto, kolekcijas materiālu, kolēģu seju vai komerciālu produktu publicēšanas pārbaudiet atļaujas un iespējamos laika ierobežojumus. Norādiet autorību saskaņā ar vienošanos. Bez atļaujas nepublicējiet darba dokumentus, kontaktus vai privātas norises vietas adresi. Nepērciet viltotas atsauksmes un neapgalvojiet, ka notikusi nebijusi sadarbība. Labojiet kļūdainus ierakstus un vajadzības gadījumā informējiet skartos dalībniekus; ieraksta dzēšana negarantē visu kopiju izzušanu.",
+      "Sagatavojiet trīs mācību ierakstus: atļautu projekta paziņojumu, pateicību komandai un portfolio atjauninājumu. Katram nosakiet, kura atļauja nepieciešama, kāda informācija jāizslēdz un kad drīkst publicēt.",
+      "Kas jādara pirms konfidenciālu aizkulišu attēlu publicēšanas?",
+      [
+        "Publicēt tos pirms konkurentiem",
+        "Paslēpt fotogrāfa vārdu un publicēt",
+        "Pārbaudīt atļaujas, laiku un projekta ierobežojumus"
+      ],
+      2
+    ],
+    [
+      "Noslēguma prakse: profesionāla darba diena",
+      "Profesionāla reputācija veidojas ar konsekventu sagatavošanos, skaidru saziņu, saskaņotu uzdevumu izpildi, cieņu pret robežām, rūpēm par materiāliem un pienācīgu projekta noslēgšanu. Pirms darba dienas pārbaudiet uzdevumu, grafiku, kontaktus un komplekta pilnīgumu; uz vietas precizējiet izmaiņas un ievērojiet drošības noteikumus; pēc tam atdodiet rekvizītus, apstipriniet samaksas kārtību un pārbaudiet publicēšanas atļaujas. Nesoliet garantētus atlases vai reklāmas kampaņas rezultātus. Vērtējiet darbu pēc novērojamām prasmēm, nevis popularitātes vai izskata.",
+      "Simulējiet pilnu darba dienu: apstipriniet rezervāciju, iepazīstiniet ar sevi, saņemiet uzdevumu, saskaņojiet izmaiņas, saņemiet atsauksmes un noslēdziet projektu. Izveidojiet desmit darbību kontrolsarakstu un novērtējiet saziņas skaidrību, uzticamību un cieņu pret robežām.",
+      "Kas liecina par noturīgu profesionālu reputāciju?",
+      [
+        "Uzticama vienošanos izpilde, cieņa un atbildīga saziņa",
+        "Sekotāju skaits neatkarīgi no uzvedības",
+        "Gatavība piekrist katrai prasībai"
+      ],
+      0
+    ]
+  ],
+  "safetyLessons": [
+    [
+      "Klientu pārbaude un drošība pirms darba",
+      "Pirms projekta pieņemšanas noskaidrojiet, kas ir klients, starpnieks un atbildīgā persona uz vietas. Pārbaudiet kontaktus neatkarīgā oficiālā kanālā un apstipriniet adresi, darba veidu, samaksu, komandas sastāvu un pārģērbšanās kārtību. Nepaļaujieties uz garantētas karjeras solījumiem vai pievilcīgu kontu. Nepazīstamai vietai izplānojiet transportu, iespēju patstāvīgi doties prom un saziņu ar uzticamu personu. Nesūtiet paroles, bankas kodus vai dokumentus nepārbaudītam saņēmējam. Ja organizators atsakās izskaidrot būtiskus nosacījumus, ir pamatoti noraidīt piedāvājumu.",
+      "Izskatiet izdomātu fotosesijas ielūgumu no nepazīstama konta. Uzskaitiet sešas pārbaudes, jautājumus organizatoram un nosacījumus, kuru dēļ atteiktos no tikšanās.",
+      "Kas jādara pirms nepazīstama klienta piedāvājuma pieņemšanas?",
+      [
+        "Neatkarīgi pārbaudīt organizāciju, kontaktus un darba apstākļus",
+        "Pārskaitīt naudu, lai apliecinātu apņēmību",
+        "Nosūtīt visus dokumentus pirms nosacījumu noskaidrošanas"
+      ],
+      0
+    ],
+    [
+      "Modeļa līgums: puses, apjoms un pienākumi",
+      "Līgumā skaidri jānorāda, kas slēdz vienošanos, kādi pakalpojumi un rezultāti gaidāmi, kad un kur notiek darbs, pušu pienākumi, samaksa un izbeigšanas noteikumi. Nošķiriet aģentūras līgumu no konkrēta projekta līguma; modeļa juridiskais statuss un dokumentu prasības atkarīgas no valsts un faktiskajām attiecībām. Izlasiet visus pielikumus, neparakstiet neaizpildītus laukus un spiediena ietekmē nepieņemiet neskaidrus noteikumus. Lūdziet galīgā teksta kopiju un laiku pārskatīšanai. Būtisku saistību vai neskaidru līgumu gadījumā konsultējieties ar neatkarīgu vietējo juristu. Šī nodarbība māca lasīt līgumu, nevis aizstāj juridisku konsultāciju.",
+      "Izdomātā līgumā atrodiet astoņus elementus: puses, darba apjomu, vietu, datumus, samaksu, attēlu izmantošanas tiesības, atcelšanu un strīdu risināšanu. Nosakiet trūkstošo informāciju un sagatavojiet jautājumus.",
+      "Kas jādara, ja līguma noteikumi nav skaidri?",
+      [
+        "Parakstīt, neizlasot pielikumus",
+        "Pirms parakstīšanas lūgt precizējumu un laiku pārskatīšanai",
+        "Paļauties tikai uz mutiskiem solījumiem"
+      ],
+      1
+    ],
+    [
+      "Honorāri, komisijas un darba izdevumi",
+      "Precizējiet summu, valūtu, samaksas vienību (stunda, maiņa vai projekts), samaksas datumu un veidu, virsstundu kārtību, ceļa un citus saskaņotos izdevumus. Aģentūras komisijai jābūt pārredzamai: procentu likme, aprēķina bāze un persona, kas to ietur. Noskaidrojiet iespējamos nodokļus un obligātos maksājumus; noteikumi atšķiras pēc jurisdikcijas un darbinieka statusa. Nošķiriet honorāru par uzņemšanu no atsevišķas maksas par materiāla izmantošanu. Neuzskatiet solīto summu par neto ienākumu, kamēr nav noskaidroti ieturējumi. Prasība veikt tūlītēju avansa maksājumu par garantētu darbu ir nopietns iemesls neatkarīgi pārbaudīt piedāvājumu.",
+      "Aprēķiniet mācību piemēru: honorārs 500 vienību, komisija 20% no visas summas un saskaņotie neatlīdzināmie izdevumi 30. Pirms nodokļiem un citiem ieturējumiem paliek 370. Nosakiet papildu noteikumus, kas jānoskaidro galīgās summas noteikšanai.",
+      "Kāda informācija nepieciešama atlīdzības novērtēšanai?",
+      [
+        "Tikai reklamētā summa",
+        "Aģentūras sekotāju skaits",
+        "Likme, komisija, izdevumi, samaksas datumi un piemērojamie ieturējumi"
+      ],
+      2
+    ],
+    [
+      "Foto, video un personas tēla izmantošanas tiesības",
+      "Fotogrāfijas autortiesības un atļauja izmantot modeļa tēlu ir atsevišķi jautājumi. Attēla īpašumtiesības nosaka piemērojamie tiesību akti un vienošanās, bet modeļa piekrišanu izmantot viņa tēlu var dokumentēt atsevišķi. Neuzskatiet, ka dalība fotosesijā automātiski ļauj publicēt svešas fotogrāfijas savā portfolio vai klientam neierobežoti izmantot jūsu seju. Precizējiet atļautos izmantošanas veidus, medijus, teritorijas, termiņu, komerciālo nolūku, attēla pārveidojumus un publicēšanas atļaujas. Strīdīgu vai neskaidru noteikumu gadījumā saņemiet neatkarīgu juridisku konsultāciju.",
+      "Sagatavojiet mācību tabulu reklāmas foto izmantošanai: vietne, sociālie tīkli, drukātā reklāma, vides reklāma un portfolio. Katram veidam nosakiet pārbaudāmās atļaujas un ierobežojumus.",
+      "Vai dalība fotosesijā automātiski piešķir fotogrāfijas autortiesības?",
+      [
+        "Nē; īpašumtiesības un atļautā izmantošana jānoskaidro atsevišķi",
+        "Jā, jebkurā fotosesijā",
+        "Jā, ja modelis ir kadra centrā"
+      ],
+      0
+    ],
+    [
+      "Licencēšana, ekskluzivitāte un digitālās kopijas",
+      "Licence nosaka materiāla atļautos izmantošanas veidus, savukārt ekskluzivitāte var ierobežot darbu ar konkurentiem. Pārbaudiet produktu kategorijas, ilgumu, teritoriju, izņēmumus un kompensāciju par ierobežojumiem. Atsevišķi apspriediet retušu, digitālās kopijas, sintētiskus attēlus, balss klonēšanu, mākslīgā intelekta sistēmu apmācīšanu ar materiāliem un failu nodošanu trešajām personām. Neuzskatiet atļauju parastai reklāmas fotografēšanai par automātisku piekrišanu šiem izmantošanas veidiem. Lūdziet skaidrus noteikumus par jauniem nolūkiem, glabāšanu un iespēju izbeigt turpmāku izmantošanu; juridiskās sekas atkarīgas no vienošanās un piemērojamiem tiesību aktiem.",
+      "Salīdziniet divus izdomātus piedāvājumus: ierobežotu trīs mēnešu reklāmas kampaņu un beztermiņa digitālā tēla izmantošanas atļauju. Pierakstiet risku atšķirības un jautājumus par teritoriju, nolūkiem, nodošanu, atlīdzību un izbeigšanu.",
+      "Kas jāprecizē pirms piekrišanas digitālas kopijas izveidei?",
+      [
+        "Tikai ekrāna izšķirtspēja",
+        "Nolūki, ilgums, atļautā izmantošana, nodošana un atlīdzība",
+        "Tikai sākotnējā foto apģērba krāsa"
+      ],
+      1
+    ],
+    [
+      "Atcelšana, pārcelšana un paveiktā darba dokumentēšana",
+      "Iepriekš vienojieties par atcelšanas un pārcelšanas sekām: paziņošanas termiņiem, iespējamo kompensāciju, izdevumu atlīdzināšanu, rezervētajiem datumiem un grafika maiņas kārtību. Neuzskatiet, ka viena kompensācijas kārtība der katrai valstij vai līgumam. Uzskaitiet faktiski nostrādātās stundas, saskaņotās izmaiņas un izdevumus, pierādījumus glabājot droši. Samaksas strīda gadījumā nosūtiet mierīgu rakstisku pieprasījumu, atsaucoties uz vienošanās noteikumiem. Neparakstiet apliecinājumu par nesaņemtas naudas saņemšanu. Ja strīds neatrisinās, noskaidrojiet likumīgos vietējos tiesību aizsardzības līdzekļus.",
+      "Apsveriet situāciju, kad klients pārceļ fotosesiju pēc biļetes iegādes. Uzskaitiet dokumentus un precizējošos jautājumus, tad uzrakstiet īsu neitrālu ziņojumu par pārcelšanu un izdevumu atlīdzināšanu.",
+      "Kas palīdz pierādīt paveikto darbu un saskaņotās izmaiņas?",
+      [
+        "Tikai mutiskas baumas",
+        "Visas sarakstes dzēšana",
+        "Vienošanās, darba laika uzskaite un attiecīgie projekta pierādījumi"
+      ],
+      2
+    ],
+    [
+      "Piekrišana, personīgās robežas un nepieņemama uzvedība",
+      "Pirms darba sākuma vienojieties par apģērbu, pozām, fizisku kontaktu, pārģērbšanās kārtību un attēlu saturu. Piekrišana vienai darbībai nenozīmē piekrišanu citai; izmaiņas apspriediet iepriekš. Nevēlamu pieskārienu, draudu, piespiešanas vai uzmākšanās gadījumā pārtrauciet mijiedarbību un, ja iespējams, dodieties drošībā. Sazinieties ar koordinatoru, uzticamu personu vai kompetentiem vietējiem dienestiem; tūlītēja apdraudējuma gadījumā zvaniet uz vietējo neatliekamās palīdzības numuru. Neprasiet cietušajam patstāvīgi konfrontēt pārkāpēju. Darba pārtraukšanas sekas un tiesības uz jau radīto materiālu jāizskata atsevišķi saskaņā ar piemērojamajiem noteikumiem.",
+      "Sagatavojiet trīs frāzes darba situācijām: robežu precizēšanai, atteikumam no nesaskaņotas pozas un lūgumam pārtraukt nevēlamu pieskārienu. Aprakstiet drošu norises vietas atstāšanas plānu, neizspēlējot fizisku konfliktu.",
+      "Ko darīt, ja kāds mēģina piespiest modeli veikt nesaskaņotu darbību?",
+      [
+        "Pārtraukt mijiedarbību, doties drošībā un meklēt palīdzību",
+        "Pacietīgi izturēt, lai saglabātu līgumu",
+        "Pieņemt, ka piekrišana dota automātiski"
+      ],
+      0
+    ],
+    [
+      "Nepilngadīgo modeļu aizsardzība",
+      "Nepilngadīgo dalībai vajadzīga īpaša aizsardzība. Vecuma ierobežojumi, atļaujas, pieļaujamais darba laiks, pavadība, pārtraukumi un citi pienākumi atkarīgi no valsts tiesību aktiem. Organizatoram un likumiskajam pārstāvim iepriekš jāpārbauda projekta likumība un drošība un jāpārliecinās, ka bērns saprot nosacījumus. Nesūtiet intīmus materiālus, nepiekrītiet slepenām tikšanās reizēm bez uzticama pieaugušā un neslēpiet no viņa organizatora prasības. Dalībnieks drīkst ziņot par diskomfortu un saņemt palīdzību; pieaugušā piekrišana nepadara bīstamas vai ekspluatējošas darbības pieņemamas.",
+      "Izveidojiet mācību kontrolsarakstu likumiskajam pārstāvim: klienta pārbaude, vietējās juridiskās prasības, projekta saturs, pavadība, privāta pārģērbšanās, atpūta, saziņa un publicēšanas atļaujas.",
+      "Kas nepieciešams, organizējot nepilngadīga modeļa darbu?",
+      [
+        "Slepena tikšanās bez pavadības",
+        "Vietējo prasību pārbaude un pastiprināta aizsardzība ar likumiskā pārstāvja iesaisti",
+        "Atteikšanās no pārtraukumiem grafika dēļ"
+      ],
+      1
+    ],
+    [
+      "Krāpšana, personas dati un digitālā drošība",
+      "Krāpniecisks piedāvājums var atdarināt īstu aģentūru, solīt līgumu apmaiņā pret steidzamu maksājumu, pieprasīt apstiprinājuma kodus vai novirzīt uz viltotu lapu. Pārbaudiet vietnes un sūtītāja adreses neatkarīgi no saņemtajām saitēm; darba kontiem ieslēdziet daudzfaktoru autentifikāciju un lietojiet unikālas paroles. Sniedziet tikai nepieciešamo informāciju pārbaudītos kanālos un neievietojiet dokumentus publiskā portfolio. Ja ir aizdomas par krāpšanu, pārtrauciet naudas pārskaitījumus, sazinieties ar banku vai platformu, izmantojot oficiālos kontaktus, un vajadzības gadījumā ziņojiet kompetentajai iestādei. Saglabājiet attiecīgos ziņojumus, ja tas ir droši.",
+      "Izanalizējiet izdomātu e-pastu, kurā sola līgumu pēc maksājuma un pieprasa SMS kodu. Nosakiet brīdinājuma pazīmes, pierakstiet neatkarīgās pārbaudes soļus un paskaidrojiet, kā rīkoties, ja maksājums jau nosūtīts. Neatveriet aizdomīgas saites.",
+      "Ko darīt, ja nepazīstams vervētājs pieprasa bankas SMS kodu?",
+      [
+        "Norādīt to pēc darba solījuma saņemšanas",
+        "Publicēt kodu publiskā grupā",
+        "Nesniegt kodu; pārbaudīt piedāvājumu oficiālā kanālā"
+      ],
+      2
+    ],
+    [
+      "Līguma noslēguma pārbaude un profesionālo interešu aizsardzības plāns",
+      "Pirms projekta pieņemšanas pārbaudiet pušu identitāti, darba aprakstu, robežas, vietu, grafiku, samaksu, izdevumus, materiāla izmantošanas tiesības, ekskluzivitāti, atcelšanu un strīdu risināšanas kārtību. Atsevišķi izvērtējiet veselības, privātuma un digitālā tēla riskus. Noskaidrojiet, kurus nosacījumus regulē vietējie tiesību akti un par kuriem vienojas puses; bez pārbaudes neizdariet universālus secinājumus. Ja nosacījumi būtiski mainās, lūdziet rakstisku vienošanos. Tūlītēja apdraudējuma gadījumā drošība ir svarīgāka par sarunām. Saglabājiet dokumentus un atbalsta kontaktus, būtisku juridisku jautājumu gadījumā vērsieties pie kvalificēta speciālista.",
+      "Izskatiet mācību reklāmas fotosesijas līgumu: viena darba diena, fiksēts honorārs, nenorādīts attēla izmantošanas termiņš un ekskluzivitāte bez konkrētiem konkurentiem. Nosakiet nepilnības, sagatavojiet sešus jautājumus un nosakiet, kuri noteikumi jāprecizē pirms parakstīšanas.",
+      "Kāda ir profesionālākā pieeja pirms līguma parakstīšanas?",
+      [
+        "Pārbaudīt būtiskos noteikumus, riskus un piemērojamos tiesību aktus un precizēt nepilnības",
+        "Piekrist visam, lai iegūtu pirmo projektu",
+        "Ņemt vērā tikai solīto summu"
+      ],
+      0
+    ]
   ]
 }
