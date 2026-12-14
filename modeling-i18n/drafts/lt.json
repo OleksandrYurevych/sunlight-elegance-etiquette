@@ -502,5 +502,249 @@
       ],
       0
     ]
+  ],
+  "makeupLessons": [
+    [
+      "Odos paruošimas prieš makiažą",
+      "Prieš pradėdami suderinkite įvaizdį, produktų sudedamąsias dalis, žinomas reakcijas į kosmetiką ir modelio apribojimus. Nusiplaukite rankas, švelniai nuvalykite odą įprasta priemone, užtepkite tinkamo drėkinamojo kremo ir leiskite jam susigerti. Prireikus naudokite makiažo bazę: ji nepakeičia odos priežiūros ir nebūtina kiekvienam įvaizdžiui. Prieš pat fotosesiją nebandykite naujų agresyvių odos priežiūros priemonių. Netepkite dekoratyvinės kosmetikos ant pažeistų ar sudirgintų vietų be tinkamo specialisto patarimo. Nustokite naudoti priemonę, jei ji sukelia deginimo pojūtį.",
+      "Ant savo veido arba mokomojo veido šablono suplanuokite pasiruošimą dienos fotosesijai. Patikrinkite priemonių etiketes ir tinkamumo naudoti laiką; nustatykite, kurie žingsniai būtini, o kurių galima atsisakyti.",
+      "Kaip paruošti odą prieš makiažą?",
+      [
+        "Švelniai valant, tinkamai drėkinant ir švariomis rankomis",
+        "Privalomu intensyviu šveitimu prieš mados šou",
+        "Vienu metu tepant visas naujas priemones"
+      ],
+      0
+    ],
+    [
+      "Priemonės, darbo vieta ir higiena",
+      "Darbo paviršių padalykite į švarią zoną ir panaudotų priemonių zoną. Tarp darbo su skirtingais modeliais valykite šepetėlius ir daugkartines priemones pagal gamintojo instrukcijas bei profesinės higienos taisykles. Blakstienų tušui ir lūpų priemonėms naudokite vienkartinius aplikatorius, pakartotinai nemerkdami panaudoto aplikatoriaus į bendrą talpyklą. Kreminius produktus švaria mentele perkelkite į atskirą paletę. Nesidalykite asmeninėmis akių priemonėmis ir nenaudokite kosmetikos, kurios kvapas ar tekstūra pasikeitė. Dirbkite gavę modelio sutikimą.",
+      "Paruoškite švarų darbo paviršių, paskirkite vietą panaudotoms priemonėms ir suskirstykite šepetėlius pagal paskirtį. Mokomojoje paletėje parodykite, kaip saugiai paimti kreminį produktą, panaudotu įrankiu pakartotinai neliečiant originalios talpyklos.",
+      "Kaip saugiau naudoti bendrą blakstienų tušą keliems modeliams?",
+      [
+        "Vienu šepetėliu visiems",
+        "Nauju vienkartiniu aplikatoriumi be pakartotinio merkimo",
+        "Nuvalant panaudotą aplikatorių servetėle ir grąžinant jį į talpyklą"
+      ],
+      1
+    ],
+    [
+      "Tonalinis pagrindas ir atspalvio parinkimas",
+      "Tonalinis pagrindas vizualiai suvienodina odos spalvą, tačiau neprivalo visiškai paslėpti natūralios jos tekstūros. Atspalvį rinkitės atsižvelgdami į veidą, kaklą ir atidengtą odą, patikrinkite perėjimą esant neutraliam apšvietimui. Potonis ir šviesumas yra skirtingos savybės. Nedidelį kiekį tepkite plonais sluoksniais nuo veido centro į išorę, išsklaidydami kraštus. Maskavimo stiprumas priklauso nuo užduoties ir modelio pageidavimų. Venkite matomos linijos palei žandikaulį.",
+      "Ant savo odos, jeigu priemonę jau gerai toleruojate, arba ant mokomojo veido šablono palyginkite du panašius atspalvius. Užtepkite plonus mėginius ir įvertinkite juos vienodame apšvietime. Ant šablono praktikuokite kraštų išsklaidymą.",
+      "Kur naudinga patikrinti tonalinio pagrindo perėjimą?",
+      [
+        "Tik ant buteliuko dangtelio",
+        "Tik ant plaštakos viršaus",
+        "Veido ir kaklo sandūroje esant tinkamam apšvietimui"
+      ],
+      2
+    ],
+    [
+      "Maskuoklis, spalvų korekcija ir fiksavimas",
+      "Maskuoklį naudokite vietiškai, kai užduočiai reikia papildomo maskavimo. Spalvinį korektorių tepkite saikingai ir tik ten, kur reikia, parinkdami atspalvį pagal odos tono intensyvumą ir konkrečius spalvos skirtumus. Be reikalo nedenkite viso veido storu sluoksniu. Ploną pudros sluoksnį tepkite ten, kur reikia sumažinti blizgesį arba užfiksuoti kremines priemones. Fotosesijai patikrinkite efektą bandomuoju kadru: produkto perteklius gali išryškinti tekstūrą ir raukšleles.",
+      "Ant nedidelės mokomojo šablono srities užtepkite truputį maskuoklio, išsklaidykite kraštus ir palyginkite ploną pudros sluoksnį su storu. Apibūdinkite skirtumus esant tiesioginiam ir šoniniam apšvietimui.",
+      "Kaip naudoti maskuoklį?",
+      [
+        "Vietiškai, reikiamu kiekiu, išsklaidant kraštus",
+        "Privalomai storu sluoksniu ant viso veido",
+        "Tik kaip visų odos priežiūros priemonių pakaitalą"
+      ],
+      0
+    ],
+    [
+      "Skaistalai, kontūravimas ir švytėjimo suteikianti priemonė",
+      "Kontūruojant šviesumo skirtumai sukuria vizualinį gylį, švytėjimo suteikianti priemonė atspindėta šviesa pabrėžia sritis, o skaistalai suteikia spalvinį akcentą. Priemonių išdėstymas priklauso nuo veido formos, apšvietimo, kūrybinės koncepcijos ir asmeninių pageidavimų. Vieno visiems tinkamo išdėstymo nėra. Imkite po nedaug produkto, išsklaidykite kraštus ir patikrinkite veidą iš priekio bei šono. Blizgios priemonės gali sustiprinti atspindžius ant podiumo ar naudojant blykstę, todėl išbandykite jas iš anksto.",
+      "Popieriniame veido šablone pažymėkite tris sritis: iliustracinį šešėlį, spalvinį akcentą ir šviesią sritį. Sukurkite du variantus – švelnų dieninį ir išraiškingesnį sceninį. Paaiškinkite, kodėl išdėstymas skiriasi.",
+      "Kas lemia kontūravimo priemonių išdėstymą?",
+      [
+        "Privalomas vienodas išdėstymas kiekvienam veidui",
+        "Meninis tikslas, veido bruožai ir apšvietimas",
+        "Tik priemonės kaina"
+      ],
+      1
+    ],
+    [
+      "Akių makiažas ir antakių formavimas",
+      "Pradėkite nuo sutartos formos ir švarių priemonių. Švelniam įvaizdžiui ant voko naudokite neutralų atspalvį, o išorinėje dalyje – tamsesnį, sklandžiai išsklaidydami perėjimą. Antakius formuokite pagal natūralią plaukelių augimo kryptį ir užduotį. Naudokite tik akių sričiai skirtas priemones. Netepkite kosmetikos ant sudirgusių akių ir nenaudokite svetimų asmeninių priemonių. Dirbtinės blakstienos neprivalomos: klijus ir tvirtinimo metodą naudokite pagal instrukcijas, o pajutę nemalonią reakciją procedūrą nutraukite.",
+      "Akių šablone nupieškite švelnų dviejų atspalvių perėjimą ir antakio formą pagal plaukelių augimo kryptį. Palyginkite neutralų ir kontrastingesnį variantą; paaiškinkite, kuris geriau tinka dieniniam portretui.",
+      "Kokias priemones galima naudoti prie akių?",
+      [
+        "Bet kokius kūno dažus",
+        "Bet kokius rankdarbiams skirtus blizgučius",
+        "Tai sričiai skirtas priemones"
+      ],
+      2
+    ],
+    [
+      "Lūpų makiažas ir įvaizdžio pusiausvyra",
+      "Pirmiausia įvertinkite, kaip lūpų spalva dera su likusia palete. Prireikus užtepkite įprastos drėkinamosios lūpų priemonės, tada švelniai nusausinkite perteklių. Jei įvaizdžiui reikia, lūpų pieštuku paryškinkite kontūrą ir padėkite ilgiau išlaikyti spalvą. Lūpų dažus arba blizgį tepkite švariu įrankiu, o dirbdami su keliais modeliais produktą perkelkite į atskirą paletę. Ryškus atspalvis gali būti savarankiškas akcentas, tačiau išraiškingas akių ir lūpų makiažas gali būti derinamas, kai to reikalauja kūrybinė užduotis.",
+      "Lūpų šablone sukurkite tris variantus: neutralų, sodrų matinį ir vidutiniškai blizgų. Kiekvieną suderinkite su akių makiažo pavyzdžiu ir nurodykite tinkamą fotosesijos scenarijų.",
+      "Kaip rinktis lūpų spalvos intensyvumą?",
+      [
+        "Pagal bendrą koncepciją, paletę ir modelio pageidavimus",
+        "Visada pagal rankinės spalvą",
+        "Visada pasirenkant visiškai bespalvę priemonę"
+      ],
+      0
+    ],
+    [
+      "Dieninis, dalykinis ir natūralus vyrų makiažas",
+      "Dieninis ir dalykinis makiažas dažnai grindžiamas nedideliu priemonių skaičiumi, natūralia tekstūra ir nepageidaujamo blizgesio kontrole. Natūraliam vyrų įvaizdžiui prieš kamerą, gavus modelio sutikimą, galima naudoti vietinę tono korekciją, lengvą pudrą ir tvarkingą antakių formavimą. Šios technikos tinka bet kurios lyties žmonėms; intensyvumą lemia užduotis, o ne lytis. Esant barzdai ar ūsams venkite matomų tonalinio pagrindo sankaupų ant plaukelių ir patikrinkite perėjimą į kaklą. Makiažas nėra būtina prižiūrėtos išvaizdos sąlyga.",
+      "Sukurkite du įvaizdžio šablonus: dieninį dalykinį portretą ir natūralią vyrų katalogo fotosesiją. Pasirinkite mažiausią būtiną produktų kiekį, koreguojamas sritis ir natūralaus rezultato kriterijus.",
+      "Kas svarbiausia natūraliame makiaže kamerai?",
+      [
+        "Privalomas visiškas odos maskavimas",
+        "Tinkamumas užduočiai ir nepastebimi perėjimai",
+        "Visiems kuo ryškesni akcentai"
+      ],
+      1
+    ],
+    [
+      "Vakarinis, podiumo ir kameros makiažas",
+      "Vakarinis įvaizdis gali turėti ryškesnį kontrastą ar išraiškingus akcentus. Podiumo makiažą derinkite su dizaineriu, atsižvelgdami į žiūrovų atstumą, apšvietimą ir meninę koncepciją. Stambiems planams reikia kruopštaus išsklaidymo; sceninis apšvietimas gali pakeisti spalvų ir šviesių sričių išvaizdą. Automatiškai netepkite sunkesnio makiažo: pirmiausia patikrinkite jį bandomajame kadre realiomis sąlygomis. Prieš pasirodymą pasiruoškite individualių koregavimo priemonių; netepkite produktų prie akių skubėdami ar judėdami.",
+      "Popieriniame veido šablone sukurkite tris įvaizdžius: vakarinį, podiumo ir stambaus plano. Kiekvienam nustatykite pagrindinį akcentą, maskavimo stiprumą ir patikrinimo tinkamame apšvietime planą.",
+      "Kaip nustatyti podiumo makiažo intensyvumą?",
+      [
+        "Visada padvigubinti kosmetikos kiekį",
+        "Pasikliauti tik dienos šviesa",
+        "Atsižvelgti į koncepciją, apšvietimą ir bandomuosius kadrus"
+      ],
+      2
+    ],
+    [
+      "Makiažo užbaigimas, nuvalymas ir baigiamasis pratimas",
+      "Prieš fotosesiją patikrinkite įvaizdį numatytame apšvietime, tonalinio pagrindo kraštus, blakstienų linijos tvarkingumą, lūpų būklę ir detalių matomumą. Paklauskite modelio apie patogumą. Per mados šou švariomis priemonėmis koreguokite tik būtinas sritis. Po darbo nuvalykite kosmetiką tinkama priemone pagal jos instrukcijas, netrindami jautrių sričių; išvalykite įrankius, išmeskite vienkartines priemones ir palikite švarią darbo vietą. Jeigu reakcija stipri ar užsitęsusi, nustokite naudoti produktą ir prireikus kreipkitės medicininės pagalbos. Vertinkite techniką, higieną ir tinkamumą įvaizdžiui, o ne žmogaus išvaizdą.",
+      "Paruoškite visą katalogo arba podiumo makiažo planą: užduotis, švarios priemonės, penki nuoseklūs etapai, apšvietimo patikrinimas, koregavimas, nuvalymas ir sutvarkymas. Atlikite jį ant veido šablono arba ant savęs naudodami įprastus produktus. Nurodykite du patobulinimus.",
+      "Kas priklauso profesionaliam darbo užbaigimui?",
+      [
+        "Įvaizdžio ir modelio patogumo patikrinimas, saugus nuvalymas ir higiena",
+        "Vien rezultato fotografavimas",
+        "Panaudotų priemonių palikimas kitam modeliui"
+      ],
+      0
+    ]
+  ],
+  "groomingLessons": [
+    [
+      "Kasdienė higiena ir profesinis pasiruošimas",
+      "Asmens higiena padeda užtikrinti modelio ir komandos patogumą dirbant artimai bendraujant. Reguliariai prauskitės po dušu, keiskite apatinius ir kitus drabužius jiems susitepus ar po intensyvios veiklos, plaukite rankas prieš veido priežiūrą ir pasinaudoję tualetu. Dezodorantą rinkitės pagal toleravimą ir vietos reikalavimus; stiprūs kvapai gali paveikti kvapams jautrius kolegas. Neslėpkite nešvarumų kvepalais. Pasireiškus užkrečiamosios ligos simptomams informuokite organizatorių ir suderinkite kitą laiką, užuot slėpę riziką komandai.",
+      "Sudarykite asmeninį pasiruošimo fotosesijai sąrašą: švarūs drabužiai, atsarginiai apatiniai, asmens priežiūros priemonės, servetėlės ir švarios šukos. Nuspręskite, ką reikia padaryti namuose ir ką prieš pat išvykimą.",
+      "Kas svarbiausia ruošiantis darbui komandoje?",
+      [
+        "Švara, patogumas ir pagarba kitiems",
+        "Kuo stipresni kvepalai",
+        "Dalijimasis asmens priežiūros daiktais"
+      ],
+      0
+    ],
+    [
+      "Pagrindinė veido odos priežiūra",
+      "Pagrindinė odos priežiūra apima švelnų valymą, drėkinimą pagal poreikį ir apsaugą nuo saulės veikiant ultravioletiniams spinduliams. Priemones rinkitės pagal toleravimą, o ne vien reklaminius teiginius. Nešveiskite odos iki paraudimo ir prieš pat svarbią fotosesiją nepradėkite naudoti kelių naujų aktyviųjų produktų. Dėl nepraeinančio sudirginimo, bėrimo ar skausmingų odos pokyčių kreipkitės į dermatologą. Normali tekstūra, poros ir individualios savybės nėra profesiniai modelio trūkumai.",
+      "Užrašykite įprastą rytinę ir vakarinę priežiūros rutiną. Patikrinkite priemonių tinkamumo naudoti laiką ir pasižymėkite diskomfortą sukeliančias priemones. Sudarykite paprastą fotosesijos dienos planą be nepažįstamų procedūrų.",
+      "Ką daryti, jei kosmetika sukelia nepraeinantį sudirginimą?",
+      [
+        "Tepti priemonę dažniau",
+        "Nutraukti įtariamos priemonės naudojimą ir prireikus kreiptis į gydytoją",
+        "Užmaskuoti sudirginimą sunkiu makiažu ir tęsti"
+      ],
+      1
+    ],
+    [
+      "Apsauga nuo saulės ir darbas lauke",
+      "Fotografuojant lauke atsižvelkite į ultravioletinę spinduliuotę, karštį, šaltį, vėją ir darbo trukmę. Naudokitės pavėsiu, tinkamais drabužiais ir ant atidengtos odos pagal instrukcijas tepkite plataus spektro apsaugos nuo saulės priemonę su SPF 30 ar didesniu. Ilgai būnant saulėje pakartotinai tepti paprastai reikia maždaug kas dvi valandas ir po gausaus prakaitavimo ar maudymosi, kaip nurodyta etiketėje. Su stilistu suderinkite pertraukas ir apsaugos galimybes. Nesiekite nudegti ar įdegti dėl įvaizdžio.",
+      "Suplanuokite trijų valandų fotosesiją lauke: pavėsio prieinamumą, geriamąjį vandenį, drabužius pertraukoms ir pakartotinį apsaugos nuo saulės priemonės tepimą. Numatykite alternatyvų planą ekstremaliam orui.",
+      "Kaip organizuoti apsaugą per ilgą fotosesiją saulėje?",
+      [
+        "Užtepti apsaugos nuo saulės priemonę vieną kartą visai dienai",
+        "Vengti pavėsio norint įdegti",
+        "Derinti apsaugos priemonę, pavėsį, drabužius ir pakartotinį tepimą"
+      ],
+      2
+    ],
+    [
+      "Plaukų ir galvos odos priežiūra",
+      "Plaukų plovimo dažnumas priklauso nuo galvos odos būklės, plaukų tipo, veiklos ir naudojamų priemonių. Šampūną tepkite daugiausia ant galvos odos, o kondicionierių – pagal instrukcijas ir plaukų poreikius. Švelniai išnarpliokite plaukus, pradėdami nuo vietų, kuriose įtampa mažiausia, ir atsižvelgdami į plaukų tekstūrą. Garbanotiems plaukams gali tikti kitokie metodai nei tiesiems. Nesidalykite šukomis jų tinkamai neišvalę. Dėl nepraeinančio niežėjimo, skausmingumo ar galvos odos pažeidimų kreipkitės į specialistą.",
+      "Paruoškite asmeninį plaukų priežiūros rinkinį. Pagal priemonių instrukcijas palyginkite dviejų skirtingų plaukų tipų priežiūros poreikius ir suplanuokite, kaip per fotosesiją išlaikyti natūralią tekstūrą.",
+      "Kas lemia plaukų plovimo dažnumą?",
+      [
+        "Galvos odos ir plaukų poreikiai bei žmogaus gyvenimo būdas",
+        "Viena universali taisyklė visiems modeliams",
+        "Vien plaukų ilgis"
+      ],
+      0
+    ],
+    [
+      "Šukuosenų formavimas, apsauga nuo karščio ir darbas su stilistu",
+      "Prieš formuodami šukuoseną suderinkite norimą rezultatą, plaukų būklę ir leidžiamas procedūras. Naudodami plaukų džiovintuvą, tiesintuvą ar garbanojimo žnyples pasirinkite vidutinę, plaukų tipui tinkamą temperatūrą ir laikykitės įrangos bei apsaugos nuo karščio priemonės instrukcijų. Nelieskite odos karštais įrankiais ir nenaudokite įprasto tiesintuvo ant šlapių plaukų. Venkite pernelyg įtemptų šukuosenų ir ilgalaikės skausmingos įtampos. Kirpimui, dažymui ir kitiems esminiams pakeitimams reikia išankstinio savanoriško modelio sutikimo.",
+      "Popieriuje paruoškite du šukuosenos planus: neutralų atrankos įvaizdį ir išraiškingą podiumo įvaizdį. Nurodykite reikalingas priemones, saugias karštų įrankių alternatyvas ir procedūras, kurias reikia suderinti.",
+      "Ko reikia prieš iš esmės keičiant modelio šukuoseną?",
+      [
+        "Tik bet kurio darbuotojo žodinio nurodymo",
+        "Išankstinio savanoriško modelio sutikimo",
+        "Nieko, jei fotosesija jau prasidėjo"
+      ],
+      1
+    ],
+    [
+      "Rankų, nagų ir pėdų priežiūra",
+      "Švarios rankos ir tvarkingi nagai ypač svarbūs reklaminiuose stambiuose planuose. Nagų ilgį ir dizainą suderinkite pagal užduotį; natūralūs, nelakuoti nagai taip pat priimtini. Nekirpkite giliai nagų odelių ir nenaudokite nepakankamai švarių priemonių. Neslėpkite skausmingų ar įtartinų nagų pokyčių laku, užuot kreipęsi į specialistą. Darbui ant podiumo patikrinkite pėdų trynimo vietas ir avalynės patogumą, paruoškite švarias kojines bei atsarginius batus.",
+      "Apžiūrėkite rankas, nagus ir avalynę. Paruoškite saugų priežiūros rinkinį ir sugalvokite du nagų įvaizdžius skirtingoms reklamos užduotims. Neatlikite procedūrų, galinčių sukelti traumą.",
+      "Ką daryti, jei prieš mados šou batai trina pėdas?",
+      [
+        "Nepaisyti skausmo iki renginio pabaigos",
+        "Rinktis dar siauresnius batus",
+        "Informuoti atsakingą asmenį ir pakeisti arba saugiai pritaikyti avalynę"
+      ],
+      2
+    ],
+    [
+      "Burnos higiena ir gaivus kvapas",
+      "Reguliariai valykite dantis du kartus per dieną fluoro turinčia dantų pasta ir tinkamu būdu valykite tarpdančius. Per ilgas darbo dienas turėkite geriamojo vandens ir laikykitės įprasto valgymo ritmo. Burnos kvapą gaivinančios priemonės nepakeičia kasdienės higienos ar dantų problemų gydymo. Dėl skubios fotosesijos nenaudokite agresyvių naminių balinimo mišinių. Dėl nepraeinančio blogo burnos kvapo, kraujavimo ar skausmo kreipkitės į odontologą. Dantų būklė nėra priežastis ką nors žeminti.",
+      "Sudarykite kompaktišką asmeninį rinkinį ilgai darbo dienai ir užrašykite rytinę bei vakarinę higienos rutiną. Apsvarstykite, kur galite naudoti asmenines priemones nepažeisdami darbo vietos švaros.",
+      "Kas yra ilgalaikės burnos higienos pagrindas?",
+      [
+        "Reguliarus dantų valymas, tarpdančių valymas ir būtina odontologinė priežiūra",
+        "Vien kramtomoji guma",
+        "Kasdienės agresyvios balinimo procedūros"
+      ],
+      0
+    ],
+    [
+      "Kvapai, kūno priežiūra ir pagarba riboms",
+      "Kūno priežiūros priemones rinkitės pagal toleravimą ir darbo sąlygas. Kvapas turi būti saikingas arba jo neturi būti, jei vietoje reikalaujama aplinkos be kvapiųjų medžiagų. Kūno plaukų šalinimas yra asmeninis pasirinkimas; konkrečius įvaizdžio reikalavimus būtina aptarti iš anksto be prievartos. Prieš pat fotosesiją neatlikite nepažįstamų, galinčių sužeisti procedūrų. Persirengimą ir kūno priemonių naudojimą organizuokite užtikrindami privatumą ir modelio sutikimą. Bet kokį nepageidaujamą prisilietimą galima nutraukti.",
+      "Apsvarstykite dvi situacijas: fotosesiją mažoje studijoje be kvapiųjų medžiagų ir drabužių matavimąsi, kuriam reikia privačios erdvės. Sukurkite pagarbių frazių sąlygoms aptarti ir nepageidaujamoms procedūroms atsisakyti.",
+      "Kaip suderinti priežiūros procedūrą, susijusią su asmeninėmis ribomis?",
+      [
+        "Laikyti sutikimą savaime suprantamu",
+        "Iš anksto aptarti sąlygas ir gauti savanorišką sutikimą",
+        "Reikalauti užbaigti nepaisant diskomforto"
+      ],
+      1
+    ],
+    [
+      "Miegas, atsigavimas ir mityba darbo dieną",
+      "Pakankamas miegas, reguliarūs įprasti valgiai, geriamasis vanduo ir pertraukos svarbūs kokybiškam darbui. Ilgai stovint reikia poilsio galimybių, o karštu oru – galimybės atsivėsinti ir atsigerti vandens. Dėl atrankos nenaudokite badavimo, dehidratacijos, vidurius laisvinančių ar šlapimą varančių preparatų arba ekstremalių svorio keitimo metodų. Su organizatoriumi aptarkite maitinimosi ir poilsio sąlygas; pajutę ryškų silpnumą, galvos svaigimą ar kitus nerimą keliančius simptomus, nutraukite darbą ir kreipkitės pagalbos. Sveikatos negalima aukoti dėl išvaizdos.",
+      "Sudarykite realistišką fotosesijos dienos planą, įtraukdami įprastus valgius, vandenį, poilsio laikotarpius ir kelionės maršrutą. Nustatykite, kam pranešti pasijutus blogai. Pratime nekelkite svorio mažinimo tikslų.",
+      "Kaip pasiruošti ilgai darbo dienai?",
+      [
+        "Tyčia riboti skysčių vartojimą",
+        "Praleisti visus valgius",
+        "Užtikrinti pakankamą miegą, maitinimąsi, vandenį ir pertraukas"
+      ],
+      2
+    ],
+    [
+      "Asmeninis modelio rinkinys ir galutinis pasiruošimas",
+      "Pasiruošimą padalykite į tris etapus: išvakarėse patvirtinkite užduotį, laiką, sąlygas ir reikalingus daiktus; ryte laikykitės įprastos priežiūros rutinos ir patikrinkite drabužius bei asmeninį rinkinį; aikštelėje suderinkite šukuoseną, makiažą, persirengimo vietą ir pertraukas. Asmeniniame rinkinyje gali būti švarios šukos, higienos priemonės, vanduo, atsarginiai drabužiai ir avalynė, servetėlės bei individualios priemonės. Nenaudokite vaistų ar kitų žmonių produktų be poreikio ir tinkamų nurodymų. Po darbo nuvalykite makiažą, išvalykite priemones, papildykite rinkinį ir pailsėkite.",
+      "Sudarykite katalogo fotosesijos ir lauko mados šou kontrolinį sąrašą. Suskirstykite jį į pasiruošimą namuose, daiktus krepšyje, veiksmus aikštelėje ir priežiūrą po darbo. Patikrinkite, ar įtrauktas privatumas, saugumas, higiena ir atsigavimas.",
+      "Kaip vertinti bendrą modelio pasirengimą?",
+      [
+        "Pagal sutartos užduoties įvykdymą, higieną, patogumą ir saugumą",
+        "Tik pagal išvaizdą ir svorį",
+        "Pagal turimų brangių kosmetikos priemonių skaičių"
+      ],
+      0
+    ]
   ]
 }
