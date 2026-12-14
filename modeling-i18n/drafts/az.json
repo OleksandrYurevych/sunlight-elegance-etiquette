@@ -294,5 +294,479 @@
       ],
       0
     ]
+  ],
+  "exam": [
+    [
+      1,
+      "Podiuma çıxmazdan əvvəl ayaqqabılarınızın altlığının səthdə sürüşdüyünü görürsünüz. Nə etməlisiniz?",
+      "Koordinatora məlumat verib çıxışdan əvvəl təhlükəsiz həll tapmaq",
+      "Döşəmə ilə təması azaltmaq üçün sürəti artırmaq",
+      "Tamaşaçılar artıq gözləyirsə, davam etmək"
+    ],
+    [
+      1,
+      "180 dərəcəlik dönüşü necə təhlükəsiz yerinə yetirmək olar?",
+      "Sürəti azaldıb dayağı nəzarətdə saxlayaraq yeni istiqamətə addım atmaq",
+      "Ayağı yerində saxlayıb gövdəni kəskin burmaq",
+      "Bütün ağırlığı ayaq barmaqlarına ötürüb dizi burmaq"
+    ],
+    [
+      1,
+      "Moda nümayişində öndəki model qəfil yavaşıyır. Nə etməlisiniz?",
+      "Tempi rəvan dəyişmək və məsafəni qorumaq",
+      "Sürətlənib dar hissədə onu ötmək",
+      "Məsafədən asılı olmayaraq əvvəlki sürəti saxlamaq"
+    ],
+    [
+      1,
+      "Podiumda yıxıldıqdan sonra güclü ağrı və başgicəllənmə hiss edirsiniz. Nə etməlisiniz?",
+      "Çıxışı dayandırmaq və kömək çağırmaq",
+      "Tez qalxıb çıxışı tamamlamaq",
+      "Ağrı barədə məlumat vermək üçün musiqinin bitməsini gözləmək"
+    ],
+    [
+      2,
+      "Çox yaxından çəkilmiş portretdə üzün kameraya yaxın hissələri daha böyük görünür. Əvvəlcə nəyi dəyişmək lazımdır?",
+      "Kameranın məsafəsini artırmaq, sonra kadrın kompozisiyasını tənzimləmək",
+      "Daha tünd fondan istifadə etmək",
+      "Emal zamanı kontrastı artırmaq"
+    ],
+    [
+      2,
+      "Fotoqraf kataloq üçün pencək çəkir. Modelin əli bağlayıcını örtür. Kadrı necə düzəltmək olar?",
+      "Bağlayıcının görünməsi üçün əlin mövqeyini dəyişmək",
+      "Əli bağlayıcıya daha möhkəm sıxmaq",
+      "Yalnız üz ifadəsini dəyişmək"
+    ],
+    [
+      2,
+      "Foto seriyası üç fərqli əhvalı çatdırmalıdır. Mimika ilə necə işləmək lazımdır?",
+      "Üz ifadələrini rəvan dəyişmək və kadrlar arasında üz əzələlərini boşaltmaq",
+      "Bütün çəkiliş boyunca gərgin üz ifadəsi saxlamaq",
+      "Həmişə eyni baxışı saxlamaq"
+    ],
+    [
+      2,
+      "Rejissor tanış olmayan dekorativ konstruksiyanın üzərində oturmağı təklif edir. İlk növbədə nə etmək lazımdır?",
+      "Onun istifadəsinə icazə verildiyini və sabit olduğunu yoxlamaq",
+      "Yoxlamadan ehtiyatla oturmaq",
+      "Fotoqrafdan daha tez çəkməsini istəmək"
+    ],
+    [
+      3,
+      "Pencəyin etiketində adi ölçünüz göstərilib, lakin çiyin və qolların hərəkətini məhdudlaşdırır. Seçimdə nəyi əsas götürməlisiniz?",
+      "Geyimin oturuşunu, hərəkət sərbəstliyini və markanın ölçü cədvəlini",
+      "Ölçü nömrəsi oturuşdan daha vacib olduğu üçün həmin ölçünü saxlamaq",
+      "Daha aydın siluet üçün daha kiçik ölçü seçmək"
+    ],
+    [
+      3,
+      "Kapsul qarderob yaratmağa başlamağın praktik yolu hansıdır?",
+      "Real vəziyyətlər üçün uyğunlaşan əşyalar seçmək və kombinasiyaları sınaqdan keçirmək",
+      "Yalnız ən yeni kolleksiyadan geyim almaq",
+      "Bir-birinə uyğun gəlməyən çoxlu ayrı əşya seçmək"
+    ],
+    [
+      3,
+      "Dəvətnamədə black tie göstərilib, lakin icazə verilən geyim variantları aydın deyil. Nə etməlisiniz?",
+      "Tələbləri təşkilatçı ilə dəqiqləşdirmək",
+      "İstənilən qara geyimin kifayət etdiyini düşünmək",
+      "Adi ofis geyim qaydasına uyğun geyim seçmək"
+    ],
+    [
+      3,
+      "Kataloq çəkilişində dəst ilk növbədə müştərinin geyimini nümayiş etdirməlidir. Onu necə seçmək lazımdır?",
+      "Texniki tapşırığı, oturuşu və əsas geyimin görünməsini nəzərə almaq",
+      "Mümkün qədər çox parlaq aksesuar əlavə etmək",
+      "Yalnız ən bahalı əşyaları seçmək"
+    ],
+    [
+      4,
+      "Vizual müxtəlifliyi qoruyaraq monoxrom geyim dəsti necə yaratmaq olar?",
+      "Bir rəngin müxtəlif açıqlıq dərəcələrindən və fakturalardan istifadə etmək",
+      "Rəng dairəsində bərabər məsafədə yerləşən üç rəngdən istifadə etmək",
+      "Yalnız tamamlayıcı rəngləri birləşdirmək"
+    ],
+    [
+      4,
+      "Geyimin lif tərkibini harada daha etibarlı yoxlamaq olar?",
+      "Geyimin lif tərkibi etiketində",
+      "Qiymət və mağazanın adına görə",
+      "Parçanın parlaqlıq dərəcəsinə görə"
+    ],
+    [
+      4,
+      "Xırda təkrarlanan naxış sınaq fotosunda muar effekti yaradır. Nə etməlisiniz?",
+      "Dəyişdirilmiş şəraiti fotoqrafla razılaşdırıb yeni kadrı yoxlamaq",
+      "Nəticəni yoxlamadan çəkilişə davam etmək",
+      "Effekti aradan qaldırmaq üçün parçanı islatmaq"
+    ],
+    [
+      4,
+      "Paltar reklamında əsas obyekt paltardırsa, zinət əşyalarını necə seçmək lazımdır?",
+      "Tapşırığa uyğun seçmək və detalların örtülmədiyini yoxlamaq",
+      "Tapşırıqdan asılı olmayaraq ən iri əşyanı seçmək",
+      "Mövcud bütün zinət əşyalarını taxmaq"
+    ],
+    [
+      5,
+      "Vacib çəkilişdən əvvəl dərini necə hazırlamaq lazımdır?",
+      "Tanış yumşaq təmizləyici və uyğun dəri baxımından istifadə etmək",
+      "Bir neçə yeni aktiv məhsulu eyni vaxtda sınamaq",
+      "Həmişə intensiv pilinq etmək"
+    ],
+    [
+      5,
+      "Vizajist ümumi tuşdan necə daha təhlükəsiz istifadə edə bilər?",
+      "İşlənmiş aplikatoru yenidən qaba salmadan yeni birdəfəlik aplikator istifadə etmək",
+      "Bütün komanda üçün bir aplikator istifadə etmək",
+      "İşlənmiş aplikatoru salfetlə silib qaba qaytarmaq"
+    ],
+    [
+      5,
+      "Tonal krem boyun rəngindən nəzərəçarpacaq dərəcədə fərqlənir. Nə etməlisiniz?",
+      "Uyğun işıqda tonu yoxlamaq və keçidi yaymaq və ya düzəltmək",
+      "Eyni tondan daha qalın qat çəkmək",
+      "Yalnız portret çəkilirsə, boyuna məhəl qoymamaq"
+    ],
+    [
+      5,
+      "Podium makiyajının intensivliyini necə müəyyənləşdirmək lazımdır?",
+      "İşıqlandırmanı, konsepsiyanı və sınaq kadrını nəzərə almaq",
+      "Həmişə mümkün qədər qalın qat çəkmək",
+      "Hər üz və nümayiş üçün eyni sxemdən istifadə etmək"
+    ],
+    [
+      6,
+      "Uzun açıq hava çəkilişində güclü günəş gözlənilir. Necə hazırlaşmalısınız?",
+      "Kölgə, qoruyucu geyim, SPF 30+ günəşdən qoruyucu vasitə və təlimata uyğun təkrar tətbiqi planlaşdırmaq",
+      "Günəşdən qoruyucu vasitəni bütün gün üçün yalnız bir dəfə çəkmək",
+      "Kölgədə fasilələrdən qaçmaq"
+    ],
+    [
+      6,
+      "Stilist tapşırıqda olmayan saç boyamasını təklif edir. Nə etməlisiniz?",
+      "Proseduru əvvəlcədən müzakirə edib razılıq verib-verməməyə sərbəst qərar vermək",
+      "İş başladığı üçün avtomatik razılaşmaq",
+      "Müzakirəni boyamadan sonraya saxlamaq"
+    ],
+    [
+      6,
+      "Ayaq üstə keçəcək uzun iş gününə necə hazırlaşmaq lazımdır?",
+      "Müntəzəm yeməklər, su, istirahət və rahat ayaqqabı planlaşdırmaq",
+      "Meydançadan az çıxmaq üçün su içməyi məhdudlaşdırmaq",
+      "Görünüş naminə yeməkləri buraxmaq"
+    ],
+    [
+      6,
+      "Çəkilişdə həmkarınız şəxsi darağınızdan istifadə etmək istəyir. Gigiyenanı necə qorumaq olar?",
+      "Darağı düzgün təmizləmədən paylaşmamaq və təmiz alət təklif etmək",
+      "Darağı təmizləmədən vermək",
+      "Yalnız bütün komanda istifadə etdikdən sonra təmizləmək"
+    ],
+    [
+      7,
+      "Çəkiliş cədvəlində modelin foto çəkilişindən əvvəl gəlməsi göstərilib. Nə üçün?",
+      "Planlaşdırılmış hazırlıq, geyim sınağı və ya makiyaj üçün",
+      "Çünki gəliş vaxtı həmişə növbənin sonu deməkdir",
+      "Çünki model göstərişsiz çəkilişə başlamalıdır"
+    ],
+    [
+      7,
+      "Model iki video dublda məhsulu fərqli əllərlə götürür. Problem nədir?",
+      "Montaj zamanı kadrların ardıcıllığı pozula bilər",
+      "Kadr avtomatik bulanıqlaşır",
+      "İşıqlandırma avtomatik dəyişir"
+    ],
+    [
+      7,
+      "Tərəfdaş kadrda təklif olunan toxunuşa razılıq vermir. Nə etməlisiniz?",
+      "Səhnənin təmassız variantını razılaşdırmaq",
+      "Rejissor təsdiqlədiyi üçün hərəkəti yerinə yetirmək",
+      "Dublu başlayıb razılığı sonra müzakirə etmək"
+    ],
+    [
+      7,
+      "Məkanda çəkiliş zamanı marşrutda təhlükəli avadanlıq aşkar edilir. Nə etməlisiniz?",
+      "Dayanmaq, məsul şəxsə məlumat vermək və təhlükəsiz marşrutu razılaşdırmaq",
+      "Tanış olmayan avadanlığı özünüz yerini dəyişmək",
+      "Təhlükəli hissədən daha tez keçmək"
+    ],
+    [
+      8,
+      "Digitals üçün hansı fotoşəkillər daha uyğundur?",
+      "Görünüşü dəyişdirən filtrlərsiz aktual təbii şəkillər",
+      "Effektli, güclü retuş edilmiş şəkillər",
+      "Yalnız köhnə jurnal çəkilişləri"
+    ],
+    [
+      8,
+      "Açıq comp card üçün hansı məlumat uyğundur?",
+      "Peşəkar ad, aktual materiallar və icazəli iş əlaqəsi",
+      "Ev ünvanı və pasportun skan surəti",
+      "Portfolioya giriş parolları"
+    ],
+    [
+      8,
+      "Self-tape göndərməzdən əvvəl nə yoxlanmalıdır?",
+      "Göstərişlərə uyğunluq, kadr kompozisiyası, səs və fayl formatı",
+      "Mümkün qədər çox effekt",
+      "Bütün dublların ictimai əlçatanlığı"
+    ],
+    [
+      8,
+      "Naməlum agent dərhal pul köçürülməsindən sonra zəmanətli müqavilə vəd edir. Nə etməlisiniz?",
+      "Təzyiq altında ödəməmək və təşkilatı müstəqil yoxlamaq",
+      "Təklif qüvvədə ikən pul köçürmək",
+      "Təsdiq üçün bank kodunu göndərmək"
+    ],
+    [
+      9,
+      "Geyim sınağına gecikəcəyinizi anlayırsınız. Peşəkar reaksiya necə olmalıdır?",
+      "Məsul şəxsə əvvəlcədən məlumat verib real gəliş vaxtını bildirmək",
+      "Yalnız geyim sınağından sonra xəbər vermək",
+      "Mümkün gecikməni qeyd etmədən mesaj göndərmək"
+    ],
+    [
+      9,
+      "Fotoqraf və dizayner ziddiyyətli göstərişlər verirlər. Ən yaxşı çıxış yolu hansıdır?",
+      "Məsul şəxsdən vahid həlli razılaşdırmasını istəmək",
+      "Bir-birinə uyğun olmayan hər iki tapşırığı eyni vaxtda yerinə yetirmək",
+      "Öz təşəbbüsünüzlə bütün komanda ilə ünsiyyəti dayandırmaq"
+    ],
+    [
+      9,
+      "Beynəlxalq təqdimatda bir şəxsin salamlaşma üstünlüklərini bilmirsiniz. Necə başlamalısınız?",
+      "Neytral və nəzakətli salamla",
+      "Məcburi fiziki təmasla",
+      "Şəxsin mənşəyi barədə zarafatla"
+    ],
+    [
+      9,
+      "Yeni kolleksiyanın səhnə arxası şəklini dərhal paylaşmaq olarmı?",
+      "Yalnız icazələri və dərc vaxtını yoxladıqdan sonra",
+      "Bəli, öz telefonunuzla çəkmisinizsə",
+      "Bəli, dizayneri işarələməsəniz"
+    ],
+    [
+      10,
+      "Qonorar 500, komissiya həmin məbləğin 20%-i, ödənilməyən xərclər 30-dur. Vergidən əvvəl nə qədər qalır?",
+      "370",
+      "400",
+      "470"
+    ],
+    [
+      10,
+      "Müqavilədə reklam şəklindən istifadə müddəti göstərilməyib. Nə etməlisiniz?",
+      "İmzalamadan əvvəl müddəti dəqiqləşdirib razılaşdırmaq",
+      "Müddətin avtomatik bir ay olduğunu düşünmək",
+      "Müştərinin şəkildən ümumiyyətlə istifadə edə bilməyəcəyini düşünmək"
+    ],
+    [
+      10,
+      "Adi fotosessiyaya icazə rəqəmsal surətin yaradılmasını əhatə edirmi?",
+      "Avtomatik deyil: bu istifadənin məqsədləri və şərtləri ayrıca dəqiqləşdirilməlidir",
+      "Foto rəqəmsaldırsa, həmişə",
+      "Müştəri iş üçün ödəniş edibsə, həmişə"
+    ],
+    [
+      10,
+      "Yetkinlik yaşına çatmayan modellə işləyərkən nə nəzərə alınmalıdır?",
+      "Yerli hüquqi tələblər, qanuni nümayəndənin iştirakı və gücləndirilmiş müdafiə tədbirləri",
+      "Yalnız fotoqrafın razılığı",
+      "Yalnız model agentliyinin razılığı"
+    ],
+    [
+      11,
+      "Geyim sınağında uzun ətək ayaqqabıya ilişir. Nə etməlisiniz?",
+      "Geyim üzrə köməkçiyə məlumat verib təhlükəsiz düzəlişi razılaşdırmaq",
+      "Nümunə geyimi özünüz kəsmək",
+      "Problemi yalnız ictimai nümayiş zamanı yoxlamaq"
+    ],
+    [
+      11,
+      "Lazımsız risk olmadan sürətli geyim dəyişməsini necə təşkil etmək olar?",
+      "Geyimləri əvvəlcədən düzmək və çıxışdan əvvəl bağlayıcıları yoxlamaq",
+      "Hazırlığı maksimum sürətlə əvəz etmək",
+      "Ayaqqabı və aksesuarların yoxlanmasını buraxmaq"
+    ],
+    [
+      11,
+      "Koordinatorun podiuma çıxış siqnalını qaçırmısınız. Nə etməlisiniz?",
+      "Təhlükəsiz yerdə qalmaq və növbəti addımları dəqiqləşdirmək",
+      "Qaçaraq çıxmaq və qrupa çatmaq",
+      "Öz təşəbbüsünüzlə yeni yerişə başlamaq"
+    ],
+    [
+      11,
+      "Son çıxışınızdan dərhal sonra məkanı tərk edə bilərsinizmi?",
+      "Əvvəlcə işin bitdiyini təsdiqləmək və razılaşdırılmış əşyaları qaytarmaq lazımdır",
+      "Bəli, hətta müştərinin geyimi hələ üzərinizdə olsa belə",
+      "Bəli, qaytarma göstərişi almamısınızsa"
+    ],
+    [
+      12,
+      "Tam podium yerişinin sınaq məşqi necə qiymətləndirilməlidir?",
+      "Sabitliyə, marşrutun təkrarlana bilməsinə və tapşırığa uyğunluğa görə",
+      "İştirakçının bədən çəkisinə görə",
+      "Texnikadan asılı olmayaraq sürətə görə"
+    ],
+    [
+      12,
+      "Məşq portfoliosunda praktiki foto çatışmır. Nəticəni necə qeyd etmək lazımdır?",
+      "Bacarığın qiymətləndirilmədiyini dürüst qeyd etmək və məşq planlaşdırmaq",
+      "Bacarığı tam təsdiqlənmiş kimi qeyd etmək",
+      "Başqasının fotosundan icazəsiz istifadə etmək"
+    ],
+    [
+      12,
+      "Yekun stilizasiyanın keyfiyyətini necə yoxlamaq olar?",
+      "Oturuş, detalların uyğunluğu, rahatlıq və tapşırığa uyğunluğa görə",
+      "Alınan əşyaların sayına görə",
+      "Başqa modelə bənzərliyə görə"
+    ],
+    [
+      12,
+      "Bu onlayn akademiyanın sertifikatı nəyi təsdiqləyir?",
+      "Tədris kursunun və nəzərdə tutulan bilik yoxlamasının tamamlanmasını",
+      "Dövlət tərəfindən tanınan peşə ixtisasını",
+      "Model agentliyində zəmanətli iş yerini"
+    ],
+    [
+      1,
+      "Podiumda dayandıqdan sonra poza vermək lazımdır. Sabitliyi necə qorumaq olar?",
+      "Dizləri kilidləmədən ağırlığı rəvan şəkildə sabit dayağa ötürmək",
+      "Qəfil dayanıb nəfəsi saxlamaq",
+      "Vizual effekt üçün beli ağrılı şəkildə əymək"
+    ],
+    [
+      10,
+      "Çəkiliş zamanı razılaşdırılmış şərtlərdən kənar hərəkət təklif olunur. Nə etməlisiniz?",
+      "Dayanmaq, yeni şərtləri dəqiqləşdirmək və razılıq barədə sərbəst qərar vermək",
+      "Əvvəlki razılığı universal hesab edərək davam etmək",
+      "Komanda ilə müzakirədən qaçmaq üçün razılaşmaq"
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Kamera, rakurs və məsafə",
+      "Kameranın rakursu üzün və geyimin hansı səthlərinin görünəcəyini müəyyən edir, məsafə isə perspektivə təsir göstərir. Çox yaxından çəkilişdə burun və bədənin kameraya yaxın hissələri daha böyük görünə bilər. Neytral portret üçün kameranı təxminən göz səviyyəsində və kifayət qədər uzaqda yerləşdirin; məsafəni seçdikdən sonra kadrı kəsib düzəldin. Yuxarı və aşağı rakurslardan görünüşü dəyişdirməyin universal üsulu kimi deyil, tapşırığa uyğun şüurlu şəkildə istifadə edin.",
+      "Telefonunuzu sabit dayağa yerləşdirin. Eyni üz ifadəsi ilə üç portret çəkin: göz səviyyəsində, bir qədər yuxarıdan və bir qədər aşağıdan. Görünüşü yaxşı və ya pis kimi qiymətləndirmədən iki kamera məsafəsini müqayisə edin. Perspektivdə və geyimin görünməsində dəyişiklikləri qeyd edin.",
+      "Üz perspektivini əsasən nə dəyişir?",
+      [
+        "Kamera ilə model arasındakı məsafə",
+        "Fonun rəngi",
+        "Faylın adı"
+      ],
+      0
+    ],
+    [
+      "Tam boy üçün əsas pozalar",
+      "Sabit duruş, boş dizlər və sərbəst nəfəs alma ilə başlayın. Ağırlığın bir hissəsini bir ayağa ötürün, digərini kiçik addım və ya təbii dönüş üçün sərbəst saxlayın. Gövdənin mövqeyi geyimdən asılıdır: öndən duruş simmetriyanı, üçdə dörd dönüş isə həcmi göstərir. Foto üçün ağrılı vəziyyətlər almayın.",
+      "Üç tam boy foto çəkin: öndən, gövdəni üçdə dörd döndərərək və kiçik irəli addımla. Geyim siluetinin görünməsini və tarazlığı müqayisə edin.",
+      "Geyim kataloqu üçün poza necə seçilməlidir?",
+      [
+        "Beli həmişə mümkün qədər çox əymək",
+        "Geyimin görünməsini, tapşırığı və sabitliyi nəzərə almaq",
+        "Həmişə bir ayaq üstə dayanmaq"
+      ],
+      1
+    ],
+    [
+      "Qollar, əllər və geyimlə qarşılıqlı əlaqə",
+      "Əllər kompozisiyanı dəstəkləməlidir: cibə, yaxa qatına və ya kəmərə yüngül toxunun, yaxud onları yanlarda təbii saxlayın. Dərini sıxmaqdan, barmaqların həddindən artıq gərginliyindən və geyimin vacib detallarını örtməkdən çəkinin. Əllərin mövqeyini fotoqraf və stilistlə razılaşdırın; zərif parçanı icazəsiz çəkməyin.",
+      "Eyni duruşda üç əl mövqeyini sınayın: aşağıda boş, yaxa qatına yüngül toxunaraq və bir əli cibə yaxın saxlayaraq. Aksesuarların, əllərin və əsas geyim detallarının görünməsini müqayisə edin.",
+      "Əllərlə poza verərkən nəyi yoxlamaq lazımdır?",
+      [
+        "Yalnız kadrdakı barmaqların sayını",
+        "Əllərin həmişə tam gizlənməsini",
+        "Əllərin rahat olmasını və əsas detalları örtməməsini"
+      ],
+      2
+    ],
+    [
+      "Baş, boyun və çənənin mövqeyi",
+      "Boynunuzu rahat vəziyyətdə saxlayın. Başın bucağındakı kiçik dəyişiklik çənə xəttinə və işığın paylanmasına təsir edir. Əvvəl kameraya baxın, sonra işıq mənbəyinə doğru azca dönün. Boynu həddindən artıq uzatmayın və başı uzun müddət arxaya əyməyin. Yaxanı, zinət əşyalarını və kadrın əhvalını nəzərə alın.",
+      "Beş portret çəkin: düz, bir qədər sağa, bir qədər sola, çənə bir qədər yuxarıda və bir qədər aşağıda. İşığı və yaxanın görünməsini müqayisə edin; narahatlıq yaradan mövqeləri istisna edin.",
+      "Başın mövqeyini necə təhlükəsiz dəyişmək olar?",
+      [
+        "Gərginlik yaratmadan kiçik, rahat hərəkətlərlə",
+        "Başı kəskin arxaya əyməklə",
+        "Boynu mümkün qədər uzatmaqla"
+      ],
+      0
+    ],
+    [
+      "Baxış və gözlərin istiqaməti",
+      "Baxış obyektivə, kadrdan kənarda seçilmiş nöqtəyə və ya qarşılıqlı əlaqədə olduğunuz əşyaya yönələ bilər. Birbaşa göz təması tamaşaçı ilə əlaqə yaradır, yana baxmaq isə hekayəni çatdırmağa kömək edə bilər. Çəkilişdən əvvəl baxış nöqtəsini razılaşdırın; güclü işıq mənbəyinə birbaşa baxmayın və gözləriniz yorulanda fasilə verin.",
+      "Üç nöqtə seçin: obyektiv, onun yanındakı əşya və kənardakı nöqtə. Yalnız baxışı dəyişərək eyni poza ilə üç şəkil çəkin. Hər birinin əhvalını təsvir edin.",
+      "Baxış istiqaməti necə seçilməlidir?",
+      [
+        "Həmişə obyektivə baxmaq",
+        "Kadrın tapşırığına və fotoqrafın göstərişinə uyğun",
+        "Həmişə birbaşa lampaya baxmaq"
+      ],
+      1
+    ],
+    [
+      "Mimika və emosional obrazlar",
+      "Neytral üz ifadəsi çənə və alın əzələlərinin boşaldılması ilə başlayır. Təbəssüm üçün təbii emosional impulsdan istifadə edin, yorulana qədər onu saxlamayın. Jurnal çəkilişi sakitlik, qətiyyət, sevinc və ya düşüncəlilik tələb edə bilər. İfadələri tədricən dəyişin və bədii tapşırıq tələb etmirsə, şişirtmədən çəkinin.",
+      "Dörd portret çəkin: neytral, yüngül təbəssümlü, özünəinamlı və düşüncəli. Kadrlar arasında üz əzələlərini boşaldın. Hər əhvalı ifadə edən başlıq seçin.",
+      "Üz ifadələri arasında necə keçid etmək lazımdır?",
+      [
+        "Üz əzələlərini güclü gərginləşdirmək",
+        "Kadrlar arasında heç vaxt boşalmamaq",
+        "Dubllar arasında üz əzələlərini boşaldaraq tədricən"
+      ],
+      2
+    ],
+    [
+      "Oturaq pozalar və dayaq əşyaları",
+      "Stulun, skamyanın və ya digər əşyanın sabit olduğuna və ağırlıq daşımaq üçün nəzərdə tutulduğuna əmin olun. Nəzarətli şəkildə oturun, ayaqlarınızı dayağa yerləşdirin və belinizi rahat saxlayın. Qırışları və geyimin görünməsini yoxlayaraq gövdənin dönüşünü və qolların mövqeyini dəyişin. Kövrək dekorasiyalara söykənməyin və icazəsiz mebelə çıxmayın.",
+      "Sabit stulda üç variantı sınayın: düz, bir qədər dönərək və ön qolu budun üzərinə qoyaraq. Ayaq və qolların mövqeyinin geyimin görünməsinə təsirini yoxlayın.",
+      "Rekvizitdən istifadə etməzdən əvvəl nə etməlisiniz?",
+      [
+        "Sabitliyi yoxlamaq və istifadəsini razılaşdırmaq",
+        "Effektli poza üçün onun üzərinə çıxmaq",
+        "Hər əşyanı təhlükəsiz hesab etmək"
+      ],
+      0
+    ],
+    [
+      "Dinamik pozalar",
+      "Dinamik təsviri kiçik addım, rəvan dönüş, qol hərəkəti və ya parçanın hərəkəti ilə yaratmaq olar. Çəkiliş anını və hərəkət sərhədlərini razılaşdırın. Yavaş başlayın; sürüşkən döşəmədə qaçmayın və hazırlıqsız tullanmayın. Təkrarlana bilən hərəkət fotoqrafa düzgün anı tutmağa kömək edir.",
+      "Boş sahədə eyni nöqtədə dayanaraq beş yavaş addım atın. Qısa video və ya şəkillər seriyası qeydə alın. Hərəkətin nəzarətdə qaldığı və geyimin ən yaxşı göründüyü mərhələni müəyyən edin.",
+      "Təkrarlana bilən dinamik kadr yaratmağa nə kömək edir?",
+      [
+        "Gözlənilməz kəskin hərəkətlər",
+        "Razılaşdırılmış marşrut və nəzarətli temp",
+        "Məkanı nəzərə almadan hərəkət etmək"
+      ],
+      1
+    ],
+    [
+      "İşıqlandırma, kölgələr və geyimin nümayişi",
+      "Yumşaq, səpələnmiş işıq sərt kölgələri azaldır, istiqamətli işıq isə forma və fakturanı vurğulayır. Bədəni və ya üzü işığa nisbətən döndərmək geyimin detalını göstərə və ya gizlədə bilər. İstənilən effekti fotoqrafla müzakirə edin; avadanlığı özünüz tənzimləməyin. Kabellərə, dayaqlara və isti avadanlığa diqqət yetirin.",
+      "Pəncərə yaxınlığında səpələnmiş gündüz işığında üç foto çəkin: üzü pəncərəyə, yan tərəfdən və bucaq altında. Kölgələri və parçanın görünməsini müqayisə edin. Birbaşa günəşə baxmayın.",
+      "Modelin işığa nisbətən mövqeyini nə müəyyən edir?",
+      [
+        "Yalnız ayaqqabının rəngi",
+        "Həmişə arxanı pəncərəyə çevirmək qaydası",
+        "Çəkiliş tapşırığı, kölgələr və detalların görünməsi"
+      ],
+      2
+    ],
+    [
+      "Sınaq çəkilişi və peşəkar rəy",
+      "Çəkilişdən əvvəl şəkillərin məqsədini, geyimi, qəbul edilən pozaları, dərc şərtlərini və qarşılıqlı əlaqə sərhədlərini razılaşdırın. Nəticələri müqayisə etmək üçün hər dəfə pozanın bir detalını dəyişin. Sonra texniki meyarları qiymətləndirin: kəskinlik, kompozisiya, tapşırığa uyğunluq, geyimin görünməsi və hərəkətin təbiiliyi. Razılaşdırılmış sərhədləri pozan tapşırıqlardan imtina edin.",
+      "Altı şəkildən ibarət mini seriya hazırlayın: portret, üçdə dörd rakurs, tam boy, oturaq poza, dinamik kadr və geyim detalı. Texniki meyarlara görə üç şəkil seçin və növbəti məşq üçün iki konkret məqsədi qeyd edin. Başqalarının şəkillərini razılıqsız dərc etməyin.",
+      "Konstruktiv rəy nədir?",
+      [
+        "Poza, işıqlandırma və tapşırıq barədə konkret qeydlər",
+        "Bədən haqqında təhqiramiz mühakimələr",
+        "Razılaşdırılmış sərhədləri pozmaq tələbi"
+      ],
+      0
+    ]
   ]
 }
