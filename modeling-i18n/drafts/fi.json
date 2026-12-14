@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "language": "fi",
+  "modules": [
+    "Muotinäytökset ja catwalk-kävely",
+    "Valokuvaposeeraus ja ilmeet",
+    "Tyyli ja vaatekaappi",
+    "Värit, kankaat ja asusteet",
+    "Meikkaus",
+    "Henkilökohtainen hoito ja hygienia",
+    "Työskentely kuvauksissa",
+    "Portfolio ja casting-tilaisuudet",
+    "Ammatillinen etiketti",
+    "Turvallisuus ja sopimukset",
+    "Työskentely muotinäytöksissä",
+    "Lopputason käytännön harjoittelu"
+  ],
+  "lessons": [
+    [
+      "Ryhti ja neutraali seisoma-asento",
+      "Seiso vakaasti jalat suunnilleen lantion leveydellä ja polvet lukitsematta. Ojenna itseäsi kevyesti ylöspäin päälaen kautta, rentouta hartiat ja pidä leuka lattian suuntaisena. Älä notkista alaselkää tai vedä vatsaa sisään epämukavuuteen asti. Asennon tulee mahdollistaa vapaa hengitys ja liikkuminen.",
+      "Pidä neutraali seisoma-asento peilin edessä 20 sekuntia, ota sitten viisi tavallista askelta ja palaa asentoon. Toista kolme kertaa. Lopeta, jos tunnet kipua.",
+      "Mikä on vakaan seisoma-asennon perusta?",
+      [
+        "Rennot hartiat ja vakaa tuki",
+        "Liiallinen alaselän notkistus",
+        "Täysin lukitut polvet"
+      ],
+      0
+    ],
+    [
+      "Muotinäytöskävelyn perusteet",
+      "Aloita mukavissa kengissä tasaisella, luistamattomalla lattialla. Katso eteenpäin, käytä luonnollista askelpituutta ja siirrä painoa tasaisesti. Jalat voivat lähestyä keskilinjaa, mutta niiden ei tarvitse risteytyä: vakaus on visuaalista vaikutelmaa tärkeämpää. Käsien liike riippuu ohjaajan antamista ohjeista.",
+      "Merkitse lattiaan suora viiva. Kävele sitä pitkin 5–6 metriä kolme kertaa mukavalla nopeudella. Kuvaa kävelysi edestä ja arvioi vakautta.",
+      "Mikä on tärkeintä kävelyä opeteltaessa?",
+      [
+        "Mahdollisimman pitkä askel",
+        "Vakaus ja tasainen painonsiirto",
+        "Jalkojen risteäminen aina"
+      ],
+      1
+    ],
+    [
+      "Rytmi ja kävelynopeus",
+      "Näytöksen tahdin määrittävät musiikki, ohjaaja ja osallistujien väliset etäisyydet. Harjoittele ensin ilman musiikkia ja sitten tasaisen rytmin mukana. Älä kiihdytä saadaksesi toisen osallistujan kiinni: pidä turvallinen välimatka ja säädä nopeutta vähitellen.",
+      "Kävele sama matka kahdella mukavalla nopeudella. Merkitse muistiin, kummalla nopeudella kävelysi pysyy tasaisimpana.",
+      "Miten kävelynopeutta tulisi säätää näytöksessä?",
+      [
+        "Kiihdyttää äkillisesti",
+        "Katsoa vain jalkoja",
+        "Vähitellen turvallinen välimatka säilyttäen"
+      ],
+      2
+    ],
+    [
+      "Kädet, hartiat ja katse",
+      "Anna käsien liikkua luonnollisesti tai pidä ne tyylin edellyttämässä asennossa. Vältä ranteiden jännittämistä ja nyrkkien puristamista, elleivät ne kuulu taiteelliseen tehtävänantoon. Kohdista katse valitsemaasi pisteeseen ja huomioi samalla esteet ääreisnäön avulla.",
+      "Kuvaa kaksi kävelyä: toinen luonnollisin käsiliikkein ja toinen kädet rentoina sivuilla. Vertaa hartioiden jännitystä.",
+      "Mihin katse tulisi suunnata?",
+      [
+        "Eteenpäin ympäristö samalla huomioiden",
+        "Jatkuvasti lattiaan",
+        "Vain sivulla oleviin katsojiin"
+      ],
+      0
+    ],
+    [
+      "Pysähtyminen ja loppuasento",
+      "Lyhennä askelia vähitellen ennen merkkiä, siirrä paino vakaalle alustalle ja ota määrätty poseerausasento. Älä lukitse polvia tai pidätä hengitystä. Asennon tulee esitellä vaatteet ilman kivuliasta selän notkistusta. Sovi asennon kestosta ohjaajan kanssa.",
+      "Merkitse päätepiste. Kävele, pysähdy kahdeksi sekunniksi ja poistu asennosta. Toista viisi kertaa mukavissa kengissä.",
+      "Mikä määrittää loppuasennon?",
+      [
+        "Pakollinen syvä selän notkistus",
+        "Näytöksen ohjeistus, vaatetus ja vakaus",
+        "Mahdollisimman pitkä pysähdys"
+      ],
+      1
+    ],
+    [
+      "Käännökset ja suunnanmuutokset",
+      "Hidasta ennen käännöstä, varmista vakaa jalansija ja astu uuteen suuntaan. Älä kierrä polvea paikallaan olevan jalan varassa. Opettele käännökset korkokengissä vasta, kun osaat tehdä ne varmasti tasapohjaisissa kengissä.",
+      "Tee kolme hidasta 90 ja 180 asteen käännöstä kumpaankin suuntaan. Varaa riittävästi esteetöntä tilaa.",
+      "Mikä on turvallisempi tapa opetella käännös?",
+      [
+        "Mahdollisimman suurella nopeudella",
+        "Polven voimakkaalla kiertoliikkeellä",
+        "Hitaasti askeltaen ja tukea halliten"
+      ],
+      2
+    ],
+    [
+      "Kengät ja korot",
+      "Kenkien tulee istua hyvin, pitää jalka tukevasti paikallaan ja olla pohjiltaan ehjät. Aloita tasapohjaisilla tai matalilla, vakailla kengillä. Koron korkeuden lisääminen on vapaaehtoista. Tarkista alusta ja esteet; jos tunnet kipua tai epävakautta, pysähdy ja vaihda kengät.",
+      "Tarkista pohjat ja kiinnitykset ja ota muutama askel vakaan tuen lähellä. Älä siirry haastavampiin kenkiin, jos menetät tasapainosi.",
+      "Milloin harjoitusta voi vaikeuttaa?",
+      [
+        "Kun peruskävely on vakaata ja kivutonta",
+        "Vaikka kengät luistaisivat",
+        "Heti mahdollisimman korkeilla koroilla"
+      ],
+      0
+    ],
+    [
+      "Kaatuminen muotinäytöksessä",
+      "Jos kaadut, turvallisuus on näytöksen jatkamista tärkeämpää. Älä ponkaise automaattisesti pystyyn. Arvioi vointisi; jos olet lyönyt pääsi, tunnet voimakasta kipua tai huimausta, epäilet niskavammaa tai et pysty varaamaan painoa, älä yritä jatkaa vaan kutsu apua. Jos vamman merkkejä ei ole ja tunnet olosi vakaaksi, nouse rauhallisesti, tarvittaessa henkilökunnan avustamana, ja noudata heidän ohjeitaan. Älä harjoittele tahallisia kaatumisia.",
+      "Harjoittele sanallista tilannetta kaatumatta: pysähdy, arvioi vointisi, pyydä apua ja ilmoita vastuuhenkilölle. Keskustelkaa henkilökunnan sijainnista tapahtumapaikalla.",
+      "Mitä tulee tehdä ensin kaatumisen jälkeen?",
+      [
+        "Nousta välittömästi ylös",
+        "Arvioida vointi ja kutsua tarvittaessa apua",
+        "Peittää kipu ja suorittaa näytös loppuun"
+      ],
+      1
+    ],
+    [
+      "Vaatteisiin ja rekvisiittaan liittyvät ongelmat",
+      "Tarkista ennen esiintymistä kiinnitykset, helman pituus ja liikkumisvapaus. Jos vaate tarttuu kiinni, älä vedä sitä voimakkaasti: pysähdy ja irrota se varovasti tai pyydä henkilökunnalta apua. Jos on kaatumisen tai tahattoman paljastumisen vaara, keskeytä kävely ja noudata sovittua merkkiä.",
+      "Harjoittele tavallisissa turvallisissa vaatteissa pysähtymistä ja avun pyytämistä merkin avulla. Keskustele harjoituskumppanin kanssa siitä, miten poistut lavalta kengän rikkoutuessa.",
+      "Mitä tulee tehdä, jos helma tarttuu kiinni?",
+      [
+        "Jatkaa kävelyä väkisin",
+        "Jättää este huomiotta",
+        "Pysähtyä ja poistaa este turvallisesti tai pyytää apua"
+      ],
+      2
+    ],
+    [
+      "Kokonainen muotinäytösharjoitus",
+      "Sovi reitistä, merkeistä, välimatkoista, tahdista, poseerauksesta ja poistumisesta kulisseihin. Kävele reitti ensin ilman yleisöä. Arvioi tallenteen perusteella ryhtiä, rytmiä, vakautta, käännöksiä ja vaatteen esittelyä. Älä arvioi kehoasi painon tai pituuden perusteella, vaan opittuja taitoja.",
+      "Suorita koko kävely mukavissa kengissä: aloitus, kävely, pysähdys, poseeraus, käännös ja poistuminen. Kirjaa tulos ja valitse kaksi kehitettävää taitoa.",
+      "Mitä loppuharjoituksessa arvioidaan?",
+      [
+        "Liikkeen hallintaa, turvallisuutta ja tehtävän suorittamista",
+        "Osallistujan painoa ja pituutta",
+        "Pelkkää kävelynopeutta"
+      ],
+      0
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Kamera, kuvakulma ja etäisyys",
+      "Kuvakulma määrittää, mitkä kasvojen ja vaatteiden pinnat näkyvät, kun taas etäisyys vaikuttaa perspektiiviin. Hyvin läheltä kuvattaessa nenä ja kameraa lähimpänä olevat kehonosat voivat näyttää suuremmilta. Neutraalissa muotokuvassa aloita kameran ollessa suunnilleen silmien korkeudella ja riittävän kaukana; rajaa kuva vasta etäisyyden valitsemisen jälkeen. Käytä ylä- ja alakulmia harkitusti tehtävänannon mukaan, älä yleispätevänä keinona muuttaa ulkonäköä.",
+      "Aseta puhelin vakaalle tuelle. Ota kolme muotokuvaa samalla ilmeellä: silmien korkeudelta, hieman ylempää ja hieman alempaa. Vertaa kahta kameraetäisyyttä arvottamatta ulkonäköä hyväksi tai huonoksi. Kirjaa perspektiivin ja vaatteen näkyvyyden muutokset.",
+      "Mikä ensisijaisesti muuttaa kasvojen perspektiiviä?",
+      [
+        "Kameran ja mallin välinen etäisyys",
+        "Taustan väri",
+        "Tiedoston nimi"
+      ],
+      0
+    ],
+    [
+      "Kokovartaloposeerauksen perusteet",
+      "Aloita vakaasta seisoma-asennosta, polvet rentoina ja hengitys vapaana. Siirrä osa painosta toiselle jalalle, jolloin toinen jää vapaaksi pieneen askeleeseen tai luonnolliseen käännökseen. Ylävartalon asento riippuu vaatteesta: suoraan edestä näkyy symmetria, kun taas kolmen neljäsosan kulma tuo esiin tilavuuden. Älä ota kivuliasta asentoa valokuvan vuoksi.",
+      "Ota kolme kokovartalokuvaa: suoraan edestä, ylävartalo kolmen neljäsosan kulmaan käännettynä ja pieni askel eteenpäin. Vertaa vaatteen siluetin näkyvyyttä ja tasapainoa.",
+      "Miten poseeraus tulisi valita vaatekuvastoon?",
+      [
+        "Notkistaa selkää aina mahdollisimman paljon",
+        "Huomioida vaatteen näkyvyys, tehtävänanto ja vakaus",
+        "Seistä aina yhdellä jalalla"
+      ],
+      1
+    ],
+    [
+      "Käsivarret, kädet ja vuorovaikutus vaatteen kanssa",
+      "Käsien tulee tukea sommittelua: kosketa kevyesti taskua, kauluskäännettä tai vyötä tai anna käsien levätä luonnollisesti sivuilla. Vältä ihon puristamista, sormien liiallista jännittämistä ja vaatteen tärkeiden yksityiskohtien peittämistä. Sovi käsien sijoittelusta kuvaajan ja stylistin kanssa; älä vedä herkkää kangasta ilman lupaa.",
+      "Kokeile samassa asennossa kolmea käsien sijoittelua: rennosti alhaalla, kevyesti kauluskäännettä koskettaen ja toinen käsi taskun lähellä. Vertaa asusteiden, käsien ja vaatteen tärkeiden yksityiskohtien näkyvyyttä.",
+      "Mitä käsien poseerauksessa tulee tarkistaa?",
+      [
+        "Vain kuvassa olevien sormien lukumäärä",
+        "Että kädet ovat aina kokonaan piilossa",
+        "Että kädet ovat rennot eivätkä peitä tärkeitä yksityiskohtia"
+      ],
+      2
+    ],
+    [
+      "Pään, niskan ja leuan asento",
+      "Pidä niska mukavassa asennossa. Pieni muutos pään kulmassa vaikuttaa leukalinjaan ja valon jakautumiseen. Katso ensin kameraan ja käänny sitten hieman valonlähdettä kohti. Älä ojenna niskaa liikaa tai pidä päätä pitkään taakse kallistettuna. Huomioi kaulus, korut ja kuvan tunnelma.",
+      "Ota viisi muotokuvaa: suoraan eteen, hieman oikealle, hieman vasemmalle, leuka hieman ylempänä ja hieman alempana. Vertaa valoa ja kauluksen näkyvyyttä; jätä epämukavat asennot pois.",
+      "Miten pään asentoa voi muuttaa turvallisesti?",
+      [
+        "Pienin, mukavin liikkein ilman jännitystä",
+        "Kallistamalla päätä jyrkästi taakse",
+        "Ojentamalla niskaa mahdollisimman pitkälle"
+      ],
+      0
+    ],
+    [
+      "Katse ja silmien suunta",
+      "Katse voi suuntautua suoraan objektiiviin, valittuun pisteeseen kuvan ulkopuolella tai esineeseen, jonka kanssa olet vuorovaikutuksessa. Suora katsekontakti luo yhteyden katsojaan, kun taas sivulle katsominen voi auttaa kertomaan tarinaa. Sovi katseen kohteesta ennen kuvausta; älä katso suoraan voimakkaaseen valonlähteeseen ja pidä taukoja, jos silmät väsyvät.",
+      "Valitse kolme pistettä: objektiivi, sen lähellä oleva esine ja sivulla oleva piste. Ota kolme kuvaa samassa asennossa muuttaen vain katseen suuntaa. Kuvaile kunkin tunnelmaa.",
+      "Miten katseen suunta tulisi valita?",
+      [
+        "Katsoa aina objektiiviin",
+        "Kuvaustehtävän ja kuvaajan ohjeiden mukaan",
+        "Katsoa aina suoraan lamppuun"
+      ],
+      1
+    ],
+    [
+      "Ilmeet ja tunnetilojen ilmaiseminen",
+      "Neutraali ilme alkaa leuan ja otsan rentouttamisesta. Hymyä varten hyödynnä luonnollista tunnetta, äläkä ylläpidä hymyä väsymiseen asti. Muotilehtikuvauksessa voidaan tarvita rauhallisuutta, päättäväisyyttä, iloa tai mietteliäisyyttä. Siirry ilmeestä toiseen vähitellen ja vältä liioittelua, ellei taiteellinen tehtävä sitä edellytä.",
+      "Ota neljä muotokuvaa: neutraali, kevyt hymy, itsevarma ja mietteliäs. Rentouta kasvot kuvien välillä. Valitse jokaiseen tunnelmaa kuvaava kuvateksti.",
+      "Miten ilmeestä toiseen tulisi siirtyä?",
+      [
+        "Jännittää kasvolihaksia voimakkaasti",
+        "Olla koskaan rentoutumatta kuvien välillä",
+        "Vähitellen rentoutuen otosten välillä"
+      ],
+      2
+    ],
+    [
+      "Istumaposeeraukset ja tukena käytettävät esineet",
+      "Varmista, että tuoli, penkki tai muu esine on vakaa ja tarkoitettu kantamaan painoa. Istu hallitusti, tue jalkasi ja pidä selkä mukavassa asennossa. Vaihtele ylävartalon kiertoa ja käsien asentoa samalla tarkistaen laskokset ja vaatteen näkyvyyden. Älä nojaa hauraisiin lavasteisiin tai kiipeä huonekaluille ilman lupaa.",
+      "Kokeile vakaalla tuolilla kolmea vaihtoehtoa: suoraan eteen, hieman kääntyneenä ja toinen kyynärvarsi reidellä. Tarkista, miten jalkojen ja käsien asennot vaikuttavat vaatteen näkyvyyteen.",
+      "Mitä tulee tehdä ennen rekvisiitan käyttöä?",
+      [
+        "Tarkistaa vakaus ja sopia käytöstä",
+        "Seistä esineen päällä näyttävän poseerauksen vuoksi",
+        "Olettaa kaikkien esineiden olevan turvallisia"
+      ],
+      0
+    ],
+    [
+      "Dynaaminen poseeraus",
+      "Dynaaminen kuva voidaan toteuttaa pienellä askeleella, tasaisella käännöksellä, käden liikkeellä tai liikkuvalla kankaalla. Sovi kuvaushetkestä ja liikkeen rajoista. Aloita hitaasti; älä juokse liukkaalla lattialla tai hyppää valmistautumatta. Toistettava liike auttaa kuvaajaa tallentamaan oikean hetken.",
+      "Ota esteettömässä tilassa viisi hidasta askelta ja pysähdy samaan kohtaan. Tallenna lyhyt video tai kuvasarja. Tunnista vaihe, jossa vaate näkyy parhaiten liikkeen pysyessä hallittuna.",
+      "Mikä auttaa tekemään toistettavan dynaamisen kuvan?",
+      [
+        "Ennalta arvaamattomat äkilliset liikkeet",
+        "Sovittu reitti ja hallittu nopeus",
+        "Liikkuminen tilasta välittämättä"
+      ],
+      1
+    ],
+    [
+      "Valaistus, varjot ja vaatteen esittely",
+      "Pehmeä, hajautettu valo vähentää jyrkkiä varjoja, kun taas suunnattu valo korostaa muotoa ja pintarakennetta. Kehon tai kasvojen kääntäminen suhteessa valoon voi tuoda vaatteen yksityiskohdan esiin tai peittää sen. Keskustele halutusta vaikutelmasta kuvaajan kanssa; älä säädä laitteita itse. Varo kaapeleita, jalustoja ja kuumia laitteita.",
+      "Ota ikkunan lähellä hajavalossa kolme kuvaa: ikkunaan päin, sivuttain ja viistosti. Vertaa varjoja ja kankaan näkyvyyttä. Älä katso suoraan aurinkoon.",
+      "Mikä määrittää mallin sijoittumisen suhteessa valoon?",
+      [
+        "Vain kenkien väri",
+        "Kiinteä sääntö kääntyä aina poispäin ikkunasta",
+        "Kuvaustehtävä, varjot ja yksityiskohtien näkyvyys"
+      ],
+      2
+    ],
+    [
+      "Koekuvaus ja ammatillinen palaute",
+      "Sovi ennen kuvausta kuvien tarkoituksesta, vaatteista, hyväksyttävistä asennoista, julkaisemisesta ja vuorovaikutuksen rajoista. Muuta poseerauksessa yhtä yksityiskohtaa kerrallaan, jotta voit vertailla tuloksia. Arvioi sen jälkeen teknisiä kriteerejä: terävyyttä, sommittelua, tehtävänannon mukaisuutta, vaatteen näkyvyyttä ja luonnollista liikettä. Kieltäydy tehtävistä, jotka rikkovat sovittuja rajoja.",
+      "Tee kuuden kuvan minisarja: muotokuva, kolmen neljäsosan kulma, kokovartalokuva, istuma-asento, dynaaminen kuva ja vaatteen yksityiskohta. Valitse kolme teknisin perustein ja kirjaa kaksi konkreettista tavoitetta seuraavaan harjoitukseen. Älä julkaise muiden kuvia ilman suostumusta.",
+      "Mikä on rakentavaa palautetta?",
+      [
+        "Konkreettiset huomiot poseerauksesta, valaistuksesta ja tehtävänannosta",
+        "Loukkaavat arviot kehosta",
+        "Vaatimus rikkoa sovittuja rajoja"
+      ],
+      0
+    ]
+  ]
+}
