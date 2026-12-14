@@ -746,5 +746,249 @@
       ],
       0
     ]
+  ],
+  "productionLessons": [
+    [
+      "Vrste snimanja i uloga modela",
+      "Kataloška fotografija prikazuje odjeću i njezino pristajanje, oglašavanje prenosi obećanje brenda, editorijalna fotografija pripovijeda vizualnu priču, a beauty fotografija usredotočuje se na lice, šminku ili proizvod. Video zahtijeva i ponovljive pokrete te precizno vrijeme izvođenja. Te se svrhe mogu preklapati. Prije početka utvrdite što se oglašava, gdje će se materijal upotrebljavati i kakvi se kadrovi očekuju. Nemojte pretpostavljati da jedna upečatljiva poza odgovara svakom formatu.",
+      "Odaberite jedan odjevni predmet iz garderobe. Opišite tri različite slike za katalog, reklamnu kampanju i editorijalnu priču. Za svaku odredite svrhu, položaj modela i vidljivost odjeće.",
+      "Što je glavna smjernica pri odabiru poze?",
+      [
+        "Cilj snimanja i dogovoreni zadatak",
+        "Broj pratitelja modela",
+        "Ista poza za svaki projekt"
+      ],
+      0
+    ],
+    [
+      "Brief, moodboard i priprema projekta",
+      "Brief opisuje svrhu projekta, publiku, format, zahtjeve i ograničenja. Moodboard prenosi vizualni smjer primjerima palete, rasvjete, raspoloženja i kompozicije. Referentni materijali ne predstavljaju automatski pristanak na bilo koju pozu, odjeću ili fizički kontakt. Potvrdite lokaciju, vrijeme dolaska, odgovornu kontaktnu osobu, garderobu, uvjete probe, uporabu slika i granice rada. Nemojte objavljivati povjerljive materijale projekta bez dopuštenja.",
+      "Napišite brief za izmišljenu reklamu kaputa: publika, tri potrebna kadra, stil, lokacija, raspored, ograničenja i pitanja za klijenta. Izradite kratak pisani moodboard koji opisuje paletu i rasvjetu.",
+      "Što učiniti ako je zahtjev u briefu dvosmislen?",
+      [
+        "Razjasniti ga s odgovornom osobom prije nastavka",
+        "Samostalno obećati bilo kakav rezultat",
+        "Smatrati referencu dopuštenjem za svaku radnju"
+      ],
+      0
+    ],
+    [
+      "Produkcijski tim i podjela uloga",
+      "Fotograf donosi vizualne odluke i snima fotografije, redatelj režira video, stilist se brine o odjeći i modnim dodacima, a vizažisti i frizeri pripremaju dogovoreni izgled. Producent ili koordinator organizira proces, a asistenti pomažu s opremom. U manjim projektima jedna osoba može imati više uloga. Model treba znati tko daje kreativne upute i tko je odgovoran za sigurnost. Ako su upute proturječne, mirno zatražite usklađenu odluku umjesto samostalnog interveniranja na tehničkoj opremi.",
+      "Nacrtajte shemu peteročlanog tima za reklamno snimanje. Odredite kome se obratiti zbog problema s odjećom, promjene scenarija, opasnog rekvizita i pitanja o rasporedu.",
+      "Kome se obratiti kada su upute proturječne?",
+      [
+        "Slučajnom gledatelju",
+        "Osobi odgovornoj za režiju ili koordinatoru radi dogovora o rješenju",
+        "Nikome; istodobno slijediti sve upute"
+      ],
+      1
+    ],
+    [
+      "Raspored, plan snimanja i disciplina na setu",
+      "Plan snimanja (call sheet) radni je dokument koji sadržava raspored, adresu, kontakte, vrijeme dolaska sudionika i organizacijske informacije; sadržaj ovisi o projektu. Vrijeme dolaska modela može prethoditi početku snimanja zbog pripreme. Predvidite dodatno vrijeme za put, prijavite kašnjenje što ranije i saznajte gdje se presvlačite i čuvate stvari. Nemojte dijeliti dokument s osobnim kontaktima bez dopuštenja. Pridržavanje rasporeda ne zahtijeva odricanje od dogovorenih stanki, vode ili sigurnih uvjeta.",
+      "Izradite probni plan snimanja bez stvarnih osobnih podataka: dolazak, proba odjeće, šminkanje, tri bloka snimanja, ručak, stanke i završetak. Izračunajte vrijeme polaska uzimajući u obzir put.",
+      "Što označava call time u planu snimanja?",
+      [
+        "Uvijek vrijeme završetka snimanja",
+        "Vrijeme kada model mora objaviti fotografiju",
+        "Vrijeme dolaska ili spremnosti sudionika prema projektu"
+      ],
+      2
+    ],
+    [
+      "Kataloška fotografija i prikaz odjeće",
+      "Kataloška fotografija zahtijeva točan prikaz odjeće, dosljednu kompoziciju i jasne detalje. Dogovorite standardne položaje: sprijeda, straga, bočno i iz kuta od tri četvrtine ako klijent to zahtijeva. Nemojte rukama prekrivati džepove, kopče ili otiske bez razloga u zadatku. Nakon presvlačenja pričekajte provjeru stilista. Zadržite isti položaj na oznaci kako bi serije bile usporedive. Ako odjeća loše pristaje ili ograničava kretanje, obavijestite stilista umjesto da pod svaku cijenu prikrivate problem.",
+      "Napravite četiri snimke jedne jakne ili košulje s jednakom udaljenošću i rasvjetom. Provjerite vidljivost rukava, ovratnika, kopči i siluete; ponovite kadar u kojem ruka prekriva detalj.",
+      "Što je posebno važno za katalošku seriju?",
+      [
+        "Jasan prikaz odjeće i ponovljivi kadrovi",
+        "Najsloženija moguća poza na svakoj slici",
+        "Prikrivanje svih kopči"
+      ],
+      0
+    ],
+    [
+      "Reklamna i editorijalna fotografija: priča i emocija",
+      "Reklamni izgled obično prenosi poruku brenda, dok editorijalni može biti eksperimentalan i atmosferičan. Najprije utvrdite emociju, radnju ili situaciju koju slika treba prenijeti. Uvodite male promjene pogleda, gesta i položaja tijela; nemojte doslovno kopirati reference ako su u suprotnosti sa zadatkom ili vašim granicama. Pri radu s proizvodom razjasnite njegov položaj i orijentaciju, osobito ako logotip ili pakiranje moraju biti vidljivi. Nemojte proizvodu pripisivati svojstva koja nisu navedena u odobrenom scenariju.",
+      "Snimite dvije inačice izmišljene reklame torbe: smiren poslovni i dinamičan gradski izgled. Promijenite gestu, pogled i položaj torbe zadržavajući njezinu vidljivost. Objasnite poruku svake inačice.",
+      "Kako se bira emocionalni izraz za reklamu?",
+      [
+        "Prema odobrenoj poruci brenda i svrsi kadra",
+        "Uvijek prema najpopularnijoj pozi na internetu",
+        "Samo prema boji zidova studija"
+      ],
+      0
+    ],
+    [
+      "Videoprodukcija, oznake i kontinuitet",
+      "Video zahtijeva pozornost na početak i kraj pokreta, položaj u odnosu na kameru, tempo i ponovljivost između snimanja pojedinih kadrova. Oznaka na podu pomaže vratiti se na određeno mjesto, a kontinuitet omogućuje montažu bez primjetnih skokova, primjerice podizanjem torbe istom rukom i okretanjem u istom smjeru. Slušajte signale za početak i kraj. Razjasnite trebate li gledati u kameru. Nemojte presijecati putanje opreme ni premještati kabele.",
+      "Snimite tri kratka ponavljanja kadra: priđite oznaci, uzmite predmet istom rukom, okrenite se i stanite. Usporedite tempo i slijed pokreta. Ponovite snimanje ako se radnje znatno razlikuju.",
+      "Zašto je potreban kontinuitet?",
+      [
+        "Da se model nikada ne kreće",
+        "Da se materijal iz različitih snimanja može dosljedno montirati",
+        "Da kamera snima samo jednom"
+      ],
+      1
+    ],
+    [
+      "Rad s partnerima, grupna kompozicija i pristanak",
+      "Za grupno snimanje dogovorite razmake, smjerove pogleda, slijed radnji i položaj svakog sudionika. Nemojte zaklanjati partnera ili oglašavani proizvod bez zahtjeva režije. Dodir, fizički oslonac, bliske poze i prilagodbe odjeće moraju se unaprijed raspraviti sa svim sudionicima; pristanak se može povući. Ako netko odbije, ponudite alternativu bez kontakta. Nemojte improvizirati podizanja osoba, kaskaderske ili potencijalno opasne radnje.",
+      "S partnerom koji pristaje ili na shemi osmislite tri sigurne grupne kompozicije: dvije osobe jedna uz drugu, tri figure dijagonalno i interakciju s predmetom bez fizičkog kontakta. Opišite razmake i smjerove pogleda.",
+      "Što učiniti ako partner ne pristaje na dodir?",
+      [
+        "Nagovarati ga nakon početka snimanja kadra",
+        "Smatrati redateljevo odobrenje njegovim pristankom",
+        "Poštovati odbijanje i dogovoriti alternativni raspored"
+      ],
+      2
+    ],
+    [
+      "Snimanje na lokaciji, oprema i neočekivane situacije",
+      "Prije snimanja na lokaciji utvrdite očekivane uvjete, prijevoz, dostupnost zahoda, vode i zaklona te tko je odgovoran za sigurnost. Nemojte stajati na prometnim trakama, nestabilnoj scenografiji, krovovima ili skliskim površinama radi kadra bez odgovarajućih mjera kontrole rizika; opasna režija zahtijeva obučene stručnjake i odobrenje, a model je može odbiti. Držite se podalje od nezaštićenih kabela i vruće opreme. Ako se vrijeme ili vaše stanje pogoršaju ili nastane opasnost, prekinite rad i obavijestite koordinatora. Lokacija treba osigurati privatnost pri presvlačenju.",
+      "Razmotrite izmišljeno snimanje na otvorenom pri jakom vjetru. Navedite rizike, sigurne alternative, mjesta za odmor i kriterije prekida. Nemojte u praksi ponavljati opasan scenarij.",
+      "Što učiniti kada otkrijete opasnost na setu?",
+      [
+        "Stati, obavijestiti odgovornu osobu i odabrati sigurnu alternativu",
+        "Nastaviti radi rasporeda",
+        "Samostalno premjestiti nepoznatu opremu"
+      ],
+      0
+    ],
+    [
+      "Završetak projekta, odabir materijala i profesionalne povratne informacije",
+      "Nakon snimanja potvrdite da su svi dogovoreni kadrovi snimljeni, vratite odjeću i rekvizite odgovornoj osobi, provjerite svoje stvari i potvrdite uvjete plaćanja. Dogovorite kada i u kojem obliku možete dobiti materijale, je li uporaba u portfelju dopuštena i koga treba navesti pri objavljivanju. Nemojte objavljivati neobrađene ili povjerljive snimke bez dopuštenja. Povratne informacije trebaju se odnositi na izvršenje zadatka, ponovljivost pokreta, komunikaciju i sigurnost. Zabilježite povratne informacije i jednu konkretnu vještinu za sljedeću vježbu.",
+      "Organizirajte probno minisnimanje jednog odjevnog predmeta: brief, raspored, četiri fotografije i kratki videokadar. Zatim ispunite kontrolni popis za vraćanje stvari, prava objavljivanja i tri kriterija profesionalne samoprocjene. Unaprijed pribavite pristanak ako sudjeluju druge osobe.",
+      "Što razjasniti prije objavljivanja slika u portfelju?",
+      [
+        "Samo broj oznaka sviđanja",
+        "Dopuštenu uporabu materijala i dogovorene uvjete objavljivanja",
+        "Samo naziv datoteke"
+      ],
+      1
+    ]
+  ],
+  "portfolioLessons": [
+    [
+      "Profesionalni portfelj: svrha i struktura",
+      "Portfelj pokazuje zadatke koje model može izvršavati, a nije samo zbirka privlačnih fotografija. Odaberite aktualni portret, fotografiju cijelog tijela, nekoliko različitih izraza i poza, kadrove odjeće i primjere vrsta posla koje želite raditi. Početnicima je dovoljan mali kvalitetan izbor; točan broj ovisi o zahtjevima agencije i klijenta. Uklonite zastarjele, ponavljajuće i pretjerano retuširane slike. Upotrebljavajte samo materijal za koji imate dopuštenje za objavljivanje.",
+      "Na temelju svojih odobrenih fotografija ili popisa budućih kadrova isplanirajte portfelj od osam slika. Zapišite koju vještinu pokazuje svaka slika. Odredite dva formata koja nedostaju i mogu se snimiti bez skupe opreme.",
+      "Koji kriteriji trebaju voditi odabir za portfelj?",
+      [
+        "Aktualnost, kvaliteta i prikazana vještina",
+        "Samo broj fotografija",
+        "Samo cijena snimanja"
+      ],
+      0
+    ],
+    [
+      "Digitals: prirodne fotografije modela",
+      "Digitals, u manekenskoj praksi nazivane i polaroidima, prikazuju aktualni izgled bez pretjerane obrade ili složene režije. Često se traže frontalni portret, profil, kut od tri četvrtine i kadar cijelog tijela na neutralnoj pozadini. Snimajte pri ravnomjernoj svjetlosti u udobnoj odjeći koja ispunjava dogovorene zahtjeve, bez filtara koji mijenjaju crte lica ili proporcije. Potvrdite točne formate s primateljem. Nemojte slati intimne fotografije ili materijal koji krši vaše granice; maloljetnicima su potrebne posebne mjere zaštite i sudjelovanje zakonskog zastupnika.",
+      "Napravite siguran komplet od četiri digitals fotografije u običnoj neprozirnoj odjeći pred jednobojnim zidom. Upotrijebite stabilan oslonac kamere i dosljednu rasvjetu. Provjerite oštrinu, aktualnost i izostanak filtara koji mijenjaju izgled.",
+      "Koja je glavna svrha digitals fotografija?",
+      [
+        "Stvaranje znatno izmijenjene retuširane slike",
+        "Prikaz aktualnog izgleda i osnovnih kutova",
+        "Prikaz cijena odjeće"
+      ],
+      1
+    ],
+    [
+      "Comp card i kratki profesionalni profil",
+      "Comp card kompaktna je prezentacijska kartica modela koja obično sadržava ime, nekoliko slika i podatke potrebne za rad. Ovisno o području može sadržavati visinu, mjere odjeće, broj obuće, grad rada i profesionalne kontakte. Navedite aktualne podatke bez namjernog iskrivljavanja. Nemojte objavljivati kućnu adresu, broj dokumenta ili nepotrebne osobne podatke. Za javnu karticu upotrijebite profesionalni kontakt ili kontakt provjerenog zastupnika. Zahtjevi formata razlikuju se.",
+      "Skicirajte karticu na papiru: ime ili profesionalno ime, prostor za četiri slike, izmišljene mjere i profesionalni kontakt. Za vježbu upotrijebite izmišljene kontaktne podatke. Odredite što klijentu treba, a što treba ostati privatno.",
+      "Što ne treba biti na javnoj comp card kartici?",
+      [
+        "Profesionalno ime",
+        "Odobreni profesionalni kontakt",
+        "Kućna adresa i broj osobne isprave"
+      ],
+      2
+    ],
+    [
+      "Predstavljanje modela i self-tape snimke",
+      "Self-tape je video koji sami snimate prema uputama za audiciju. Najprije pročitajte zahtjeve: trajanje, kadriranje, kutove, tekst i način slanja. Pripremite miran prostor, stabilnu kameru, dovoljno svjetlosti i neutralnu pozadinu. Predstavite se jasno bez pretjeranih efekata ili netraženih informacija. Ako se zahtijeva hod ili radnja, oslobodite prostor i snimite nekoliko sigurnih ponavljanja. Provjerite zvuk, kadriranje i naziv datoteke.",
+      "Snimite probni video u trajanju od 30–45 sekundi: predstavljanje, kratak opis vještina i miran okret u kadru cijelog tijela ako kadriranje to dopušta. Provjerite jasnoću govora i stabilnost kamere. Nemojte ga nepotrebno objavljivati.",
+      "Što provjeriti prije slanja self-tape snimke?",
+      [
+        "Poštovanje uputa i kvalitetu zvuka i slike",
+        "Broj vizualnih efekata",
+        "Prisutnost povjerljivih dokumenata u kadru"
+      ],
+      0
+    ],
+    [
+      "Pronalaženje i provjera manekenskih agencija",
+      "Utvrdite specijalizaciju agencije: pista, komercijalno oglašavanje, katalog, gluma ili drugi projekti. Pregledajte službenu internetsku stranicu, stvarne kontakte, podatke o poduzeću, zastupane modele i završene projekte. Provjeravajte poruke službenim kanalima, osobito pozive primljene na društvenim mrežama. Nemojte se oslanjati samo na broj pratitelja, obećanja slave ili fotografije tuđih radova. Uvjeti suradnje i provizije trebaju biti jasni prije potpisivanja; zahtjevi i pravila razlikuju se po državama.",
+      "Napravite tablicu provjere triju izmišljenih agencija: specijalizacija, službeni kontakt, provjerljivi projekti, ugovorni uvjeti, transparentnost plaćanja i sigurnost audicija. Odredite informacije koje zahtijevaju neovisnu potvrdu.",
+      "Koji je najbolji način provjere poziva agencije?",
+      [
+        "Vjerovati svakom računu s privlačnim logotipom",
+        "Provjeriti identitet i uvjete preko neovisnih službenih kontakata",
+        "Odmah poslati dokumente nepoznatoj osobi"
+      ],
+      1
+    ],
+    [
+      "Prijave za audiciju i profesionalna korespondencija",
+      "Prije prijave provjerite opis projekta, datum, lokaciju, potrebne vještine, uvjete plaćanja i predviđenu uporabu slika. Šaljite samo tražene materijale službenim kanalom, priložite aktualni portfelj i kratko se predstavite. Nemojte tvrditi da imate iskustvo koje nemate. Ako su uvjeti nejasni, postavite konkretna pitanja. Nemojte davati podatke iz putovnice, bankovne kodove ili druge osjetljive informacije nepoznatim primateljima; podatke stvarno potrebne za ugovor dostavljajte provjerenim sigurnim kanalom.",
+      "Napišite probnu prijavu za audiciju za katalog odjeće: predmet poruke, predstavljanje, dostupnost, poveznicu na odobreni portfelj i dva pitanja o uvjetima. Provjerite je li sažeta i ne sadržava li nepotrebne osobne podatke.",
+      "Što prijavu čini profesionalnom?",
+      [
+        "Dug popis neprovjerenih postignuća",
+        "Trenutačno slanje svih osobnih dokumenata",
+        "Ispunjavanje zahtjeva, aktualni materijali i jasna komunikacija"
+      ],
+      2
+    ],
+    [
+      "Priprema za audicije uživo i na daljinu",
+      "Potvrdite vrijeme, adresu ili poveznicu za sastanak, ime odgovorne osobe i zahtjeve za odjeću. Za audiciju uživo odaberite udobnu kombinaciju koja prema potrebi omogućuje procjenu pristajanja odjeće i kretanja; ponesite samo dogovorene stvari. Za audiciju na daljinu provjerite internet, zvuk, svjetlost i rezervni način kontakta. Isplanirajte siguran put i obavijestite osobu od povjerenja o nepoznatoj lokaciji. Maloljetnici sudjeluju prema primjenjivim pravilima i uz pratnju zakonskog zastupnika. Prihvatljivo je odbiti nesiguran zadatak.",
+      "Napravite dva kontrolna popisa: za audiciju uživo i videosastanak. Uključite provjeru organizatora, putovanje ili tehničku pripremu, odjeću, dokumente samo kada su dokazano potrebni, kontakte i postupak u slučaju kašnjenja.",
+      "Što treba potvrditi prije audicije uživo?",
+      [
+        "Organizatora, lokaciju, vrijeme i uvjete sudjelovanja",
+        "Samo boju zidova",
+        "Samo broj kandidata"
+      ],
+      0
+    ],
+    [
+      "Samopredstavljanje i izvršavanje zadatka na audiciji",
+      "Pozdravite tim, predstavite se i pažljivo poslušajte brief. Konkretno odgovarajte na pitanja o vještinama, dostupnosti i iskustvu; zatražite razjašnjenje nejasnih uputa. Pokažite hod, poze ili kratku radnju u dogovorenom formatu bez opasnih kaskaderskih radnji ili prikrivanja ograničenja važnih za sigurnost. Mirno prihvatite ispravke. Audicija procjenjuje prikladnost za određeni projekt, stoga odbijanje nije univerzalna ocjena vašeg izgleda ili profesionalnog potencijala.",
+      "Izvedite petominutnu probnu audiciju s partnerom od povjerenja ili pred kamerom: predstavljanje, dvije poze, hod i odgovor o dostupnosti. Zatražite ili zabilježite povratne informacije o jasnoći govora, izvršenju zadatka i smirenosti.",
+      "Što učiniti ako uputa na audiciji nije jasna?",
+      [
+        "Pretvarati se da je sve jasno",
+        "Pristojno zatražiti razjašnjenje pa izvršiti dogovoreni zadatak",
+        "Prihvatiti bilo koju radnju kako biste bili odabrani"
+      ],
+      1
+    ],
+    [
+      "Rizične ponude, plaćanja i osobna sigurnost",
+      "Budite oprezni kod jamstava slave ili posla u zamjenu za trenutačno plaćanje, pritiska da potpišete nepročitan ugovor, zahtjeva za tajnošću pred bližnjima, traženja intimnih materijala ili poziva na neprovjerenu privatnu lokaciju. Pojedine usluge poput fotografiranja ili obuke mogu se naplaćivati, ali cijena, neobveznost, pružatelj usluge i uvjeti trebaju biti transparentni; sama naknada ne dokazuje ni legitimnost ni prijevaru. Provjerite ugovore i neovisne kontakte, nemojte plaćati pod pritiskom ni dijeliti verifikacijske kodove. Ako vam prijete, udaljite se i potražite pomoć. Mjere zaštite maloljetnika posebno su stroge.",
+      "Razmotrite tri izmišljene poruke: obećani ugovor nakon hitne uplate, poziv s provjerljivom javnom adresom i zahtjev za tajnim sastankom. Prepoznajte znakove upozorenja i napišite siguran odgovor kojim tražite provjerljive pojedinosti ili odbijate ponudu.",
+      "Što učiniti ako se traži hitna uplata u zamjenu za zajamčeni posao?",
+      [
+        "Uplatiti novac kako ne biste propustili priliku",
+        "Poslati lozinku bankovne aplikacije",
+        "Ne plaćati pod pritiskom; provjeriti organizaciju i uvjete"
+      ],
+      2
+    ],
+    [
+      "Strategija razvoja, ishodi audicija i ažuriranje portfelja",
+      "Vodite radni dnevnik: datum prijave, projekt, zahtjevi, odgovor, dogovoreni uvjeti i sljedeći korak. Čuvajte informacije sigurno i brišite nepotrebne kopije osjetljivog materijala. Nakon odbijanja možete pristojno zatražiti konkretne povratne informacije kada je to prikladno, ali nemojte zahtijevati objašnjenja ili ponovljene odgovore. Ažurirajte digitals i radne podatke nakon znatnih promjena; dodajte nove fotografije kada proširuju prikazane vještine. Planirajte razvoj redovitom vježbom, raznovrsnim zadacima i sigurnim uvjetima, a ne ekstremnim tjelesnim promjenama.",
+      "Napravite četverotjedni plan razvoja: ažuriranje fotografija, vježbanje self-tape snimke, priprema comp card kartice i slanje nekoliko ciljanih prijava provjerenim primateljima. Postavite mjerljive kriterije kvalitete koji nisu povezani s težinom ili zajamčenim zaposlenjem.",
+      "Kako procjenjivati razvoj modela početnika?",
+      [
+        "Prema kvaliteti vještina, aktualnim materijalima i izvršenju realističnog plana",
+        "Prema dobivanju svakog ugovora",
+        "Prema svakodnevnim promjenama tjelesnih mjera"
+      ],
+      0
+    ]
   ]
 }
