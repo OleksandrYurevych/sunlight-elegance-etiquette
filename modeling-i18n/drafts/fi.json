@@ -258,5 +258,249 @@
       ],
       0
     ]
+  ],
+  "styleLessons": [
+    [
+      "Henkilökohtainen tyyli ja asun käyttötarkoitus",
+      "Tyyli on valintojen kokonaisuus, ei velvollisuus seurata trendejä. Aloita käyttötarkoituksesta: arkivaatetus, casting-tilaisuus, liiketapaaminen, muotinäytös tai juhla. Huomioi pukukoodi, ilmasto, liikkuminen, henkilökohtaiset mieltymykset ja budjetti. Mallin työssä sovittu luova konsepti on etusijalla, mutta se ei ohita turvallisuutta tai henkilökohtaisia rajoja.",
+      "Valitse kolme tilannetta: casting, asiakastapaaminen ja iltatilaisuus. Kirjaa kunkin vaatetus-, jalkine- ja mukavuusvaatimukset sekä kaksi sopivaa asua jo omistamistasi vaatteista.",
+      "Mistä asun valinta alkaa?",
+      [
+        "Käyttötarkoituksen ja olosuhteiden määrittämisestä",
+        "Kalleimman merkin ostamisesta",
+        "Minkä tahansa muodikkaan tyylin kopioimisesta"
+      ],
+      0
+    ],
+    [
+      "Vaatteen istuvuus ja mitat",
+      "Hyvä istuvuus tarkoittaa, että vaatteen leikkaus sopii kehoon ja käyttötarkoitukseen. Ota mitat joustavalla mittanauhalla kiristämättä sitä ja tutustu kyseisen valmistajan kokotaulukkoon. Tarkista olkasaumat, liikkumisvapaus rinnan ja lantion kohdalla, vyötärönauhan sijainti ja hihan pituus. Eri merkkien koot eivät vastaa toisiaan; valitse vaatteet istuvuuden, älä kokomerkinnän perusteella.",
+      "Mittaa hihan pituus sekä rinnan-, vyötärön- ja lantionympärys kevyiden vaatteiden päältä tai käytä hyvin istuvan vaatteen mittoja. Vertaa niitä yhden merkin kokotaulukkoon. Tarkista, pystytkö istumaan, nostamaan kädet ja kävelemään mukavasti.",
+      "Mikä on tärkeintä kokoa valittaessa?",
+      [
+        "Aina pienemmän koon valitseminen",
+        "Istuvuus, liikkumisvapaus ja valmistajan kokotaulukko",
+        "Toisen merkin koon käyttäminen sovittamatta"
+      ],
+      1
+    ],
+    [
+      "Siluetti ja visuaaliset mittasuhteet",
+      "Siluetti on asun ulkoinen ääriviiva. Suorat, istuvat, runsaat ja A-linjaiset leikkaukset luovat erilaisia vaikutelmia. Päällysvaatteen pituus, vyötärölinja, taskujen sijainti ja kontrastirajat muuttavat asun havaittuja mittasuhteita. Pakollista ihannevartalotyyppiä ei ole: valitse tehtävänantoa palveleva vaikutelma arvioimatta ihmisen arvoa ruumiinrakenteen perusteella.",
+      "Vertaa kahta asua, joiden uloimman kerroksen pituudet ja vyötärölinjat eroavat toisistaan. Kuvaa ne samalta etäisyydeltä. Kuvaile ääriviivan muutosta arvottamatta kehoa.",
+      "Mikä on siluetti?",
+      [
+        "Vaatekoon nimi",
+        "Kankaan hinta",
+        "Asun ulkoinen ääriviiva"
+      ],
+      2
+    ],
+    [
+      "Vaatekaapin perusvaatteet ja kapselivaatekaappi",
+      "Kapselivaatekaappi koostuu keskenään yhteensopivista vaatteista, jotka vastaavat tiettyihin tarpeisiin. Aloita neutraaleista tai mieluisista yhteensopivista väreistä, sopivista ala- ja yläosista, yhdestä lisäkerroksesta ja mukavista kengistä. Vaatteiden määrä riippuu elämäntavasta, vuodenajasta ja pyykinpesumahdollisuuksista. Kaikkea ei tarvitse ostaa uutena: käy ensin läpi nykyiset vaatteesi.",
+      "Valitse nykyisistä vaatteistasi kaksi alaosaa, kolme yläosaa ja yksi lisäkerros. Kokoa vähintään viisi käyttökelpoista yhdistelmää ja merkitse muistiin, mitä todella puuttuu.",
+      "Mikä on kapselivaatekaapin tarkoitus?",
+      [
+        "Luoda yhteensopivia asuja tarvittaviin tilanteisiin",
+        "Ostaa samanlaisia vaatteita yhdeltä merkiltä",
+        "Poistaa kaikki kirkkaat värit"
+      ],
+      0
+    ],
+    [
+      "Casual ja smart casual",
+      "Casual on rentoa pukeutumista, kun taas smart casual yhdistää mukavuuden siistiin ja harkittuun ulkoasuun. Esimerkkejä ovat puhtaat housut tai sopivat farkut, paita, neule, bleiseri ja tilaisuuteen sopivat kengät. Tarkat vaatimukset riippuvat järjestäjästä ja kulttuurista; epäselvissä tilanteissa selvitä odotukset etukäteen. Kiinnitä huomiota kankaiden, kenkien ja kiinnitysten kuntoon.",
+      "Kokoa casual-asu ja muuta se smart casual -asuksi vaihtamalla yksi tai kaksi vaatetta. Selitä, miten muodollisuuden aste muuttui ja miksi.",
+      "Mikä erottaa smart casual -tyylin?",
+      [
+        "Pakollinen smokki",
+        "Rennon mukavuuden ja siistin, sopivan ulkoasun yhdistelmä",
+        "Sääntöjen täydellinen puuttuminen"
+      ],
+      1
+    ],
+    [
+      "Liikepukeutuminen ja muodolliset pukukoodit",
+      "Business formal edellyttää yleensä jäsennellympää ja yhtenäisempää asua kuin business casual. Black tie ja white tie tarkoittavat eri tasoisia muodollisia iltapukukoodeja, eivät vain mustia tai valkoisia vaatteita. Tarkista aina kutsu ja selvitä isännän tai järjestäjän vaatimukset. Huomioi kulttuuriset normit ja vastaavat vaihtoehdot pakottamatta sukupuolistereotypioita.",
+      "Tarkastele kolmea kuvitteellista kutsua: business casual, business formal ja black tie. Kuvaile sopiva asu, kengät ja yksi kysymys järjestäjälle, joka voisi ehkäistä virheen.",
+      "Mistä muodollisen pukeutumisen vaatimukset tulisi tarkistaa?",
+      [
+        "Vain sosiaalisesta mediasta",
+        "Tapahtuman logon väristä",
+        "Kutsusta ja järjestäjältä"
+      ],
+      2
+    ],
+    [
+      "Kerrospukeutuminen ja vuodenaikojen mukainen vaatetus",
+      "Kerrokset auttavat mukauttamaan vaatetusta lämpötilaan ja muuttavat siluettia. Aluskerros lisää mukavuutta, välikerros voi säilyttää lämpöä ja ulkokerros suojaa tarvittaessa tuulelta ja sateelta. Tarkista, etteivät kerrokset rajoita liikettä tai aiheuta ei-toivottuja laskoksia. Valitse kuumalla säällä sopivia kevyitä materiaaleja ja vältä ylikuumenemista ulkonäön vuoksi.",
+      "Kokoa asu viileään aamuun ja lämpimämpään päivään. Sisällytä siihen riisuttava kerros ja tarkista liikkumisvapaus kummassakin vaihtoehdossa.",
+      "Mikä on vuodenaikojen mukaisen kerrospukeutumisen päätarkoitus?",
+      [
+        "Sopeutuminen olosuhteisiin ja mukavuuden säilyttäminen",
+        "Aina kolmen paksun kerroksen käyttäminen",
+        "Kaikkien kehonmuotojen peittäminen"
+      ],
+      0
+    ],
+    [
+      "Jalkineet ja asun yhteensovittaminen",
+      "Jalkineiden tulee sopia toimintaan, alustaan, pukukoodiin ja jalan muotoon. Pitkäkestoisessa seisomisessa tai kävelyssä vakaus ja mukavuus ovat tärkeitä; kuvauksissa sovi visuaalisesta vaikutelmasta stylistin kanssa. Tarkista pohjat, kiinnitykset ja mahdollinen hankaus. Älä siedä kipua asun vuoksi ja ota pitkiin näytöksiin varakengät.",
+      "Valitse kengät kävelyreitille, liiketilaisuuteen ja studiokuvaukseen. Tarkista kunkin vaihtoehdon vakaus, yhteensopivuus asun kanssa ja sopivuus olosuhteisiin.",
+      "Miten kengät tulisi valita pitkään tilaisuuteen?",
+      [
+        "Vain koron korkeuden perusteella",
+        "Mukavuuden, vakauden ja tilaisuuden vaatimusten perusteella",
+        "Toisen henkilön kengänkoon perusteella"
+      ],
+      1
+    ],
+    [
+      "Sovitus, valmistelu ja vaatehuolto",
+      "Sovita koko asu suunniteltujen kenkien ja sopivien aluskerrosten kanssa. Tarkista istuvuus liikkeessä, läpinäkymättömyys kyseisessä valaistuksessa, saumojen kunto, tahrat ja kiinnitykset. Lue hoito-ohje ennen vaatteen käsittelyä; älä käytä samaa pesu- tai silityslämpötilaa kaikille kankaille. Muokkaa muiden vaatteita tai suunnittelijan mallikappaleita vain vastuuhenkilön luvalla.",
+      "Valmistele yksi asu kuvaukseen: tarkista saumat, kokeile liikkumista, puhdista kengät, lue hoito-ohje ja tee luettelo varatarvikkeista.",
+      "Mitä tulee tehdä ennen tuntemattoman kankaan silittämistä?",
+      [
+        "Käyttää aina korkeinta lämpötilaa",
+        "Jättää hoitomerkinnät huomiotta",
+        "Tarkistaa hoito-ohjeet ja sopiva asetus"
+      ],
+      2
+    ],
+    [
+      "Kokonaisen asun luominen ja tuloksen arviointi",
+      "Rakenna asu käyttötarkoituksesta yksityiskohtiin: käyttötarkoitus, siluetti, istuvuus, väri, kengät, asusteet ja käytännöllisyys. Yksi ilmeikäs tehoste auttaa usein säilyttämään visuaalisen selkeyden, mutta se ei ole pakollinen. Mallin tulee esitellä asiakkaan vaatetta eikä jättää sitä asiaankuulumattomien yksityiskohtien varjoon. Kohdista palaute asun sopivuuteen tehtävään, älä henkilön ulkonäköön.",
+      "Luo kaksi asua: neutraali casting-asu ja ilmeikäs muotilehtikuvausasu. Perustele viisi valintaa kummassakin ja tarkista istuvuus, liikkumisvapaus ja sopivuus tehtävänantoon. Kirjaa yksi parannus.",
+      "Millä kriteereillä valmista ammatillista asua arvioidaan?",
+      [
+        "Sopivuus tehtävänantoon, istuvuus ja yksityiskohtien yhteensopivuus",
+        "Pelkkä vaatteiden hinta",
+        "Henkilön paino"
+      ],
+      0
+    ]
+  ],
+  "colorLessons": [
+    [
+      "Väriopin perusteet: sävy, vaaleus ja kylläisyys",
+      "Väriä kuvataan sävyllä (esimerkiksi sininen), vaaleudella (kuinka vaalea tai tumma väri on) ja kylläisyydellä (värin voimakkuus). Nämä ominaisuudet vaikuttavat yhdessä vaatetuksessa. Kaksi sinistä vaatetta voivat erota vaaleudeltaan ja kylläisyydeltään, jolloin syntyy huomattava kontrasti. Aloita päävaatteesta tai kuvaustehtävästä; muiden värien tulee tukea haluttua vaikutelmaa. Valaistus, pintarakenteet ja kamera muuttavat värin havaitsemista.",
+      "Valitse kolme saman sävyistä mutta vaaleudeltaan tai kylläisyydeltään erilaista esinettä. Aseta ne hajavaloon päivänvalossa ja kuvaile eroja. Vertaa niitä sitten keinovalaistuksessa.",
+      "Mitä värin kylläisyys kuvaa?",
+      [
+        "Sävyn voimakkuutta",
+        "Vaatteen kokoa",
+        "Pesulämpötilaa"
+      ],
+      0
+    ],
+    [
+      "Väriympyrä ja harmoniset yhdistelmät",
+      "Väriympyrä auttaa suunnittelemaan sävyjen välisiä suhteita. Perinteisessä taiteen opetusmallissa vierekkäisiä värejä kutsutaan lähiväreiksi, vastakkaisia vastaväreiksi ja kolmea suunnilleen tasavälein sijaitsevaa väriä väritriadiksi. Esimerkiksi sininen ja vihreä muodostavat lähiväripaletin, sininen ja oranssi kontrastin. Sävyjen sijainti vaihtelee värimalleittain, joten arvioi todellisia värinäytteitä. Harmoniaan vaikuttavat myös värien suhteelliset pinta-alat, vaaleus, kylläisyys ja luova tavoite.",
+      "Luo vaatteista tai värikorteista kolme palettia: lähivärit, kontrastivärit ja triadi. Valitse jokaiselle hallitseva väri ja tehosteväri. Vertaa, mikä paletti sopii hillittyyn kuvastoon ja mikä ilmeikkääseen kuvaukseen.",
+      "Miksi kutsutaan väriympyrässä vierekkäin sijaitsevia värejä?",
+      [
+        "Akromaattisiksi sävystä riippumatta",
+        "Lähiväreiksi",
+        "Välttämättä vastaväreiksi"
+      ],
+      1
+    ],
+    [
+      "Neutraalit paletit ja yksiväriset asut",
+      "Valkoinen, harmaa ja musta ovat akromaattisia värejä; beigeä, laivastonsinistä ja eräitä ruskeita sävyjä käytetään usein käytännöllisinä neutraaleina väreinä. Monokromaattinen asu rakentuu yhden sävyn vaaleus- ja kylläisyysvaihteluista. Erilaiset pintarakenteet auttavat erottamaan kerrokset toisistaan. Puhtaanvalkoiset ja hyvin tummat materiaalit voivat menettää kuvissa yksityiskohtia, jos valotus ei ole sopiva, joten tarkista tulos kuvaajan kanssa.",
+      "Kokoa käytettävissä olevista vaatteista neutraali asu ja erillinen monokromaattinen asu. Kuvaa ne samassa valaistuksessa ja tarkista, erottuvatko kerrokset, saumat ja tärkeät yksityiskohdat.",
+      "Mihin monokromaattinen asu perustuu?",
+      [
+        "Pakolliseen kolmen kontrastivärin yhdistelmään",
+        "Vain valkoisiin vaatteisiin",
+        "Yhteen sävyyn ja sen sallittuihin vaihteluihin"
+      ],
+      2
+    ],
+    [
+      "Tehostevärit ja henkilökohtaiset väripaletit",
+      "Tehoste on huomiota ohjaava näkyvä yksityiskohta: huivi, laukku, kengät tai vaatteen osa. Suhde 60/30/10 voi toimia ohjeena hallitsevalle värille, toissijaiselle värille ja tehostevärille, mutta se ei ole ehdoton sääntö. Kasvojen lähellä oleva väri vaikuttaa visuaaliseen vaikutelmaan valaistuksen ja meikin mukaan. Kankaiden vertaileminen kasvojen lähellä on hyödyllisempää kuin ehdottomat väitteet siitä, ettei jokin sävy sovi tietylle henkilölle. Valitse paletti mieltymysten ja tehtävänannon mukaan pitämättä ihoa tai ulkonäköä virheenä.",
+      "Kokeile samassa hajavalossa kahta eri sävyä kasvojen lähellä ja lisää yksi tehosteväri. Tarkista, kumpi vaihtoehto välittää halutun tunnelman tehokkaammin. Kirjaa havainnot arvottamatta ulkonäköä.",
+      "Miksi tehosteväriä käytetään?",
+      [
+        "Ohjaamaan huomiota ja tukemaan asun konseptia",
+        "Peittämään kasvot aina",
+        "Tekemään kaikista osista yhtä kirkkaita"
+      ],
+      0
+    ],
+    [
+      "Luonnonkuidut ja kankaiden ominaisuudet",
+      "Puuvilla imee yleensä hyvin kosteutta ja sopii moniin arkivaatteisiin; pellavaa valitaan usein lämpimään säähän sen rypistymistaipumus huomioiden. Villaa käytetään lämmöneristävyydeltään erilaisissa vaatteissa, kun taas silkki voi tarjota tunnusomaista kiiltoa ja laskeutuvuutta. Ominaisuudet riippuvat kuidun lisäksi sidoksesta, tiheydestä, viimeistelystä ja seoksen koostumuksesta. Älä tunnista koostumusta ulkonäön tai vaarallisten kotikokeiden avulla: lue materiaalimerkintä.",
+      "Etsi kolme vaatetta, joiden ilmoitettu kuitukoostumus on erilainen. Vertaa niiden tiheyttä, taipuisuutta, pintarakennetta ja hoito-ohjeita. Kirjaa, mihin vuodenaikaan ja kuvaustyyppiin kukin sopii.",
+      "Mitä tulee tarkistaa kankaan koostumuksen selvittämiseksi?",
+      [
+        "Vain väri",
+        "Vaatteen kuitukoostumusmerkintä",
+        "Palavan kankaan haju"
+      ],
+      1
+    ],
+    [
+      "Muunto- ja tekokuidut",
+      "Viskoosi, modaali ja lyocell ovat jalostetusta selluloosasta valmistettuja kuituja; polyesteri, polyamidi ja elastaani ovat yleisiä synteettisiä kuituja. Elastaani lisää usein joustavuutta, kun taas polyesteri voi edistää muodon säilymistä ja nopeaa kuivumista, vaikka ominaisuudet riippuvat kankaan rakenteesta. Sekoitteet yhdistävät erilaisia ominaisuuksia. Älä oleta synteettisen tai luonnollisen materiaalin olevan automaattisesti parempi: huomioi mukavuus, käyttötarkoitus, kestävyys ja hoito-ohjeet.",
+      "Vertaa kahden sekoitekankaasta valmistetun vaatteen materiaalimerkintöjä. Tarkista joustavuus varovasti kangasta vahingoittamatta ja arvioi, sopivatko vaatteet liikkumiseen catwalkilla. Älä venytä suunnittelijan mallikappaleita ilman lupaa.",
+      "Miksi elastaania usein lisätään?",
+      [
+        "Vedenpitävyyden takaamiseksi",
+        "Kankaan painon lisäämiseksi aina",
+        "Vaatteen joustavuuden lisäämiseksi"
+      ],
+      2
+    ],
+    [
+      "Pintarakenne, laskeutuvuus ja kankaan käyttäytyminen kamerassa",
+      "Pintarakenne on kankaan havaittu pinta, kun taas laskeutuvuus kuvaa sitä, miten kangas muodostaa laskoksia oman painonsa vaikutuksesta. Matat ja kiiltävät pinnat heijastavat valoa eri tavoin; tiiviit kankaat voivat säilyttää muotonsa, kun taas laskeutuvat kankaat voivat korostaa liikettä. Tiheät toistuvat kuviot aiheuttavat joskus moiré-ilmiön digikuvissa. Tarkista kangas liikkeessä ja koekuvasa erityisesti voimakkaassa valossa tai kontrastikuvioiden yhteydessä. Älä altista materiaaleja kosteudelle tai liialliselle kuumuudelle ilman sopimusta.",
+      "Valitse matta, kiiltävä ja pehmeästi laskeutuva vaate. Kuvaa jokainen samassa valaistuksessa sekä paikallaan että pienessä liikkeessä. Vertaa valonheijastuksia, laskoksia ja yksityiskohtien näkyvyyttä.",
+      "Miten voit tunnistaa ei-toivotun häikäisyn tai moiré-ilmiön?",
+      [
+        "Ottamalla koekuvan kuvausolosuhteissa",
+        "Arvioimalla vain kankaan hintaa",
+        "Tarkistamalla vain etiketin koon"
+      ],
+      0
+    ],
+    [
+      "Korut ja mittakaavan yhteensovittaminen",
+      "Korvakorujen, sormusten, kellojen, rannekorujen ja kaulakorujen tulee tukea sommittelua häiritsemättä liikettä tai vaatteen esittelyä. Valitse koko ja sijoittelu tehtävänannon mukaan: suuri koru voi olla pääkohde, kun taas pelkistetty koru voi täydentää asua. Tarkista kiinnitykset, ihokosketus ja kankaaseen takertumisen riski. Jos korut kuuluvat asiakkaalle, sovi sovituksesta, kiinnittämisestä, inventoinnista ja palautuksesta. Poista koru, jos se aiheuttaa ihoärsytystä.",
+      "Luo samasta asusta kaksi versiota: toinen näyttävällä korulla ja toinen usealla pienellä korulla. Tarkista kauluksen ja kiinnitysten näkyvyys sekä liikkumisvapaus; päätä, kumpi sopii vaatekuvastoon ja kumpi korumainokseen.",
+      "Mitä on tärkeää tarkistaa ennen korujen käyttämistä catwalkilla?",
+      [
+        "Vain niiden hinta",
+        "Kiinnitykset, turvallisuus ja sopivuus tehtävään",
+        "Että jokainen koru on samankokoinen"
+      ],
+      1
+    ],
+    [
+      "Laukut, vyöt, huivit ja päähineet",
+      "Asusteilla on käytännöllisiä tai sommittelullisia tehtäviä. Vyö voi määrittää vyötärölinjan, huivi lisätä väriä ja pintarakennetta, laukku tukea asun käyttötarkoitusta ja päähine täydentää siluettia. Näytöksessä asusteiden sijoittelun tulee antaa yleisön nähdä mainostettava tuote liikkumista rajoittamatta. Älä kiristä vöitä tai huiveja epämukavuuteen asti; tarkista kiinnitykset ja sovi asusteiden sijoittelusta stylistin kanssa.",
+      "Valitse yhteen asuun kaksi asustekokonaisuutta: toinen liiketapaamiseen ja toinen muotilehtikuvaukseen. Tee koekävely ja ota valokuva. Selvitä, mitkä asusteet aidosti tukevat käyttötarkoitusta.",
+      "Miten asusteen sopivuutta tulisi arvioida?",
+      [
+        "Logojen määrän perusteella",
+        "Edellyttämällä kaikkien materiaalien vastaavan toisiaan",
+        "Toimivuuden, turvallisuuden ja asuun sopivuuden perusteella"
+      ],
+      2
+    ],
+    [
+      "Viimeistely: väripaletti, pintarakenteet ja asusteet",
+      "Etene järjestyksessä: lue tehtävänanto, valitse päävaate, määritä paletti, tarkista materiaalit, lisää sopivat asusteet ja ota koekuvas. Huomioi tapahtuman olosuhteet, kulttuurinen konteksti, sallitut toimet ja budjetti. Tarkista ennen näytöstä asun täydellisyys ja kiinnitykset; palauta kuvauksen jälkeen muiden omaisuus sovitussa kunnossa. Perustele valinnat ammatillisilla kriteereillä mallin kehon arvottamisen sijaan.",
+      "Luo käytettävissä olevista vaatteista kaksi asua: toinen hillittyyn kuvastoon ja toinen ilmeikkääseen muotikuvaan. Luo kummallekin väripaletti, kirjaa kahden kankaan koostumus, valitse asuste ja selitä sen tehtävä. Tarkista tulos liikkeessä ja valokuvassa.",
+      "Mitä asun lopputarkistukseen kuuluu?",
+      [
+        "Sopivuus tehtävään, värit, pintarakenteet, turvallisuus ja koekuva",
+        "Vain asusteiden määrä",
+        "Vain merkkien maine"
+      ],
+      0
+    ]
   ]
 }
