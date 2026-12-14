@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "language": "hu",
+  "modules": [
+    "Kifutó és kifutós járás",
+    "Fotópózok és arckifejezések",
+    "Stílus és ruhatár",
+    "Színek, textilek és kiegészítők",
+    "Smink",
+    "Személyes ápolás és higiénia",
+    "Munka fotózásokon és forgatásokon",
+    "Portfólió és castingok",
+    "Szakmai etikett",
+    "Biztonság és szerződések",
+    "Munka divatbemutatókon",
+    "Záró gyakorlati képzés"
+  ],
+  "lessons": [
+    [
+      "Testtartás és semleges állás",
+      "Állj stabil alátámasztással, lábfejeid körülbelül csípőszélességben legyenek, térdedet ne feszítsd hátra. Finoman nyújtózz a fejtetőddel, lazítsd el a válladat, és tartsd az álladat párhuzamosan a padlóval. Ne homorítsd túl a derekadat, és ne húzd be a hasadat kellemetlenségig. A testtartás tegye lehetővé a szabad légzést és mozgást.",
+      "Tükör előtt tartsd a semleges állást 20 másodpercig, majd tegyél öt hétköznapi lépést, és térj vissza az állásba. Ismételd meg háromszor. Fájdalom esetén állj meg.",
+      "Mi a stabil állás alapja?",
+      [
+        "Laza vállak és stabil alátámasztás",
+        "Túlzott derékhomorítás",
+        "Teljesen hátrafeszített térdek"
+      ],
+      0
+    ],
+    [
+      "A kifutós járás alapjai",
+      "Kezdj kényelmes cipőben, sík, csúszásmentes padlón. Nézz előre, természetes lépéshosszal haladj, és egyenletesen helyezd át a testsúlyodat. A lábfejek közelíthetnek a középvonalhoz, de nem kell keresztezniük egymást: a stabilitás fontosabb a látványhatásnál. A karmozgás a rendező instrukcióitól függ.",
+      "Jelölj ki egy egyenes vonalat a padlón. Haladj rajta 5–6 métert háromszor kényelmes tempóban; készíts magadról felvételt elölről, és értékeld a stabilitást.",
+      "Mi a legfontosabb a járás tanulásakor?",
+      [
+        "A lehető leghosszabb lépés",
+        "Stabilitás és egyenletes súlyáthelyezés",
+        "A lábfejek állandó keresztezése"
+      ],
+      1
+    ],
+    [
+      "Ritmus és tempó",
+      "A bemutató tempóját a zene, a rendező és a résztvevők közötti távolság határozza meg. Először zene nélkül, majd egyenletes ritmusra gyakorolj. Ne gyorsíts azért, hogy utolérj egy másik résztvevőt: tarts biztonságos távolságot, és fokozatosan igazítsd a tempódat.",
+      "Tedd meg ugyanazt a távolságot két kényelmes sebességgel. Jegyezd fel, melyik tempó teszi a járást a legegyenletesebbé.",
+      "Hogyan igazítsd a tempódat a bemutatón?",
+      [
+        "Hirtelen gyorsítással",
+        "Kizárólag a lábadat figyelve",
+        "Fokozatosan, biztonságos távolságot tartva"
+      ],
+      2
+    ],
+    [
+      "Karok, vállak és tekintet",
+      "Hagyd természetesen mozogni a karodat, vagy tartsd a megjelenéshez szükséges helyzetben. Kerüld a feszes csuklót és az ökölbe szorított kezet, kivéve, ha ezek a művészi koncepció részei. Nézz egy kiválasztott pontra, miközben a perifériás látásoddal figyeled az akadályokat.",
+      "Rögzíts két járást: az egyiket természetes karmozgással, a másikat lazán a test mellett tartott karokkal. Hasonlítsd össze a vállak feszültségét.",
+      "Merre irányítsd a tekintetedet?",
+      [
+        "Előre, a környezetet is figyelve",
+        "Folyamatosan a padlóra",
+        "Csak az oldalt ülő nézőkre"
+      ],
+      0
+    ],
+    [
+      "Megállás és zárópóz",
+      "A jelölés előtt fokozatosan rövidítsd a lépéseidet, helyezd át a testsúlyodat stabil alátámasztásra, majd vedd fel a kijelölt pózt. Ne feszítsd hátra a térdedet, és ne tartsd vissza a lélegzetedet. A póz fájdalmas homorítás nélkül mutassa be a ruhát. Időtartamát egyeztesd a rendezővel.",
+      "Jelöld ki a végpontot. Sétálj oda, állj meg két másodpercre, majd lépj ki a pózból. Ismételd meg ötször kényelmes cipőben.",
+      "Mi határozza meg a zárópózt?",
+      [
+        "Kötelező mély homorítás",
+        "A bemutató feladata, a ruházat és a stabilitás",
+        "A lehető leghosszabb megállás"
+      ],
+      1
+    ],
+    [
+      "Fordulatok és irányváltások",
+      "Fordulás előtt lassíts, biztosíts stabil talajfogást, és lépj az új irányba. Ne csavard a térdedet mozdulatlan lábfej fölött. Magas sarkú cipőben csak akkor tanulj fordulni, ha lapos cipőben már magabiztosan végzed.",
+      "Végezz három lassú, 90 és 180 fokos fordulatot mindkét irányba, elegendő szabad helyet biztosítva.",
+      "Hogyan biztonságosabb megtanulni a fordulatot?",
+      [
+        "Maximális sebességgel",
+        "A térd hirtelen megcsavarásával",
+        "Lassan, lépésekkel és ellenőrzött alátámasztással"
+      ],
+      2
+    ],
+    [
+      "Cipők és magas sarkú lábbelik",
+      "A cipő megfelelő méretű legyen, biztonságosan tartsa a lábat, és ép talppal rendelkezzen. Kezdj lapos vagy alacsony, stabil cipőben. A sarokmagasság növelése választható. Ellenőrizd a felületet és az akadályokat; fájdalom vagy bizonytalanság esetén állj meg és válts cipőt.",
+      "Vizsgáld meg a talpakat és a rögzítéseket, majd tegyél néhány lépést stabil támasz közelében. Ha elveszíted az egyensúlyodat, ne térj át nehezebb lábbelire.",
+      "Mikor nehezítheted a gyakorlatot?",
+      [
+        "Ha az alapjárás stabil és fájdalommentes",
+        "Akkor is, ha a cipő csúszik",
+        "Azonnal, a legmagasabb sarokkal"
+      ],
+      0
+    ],
+    [
+      "Elesés a kifutón",
+      "Eleséskor a biztonság elsőbbséget élvez a bemutató folytatásával szemben. Ne pattanj fel automatikusan. Mérd fel az állapotodat; fejütés, erős fájdalom, szédülés, feltételezett nyaksérülés vagy terhelési képtelenség esetén ne próbáld folytatni, hanem kérj segítséget. Ha nincs sérülésre utaló jel, és stabilnak érzed magad, nyugodtan állj fel, szükség esetén a személyzet segítségével, és kövesd az utasításaikat. Ne gyakorolj szándékos eséseket.",
+      "Elesés nélkül gyakorolj egy szóbeli helyzetet: megállás, állapotfelmérés, segítségkérés és a felelős személy értesítése. Beszéljétek meg, hol található a helyszín személyzete.",
+      "Mi az első teendő elesés után?",
+      [
+        "Azonnal felpattanni",
+        "Felmérni az állapotodat és szükség esetén segítséget kérni",
+        "Elrejteni a fájdalmat és befejezni a bemutatót"
+      ],
+      1
+    ],
+    [
+      "Ruházati és kellékproblémák",
+      "Belépés előtt ellenőrizd a rögzítéseket, a szegély hosszát és a mozgásszabadságot. Ha a ruha beakad, ne húzd erővel: állj meg, óvatosan szabadítsd ki, vagy kérd a személyzet segítségét. Ha elesés vagy nem kívánt testfeltárás veszélye áll fenn, szakítsd meg a járást és kövesd a megbeszélt jelzést.",
+      "Hétköznapi, biztonságos ruhában gyakorold a megállást és a segítségkérő jelzést. Egy partnerrel beszéljétek meg, hogyan hagyható el a kifutó, ha eltörik egy cipő.",
+      "Mit tegyél, ha beakad a ruhaszegély?",
+      [
+        "Erővel haladj tovább",
+        "Hagyd figyelmen kívül az akadályt",
+        "Állj meg, és biztonságosan hárítsd el az akadályt, vagy kérj segítséget"
+      ],
+      2
+    ],
+    [
+      "Teljes kifutópróba",
+      "Egyeztesd az útvonalat, jelöléseket, távolságokat, tempót, pózt és a kulisszák mögé vezető kijáratot. Először nézők nélkül járd be az útvonalat. A felvétel után értékeld a testtartást, ritmust, stabilitást, fordulatokat és a ruha bemutatását. Ne a testsúly vagy testmagasság alapján értékeld a testedet, hanem a megtanult készségeket.",
+      "Végezd el a teljes járást kényelmes cipőben: indulás, járás, megállás, póz, fordulat és távozás. Rögzítsd az eredményt, és jelölj ki két fejlesztendő készséget.",
+      "Mit értékelünk a zárópróbán?",
+      [
+        "Mozgáskontroll, biztonság és a feladat teljesítése",
+        "A résztvevő testsúlya és magassága",
+        "Kizárólag a járás sebessége"
+      ],
+      0
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Kamera, szög és távolság",
+      "A kamera szöge meghatározza, hogy az arc és a ruházat mely felületei láthatók, míg a távolság a perspektívát befolyásolja. Nagyon közeli felvételeken az orr és a közelebbi testrészek nagyobbnak tűnhetnek. Semleges portréhoz a kamerát kezdetben körülbelül szemmagasságban és megfelelő távolságban helyezd el; a képkivágást a távolság kiválasztása után állítsd be. A magas és alacsony kameraállást tudatosan, a feladatnak megfelelően alkalmazd, ne a külső megváltoztatásának általános módszereként.",
+      "Helyezd a telefonodat stabil tartóra. Készíts három azonos arckifejezésű portrét: szemmagasságból, kissé magasabbról és kissé alacsonyabbról. Hasonlíts össze két kameratávolságot anélkül, hogy a megjelenést jónak vagy rossznak minősítenéd. Jegyezd fel a perspektíva és a ruházat láthatóságának változásait.",
+      "Mi változtatja meg elsősorban az arc perspektíváját?",
+      [
+        "A kamera és a modell közötti távolság",
+        "A háttér színe",
+        "A fájl neve"
+      ],
+      0
+    ],
+    [
+      "Alapvető egész alakos pózok",
+      "Kezdj stabil állással, lazán tartott térddel és szabad légzéssel. Helyezz át valamennyi testsúlyt az egyik lábadra, hogy a másik szabadon maradjon egy kis lépéshez vagy természetes fordulathoz. A törzs helyzete a ruhától függ: a szemből felvett állás a szimmetriát, a háromnegyedes fordulat a térbeliséget mutatja meg. Fénykép kedvéért ne vegyél fel fájdalmas testhelyzetet.",
+      "Készíts három egész alakos fényképet: szemből, háromnegyedes törzsfordulattal és egy kis előrelépéssel. Hasonlítsd össze a ruha sziluettjének láthatóságát és az egyensúlyt.",
+      "Hogyan válassz pózt ruhakatalógushoz?",
+      [
+        "Mindig a lehető legmélyebben homoríts",
+        "Vedd figyelembe a ruha láthatóságát, a feladatot és a stabilitást",
+        "Mindig egy lábon állj"
+      ],
+      1
+    ],
+    [
+      "Karok, kezek és a ruhával való interakció",
+      "A kezek támogassák a kompozíciót: finoman érints meg egy zsebet, hajtókát vagy övet, vagy hagyd őket természetesen a tested mellett. Kerüld a bőr összenyomását, az ujjak túlzott feszítését és a ruha fontos részleteinek eltakarását. A kéztartást egyeztesd a fotóssal és a stylisttal; engedély nélkül ne húzz érzékeny anyagot.",
+      "Azonos testhelyzetben próbálj ki három kéztartást: lazán leengedve, a hajtókát finoman érintve és az egyik kezet zseb közelében tartva. Hasonlítsd össze a kiegészítők, kezek és fontos ruharészletek láthatóságát.",
+      "Mit ellenőrizz a kezek pózolásakor?",
+      [
+        "Csak a képen látható ujjak számát",
+        "Hogy a kezek mindig teljesen el legyenek rejtve",
+        "Hogy a kezek lazák legyenek és ne takarják el a fontos részleteket"
+      ],
+      2
+    ],
+    [
+      "A fej, nyak és áll helyzete",
+      "Tartsd a nyakadat kényelmes helyzetben. A fej szögének kis változása befolyásolja az állkapocs vonalát és a fény eloszlását. Először fordulj a kamera felé, majd kissé a fényforrás irányába. Ne nyújtsd túl a nyakadat, és ne hajtsd hosszú időre hátra a fejedet. Vedd figyelembe a gallért, az ékszereket és a felvétel hangulatát.",
+      "Készíts öt portrét: egyenesen előre, kissé jobbra, kissé balra, valamivel magasabb és alacsonyabb álltartással. Hasonlítsd össze a fényt és a gallér láthatóságát; hagyd ki a kellemetlenséget okozó helyzeteket.",
+      "Hogyan változtatható biztonságosan a fejtartás?",
+      [
+        "Kis, kényelmes, feszültségmentes mozdulatokkal",
+        "A fej hirtelen hátrahajtásával",
+        "A nyak maximális kinyújtásával"
+      ],
+      0
+    ],
+    [
+      "Tekintet és a szem iránya",
+      "A tekintet irányulhat közvetlenül az objektívbe, a képen kívüli kijelölt pontra vagy egy használatban lévő tárgyra. A közvetlen szemkontaktus kapcsolatot teremt a nézővel, az oldalra nézés pedig segíthet a történetmesélésben. Fotózás előtt egyeztesd a nézési pontot; ne nézz közvetlenül erős fényforrásba, és szemfáradtság esetén tarts szünetet.",
+      "Válassz három pontot: az objektívet, egy közeli tárgyat és egy oldalsó pontot. Készíts három képet azonos pózban, csak a tekintetet változtatva. Írd le mindegyik hangulatát.",
+      "Hogyan válaszd meg a tekintet irányát?",
+      [
+        "Mindig az objektívbe nézz",
+        "A felvételi feladat és a fotós instrukciói szerint",
+        "Mindig közvetlenül a lámpába nézz"
+      ],
+      1
+    ],
+    [
+      "Arckifejezések és érzelmi megjelenés",
+      "A semleges arckifejezés az állkapocs és a homlok ellazításával kezdődik. Mosolyhoz használj természetes érzelmi ingert, és ne tartsd fenn a mosolyt elfáradásig. A divatszerkesztőségi fotózás nyugalmat, határozottságot, örömöt vagy elgondolkodást kívánhat. Fokozatosan válts az arckifejezések között, és kerüld a túlzást, hacsak a művészi feladat nem kívánja meg.",
+      "Készíts négy portrét: semleges, enyhén mosolygó, magabiztos és elgondolkodó. A felvételek között lazítsd el az arcodat. Mindegyikhez válassz a hangulatot kifejező képaláírást.",
+      "Hogyan válts az arckifejezések között?",
+      [
+        "Az arcizmok erős megfeszítésével",
+        "A felvételek között soha ne lazíts",
+        "Fokozatosan, a felvételek között ellazulva"
+      ],
+      2
+    ],
+    [
+      "Ülő pózok és támasztó tárgyak",
+      "Győződj meg arról, hogy a szék, pad vagy egyéb tárgy stabil és terhelésre alkalmas. Kontrolláltan ülj le, támaszd meg a lábadat, és tartsd a hátadat kényelmesen. Változtasd a törzs fordulatát és a karok helyzetét, közben figyeld a redőket és a ruha láthatóságát. Engedély nélkül ne támaszkodj törékeny díszletre, és ne mássz fel bútorra.",
+      "Stabil széken próbálj ki három változatot: szemből, kissé elfordulva és az alkart a combra támasztva. Ellenőrizd, hogyan befolyásolja a lábak és karok helyzete a ruházat láthatóságát.",
+      "Mit tegyél kellék használata előtt?",
+      [
+        "Ellenőrizd a stabilitást és egyeztesd a használatot",
+        "Állj rá egy látványos pózért",
+        "Feltételezd, hogy minden tárgy biztonságos"
+      ],
+      0
+    ],
+    [
+      "Dinamikus pózolás",
+      "Dinamikus kép készülhet kis lépéssel, egyenletes fordulattal, karmozdulattal vagy az anyag mozgásával. Egyeztesd a rögzítés pillanatát és a mozgás határait. Kezdj lassan; ne fuss csúszós padlón, és előkészítés nélkül ne ugorj. Az ismételhető mozgás segíti a fotóst a megfelelő pillanat megörökítésében.",
+      "Szabad területen tegyél öt lassú lépést, ugyanazon a ponton megállva. Rögzíts rövid videót vagy képsorozatot. Határozd meg, melyik szakaszban látható legjobban a ruha, miközben a mozgás kontrollált marad.",
+      "Mi segíti az ismételhető dinamikus felvételt?",
+      [
+        "Kiszámíthatatlan, hirtelen mozdulatok",
+        "Egyeztetett útvonal és kontrollált tempó",
+        "A tér figyelmen kívül hagyásával végzett mozgás"
+      ],
+      1
+    ],
+    [
+      "Világítás, árnyékok és a ruha bemutatása",
+      "A lágy, szórt fény csökkenti a kemény árnyékokat, az irányított fény pedig kiemeli a formát és a textúrát. A test vagy az arc fényhez viszonyított fordítása feltárhat vagy eltakarhat egy ruharészletet. Egyeztesd a kívánt hatást a fotóssal; a felszerelést ne állítsd át magad. Figyelj a kábelekre, állványokra és forró eszközökre.",
+      "Ablak közelében, szórt nappali fényben készíts három fényképet: az ablak felé fordulva, oldalról és ferdén. Hasonlítsd össze az árnyékokat és az anyag láthatóságát. Ne nézz közvetlenül a napba.",
+      "Mi határozza meg a modell fényhez viszonyított helyzetét?",
+      [
+        "Csak a cipő színe",
+        "Az a szabály, hogy mindig háttal kell állni az ablaknak",
+        "A fotózási feladat, az árnyékok és a részletek láthatósága"
+      ],
+      2
+    ],
+    [
+      "Próbafotózás és szakmai visszajelzés",
+      "Fotózás előtt egyezzetek meg a képek céljáról, a ruházatról, az elfogadható pózokról, a közzétételről és az interakció határairól. Egyszerre csak a póz egy részletét változtasd, hogy összehasonlíthasd az eredményeket. Ezután műszaki szempontokat értékelj: élesség, kompozíció, a feladatnak való megfelelés, a ruha láthatósága és természetes mozgás. Utasítsd vissza a megbeszélt határokat sértő feladatokat.",
+      "Készíts hat képből álló minisorozatot: portré, háromnegyedes, egész alakos, ülő, dinamikus és ruharészlet. Műszaki szempontok alapján válassz ki hármat, és rögzíts két konkrét célt a következő gyakorlásra. Mások képeit hozzájárulás nélkül ne tedd közzé.",
+      "Mi számít konstruktív visszajelzésnek?",
+      [
+        "Konkrét észrevételek a pózról, világításról és feladatról",
+        "A testet sértő minősítések",
+        "A megbeszélt határok megsértésének követelése"
+      ],
+      0
+    ]
+  ]
+}
