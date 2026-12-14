@@ -294,5 +294,479 @@
       ],
       0
     ]
+  ],
+  "exam": [
+    [
+      1,
+      "Podiumga chiqishdan oldin oyoq kiyimingiz tagligi yuzada sirpanayotganini payqadingiz. Nima qilish kerak?",
+      "Koordinatorga xabar berib, chiqishdan oldin xavfsiz yechim topish",
+      "Pol bilan tegishish vaqtini kamaytirish uchun tezlikni oshirish",
+      "Tomoshabinlar kutayotgan bo‘lsa, davom etish"
+    ],
+    [
+      1,
+      "180 darajali burilishni qanday xavfsiz bajarish mumkin?",
+      "Sekinlashib, tayanchni nazorat qilgan holda yangi yo‘nalishga qadam tashlash",
+      "Oyoq kaftini qimirlatmasdan gavdani keskin burish",
+      "Barcha og‘irlikni oyoq uchlariga tushirib, tizzani burish"
+    ],
+    [
+      1,
+      "Podium namoyishida oldingizdagi model to‘satdan sekinlashdi. Nima qilish kerak?",
+      "Sur’atni ravon o‘zgartirib, masofani saqlash",
+      "Tezlashib, tor joyda uni quvib o‘tish",
+      "Masofadan qat’i nazar avvalgi tezlikni saqlash"
+    ],
+    [
+      1,
+      "Podiumda yiqilgandan keyin kuchli og‘riq va bosh aylanishini sezdingiz. Nima qilish kerak?",
+      "Chiqishni to‘xtatib, yordam chaqirish",
+      "Tezda turib, chiqishni yakunlash",
+      "Og‘riq haqida xabar berish uchun musiqa tugashini kutish"
+    ],
+    [
+      2,
+      "Juda yaqin masofadan olingan portretda yuzning kameraga yaqin qismlari kattaroq ko‘rinadi. Avvalo nimani o‘zgartirish kerak?",
+      "Kamera masofasini oshirib, keyin kadr chegaralarini sozlash",
+      "To‘qroq fondan foydalanish",
+      "Tahrirlash vaqtida kontrastni oshirish"
+    ],
+    [
+      2,
+      "Fotograf katalog uchun jaketni suratga olyapti. Modelning qo‘li mahkamlagichni yopib turibdi. Kadrni qanday tuzatish mumkin?",
+      "Mahkamlagich ko‘rinadigan qilib qo‘l holatini o‘zgartirish",
+      "Qo‘lni mahkamlagichga yanada qattiq bosish",
+      "Faqat yuz ifodasini o‘zgartirish"
+    ],
+    [
+      2,
+      "Fotosuratlar turkumi uch xil kayfiyatni ifodalashi kerak. Mimika bilan qanday ishlash kerak?",
+      "Yuz ifodalarini ravon o‘zgartirib, kadrlar orasida mushaklarni bo‘shashtirish",
+      "Butun suratga olish davomida tarang yuz ifodasini saqlash",
+      "Doimo bir xil nigohni saqlash"
+    ],
+    [
+      2,
+      "Rejissyor notanish dekorativ konstruksiyaga o‘tirishni taklif qildi. Avvalo nima qilish kerak?",
+      "Undan foydalanishga ruxsat borligini va uning barqarorligini tekshirish",
+      "Tekshirmasdan ehtiyotkorlik bilan o‘tirish",
+      "Fotografdan tezroq suratga olishni so‘rash"
+    ],
+    [
+      3,
+      "Jaket yorlig‘ida odatdagi o‘lchamingiz ko‘rsatilgan, ammo u yelka va qo‘llar harakatini cheklaydi. Tanlovda nimaga asoslanish kerak?",
+      "Qomatga moslik, harakat erkinligi va brendning o‘lcham jadvaliga",
+      "O‘lcham raqami moslikdan muhimroq bo‘lgani uchun shu o‘lchamni saqlashga",
+      "Aniqroq siluet uchun yanada kichik o‘lchamni tanlashga"
+    ],
+    [
+      3,
+      "Kapsula garderobini yaratishni boshlashning amaliy usuli qanday?",
+      "Haqiqiy vaziyatlarga mos, o‘zaro uyg‘un buyumlarni tanlash va kombinatsiyalarni sinash",
+      "Faqat eng yangi kolleksiyadagi buyumlarni sotib olish",
+      "Bir-biriga mos kelmaydigan ko‘plab alohida buyumlarni tanlash"
+    ],
+    [
+      3,
+      "Taklifnomada black tie ko‘rsatilgan, ammo ruxsat etilgan kiyim variantlari noaniq. Nima qilish kerak?",
+      "Talablarni tashkilotchi bilan aniqlashtirish",
+      "Har qanday qora kiyim yetarli deb hisoblash",
+      "Oddiy ofis kiyinish qoidalariga muvofiq kiyim tanlash"
+    ],
+    [
+      3,
+      "Katalog uchun suratga olishda liboslar to‘plami avvalo mijozning kiyimini namoyish etishi kerak. Uni qanday tanlash lozim?",
+      "Texnik topshiriqni, qomatga moslikni va asosiy kiyimning ko‘rinishini hisobga olish",
+      "Imkon qadar ko‘p yorqin aksessuar qo‘shish",
+      "Faqat eng qimmat buyumlarni tanlash"
+    ],
+    [
+      4,
+      "Vizual xilma-xillikni saqlagan holda monoxrom liboslar to‘plamini qanday yaratish mumkin?",
+      "Bir rang tusidan turli ochlik darajalari va fakturalar bilan foydalanish",
+      "Rang doirasida bir xil oraliqda joylashgan uchta rang tusidan foydalanish",
+      "Faqat bir-birini to‘ldiruvchi ranglarni birlashtirish"
+    ],
+    [
+      4,
+      "Kiyimning tola tarkibini qayerdan eng ishonchli tekshirish mumkin?",
+      "Kiyimning tola tarkibi ko‘rsatilgan yorlig‘idan",
+      "Narxi va do‘kon nomidan",
+      "Matoning yaltiroqlik darajasidan"
+    ],
+    [
+      4,
+      "Mayda takrorlanuvchi naqsh sinov fotosuratida muar effektini hosil qildi. Nima qilish kerak?",
+      "Fotograf bilan o‘zgartirilgan sharoitlarni kelishib, yangi kadrni tekshirish",
+      "Natijani tekshirmasdan suratga olishni davom ettirish",
+      "Effektni yo‘qotish uchun matoni ho‘llash"
+    ],
+    [
+      4,
+      "Ko‘ylak asosiy obyekt bo‘lgan reklamada taqinchoqlarni qanday tanlash kerak?",
+      "Topshiriqqa mos tanlab, ular kiyim detallarini yopmasligini tekshirish",
+      "Topshiriqdan qat’i nazar eng yirik taqinchoqni tanlash",
+      "Mavjud barcha taqinchoqlarni taqish"
+    ],
+    [
+      5,
+      "Muhim suratga olishdan oldin terini qanday tayyorlash kerak?",
+      "Tanish yumshoq tozalash usuli va mos teri parvarishidan foydalanish",
+      "Bir nechta yangi faol vositani birdan sinash",
+      "Doimo intensiv piling qilish"
+    ],
+    [
+      5,
+      "Vizajist umumiy kiprik tushidan qanday xavfsizroq foydalanishi mumkin?",
+      "Ishlatilgan aplikatorni idishga qayta botirmasdan yangi bir martalik aplikator ishlatish",
+      "Butun jamoaga bitta aplikator ishlatish",
+      "Ishlatilgan aplikatorni salfetka bilan artib, idishga qaytarish"
+    ],
+    [
+      5,
+      "Tonal krem rangi bo‘yin rangidan sezilarli farq qiladi. Nima qilish kerak?",
+      "Mos yorug‘likda rang tusini tekshirib, o‘tish chegarasini tekislash yoki tuzatish",
+      "Xuddi shu rang tusini qalinroq surtish",
+      "Faqat portret olinayotgan bo‘lsa, bo‘yinga e’tibor bermaslik"
+    ],
+    [
+      5,
+      "Podium makiyajining intensivligini qanday aniqlash kerak?",
+      "Yoritish, konsepsiya va sinov kadrini hisobga olish",
+      "Doimo imkon qadar qalin qatlam surtish",
+      "Har bir yuz va namoyish uchun bir xil sxemadan foydalanish"
+    ],
+    [
+      6,
+      "Ochiq havoda uzoq suratga olish vaqtida kuchli quyosh nuri kutilmoqda. Qanday tayyorlanish kerak?",
+      "Soyani, himoya kiyimini, SPF 30+ quyoshdan himoya vositasini va ko‘rsatmaga muvofiq qayta surtishni rejalashtirish",
+      "Quyoshdan himoya vositasini butun kun uchun bir marta surtish",
+      "Soyadagi tanaffuslardan qochish"
+    ],
+    [
+      6,
+      "Stilist topshiriqda ko‘zda tutilmagan soch bo‘yashni taklif qildi. Nima qilish kerak?",
+      "Muolajani oldindan muhokama qilib, rozilik berish yoki bermaslikni erkin hal qilish",
+      "Ish boshlanganligi sababli avtomatik ravishda rozi bo‘lish",
+      "Muhokamani soch bo‘yalgandan keyinga qoldirish"
+    ],
+    [
+      6,
+      "Oyoqda turib o‘tadigan uzoq ish kuniga qanday tayyorlanish kerak?",
+      "Muntazam ovqatlanish, suv, dam olish va qulay oyoq kiyimni rejalashtirish",
+      "Maydonni kamroq tark etish uchun suv ichishni cheklash",
+      "Tashqi ko‘rinish uchun ovqatlanishni o‘tkazib yuborish"
+    ],
+    [
+      6,
+      "Suratga olish maydonida hamkasbingiz shaxsiy tarog‘ingizdan foydalanishni so‘radi. Gigiyenani qanday saqlash mumkin?",
+      "Tarog‘ni to‘g‘ri tozalamasdan ulashmaslik va toza asbob taklif qilish",
+      "Tarog‘ni tozalamasdan berish",
+      "Faqat butun jamoa foydalangandan keyin tozalash"
+    ],
+    [
+      7,
+      "Suratga olish jadvalida model fotosessiya boshlanishidan oldin kelishi ko‘rsatilgan. Nima uchun?",
+      "Rejalashtirilgan tayyorgarlik, kiyimni o‘lchab ko‘rish yoki makiyaj uchun",
+      "Kelish vaqti doimo ish smenasi tugashini bildirgani uchun",
+      "Model ko‘rsatmalarsiz suratga olishni boshlashi kerakligi uchun"
+    ],
+    [
+      7,
+      "Model ikki video dublda mahsulotni turli qo‘llari bilan oladi. Muammo nimada?",
+      "Montaj vaqtida kadrlar izchilligi buzilishi mumkin",
+      "Kadr avtomatik ravishda xiralashadi",
+      "Yoritish avtomatik ravishda o‘zgaradi"
+    ],
+    [
+      7,
+      "Sherik kadrdagi taklif qilingan jismoniy tegishga rozi emas. Nima qilish kerak?",
+      "Sahnaning jismoniy aloqasiz variantini kelishish",
+      "Rejissyor ma’qullagani uchun harakatni bajarish",
+      "Dublni boshlab, rozilikni keyin muhokama qilish"
+    ],
+    [
+      7,
+      "Studiyadan tashqaridagi suratga olishda yo‘nalishda xavfli uskuna aniqlandi. Nima qilish kerak?",
+      "To‘xtab, mas’ul shaxsga xabar berish va xavfsiz yo‘nalishni kelishish",
+      "Notanish uskunani o‘zboshimchalik bilan ko‘chirish",
+      "Xavfli joydan tezroq o‘tish"
+    ],
+    [
+      8,
+      "Digitals uchun qaysi fotosuratlar eng mos?",
+      "Tashqi ko‘rinishni o‘zgartiradigan filtrlarsiz dolzarb tabiiy suratlar",
+      "Effektlar bilan kuchli retush qilingan suratlar",
+      "Faqat eski jurnal fotosuratlari"
+    ],
+    [
+      8,
+      "Ochiq comp card taqdimot kartasida qanday ma’lumot o‘rinli?",
+      "Professional ism, dolzarb material va ruxsat etilgan kasbiy aloqa ma’lumoti",
+      "Uy manzili va pasport skaneri",
+      "Portfolioga kirish parollari"
+    ],
+    [
+      8,
+      "Self-tape yuborishdan oldin nimani tekshirish kerak?",
+      "Ko‘rsatmalarga muvofiqlikni, kadr chegaralarini, ovozni va fayl formatini",
+      "Imkon qadar ko‘p effektlarni",
+      "Har bir dublning ommaga ochiqligini"
+    ],
+    [
+      8,
+      "Notanish agent darhol pul o‘tkazilgandan keyin kafolatlangan shartnoma va’da qilmoqda. Nima qilish kerak?",
+      "Bosim ostida pul to‘lamaslik va tashkilotni mustaqil tekshirish",
+      "Taklif amal qilayotgan paytda pul o‘tkazish",
+      "Tasdiqlash uchun bank kodini yuborish"
+    ],
+    [
+      9,
+      "Kiyimni o‘lchab ko‘rishga kechikishingizni tushundingiz. Kasbiy munosabat qanday bo‘lishi kerak?",
+      "Mas’ul shaxsga oldindan xabar berib, haqiqiy kelish vaqtini aytish",
+      "Faqat kiyimni o‘lchab ko‘rish tugagandan keyin xabar berish",
+      "Ehtimoliy kechikishni aytmasdan xabar yuborish"
+    ],
+    [
+      9,
+      "Fotograf va dizayner bir-biriga zid ko‘rsatmalar bermoqda. Eng yaxshi yechim qanday?",
+      "Mas’ul shaxsdan yagona yechimni kelishib berishni so‘rash",
+      "Bir-biriga mos kelmaydigan ikkala topshiriqni bir vaqtda bajarish",
+      "O‘z tashabbusi bilan butun jamoa bilan muloqotni to‘xtatish"
+    ],
+    [
+      9,
+      "Xalqaro taqdimotda insonning salomlashish bo‘yicha istagini bilmaysiz. Qanday boshlash kerak?",
+      "Neytral va xushmuomala salomlashishdan",
+      "Majburiy jismoniy aloqadan",
+      "Insonning kelib chiqishi haqida hazildan"
+    ],
+    [
+      9,
+      "Yangi kolleksiyaning sahna ortidagi suratini darhol e’lon qilish mumkinmi?",
+      "Faqat ruxsatlar va e’lon qilish muddatini tekshirgandan keyin",
+      "Ha, o‘z telefoningizda suratga olgan bo‘lsangiz",
+      "Ha, dizaynerni belgilamasangiz"
+    ],
+    [
+      10,
+      "Gonorar 500, komissiya shu summaning 20 foizi, qoplanmaydigan xarajatlar 30. Soliqlardan oldin qancha qoladi?",
+      "370",
+      "400",
+      "470"
+    ],
+    [
+      10,
+      "Shartnomada reklama tasviridan foydalanish muddati ko‘rsatilmagan. Nima qilish kerak?",
+      "Imzolashdan oldin muddatni aniqlashtirish va kelishish",
+      "Muddat avtomatik ravishda bir oy deb hisoblash",
+      "Mijoz tasvirdan umuman foydalana olmaydi deb hisoblash"
+    ],
+    [
+      10,
+      "Oddiy fotosessiyaga berilgan ruxsat raqamli nusxa yaratishni ham qamrab oladimi?",
+      "Avtomatik ravishda emas: bunday foydalanish maqsadlari va shartlarini alohida aniqlashtirish kerak",
+      "Fotosurat raqamli bo‘lsa, har doim",
+      "Mijoz ish uchun haq to‘lagan bo‘lsa, har doim"
+    ],
+    [
+      10,
+      "Voyaga yetmagan model bilan ishlashda nimalarni hisobga olish kerak?",
+      "Mahalliy qonun talablarini, qonuniy vakil ishtirokini va kuchaytirilgan himoya choralarini",
+      "Faqat fotografning roziligini",
+      "Faqat model agentligining roziligini"
+    ],
+    [
+      11,
+      "Kiyimni o‘lchab ko‘rishda uzun etak oyoq kiyimga ilinmoqda. Nima qilish kerak?",
+      "Kiyim bo‘yicha yordamchiga xabar berib, xavfsiz tuzatishni kelishish",
+      "Namuna kiyimni o‘zingiz kesish",
+      "Muammoni faqat ommaviy namoyishda tekshirish"
+    ],
+    [
+      11,
+      "Kiyimni ortiqcha xavf-xatarsiz tez almashtirishni qanday tashkil etish mumkin?",
+      "Liboslarni oldindan joylashtirib, chiqishdan oldin mahkamlagichlarni tekshirish",
+      "Tayyorgarlikni maksimal tezlik bilan almashtirish",
+      "Oyoq kiyim va aksessuarlarni tekshirmaslik"
+    ],
+    [
+      11,
+      "Koordinatorning podiumga chiqish signalini o‘tkazib yubordingiz. Nima qilish kerak?",
+      "Xavfsiz hududda qolib, keyingi harakatlarni aniqlashtirish",
+      "Yugurib chiqib, guruhga yetib olish",
+      "O‘z tashabbusingiz bilan yangi yurishni boshlash"
+    ],
+    [
+      11,
+      "So‘nggi chiqishdan keyin tadbir joyini darhol tark etish mumkinmi?",
+      "Avval ish tugaganini tasdiqlab, kelishilgan buyumlarni qaytarish kerak",
+      "Ha, mijozning kiyimi hali ustingizda bo‘lsa ham",
+      "Ha, qaytarish bo‘yicha ko‘rsatma olmagan bo‘lsangiz"
+    ],
+    [
+      12,
+      "Podiumda to‘liq yurish mashqini qanday baholash kerak?",
+      "Barqarorlik, yo‘nalishni takrorlash imkoniyati va topshiriqqa muvofiqlik bo‘yicha",
+      "Ishtirokchining tana vazni bo‘yicha",
+      "Texnikadan qat’i nazar tezlik bo‘yicha"
+    ],
+    [
+      12,
+      "Mashq portfoliosida amaliy fotosurat yetishmaydi. Natijani qanday qayd etish kerak?",
+      "Ko‘nikma baholanmaganini halol qayd etib, mashqni rejalashtirish",
+      "Ko‘nikmani to‘liq tasdiqlangan deb belgilash",
+      "Boshqa insonning fotosuratidan ruxsatsiz foydalanish"
+    ],
+    [
+      12,
+      "Yakuniy stilizatsiya sifatini qanday tekshirish mumkin?",
+      "Qomatga moslik, detallar uyg‘unligi, qulaylik va topshiriqqa muvofiqlik bo‘yicha",
+      "Sotib olingan buyumlar soni bo‘yicha",
+      "Boshqa modelga o‘xshashlik bo‘yicha"
+    ],
+    [
+      12,
+      "Ushbu onlayn akademiyaning sertifikati nimani tasdiqlaydi?",
+      "O‘quv kursi va belgilangan bilim sinovi yakunlanganini",
+      "Davlat tan olgan kasbiy malakani",
+      "Model agentligida kafolatlangan ish o‘rnini"
+    ],
+    [
+      1,
+      "Podiumda to‘xtagandan keyin poza olish kerak. Barqarorlikni qanday saqlash mumkin?",
+      "Tizzalarni qotirmasdan og‘irlikni ravon barqaror tayanchga ko‘chirish",
+      "Keskin to‘xtab, nafasni ushlab turish",
+      "Vizual effekt uchun belni og‘riqli darajada qayirish"
+    ],
+    [
+      10,
+      "Suratga olishda kelishilgan shartlardan tashqari harakat taklif qilindi. Nima qilish kerak?",
+      "To‘xtab, yangi shartlarni aniqlashtirish va rozilik berish yoki bermaslikni erkin hal qilish",
+      "Oldingi rozilikni universal deb hisoblab, davom etish",
+      "Jamoa bilan muhokamadan qochish uchun rozi bo‘lish"
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Kamera, rakurs va masofa",
+      "Kamera rakursi yuz va kiyimning qaysi tomonlari ko‘rinishini belgilaydi, masofa esa perspektivaga ta’sir qiladi. Juda yaqin masofadan suratga olinganda burun va tananing kameraga yaqin qismlari kattaroq ko‘rinishi mumkin. Neytral portret uchun kamerani taxminan ko‘z darajasida va yetarli masofada joylashtiring; masofani tanlagandan keyin kadrni qirqib moslang. Yuqori va pastki rakurslardan tashqi ko‘rinishni o‘zgartirishning universal usuli sifatida emas, topshiriqqa mos ravishda ongli foydalaning.",
+      "Telefoningizni barqaror tayanchga qo‘ying. Bir xil yuz ifodasi bilan uchta portret oling: ko‘z darajasida, biroz yuqoridan va biroz pastdan. Tashqi ko‘rinishni yaxshi yoki yomon deb baholamasdan kameraning ikki xil masofasini solishtiring. Perspektiva va kiyimning ko‘rinishidagi o‘zgarishlarni belgilang.",
+      "Yuz perspektivasini asosan nima o‘zgartiradi?",
+      [
+        "Kamera va model orasidagi masofa",
+        "Fonning rangi",
+        "Faylning nomi"
+      ],
+      0
+    ],
+    [
+      "To‘liq bo‘y uchun asosiy pozalar",
+      "Barqaror turish holati, bo‘sh tizzalar va erkin nafas olishdan boshlang. Og‘irlikning bir qismini bir oyoqqa ko‘chiring, ikkinchisini kichik qadam yoki tabiiy burilish uchun erkin qoldiring. Gavda holati kiyimga bog‘liq: old tomondan turish simmetriyani, uch chorak burilish esa hajmni ko‘rsatadi. Fotosurat uchun og‘riq keltiradigan holatlarni qabul qilmang.",
+      "To‘liq bo‘yda uchta fotosurat oling: old tomondan, gavdani uch chorak burib va oldinga kichik qadam tashlab. Kiyim siluetining ko‘rinishi va muvozanatni solishtiring.",
+      "Kiyim katalogi uchun pozani qanday tanlash kerak?",
+      [
+        "Doimo belni imkon qadar ko‘p qayirish",
+        "Kiyimning ko‘rinishini, topshiriqni va barqarorlikni hisobga olish",
+        "Doimo bir oyoqda turish"
+      ],
+      1
+    ],
+    [
+      "Qo‘llar, panjalar va kiyim bilan ishlash",
+      "Qo‘llar kompozitsiyani to‘ldirishi kerak: cho‘ntak, qaytarma yoqa yoki kamarga yengil teging yoxud ularni tana yonida tabiiy holatda tuting. Terini siqishdan, barmoqlarni haddan tashqari taranglashtirishdan va kiyimning muhim detallarini yopishdan saqlaning. Qo‘llar joylashuvini fotograf va stilist bilan kelishing; nozik matoni ruxsatsiz tortmang.",
+      "Bir xil turish holatida qo‘llarning uch xil joylashuvini sinang: pastda bo‘sh tutish, qaytarma yoqaga yengil tegish va bir qo‘lni cho‘ntak yaqinida tutish. Aksessuarlar, qo‘llar va kiyimning asosiy detallari ko‘rinishini solishtiring.",
+      "Qo‘llar bilan poza olishda nimani tekshirish kerak?",
+      [
+        "Faqat kadrdagi barmoqlar sonini",
+        "Qo‘llar doimo butunlay yashirilganini",
+        "Qo‘llar bo‘shashganini va asosiy detallarni yopmasligini"
+      ],
+      2
+    ],
+    [
+      "Bosh, bo‘yin va iyak holati",
+      "Bo‘yningizni qulay holatda tuting. Bosh burchagining kichik o‘zgarishi jag‘ chizig‘iga va yorug‘lik taqsimlanishiga ta’sir qiladi. Avval kameraga qarang, keyin yorug‘lik manbaiga biroz buriling. Bo‘yinni haddan tashqari cho‘zmang va boshni uzoq vaqt orqaga egmang. Yoqani, taqinchoqlarni va kadr kayfiyatini hisobga oling.",
+      "Beshta portret oling: to‘g‘riga, biroz o‘ngga, biroz chapga qarab, iyakni biroz yuqorida va biroz pastda tutib. Yorug‘lik va yoqaning ko‘rinishini solishtiring; noqulaylik tug‘diradigan holatlardan voz keching.",
+      "Bosh holatini qanday xavfsiz o‘zgartirish mumkin?",
+      [
+        "Tarangliksiz kichik va qulay harakatlar bilan",
+        "Boshni keskin orqaga egish orqali",
+        "Bo‘yinni imkon qadar cho‘zish orqali"
+      ],
+      0
+    ],
+    [
+      "Nigoh va ko‘z yo‘nalishi",
+      "Nigoh bevosita obyektivga, kadrdan tashqaridagi tanlangan nuqtaga yoki o‘zaro aloqa qilayotgan buyumga yo‘naltirilishi mumkin. Bevosita ko‘z aloqasi tomoshabin bilan bog‘lanishni yaratadi, yon tomonga qarash esa hikoyani yetkazishga yordam beradi. Suratga olishdan oldin nigoh nuqtasini kelishing; kuchli yorug‘lik manbaiga bevosita qaramang va ko‘zlaringiz charchasa tanaffus qiling.",
+      "Uchta nuqtani tanlang: obyektiv, uning yonidagi buyum va yon tomondagi nuqta. Faqat nigohni o‘zgartirib, bir xil pozada uchta surat oling. Har birining kayfiyatini tasvirlang.",
+      "Nigoh yo‘nalishini qanday tanlash kerak?",
+      [
+        "Doimo obyektivga qarash",
+        "Kadr topshirig‘i va fotograf ko‘rsatmasiga muvofiq",
+        "Doimo bevosita chiroqqa qarash"
+      ],
+      1
+    ],
+    [
+      "Mimika va hissiy obrazlar",
+      "Neytral yuz ifodasi jag‘ va peshona mushaklarini bo‘shashtirishdan boshlanadi. Tabassum uchun tabiiy hissiy turtkidan foydalaning, charchaguncha tabassumni ushlab turmang. Jurnal uchun suratga olishda xotirjamlik, qat’iyat, quvonch yoki o‘ychanlik talab qilinishi mumkin. Yuz ifodalarini asta-sekin o‘zgartiring va badiiy topshiriq talab qilmasa, bo‘rttirishdan saqlaning.",
+      "To‘rtta portret oling: neytral, yengil tabassumli, o‘ziga ishongan va o‘ychan. Kadrlar orasida yuz mushaklarini bo‘shashtiring. Har bir kayfiyatni ifodalovchi sarlavha tanlang.",
+      "Yuz ifodalari o‘rtasida qanday o‘tish kerak?",
+      [
+        "Yuz mushaklarini kuchli taranglashtirish",
+        "Kadrlar orasida hech qachon bo‘shashmaslik",
+        "Dubl oralig‘ida bo‘shashgan holda asta-sekin"
+      ],
+      2
+    ],
+    [
+      "O‘tirib poza olish va tayanch buyumlar",
+      "Stul, skameyka yoki boshqa buyum barqaror va og‘irlikni ko‘tarishga mo‘ljallanganligiga ishonch hosil qiling. Nazorat bilan o‘tiring, oyoqlaringizga tayanch bering va orqangizni qulay holatda tuting. Kiyim burmalari va ko‘rinishini tekshirgan holda gavda burilishi va qo‘llar holatini o‘zgartiring. Mo‘rt dekoratsiyalarga suyanmang va ruxsatsiz mebel ustiga chiqmang.",
+      "Barqaror stulda uchta variantni sinang: to‘g‘riga qarab, biroz burilib va bilakni son ustiga qo‘yib. Oyoqlar va qo‘llar holatining kiyim ko‘rinishiga ta’sirini tekshiring.",
+      "Rekvizitdan foydalanishdan oldin nima qilish kerak?",
+      [
+        "Barqarorlikni tekshirish va foydalanishni kelishish",
+        "Ta’sirli poza uchun uning ustiga chiqish",
+        "Har qanday buyumni xavfsiz deb hisoblash"
+      ],
+      0
+    ],
+    [
+      "Dinamik pozalar",
+      "Dinamik tasvirni kichik qadam, ravon burilish, qo‘l yoki mato harakati bilan yaratish mumkin. Suratga olish lahzasi va harakat chegaralarini kelishing. Sekin boshlang; sirpanchiq polda yugurmang va tayyorgarliksiz sakramang. Takrorlanadigan harakat fotografga kerakli lahzani suratga olishga yordam beradi.",
+      "Bo‘sh joyda bir xil nuqtada to‘xtab, beshta sekin qadam tashlang. Qisqa video yoki fotosuratlar ketma-ketligini yozib oling. Harakat nazoratda qolgan va kiyim eng yaxshi ko‘rinadigan bosqichni aniqlang.",
+      "Takrorlanadigan dinamik kadr yaratishga nima yordam beradi?",
+      [
+        "Kutilmagan keskin harakatlar",
+        "Kelishilgan yo‘nalish va nazorat qilinadigan sur’at",
+        "Joyni hisobga olmasdan harakatlanish"
+      ],
+      1
+    ],
+    [
+      "Yoritish, soyalar va kiyimni namoyish etish",
+      "Yumshoq tarqoq yorug‘lik keskin soyalarni kamaytiradi, yo‘naltirilgan yorug‘lik esa shakl va fakturani ta’kidlaydi. Tana yoki yuzni yorug‘likka nisbatan burish kiyim detalini ko‘rsatishi yoki yashirishi mumkin. Kerakli effektni fotograf bilan muhokama qiling; uskunani o‘zingiz sozlamang. Kabellar, tayanchlar va issiq uskunalarga e’tibor bering.",
+      "Deraza yaqinida tarqoq kunduzgi yorug‘likda uchta fotosurat oling: derazaga yuzlanib, yon tomondan va burchak ostida. Soyalar va matoning ko‘rinishini solishtiring. Quyoshga bevosita qaramang.",
+      "Modelning yorug‘likka nisbatan holatini nima belgilaydi?",
+      [
+        "Faqat oyoq kiyim rangi",
+        "Doimo derazaga orqa bilan turish qoidasi",
+        "Suratga olish topshirig‘i, soyalar va detallarning ko‘rinishi"
+      ],
+      2
+    ],
+    [
+      "Sinov fotosessiyasi va kasbiy fikr-mulohaza",
+      "Suratga olishdan oldin suratlarning maqsadini, kiyimni, maqbul pozalarni, e’lon qilish shartlarini va o‘zaro aloqa chegaralarini kelishing. Natijalarni solishtirish uchun har safar pozaning faqat bitta detalini o‘zgartiring. Keyin texnik mezonlarni baholang: aniqlik, kompozitsiya, topshiriqqa muvofiqlik, kiyimning ko‘rinishi va harakatning tabiiyligi. Kelishilgan chegaralarni buzadigan topshiriqlardan voz keching.",
+      "Oltita suratdan iborat kichik turkum tayyorlang: portret, uch chorak rakurs, to‘liq bo‘y, o‘tirgan poza, dinamik kadr va kiyim detali. Texnik mezonlarga ko‘ra uchta suratni tanlang va keyingi mashq uchun ikkita aniq maqsadni qayd eting. Boshqalarning suratlarini roziligisiz e’lon qilmang.",
+      "Konstruktiv fikr-mulohaza nimadan iborat?",
+      [
+        "Poza, yoritish va topshiriq bo‘yicha aniq izohlar",
+        "Tana haqida haqoratli fikrlar",
+        "Kelishilgan chegaralarni buzish talabi"
+      ],
+      0
+    ]
   ]
 }
