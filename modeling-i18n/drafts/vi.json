@@ -294,5 +294,479 @@
       ],
       0
     ]
+  ],
+  "exam": [
+    [
+      1,
+      "Trước khi bước ra sàn diễn, bạn nhận thấy đế giày bị trượt trên mặt sàn. Bạn nên làm gì?",
+      "Thông báo cho điều phối viên và tìm giải pháp an toàn trước khi bước ra",
+      "Tăng tốc độ để giảm thời gian tiếp xúc với mặt sàn",
+      "Tiếp tục nếu khán giả đang chờ"
+    ],
+    [
+      1,
+      "Làm thế nào để xoay người 180 độ một cách an toàn?",
+      "Giảm tốc và bước theo hướng mới đồng thời kiểm soát điểm tựa",
+      "Vặn mạnh thân người khi bàn chân vẫn cố định",
+      "Dồn toàn bộ trọng lượng lên mũi chân và vặn đầu gối"
+    ],
+    [
+      1,
+      "Trong buổi trình diễn, người mẫu phía trước đột ngột giảm tốc. Bạn nên làm gì?",
+      "Điều chỉnh tốc độ nhịp nhàng và giữ khoảng cách",
+      "Tăng tốc và vượt qua họ ở đoạn hẹp",
+      "Duy trì tốc độ trước đó bất kể khoảng cách"
+    ],
+    [
+      1,
+      "Sau khi ngã trên sàn diễn, bạn bị đau dữ dội và chóng mặt. Bạn nên làm gì?",
+      "Dừng trình diễn và gọi trợ giúp",
+      "Nhanh chóng đứng dậy và hoàn thành lượt diễn",
+      "Chờ nhạc kết thúc rồi mới báo về cơn đau"
+    ],
+    [
+      2,
+      "Trong ảnh chân dung chụp quá gần, các phần gần máy ảnh của khuôn mặt trông lớn hơn. Trước tiên nên thay đổi điều gì?",
+      "Tăng khoảng cách máy ảnh rồi điều chỉnh khung hình",
+      "Sử dụng nền tối hơn",
+      "Tăng độ tương phản khi chỉnh sửa ảnh"
+    ],
+    [
+      2,
+      "Nhiếp ảnh gia đang chụp áo khoác cho catalogue. Tay người mẫu che phần cài áo. Làm thế nào để sửa khung hình?",
+      "Thay đổi vị trí tay để phần cài áo vẫn nhìn thấy được",
+      "Ấn tay mạnh hơn lên phần cài áo",
+      "Chỉ thay đổi biểu cảm khuôn mặt"
+    ],
+    [
+      2,
+      "Một bộ ảnh cần truyền tải ba trạng thái cảm xúc khác nhau. Nên xử lý biểu cảm khuôn mặt như thế nào?",
+      "Chuyển đổi biểu cảm nhịp nhàng và thả lỏng giữa các lần chụp",
+      "Duy trì biểu cảm căng thẳng suốt buổi chụp",
+      "Luôn giữ nguyên hướng nhìn"
+    ],
+    [
+      2,
+      "Đạo diễn đề nghị ngồi lên một kết cấu trang trí chưa quen thuộc. Trước tiên bạn nên làm gì?",
+      "Kiểm tra xem có được phép sử dụng và kết cấu có ổn định không",
+      "Cẩn thận ngồi xuống mà không kiểm tra",
+      "Yêu cầu nhiếp ảnh gia chụp nhanh hơn"
+    ],
+    [
+      3,
+      "Nhãn áo khoác ghi kích cỡ bạn thường mặc nhưng áo hạn chế chuyển động của vai và tay. Nên lựa chọn dựa trên điều gì?",
+      "Độ vừa vặn, khả năng di chuyển tự do và bảng kích cỡ của thương hiệu",
+      "Giữ kích cỡ đó vì con số quan trọng hơn độ vừa vặn",
+      "Chọn kích cỡ nhỏ hơn nữa để tạo dáng áo rõ nét"
+    ],
+    [
+      3,
+      "Cách thiết thực để bắt đầu xây dựng tủ đồ tối giản có thể phối linh hoạt là gì?",
+      "Chọn các món đồ có thể phối với nhau cho tình huống thực tế và thử các cách kết hợp",
+      "Chỉ mua đồ thuộc bộ sưu tập mới nhất",
+      "Chọn nhiều món riêng lẻ không phối được với nhau"
+    ],
+    [
+      3,
+      "Thiệp mời ghi quy định black tie nhưng chưa rõ những lựa chọn trang phục được phép. Bạn nên làm gì?",
+      "Làm rõ yêu cầu với ban tổ chức",
+      "Cho rằng bất kỳ trang phục màu đen nào cũng đủ",
+      "Chọn trang phục theo quy định công sở thông thường"
+    ],
+    [
+      3,
+      "Trong buổi chụp catalogue, bộ đồ phải chủ yếu làm nổi bật trang phục của khách hàng. Nên lựa chọn như thế nào?",
+      "Cân nhắc yêu cầu công việc, độ vừa vặn và khả năng nhìn rõ trang phục chính",
+      "Thêm càng nhiều phụ kiện màu sáng càng tốt",
+      "Chỉ chọn những món đắt tiền nhất"
+    ],
+    [
+      4,
+      "Làm thế nào để tạo bộ trang phục đơn sắc nhưng vẫn đa dạng về thị giác?",
+      "Sử dụng một tông màu với các mức độ sáng và kết cấu khác nhau",
+      "Sử dụng ba tông màu cách đều nhau trên vòng tròn màu",
+      "Chỉ kết hợp các màu bổ túc"
+    ],
+    [
+      4,
+      "Đâu là nơi đáng tin cậy nhất để kiểm tra thành phần sợi của trang phục?",
+      "Nhãn ghi thành phần sợi của trang phục",
+      "Giá và tên cửa hàng",
+      "Độ bóng của vải"
+    ],
+    [
+      4,
+      "Họa tiết nhỏ lặp lại tạo hiệu ứng moiré trong ảnh chụp thử. Bạn nên làm gì?",
+      "Thống nhất điều kiện điều chỉnh với nhiếp ảnh gia và kiểm tra ảnh mới",
+      "Tiếp tục chụp mà không kiểm tra kết quả",
+      "Làm ướt vải để loại bỏ hiệu ứng"
+    ],
+    [
+      4,
+      "Nên chọn trang sức như thế nào cho quảng cáo váy khi chiếc váy là đối tượng chính?",
+      "Chọn trang sức theo yêu cầu công việc và bảo đảm không che các chi tiết",
+      "Chọn món lớn nhất bất kể nhiệm vụ",
+      "Đeo tất cả trang sức có sẵn"
+    ],
+    [
+      5,
+      "Nên chuẩn bị da như thế nào trước buổi chụp quan trọng?",
+      "Làm sạch nhẹ nhàng bằng sản phẩm quen thuộc và chăm sóc da phù hợp",
+      "Thử nhiều sản phẩm hoạt tính mới cùng lúc",
+      "Luôn tẩy da chết chuyên sâu"
+    ],
+    [
+      5,
+      "Chuyên viên trang điểm có thể sử dụng mascara chung an toàn hơn bằng cách nào?",
+      "Dùng đầu cọ dùng một lần mới, không nhúng lại đầu cọ đã sử dụng",
+      "Dùng một đầu cọ cho cả ê-kíp",
+      "Nhúng lại đầu cọ đã dùng sau khi lau bằng khăn giấy"
+    ],
+    [
+      5,
+      "Màu kem nền khác rõ rệt so với màu da cổ. Bạn nên làm gì?",
+      "Kiểm tra tông màu dưới ánh sáng phù hợp và tán đều hoặc điều chỉnh vùng chuyển tiếp",
+      "Thoa lớp kem nền cùng màu dày hơn",
+      "Bỏ qua vùng cổ nếu chỉ chụp chân dung"
+    ],
+    [
+      5,
+      "Nên xác định độ đậm của trang điểm sàn diễn như thế nào?",
+      "Cân nhắc ánh sáng, ý tưởng chủ đạo và ảnh chụp thử",
+      "Luôn thoa lớp mỹ phẩm dày nhất có thể",
+      "Áp dụng cùng một cách trang điểm cho mọi khuôn mặt và buổi diễn"
+    ],
+    [
+      6,
+      "Dự báo nắng gắt trong buổi chụp ngoài trời kéo dài. Bạn nên chuẩn bị như thế nào?",
+      "Lên kế hoạch sử dụng bóng râm, trang phục bảo vệ, kem chống nắng SPF 30+ và thoa lại theo hướng dẫn",
+      "Chỉ thoa kem chống nắng một lần cho cả ngày",
+      "Tránh nghỉ trong bóng râm"
+    ],
+    [
+      6,
+      "Stylist đề nghị nhuộm tóc ngoài yêu cầu công việc đã thống nhất. Bạn nên làm gì?",
+      "Thảo luận trước về quy trình và tự do quyết định có đồng ý hay không",
+      "Tự động đồng ý vì công việc đã bắt đầu",
+      "Hoãn thảo luận đến sau khi nhuộm"
+    ],
+    [
+      6,
+      "Nên chuẩn bị như thế nào cho một ngày làm việc dài phải đứng nhiều?",
+      "Lên kế hoạch ăn uống đều đặn, uống nước, nghỉ ngơi và sử dụng giày thoải mái",
+      "Hạn chế uống nước để ít phải rời trường quay",
+      "Bỏ bữa vì ngoại hình"
+    ],
+    [
+      6,
+      "Tại trường quay, đồng nghiệp hỏi mượn lược cá nhân của bạn. Làm thế nào để giữ vệ sinh?",
+      "Không dùng chung khi chưa vệ sinh đúng cách và đề nghị sử dụng dụng cụ sạch",
+      "Đưa lược mà không vệ sinh",
+      "Chỉ vệ sinh sau khi cả ê-kíp đã dùng"
+    ],
+    [
+      7,
+      "Lịch làm việc yêu cầu người mẫu đến trước giờ bắt đầu chụp. Vì sao?",
+      "Để chuẩn bị, thử trang phục hoặc trang điểm theo lịch",
+      "Vì giờ đến luôn có nghĩa là giờ kết thúc ca làm",
+      "Vì người mẫu phải bắt đầu chụp mà không có hướng dẫn"
+    ],
+    [
+      7,
+      "Người mẫu cầm sản phẩm bằng hai tay khác nhau trong hai lần quay. Vấn đề là gì?",
+      "Tính liên tục giữa các cảnh có thể bị gián đoạn khi dựng phim",
+      "Hình ảnh tự động bị mờ",
+      "Ánh sáng tự động thay đổi"
+    ],
+    [
+      7,
+      "Bạn diễn không đồng ý với việc chạm cơ thể được đề xuất trong một cảnh. Bạn nên làm gì?",
+      "Thống nhất phiên bản dàn dựng không tiếp xúc cơ thể",
+      "Thực hiện vì đạo diễn đã chấp thuận",
+      "Bắt đầu quay rồi thảo luận về sự đồng ý sau"
+    ],
+    [
+      7,
+      "Phát hiện thiết bị nguy hiểm trên lộ trình khi quay chụp ngoại cảnh. Bạn nên làm gì?",
+      "Dừng lại, báo cho người phụ trách và thống nhất lộ trình an toàn",
+      "Tự di chuyển thiết bị chưa quen thuộc",
+      "Đi nhanh hơn qua khu vực nguy hiểm"
+    ],
+    [
+      8,
+      "Loại ảnh nào phù hợp nhất cho digitals?",
+      "Ảnh tự nhiên, cập nhật, không dùng bộ lọc làm thay đổi ngoại hình",
+      "Ảnh chỉnh sửa quá nhiều và có hiệu ứng",
+      "Chỉ dùng ảnh thời trang cũ"
+    ],
+    [
+      8,
+      "Thông tin nào phù hợp trên thẻ giới thiệu người mẫu comp card công khai?",
+      "Tên nghề nghiệp, tài liệu cập nhật và thông tin liên hệ nghề nghiệp được phép công bố",
+      "Địa chỉ nhà và bản quét hộ chiếu",
+      "Mật khẩu truy cập hồ sơ năng lực"
+    ],
+    [
+      8,
+      "Cần kiểm tra gì trước khi gửi video tự quay self-tape?",
+      "Mức độ tuân thủ hướng dẫn, khung hình, âm thanh và định dạng tệp",
+      "Số lượng hiệu ứng nhiều nhất có thể",
+      "Mọi lần quay đều được công khai"
+    ],
+    [
+      8,
+      "Một người môi giới chưa được xác minh hứa bảo đảm có hợp đồng sau khi bạn chuyển tiền ngay. Bạn nên làm gì?",
+      "Không trả tiền khi bị gây áp lực và xác minh tổ chức một cách độc lập",
+      "Chuyển tiền khi lời đề nghị còn hiệu lực",
+      "Gửi mã ngân hàng để xác nhận"
+    ],
+    [
+      9,
+      "Bạn nhận ra mình sẽ đến muộn buổi thử trang phục. Cách ứng xử chuyên nghiệp là gì?",
+      "Báo trước cho người phụ trách và cung cấp giờ đến dự kiến thực tế",
+      "Chỉ thông báo sau khi buổi thử đồ kết thúc",
+      "Gửi tin nhắn mà không đề cập khả năng đến muộn"
+    ],
+    [
+      9,
+      "Nhiếp ảnh gia và nhà thiết kế đưa ra hướng dẫn mâu thuẫn. Cách xử lý tốt nhất là gì?",
+      "Yêu cầu người phụ trách điều phối một giải pháp thống nhất",
+      "Đồng thời thực hiện cả hai nhiệm vụ không tương thích",
+      "Tự ý ngừng giao tiếp với toàn bộ ê-kíp"
+    ],
+    [
+      9,
+      "Tại buổi giới thiệu quốc tế, bạn không biết người đối diện thích cách chào hỏi nào. Nên bắt đầu thế nào?",
+      "Bằng lời chào trung tính và lịch sự",
+      "Bằng tiếp xúc cơ thể bắt buộc",
+      "Bằng câu đùa về xuất thân của người đó"
+    ],
+    [
+      9,
+      "Bạn có thể đăng ngay ảnh hậu trường của bộ sưu tập mới không?",
+      "Chỉ sau khi kiểm tra quyền cho phép và thời điểm công bố",
+      "Có, nếu bạn tự chụp bằng điện thoại của mình",
+      "Có, nếu không gắn thẻ nhà thiết kế"
+    ],
+    [
+      10,
+      "Thù lao là 500, hoa hồng bằng 20% số tiền đó và chi phí không được hoàn lại là 30. Còn lại bao nhiêu trước thuế?",
+      "370",
+      "400",
+      "470"
+    ],
+    [
+      10,
+      "Hợp đồng không quy định thời hạn sử dụng hình ảnh quảng cáo. Bạn nên làm gì?",
+      "Làm rõ và thống nhất thời hạn trước khi ký",
+      "Cho rằng thời hạn tự động là một tháng",
+      "Cho rằng khách hàng hoàn toàn không được sử dụng ảnh"
+    ],
+    [
+      10,
+      "Sự cho phép chụp ảnh thông thường có bao gồm việc tạo bản sao kỹ thuật số của người mẫu không?",
+      "Không tự động: cần làm rõ riêng mục đích và điều khoản sử dụng đó",
+      "Luôn có, nếu ảnh ở dạng kỹ thuật số",
+      "Luôn có, nếu khách hàng đã trả tiền công"
+    ],
+    [
+      10,
+      "Cần cân nhắc điều gì khi làm việc với người mẫu chưa thành niên?",
+      "Yêu cầu pháp luật địa phương, sự tham gia của người giám hộ hợp pháp và biện pháp bảo vệ tăng cường",
+      "Chỉ sự đồng ý của nhiếp ảnh gia",
+      "Chỉ sự đồng ý của công ty quản lý người mẫu"
+    ],
+    [
+      11,
+      "Trong lúc thử đồ, gấu trang phục dài bị mắc vào giày. Bạn nên làm gì?",
+      "Báo cho nhân viên phụ trách trang phục và thống nhất cách điều chỉnh an toàn",
+      "Tự cắt mẫu trang phục",
+      "Chỉ kiểm tra vấn đề trong buổi diễn công khai"
+    ],
+    [
+      11,
+      "Làm thế nào để tổ chức thay trang phục nhanh mà không tạo rủi ro không cần thiết?",
+      "Sắp xếp trang phục trước và kiểm tra các bộ phận cài khóa trước khi bước ra",
+      "Thay việc chuẩn bị bằng tốc độ tối đa",
+      "Bỏ qua việc kiểm tra giày và phụ kiện"
+    ],
+    [
+      11,
+      "Bạn bỏ lỡ tín hiệu bước ra sàn diễn của điều phối viên. Bạn nên làm gì?",
+      "Ở lại khu vực an toàn và làm rõ bước tiếp theo",
+      "Chạy ra và đuổi kịp nhóm",
+      "Tự ý bắt đầu lượt đi mới"
+    ],
+    [
+      11,
+      "Bạn có thể rời địa điểm ngay sau lượt diễn cuối cùng không?",
+      "Trước tiên xác nhận công việc đã kết thúc và trả lại các vật dụng đã thống nhất",
+      "Có, ngay cả khi vẫn đang mặc đồ của khách hàng",
+      "Có, nếu chưa nhận được hướng dẫn trả đồ"
+    ],
+    [
+      12,
+      "Nên đánh giá buổi tập toàn bộ lượt đi trên sàn diễn như thế nào?",
+      "Dựa vào sự ổn định, khả năng lặp lại lộ trình và mức độ đáp ứng yêu cầu công việc",
+      "Dựa vào cân nặng của người tham gia",
+      "Dựa vào tốc độ bất kể kỹ thuật"
+    ],
+    [
+      12,
+      "Hồ sơ năng lực thực hành thiếu ảnh minh chứng. Nên ghi nhận kết quả như thế nào?",
+      "Ghi trung thực rằng kỹ năng chưa được đánh giá và lên kế hoạch luyện tập",
+      "Đánh dấu kỹ năng đã được xác nhận đầy đủ",
+      "Dùng ảnh của người khác mà không xin phép"
+    ],
+    [
+      12,
+      "Làm thế nào để kiểm tra chất lượng phối đồ cuối cùng?",
+      "Dựa vào độ vừa vặn, sự hài hòa của chi tiết, sự thoải mái và mức độ đáp ứng yêu cầu công việc",
+      "Dựa vào số lượng món đồ đã mua",
+      "Dựa vào mức độ giống người mẫu khác"
+    ],
+    [
+      12,
+      "Chứng nhận của học viện trực tuyến này xác nhận điều gì?",
+      "Hoàn thành khóa học và bài đánh giá kiến thức theo quy định",
+      "Trình độ nghề nghiệp được nhà nước công nhận",
+      "Được bảo đảm việc làm tại công ty quản lý người mẫu"
+    ],
+    [
+      1,
+      "Sau khi dừng trên sàn diễn, bạn cần tạo dáng. Làm thế nào để giữ ổn định?",
+      "Chuyển trọng lượng nhịp nhàng lên điểm tựa chắc chắn mà không khóa cứng đầu gối",
+      "Dừng đột ngột và nín thở",
+      "Ưỡn lưng đến mức đau vì hiệu ứng thị giác"
+    ],
+    [
+      10,
+      "Trong buổi quay chụp, có đề xuất thực hiện hành động ngoài các điều kiện đã thống nhất. Bạn nên làm gì?",
+      "Dừng lại, làm rõ điều kiện mới và tự do quyết định có đồng ý hay không",
+      "Tiếp tục vì cho rằng sự đồng ý trước đó áp dụng cho mọi việc",
+      "Đồng ý để tránh thảo luận với ê-kíp"
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Máy ảnh, góc chụp và khoảng cách",
+      "Góc máy ảnh quyết định những phần nào của khuôn mặt và trang phục được nhìn thấy, còn khoảng cách ảnh hưởng đến phối cảnh. Khi chụp rất gần, mũi và các phần cơ thể gần máy ảnh hơn có thể trông lớn hơn. Để chụp chân dung trung tính, hãy bắt đầu với máy ảnh đặt khoảng ngang tầm mắt và ở khoảng cách đủ xa; cắt ảnh sau khi chọn khoảng cách. Chủ động sử dụng góc cao và thấp theo yêu cầu công việc, không coi đó là phương pháp chung để thay đổi ngoại hình.",
+      "Đặt điện thoại lên giá đỡ ổn định. Chụp ba ảnh chân dung có cùng biểu cảm: ngang tầm mắt, hơi cao hơn và hơi thấp hơn. So sánh hai khoảng cách máy ảnh mà không phán xét ngoại hình đẹp hay xấu. Ghi lại sự thay đổi của phối cảnh và khả năng nhìn rõ trang phục.",
+      "Yếu tố nào chủ yếu làm thay đổi phối cảnh khuôn mặt?",
+      [
+        "Khoảng cách giữa máy ảnh và người mẫu",
+        "Màu nền",
+        "Tên tệp"
+      ],
+      0
+    ],
+    [
+      "Các dáng chụp toàn thân cơ bản",
+      "Bắt đầu với dáng đứng vững, đầu gối thả lỏng và hít thở tự do. Chuyển một phần trọng lượng lên một chân, để chân còn lại có thể bước nhẹ hoặc xoay tự nhiên. Vị trí thân người phụ thuộc vào trang phục: tư thế chính diện thể hiện sự đối xứng, còn góc xoay ba phần tư cho thấy khối dáng. Không thực hiện tư thế gây đau chỉ để chụp ảnh.",
+      "Chụp ba ảnh toàn thân: chính diện, xoay thân người theo góc ba phần tư và bước nhẹ về phía trước. So sánh khả năng nhìn rõ đường nét trang phục và độ thăng bằng.",
+      "Nên chọn dáng chụp catalogue quần áo như thế nào?",
+      [
+        "Luôn ưỡn lưng hết mức có thể",
+        "Cân nhắc khả năng nhìn rõ trang phục, yêu cầu công việc và độ ổn định",
+        "Luôn đứng bằng một chân"
+      ],
+      1
+    ],
+    [
+      "Cánh tay, bàn tay và tương tác với trang phục",
+      "Bàn tay cần hỗ trợ bố cục: chạm nhẹ vào túi áo, ve áo hoặc thắt lưng, hay thả tự nhiên ở hai bên người. Tránh ép da, căng ngón tay quá mức và che các chi tiết quan trọng của trang phục. Thống nhất vị trí tay với nhiếp ảnh gia và stylist; không kéo vải mỏng manh khi chưa được phép.",
+      "Trong cùng một tư thế đứng, thử ba vị trí tay: thả lỏng xuống, chạm nhẹ vào ve áo và đặt một tay gần túi. So sánh khả năng nhìn rõ phụ kiện, bàn tay và các chi tiết chính của trang phục.",
+      "Nên kiểm tra điều gì khi tạo dáng bàn tay?",
+      [
+        "Chỉ số ngón tay trong khung hình",
+        "Bàn tay luôn được che hoàn toàn",
+        "Bàn tay thả lỏng và không che chi tiết chính"
+      ],
+      2
+    ],
+    [
+      "Vị trí đầu, cổ và cằm",
+      "Giữ cổ ở tư thế thoải mái. Một thay đổi nhỏ về góc đầu ảnh hưởng đến đường viền hàm và sự phân bố ánh sáng. Đầu tiên hướng mặt về phía máy ảnh rồi xoay nhẹ về phía nguồn sáng. Không vươn cổ quá mức hoặc ngửa đầu trong thời gian dài. Cân nhắc cổ áo, trang sức và sắc thái của khung hình.",
+      "Chụp năm ảnh chân dung: nhìn thẳng, hơi sang phải, hơi sang trái, nâng cằm một chút và hạ cằm một chút. So sánh ánh sáng và khả năng nhìn rõ cổ áo; loại bỏ những tư thế gây khó chịu.",
+      "Làm thế nào để thay đổi vị trí đầu an toàn?",
+      [
+        "Bằng các chuyển động nhỏ, thoải mái và không căng cơ",
+        "Bằng cách ngửa đầu thật mạnh về phía sau",
+        "Bằng cách vươn cổ hết mức có thể"
+      ],
+      0
+    ],
+    [
+      "Ánh mắt và hướng nhìn",
+      "Bạn có thể nhìn thẳng vào ống kính, hướng tới một điểm đã chọn ngoài khung hình hoặc nhìn vào vật đang tương tác. Giao tiếp bằng mắt trực tiếp tạo kết nối với người xem, còn nhìn sang bên có thể giúp kể một câu chuyện. Thống nhất điểm nhìn trước buổi chụp; không nhìn thẳng vào nguồn sáng mạnh và hãy nghỉ khi mắt mỏi.",
+      "Chọn ba điểm: ống kính, một vật gần ống kính và một điểm ở bên cạnh. Chụp ba ảnh cùng tư thế, chỉ thay đổi hướng nhìn. Mô tả sắc thái của từng ảnh.",
+      "Nên chọn hướng nhìn như thế nào?",
+      [
+        "Luôn nhìn vào ống kính",
+        "Theo yêu cầu của khung hình và hướng dẫn của nhiếp ảnh gia",
+        "Luôn nhìn thẳng vào đèn"
+      ],
+      1
+    ],
+    [
+      "Biểu cảm khuôn mặt và thể hiện cảm xúc",
+      "Biểu cảm trung tính bắt đầu bằng việc thả lỏng hàm và trán. Để mỉm cười, sử dụng một gợi ý cảm xúc tự nhiên mà không cố giữ nụ cười đến khi mỏi. Ảnh thời trang biên tập có thể đòi hỏi sự bình tĩnh, quyết tâm, niềm vui hoặc vẻ trầm tư. Chuyển đổi biểu cảm từ từ và tránh cường điệu trừ khi yêu cầu nghệ thuật cần điều đó.",
+      "Chụp bốn ảnh chân dung: trung tính, mỉm cười nhẹ, tự tin và trầm tư. Thả lỏng khuôn mặt giữa các lần chụp. Chọn chú thích truyền tải sắc thái của từng ảnh.",
+      "Nên chuyển đổi giữa các biểu cảm như thế nào?",
+      [
+        "Căng mạnh cơ mặt",
+        "Không bao giờ thả lỏng giữa các lần chụp",
+        "Từ từ, thả lỏng giữa các lần chụp"
+      ],
+      2
+    ],
+    [
+      "Dáng ngồi và vật dụng hỗ trợ",
+      "Bảo đảm ghế, băng ghế hoặc vật dụng khác ổn định và được thiết kế để chịu trọng lượng. Ngồi xuống có kiểm soát, đặt chân ở vị trí có điểm tựa và giữ lưng thoải mái. Thay đổi góc xoay thân người và vị trí cánh tay đồng thời kiểm tra các nếp gấp và khả năng nhìn rõ trang phục. Không dựa vào cảnh trí dễ vỡ hoặc trèo lên đồ nội thất khi chưa được phép.",
+      "Trên một chiếc ghế chắc chắn, thử ba biến thể: hướng thẳng về phía trước, hơi xoay người và đặt cẳng tay lên đùi. Kiểm tra vị trí chân và tay ảnh hưởng thế nào đến khả năng nhìn rõ trang phục.",
+      "Cần làm gì trước khi sử dụng đạo cụ?",
+      [
+        "Kiểm tra độ ổn định và thống nhất cách sử dụng",
+        "Đứng lên đạo cụ để tạo dáng ấn tượng",
+        "Cho rằng mọi vật dụng đều an toàn"
+      ],
+      0
+    ],
+    [
+      "Tạo dáng động",
+      "Có thể tạo hình ảnh giàu chuyển động bằng một bước nhỏ, lượt xoay nhịp nhàng, chuyển động tay hoặc chuyển động của vải. Thống nhất thời điểm ghi hình và giới hạn chuyển động. Bắt đầu từ từ; không chạy trên sàn trơn hoặc nhảy khi chưa chuẩn bị. Chuyển động có thể lặp lại giúp nhiếp ảnh gia bắt đúng khoảnh khắc.",
+      "Trong khu vực trống, đi năm bước chậm và dừng ở cùng một điểm. Quay video ngắn hoặc chụp một chuỗi ảnh. Xác định giai đoạn trang phục hiện rõ nhất mà chuyển động vẫn được kiểm soát.",
+      "Điều gì giúp tạo ra khung hình động có thể lặp lại?",
+      [
+        "Chuyển động đột ngột không thể đoán trước",
+        "Lộ trình đã thống nhất và tốc độ được kiểm soát",
+        "Di chuyển mà không quan tâm đến không gian"
+      ],
+      1
+    ],
+    [
+      "Ánh sáng, bóng đổ và cách giới thiệu trang phục",
+      "Ánh sáng mềm, khuếch tán làm giảm bóng đổ gắt, còn ánh sáng định hướng làm nổi bật hình khối và kết cấu. Xoay cơ thể hoặc khuôn mặt so với nguồn sáng có thể làm hiện rõ hoặc che khuất chi tiết trang phục. Thảo luận hiệu ứng mong muốn với nhiếp ảnh gia; không tự điều chỉnh thiết bị. Chú ý dây cáp, chân đỡ và thiết bị nóng.",
+      "Trong ánh sáng ban ngày khuếch tán gần cửa sổ, chụp ba ảnh: hướng mặt về cửa sổ, quay ngang và đứng chếch một góc. So sánh bóng đổ và khả năng nhìn rõ vải. Không nhìn thẳng vào mặt trời.",
+      "Điều gì quyết định vị trí người mẫu so với nguồn sáng?",
+      [
+        "Chỉ màu giày",
+        "Quy tắc cố định là luôn quay lưng về cửa sổ",
+        "Yêu cầu buổi chụp, bóng đổ và khả năng nhìn rõ chi tiết"
+      ],
+      2
+    ],
+    [
+      "Chụp thử và phản hồi chuyên nghiệp",
+      "Trước buổi chụp, thống nhất mục đích hình ảnh, trang phục, tư thế được chấp nhận, việc công bố ảnh và giới hạn tương tác. Mỗi lần chỉ thay đổi một chi tiết của dáng để có thể so sánh kết quả. Sau đó đánh giá các tiêu chí kỹ thuật: độ sắc nét, bố cục, mức độ đáp ứng yêu cầu công việc, khả năng nhìn rõ trang phục và chuyển động tự nhiên. Từ chối nhiệm vụ vi phạm giới hạn đã thống nhất.",
+      "Chuẩn bị bộ sáu ảnh nhỏ: chân dung, góc ba phần tư, toàn thân, dáng ngồi, dáng động và chi tiết trang phục. Chọn ba ảnh theo tiêu chí kỹ thuật và ghi hai mục tiêu cụ thể cho buổi tập tiếp theo. Không công bố ảnh người khác khi chưa được đồng ý.",
+      "Phản hồi mang tính xây dựng là gì?",
+      [
+        "Nhận xét cụ thể về dáng, ánh sáng và yêu cầu công việc",
+        "Nhận xét xúc phạm cơ thể",
+        "Yêu cầu vi phạm giới hạn đã thống nhất"
+      ],
+      0
+    ]
   ]
 }
