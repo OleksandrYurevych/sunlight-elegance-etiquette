@@ -1,0 +1,1992 @@
+{
+  "version": 1,
+  "language": "id",
+  "ui": {
+    "Школа подготовки моделей · Подиум · Стиль · Профессиональный этикет": "Sekolah pelatihan model · Runway · Gaya · Etiket profesional",
+    "Для мужчин и женщин. Первый выпуск: русский язык. Остальные переводы будут добавлены по мере наполнения.": "Untuk pria dan wanita. Terjemahan ditambahkan secara bertahap.",
+    "Мой прогресс": "Kemajuan saya",
+    "Прогресс сохраняется только в этом браузере. Практические задания отмечаются самостоятельно; это не очная оценка навыков.": "Kemajuan hanya disimpan di peramban ini. Penyelesaian tugas praktik dilaporkan sendiri oleh peserta; ini bukan penilaian keterampilan secara tatap muka.",
+    "Браузер не разрешает сохранение прогресса: результаты будут доступны до закрытия страницы.": "Peramban tidak mengizinkan penyimpanan kemajuan: hasil tersedia hingga halaman ditutup.",
+    "Учебная программа": "Kurikulum",
+    "Модуль 1 · Подиум и дефиле": "Modul 1 · Runway dan catwalk",
+    "Цель: освоить устойчивую походку, безопасные повороты, позирование и действия при непредвиденных ситуациях.": "Tujuan: mengembangkan cara berjalan yang stabil, putaran yang aman, pose, dan respons terhadap situasi tak terduga.",
+    "Старт": "Mulai",
+    "Проход": "Berjalan",
+    "Поза / поворот": "Pose / putaran",
+    "Возвращение / выход": "Kembali / keluar",
+    "Модуль 2 · Фотопозирование и мимика": "Modul 2 · Pose foto dan ekspresi wajah",
+    "Цель: освоить работу с камерой, взглядом, выражением лица, светом и демонстрацией одежды.": "Tujuan: bekerja dengan kamera, arah pandangan, ekspresi wajah, pencahayaan, dan penyajian busana.",
+    "Анфас": "Tampak depan",
+    "Три четверти": "Tiga perempat",
+    "Профиль": "Tampak samping",
+    "Положение модели": "Posisi model",
+    "Модуль 3 · Стиль и гардероб": "Modul 3 · Gaya dan lemari pakaian",
+    "Цель: научиться подбирать одежду по назначению, посадке, дресс-коду и условиям съёмки, собирать совместимые комплекты без навязанных стандартов внешности.": "Tujuan: memilih pakaian berdasarkan tujuan, kesesuaian ukuran, aturan berpakaian dan kondisi pemotretan, serta menyusun padu padan tanpa memaksakan standar penampilan.",
+    "Задача": "Tujuan",
+    "Посадка": "Kesesuaian ukuran",
+    "Комплект": "Padu padan",
+    "Проверка": "Periksa",
+    "Модуль 4 · Цвет, ткани и аксессуары": "Modul 4 · Warna, kain, dan aksesori",
+    "Цель: создавать согласованные палитры, выбирать материалы по свойствам и назначению, безопасно работать с украшениями и аксессуарами.": "Tujuan: membuat palet warna yang serasi, memilih bahan berdasarkan sifat dan kegunaannya, serta menangani perhiasan dan aksesori dengan aman.",
+    "Близкие": "Analog",
+    "Контраст": "Kontras",
+    "Монохром": "Monokrom",
+    "Модуль 5 · Макияж": "Modul 5 · Tata rias",
+    "Цель: освоить подготовку кожи, чистые инструменты, нанесение косметики и адаптацию образа к камере, подиуму и дневному освещению.": "Tujuan: mempelajari persiapan kulit, kebersihan alat, penggunaan kosmetik, dan penyesuaian tampilan untuk kamera, runway, dan cahaya siang.",
+    "Световой акцент": "Sorotan",
+    "Румяна / цвет": "Perona pipi / warna",
+    "Условная тень": "Bayangan",
+    "Пример, не универсальное правило": "Contoh, bukan aturan universal",
+    "Модуль 6 · Уход и гигиена": "Modul 6 · Perawatan diri dan kebersihan",
+    "Цель: освоить безопасную ежедневную подготовку, уход за собой и восстановление в условиях профессиональной работы модели.": "Tujuan: mempelajari persiapan harian yang aman, perawatan diri, dan pemulihan selama bekerja sebagai model profesional.",
+    "Дома": "Di rumah",
+    "Гигиена": "Kebersihan",
+    "Личный набор": "Perlengkapan pribadi",
+    "На площадке": "Di lokasi pemotretan",
+    "Согласование": "Kesepakatan",
+    "Вода и отдых": "Air minum dan istirahat",
+    "После работы": "Setelah bekerja",
+    "Снятие макияжа": "Membersihkan riasan",
+    "Восстановление": "Pemulihan",
+    "Модуль 7 · Работа на съёмках": "Modul 7 · Bekerja dalam pemotretan",
+    "Цель: понимать задачи фотосъёмок и видео, работать по брифу, взаимодействовать с командой и безопасно выполнять профессиональные задания.": "Tujuan: memahami tugas fotografi dan video, mengikuti arahan kerja, bekerja dalam tim, dan melaksanakan tugas profesional dengan aman.",
+    "Бриф": "Arahan kerja",
+    "Цель / границы": "Tujuan / batasan",
+    "Подготовка": "Persiapan",
+    "Образ / время": "Tampilan / waktu",
+    "Съёмка": "Pemotretan",
+    "Кадр / дубль": "Bingkai / pengambilan",
+    "Завершение": "Penyelesaian",
+    "Вещи / права": "Barang / hak",
+    "Модуль 8 · Портфолио и кастинги": "Modul 8 · Portofolio dan casting",
+    "Цель: подготовить профессиональные материалы, пройти кастинг, проверить агентство и выстроить безопасную стратегию развития.": "Tujuan: menyiapkan materi profesional, mengikuti casting, memverifikasi agensi, dan menyusun strategi pengembangan yang aman.",
+    "Портфолио": "Portofolio",
+    "Агентство": "Agensi",
+    "Заявка": "Lamaran",
+    "Кастинг": "Casting",
+    "Обратная связь": "Umpan balik",
+    "Модуль 9 · Профессиональный этикет": "Modul 9 · Etiket profesional",
+    "Цель: освоить культуру речи, деловое общение, профессиональное поведение и уважительное взаимодействие с международной командой.": "Tujuan: mengembangkan keterampilan komunikasi, etiket bisnis, perilaku profesional, dan interaksi yang saling menghormati dengan tim internasional.",
+    "Выслушать": "Dengarkan",
+    "Задание": "Tugas",
+    "Уточнить": "Klarifikasi",
+    "Условия": "Ketentuan",
+    "Согласовать": "Sepakati",
+    "Границы": "Batasan",
+    "Выполнить": "Laksanakan",
+    "И подтвердить": "Dan konfirmasi",
+    "Модуль 10 · Безопасность и договоры": "Modul 10 · Keselamatan dan kontrak",
+    "Цель: понимать ключевые условия модельных контрактов, проверять заказчиков, защищать личные границы и осознанно согласовывать права на образ.": "Tujuan: memahami ketentuan utama kontrak model, memverifikasi klien, melindungi batasan pribadi, dan membuat kesepakatan yang berdasarkan informasi mengenai hak penggunaan citra.",
+    "Стороны": "Para pihak",
+    "Работа": "Pekerjaan",
+    "Границы / срок": "Lingkup / jangka waktu",
+    "Оплата": "Pembayaran",
+    "Расходы": "Pengeluaran",
+    "Права": "Hak",
+    "Лицензия": "Lisensi",
+    "Дополнительные материалы": "Bacaan tambahan",
+    "Общие принципы, не юридическая консультация. Источники о мошенничестве могут описывать правила отдельных стран.": "Prinsip umum, bukan nasihat hukum. Sumber pencegahan penipuan dapat menjelaskan peraturan negara tertentu.",
+    "FTC (США): признаки мошенничества в модельной индустрии": "FTC (AS): tanda-tanda penipuan di bidang modeling",
+    "WIPO: общие сведения об авторском праве": "WIPO: ikhtisar hak cipta",
+    "Ontario (Канада): пример местного регулирования агентств": "Ontario (Kanada): contoh regulasi agensi setempat",
+    "Модуль 11 · Работа на показах": "Modul 11 · Bekerja dalam peragaan busana",
+    "Цель: освоить организацию модного показа, взаимодействие с командой, технические репетиции, смену образов и безопасные действия на подиуме и за кулисами.": "Tujuan: memahami penyelenggaraan peragaan busana, kerja tim, latihan teknis, pergantian busana, serta perilaku aman di runway dan belakang panggung.",
+    "Примерка": "Pengepasan busana",
+    "Репетиция": "Latihan",
+    "Маршрут": "Rute",
+    "Выход": "Masuk",
+    "Сигнал": "Isyarat",
+    "Финал": "Finale",
+    "Возврат вещей": "Kembalikan barang",
+    "Модуль 12 · Итоговая практика": "Modul 12 · Pelatihan praktik akhir",
+    "Цель: объединить навыки всех модулей в безопасные практические проекты, выполнить самооценку и подготовиться к итоговому экзамену.": "Tujuan: menggabungkan semua modul dalam proyek praktik yang aman, menyelesaikan penilaian diri, dan mempersiapkan ujian akhir.",
+    "План": "Rencana",
+    "Критерии": "Kriteria",
+    "Практика": "Praktik",
+    "Безопасность": "Keselamatan",
+    "Результат": "Hasil",
+    "Повторение": "Tinjau ulang",
+    "Экзамен": "Ujian",
+    "Итоговый экзамен и сертификат": "Ujian akhir dan sertifikat",
+    "50 вопросов по всем 12 модулям. Для допуска завершите 120 уроков. Проходной результат — 45 из 50 (90%). Время не ограничено. Порядок вопросов и вариантов перемешивается при каждой попытке. После неудачной попытки можно повторить экзамен.": "50 soal mencakup seluruh 12 modul. Selesaikan semua 120 pelajaran agar memenuhi syarat. Nilai kelulusan adalah 45 dari 50 (90%). Tidak ada batas waktu. Urutan soal dan pilihan jawaban diacak pada setiap percobaan. Anda dapat mengulang ujian setelah percobaan yang tidak berhasil.",
+    "Это проверка теоретических знаний в браузере, а не государственная квалификация или очная практическая аттестация. Результат сохраняется локально; он не является защищённой записью об аттестации.": "Ini adalah tes pengetahuan teoretis berbasis peramban, bukan kualifikasi yang diakui negara atau penilaian keterampilan secara tatap muka. Hasil disimpan secara lokal dan bukan catatan sertifikasi yang aman.",
+    "Начать экзамен": "Mulai ujian",
+    "🔒 Получить сертификат": "🔒 Dapatkan sertifikat",
+    "Генератор именного сертификата будет добавлен следующим этапом.": "Generator sertifikat pribadi akan ditambahkan setelah pelokalan.",
+    "← Назад": "← Kembali",
+    "Далее →": "Berikutnya →",
+    "Завершить экзамен": "Selesaikan ujian",
+    "Отменить попытку": "Batalkan percobaan",
+    "Схема выхода: старт, проход, остановка и поворот, выход": "Rute runway: mulai, berjalan, berhenti dan berputar, keluar",
+    "Схема трёх направлений съёмки: прямо, три четверти и профиль": "Tiga sudut pemotretan: depan, tiga perempat, dan samping",
+    "Схема подбора образа: задача, посадка, комплект, проверка": "Pemilihan busana: tujuan, kesesuaian ukuran, padu padan, dan pemeriksaan",
+    "Примеры близких, контрастных и монохромных палитр": "Contoh palet analog, kontras, dan monokrom",
+    "Условная карта лица: световые, цветовые и теневые акценты; расположение адаптируется к образу": "Bagan wajah ilustratif: sorotan, warna, dan bayangan; penempatan bergantung pada tampilan",
+    "Три этапа подготовки модели: дома, на площадке, после работы": "Tiga tahap persiapan: di rumah, di lokasi pemotretan, dan setelah bekerja",
+    "Рабочий процесс съёмки: бриф, подготовка, съёмка, завершение": "Alur pemotretan: arahan kerja, persiapan, pemotretan, dan penyelesaian",
+    "Путь к кастингу: портфолио, проверка агентства, заявка и кастинг": "Langkah menuju casting: portofolio, verifikasi agensi, lamaran, dan casting",
+    "Профессиональное общение: выслушать, уточнить, согласовать, выполнить": "Komunikasi profesional: dengarkan, klarifikasi, sepakati, dan laksanakan",
+    "Проверка договора: стороны, работа, оплата, права": "Peninjauan kontrak: para pihak, pekerjaan, pembayaran, dan hak",
+    "Этапы показа: примерка, репетиция, выход и завершение": "Tahap peragaan: pengepasan, latihan, masuk ke runway, dan penyelesaian",
+    "Итоговая практика: план, выполнение, проверка, повторение": "Praktik akhir: rencanakan, laksanakan, tinjau, dan ulangi",
+    " / 120 уроков курса · ": " / 120 pelajaran kursus · ",
+    " пройдено": " selesai",
+    "В разработке · 10 уроков": "Dalam pengembangan · 10 pelajaran",
+    "Изучить модуль": "Pelajari modul",
+    " · ✓ Пройдено": " · ✓ Selesai",
+    " Я выполнил(а) практическое задание или разобрал(а) безопасный сценарий.": " Saya telah menyelesaikan tugas praktik atau meninjau skenario yang aman.",
+    "Урок пройден": "Pelajaran selesai",
+    "Проверить и завершить урок": "Periksa dan selesaikan pelajaran",
+    "Выберите ответ.": "Pilih jawaban.",
+    "Ответ неверный. Перечитайте материал и попробуйте ещё раз.": "Salah. Pelajari kembali materi dan coba lagi.",
+    "Подтвердите выполнение практического задания.": "Konfirmasikan penyelesaian tugas praktik.",
+    "Верно! Урок завершён.": "Benar! Pelajaran selesai.",
+    "Повторить экзамен": "Ulangi ujian",
+    "До допуска осталось ": "Pelajaran yang masih harus diselesaikan untuk mengikuti ujian: ",
+    " уроков.": ".",
+    "Экзамен сдан: ": "Ujian lulus: ",
+    "Допуск открыт. Можно начинать экзамен.": "Anda memenuhi syarat. Anda dapat memulai ujian.",
+    "Вопрос ": "Soal ",
+    " из 50 · отвечено ": " dari 50 · dijawab ",
+    "Выберите ответ, чтобы продолжить.": "Pilih jawaban untuk melanjutkan.",
+    "Отменить текущую попытку? Ответы этой попытки не сохранятся.": "Batalkan percobaan ini? Jawaban dari percobaan ini tidak akan disimpan.",
+    "Ответьте на все 50 вопросов.": "Jawab semua 50 soal.",
+    "Экзамен сдан!": "Ujian lulus!",
+    "Экзамен не сдан": "Ujian belum lulus",
+    "Результат: ": "Hasil: ",
+    "% · ошибок: ": "% · kesalahan: ",
+    "Успешный результат сохранён в текущем браузере, если доступно локальное хранилище. Сертификат станет доступен после добавления генератора.": "Hasil kelulusan Anda telah disimpan di peramban ini jika penyimpanan lokal tersedia. Sertifikat akan tersedia setelah generator ditambahkan.",
+    "Для сдачи необходимо не менее 45 верных ответов. Повторите указанные темы и попробуйте снова.": "Diperlukan setidaknya 45 jawaban benar. Pelajari kembali topik yang tercantum dan coba lagi.",
+    "Темы для повторения": "Topik untuk ditinjau ulang"
+  },
+  "modules": [
+    "Runway dan catwalk",
+    "Pose foto dan ekspresi wajah",
+    "Gaya dan lemari pakaian",
+    "Warna, kain, dan aksesori",
+    "Tata rias",
+    "Perawatan diri dan kebersihan",
+    "Bekerja dalam pemotretan",
+    "Portofolio dan casting",
+    "Etiket profesional",
+    "Keselamatan dan kontrak",
+    "Bekerja dalam peragaan busana",
+    "Pelatihan praktik akhir"
+  ],
+  "lessons": [
+    [
+      "Postur dan sikap berdiri netral",
+      "Berdirilah dengan tumpuan yang stabil, kaki kira-kira selebar pinggul dan lutut tidak terkunci. Tegakkan tubuh dengan lembut seolah puncak kepala ditarik ke atas, rilekskan bahu, dan jaga dagu sejajar dengan lantai. Jangan melengkungkan punggung bawah atau menarik perut ke dalam hingga terasa tidak nyaman. Postur Anda harus memungkinkan Anda bernapas dan bergerak bebas.",
+      "Di depan cermin, pertahankan sikap netral selama 20 detik, lalu ambil lima langkah biasa dan kembali ke sikap awal. Ulangi tiga kali. Berhenti jika merasa sakit.",
+      "Apa dasar sikap berdiri yang stabil?",
+      [
+        "Bahu rileks dan tumpuan stabil",
+        "Lengkungan punggung bawah yang berlebihan",
+        "Lutut terkunci sepenuhnya"
+      ],
+      0
+    ],
+    [
+      "Cara berjalan dasar di runway",
+      "Mulailah dengan sepatu yang nyaman di lantai datar dan tidak licin. Pandang ke depan, gunakan panjang langkah yang alami, dan pindahkan berat badan dengan mulus. Kaki boleh mendekati garis tengah tetapi tidak harus menyilang: stabilitas lebih penting daripada efek visual. Gerakan lengan bergantung pada arahan sutradara.",
+      "Tandai garis lurus di lantai. Berjalanlah sepanjang garis itu sejauh 5–6 meter sebanyak tiga kali dengan kecepatan nyaman; rekam diri Anda dari depan dan nilai stabilitasnya.",
+      "Apa yang paling penting saat belajar berjalan di runway?",
+      [
+        "Langkah sepanjang mungkin",
+        "Stabilitas dan perpindahan berat badan yang mulus",
+        "Selalu menyilangkan kaki"
+      ],
+      1
+    ],
+    [
+      "Ritme dan tempo",
+      "Tempo peragaan ditentukan oleh musik, sutradara, dan jarak antarpartisipan. Berlatihlah terlebih dahulu tanpa musik, kemudian dengan ritme yang teratur. Jangan mempercepat langkah untuk mengejar peserta lain: jaga jarak aman dan sesuaikan tempo secara bertahap.",
+      "Berjalanlah dengan jarak yang sama menggunakan dua kecepatan yang nyaman. Catat tempo yang memungkinkan langkah paling konsisten.",
+      "Bagaimana menyesuaikan tempo selama peragaan?",
+      [
+        "Mempercepat secara mendadak",
+        "Hanya melihat kaki",
+        "Secara bertahap sambil menjaga jarak aman"
+      ],
+      2
+    ],
+    [
+      "Lengan, bahu, dan arah pandangan",
+      "Biarkan lengan bergerak secara alami atau pertahankan posisi yang diperlukan untuk tampilan. Hindari pergelangan tangan tegang dan kepalan tangan kecuali hal itu merupakan bagian dari arahan artistik. Pandang ke titik yang dipilih sambil tetap menyadari hambatan melalui penglihatan tepi.",
+      "Rekam dua kali berjalan: sekali dengan gerakan lengan alami dan sekali dengan lengan rileks di sisi tubuh. Bandingkan ketegangan bahu.",
+      "Ke mana arah pandangan sebaiknya ditujukan?",
+      [
+        "Ke depan sambil tetap memperhatikan lingkungan",
+        "Terus-menerus ke lantai",
+        "Hanya ke penonton di samping"
+      ],
+      0
+    ],
+    [
+      "Berhenti dan pose akhir",
+      "Perpendek langkah secara bertahap sebelum mencapai tanda, pindahkan berat badan ke tumpuan stabil, dan ambil pose yang ditentukan. Jangan mengunci lutut atau menahan napas. Pose harus memperlihatkan busana tanpa memerlukan lengkungan punggung yang menyakitkan. Sepakati durasi pose dengan sutradara.",
+      "Tandai titik akhir. Berjalanlah, berhenti selama dua detik, lalu keluar dari pose. Ulangi lima kali dengan sepatu nyaman.",
+      "Apa yang menentukan pose akhir?",
+      [
+        "Lengkungan punggung yang dalam dan wajib",
+        "Arahan peragaan, busana, dan stabilitas",
+        "Berhenti selama mungkin"
+      ],
+      1
+    ],
+    [
+      "Putaran dan perubahan arah",
+      "Perlambat sebelum berputar, pastikan pijakan stabil, lalu melangkah ke arah baru. Jangan memuntir lutut ketika telapak kaki tetap diam. Pelajari putaran dengan sepatu hak tinggi hanya setelah Anda mampu melakukannya dengan percaya diri menggunakan sepatu datar.",
+      "Lakukan tiga putaran perlahan sebesar 90 dan 180 derajat ke setiap arah, dengan ruang bebas yang cukup.",
+      "Apa cara yang lebih aman untuk mempelajari putaran?",
+      [
+        "Dengan kecepatan maksimum",
+        "Dengan memuntir lutut secara tajam",
+        "Perlahan, dengan melangkah dan mengendalikan tumpuan"
+      ],
+      2
+    ],
+    [
+      "Sepatu dan hak tinggi",
+      "Sepatu harus pas, menahan kaki dengan baik, dan memiliki sol yang utuh. Mulailah dengan sepatu datar atau berhak rendah dan stabil. Menambah tinggi hak tidak wajib. Periksa permukaan dan hambatan; jika merasakan sakit atau tidak stabil, berhenti dan ganti sepatu.",
+      "Periksa sol dan pengencang sepatu, kemudian ambil beberapa langkah di dekat tumpuan stabil. Jangan beralih ke sepatu yang lebih menantang jika kehilangan keseimbangan.",
+      "Kapan latihan boleh dibuat lebih menantang?",
+      [
+        "Ketika langkah dasar stabil dan bebas nyeri",
+        "Meskipun sepatu licin",
+        "Segera dengan hak tertinggi"
+      ],
+      0
+    ],
+    [
+      "Jatuh di runway",
+      "Jika Anda jatuh, keselamatan lebih penting daripada melanjutkan peragaan. Jangan langsung melompat berdiri. Nilai kondisi Anda; setelah kepala terbentur, mengalami nyeri hebat, pusing, dugaan cedera leher, atau tidak mampu menumpukan berat badan pada kaki, jangan mencoba melanjutkan dan panggil bantuan. Jika tidak ada tanda cedera dan Anda merasa stabil, bangkit dengan tenang, dengan bantuan petugas jika perlu, dan ikuti arahan mereka. Jangan berlatih jatuh dengan sengaja.",
+      "Tanpa menjatuhkan diri, latih skenario secara lisan: berhenti, nilai kondisi, minta bantuan, dan beri tahu penanggung jawab. Diskusikan lokasi petugas di tempat acara.",
+      "Apa yang harus dilakukan terlebih dahulu setelah jatuh?",
+      [
+        "Langsung melompat berdiri",
+        "Menilai kondisi dan memanggil bantuan jika perlu",
+        "Menyembunyikan rasa sakit dan menyelesaikan peragaan"
+      ],
+      1
+    ],
+    [
+      "Masalah busana dan properti",
+      "Sebelum masuk ke runway, periksa pengencang, panjang kelim, dan kebebasan bergerak. Jika pakaian tersangkut, jangan menariknya dengan paksa: berhenti dan lepaskan dengan hati-hati atau minta bantuan petugas. Jika ada risiko jatuh atau bagian tubuh tersingkap tanpa diinginkan, hentikan langkah dan ikuti isyarat yang disepakati.",
+      "Dengan pakaian biasa yang aman, berlatihlah berhenti dan memberi isyarat untuk meminta bantuan. Diskusikan bersama pasangan latihan cara meninggalkan runway jika sepatu rusak.",
+      "Apa yang harus dilakukan jika kelim tersangkut?",
+      [
+        "Terus berjalan dengan paksa",
+        "Mengabaikan hambatan",
+        "Berhenti dan mengatasi hambatan dengan aman atau meminta bantuan"
+      ],
+      2
+    ],
+    [
+      "Latihan runway lengkap",
+      "Sepakati rute, tanda, interval, tempo, pose, dan jalan keluar ke belakang panggung. Berjalanlah di rute tersebut tanpa penonton terlebih dahulu. Setelah merekam, nilai postur, ritme, stabilitas, putaran, dan penyajian busana. Jangan menilai tubuh berdasarkan berat atau tinggi badan; nilailah keterampilan yang telah dipelajari.",
+      "Lakukan perjalanan runway lengkap dengan sepatu nyaman: mulai, berjalan, berhenti, pose, putaran, dan keluar. Catat hasilnya dan identifikasi dua keterampilan yang perlu ditingkatkan.",
+      "Apa yang dinilai dalam latihan akhir?",
+      [
+        "Pengendalian gerakan, keselamatan, dan penyelesaian arahan kerja",
+        "Berat dan tinggi badan peserta",
+        "Hanya kecepatan berjalan"
+      ],
+      0
+    ]
+  ],
+  "exam": [
+    [
+      1,
+      "Sebelum memasuki runway, Anda menyadari bahwa sol sepatu Anda licin di permukaannya. Apa yang harus dilakukan?",
+      "Beri tahu koordinator dan cari solusi yang aman sebelum masuk",
+      "Tingkatkan kecepatan untuk mengurangi kontak dengan lantai",
+      "Lanjutkan jika penonton sudah menunggu"
+    ],
+    [
+      1,
+      "Bagaimana melakukan putaran 180 derajat dengan aman?",
+      "Perlambat langkah dan melangkahlah ke arah baru sambil mengendalikan pijakan",
+      "Putar badan secara tajam dengan telapak kaki tetap diam",
+      "Pindahkan seluruh berat badan ke ujung kaki dan puntir lutut"
+    ],
+    [
+      1,
+      "Saat peragaan busana, model di depan tiba-tiba melambat. Apa yang harus dilakukan?",
+      "Sesuaikan tempo secara mulus dan pertahankan jarak",
+      "Percepat langkah dan salip model tersebut di bagian yang sempit",
+      "Pertahankan kecepatan sebelumnya tanpa memperhatikan jarak"
+    ],
+    [
+      1,
+      "Setelah jatuh di runway, Anda mengalami nyeri hebat dan pusing. Apa yang harus dilakukan?",
+      "Hentikan peragaan dan panggil bantuan",
+      "Segera bangkit dan selesaikan penampilan",
+      "Tunggu musik berakhir sebelum melaporkan rasa sakit"
+    ],
+    [
+      2,
+      "Dalam potret yang diambil terlalu dekat, bagian wajah yang lebih dekat terlihat lebih besar. Apa yang harus diubah terlebih dahulu?",
+      "Jauhkan kamera, lalu sesuaikan pembingkaian",
+      "Gunakan latar belakang yang lebih gelap",
+      "Tingkatkan kontras saat menyunting foto"
+    ],
+    [
+      2,
+      "Fotografer sedang memotret jaket untuk katalog. Tangan model menutupi pengencang jaket. Bagaimana memperbaiki foto tersebut?",
+      "Ubah posisi tangan agar pengencang tetap terlihat",
+      "Tekan tangan lebih kuat pada pengencang",
+      "Ubah ekspresi wajah saja"
+    ],
+    [
+      2,
+      "Serangkaian foto perlu menyampaikan tiga suasana hati berbeda. Bagaimana mengatur ekspresi wajah?",
+      "Ubah ekspresi secara mulus dan rileks di antara pengambilan gambar",
+      "Pertahankan ekspresi tegang sepanjang pemotretan",
+      "Selalu pertahankan arah pandangan yang sama"
+    ],
+    [
+      2,
+      "Sutradara mengusulkan agar Anda duduk di atas struktur dekoratif yang tidak dikenal. Apa yang harus dilakukan terlebih dahulu?",
+      "Periksa apakah penggunaannya diizinkan dan apakah struktur tersebut stabil",
+      "Duduk dengan hati-hati tanpa memeriksa",
+      "Minta fotografer mengambil gambar lebih cepat"
+    ],
+    [
+      3,
+      "Label jaket menunjukkan ukuran yang biasa Anda gunakan, tetapi jaket membatasi gerakan bahu dan lengan. Apa yang harus menjadi dasar pilihan Anda?",
+      "Kesesuaian ukuran, kebebasan bergerak, dan tabel ukuran merek",
+      "Pertahankan ukuran itu karena angka lebih penting daripada kesesuaian",
+      "Pilih ukuran yang lebih kecil lagi untuk siluet yang tegas"
+    ],
+    [
+      3,
+      "Apa cara praktis untuk mulai menyusun lemari pakaian kapsul?",
+      "Pilih pakaian yang dapat dipadukan untuk situasi nyata dan uji kombinasinya",
+      "Beli hanya pakaian dari koleksi terbaru",
+      "Pilih banyak pakaian terpisah yang tidak dapat dipadukan"
+    ],
+    [
+      3,
+      "Undangan mencantumkan black tie, tetapi pilihan busana yang diperbolehkan tidak jelas. Apa yang harus dilakukan?",
+      "Klarifikasi persyaratan dengan penyelenggara",
+      "Anggap semua pakaian hitam sudah memadai",
+      "Pilih pakaian berdasarkan aturan berpakaian kantor biasa"
+    ],
+    [
+      3,
+      "Untuk pemotretan katalog, padu padan harus terutama menampilkan pakaian klien. Bagaimana memilihnya?",
+      "Pertimbangkan arahan kerja, kesesuaian ukuran, dan visibilitas pakaian utama",
+      "Tambahkan sebanyak mungkin aksesori berwarna cerah",
+      "Pilih hanya barang yang paling mahal"
+    ],
+    [
+      4,
+      "Bagaimana membuat padu padan monokrom sambil mempertahankan variasi visual?",
+      "Gunakan satu rona dengan variasi tingkat kecerahan dan tekstur",
+      "Gunakan tiga rona dengan jarak yang sama pada roda warna",
+      "Padukan hanya warna komplementer"
+    ],
+    [
+      4,
+      "Di mana tempat paling andal untuk memeriksa komposisi serat suatu pakaian?",
+      "Label komposisi serat pakaian",
+      "Harga dan nama toko",
+      "Tingkat kilau kain"
+    ],
+    [
+      4,
+      "Pola kecil yang berulang menimbulkan efek moiré pada foto uji. Apa yang harus dilakukan?",
+      "Sepakati penyesuaian kondisi dengan fotografer dan periksa foto baru",
+      "Lanjutkan pemotretan tanpa memeriksa hasilnya",
+      "Basahi kain untuk menghilangkan efek tersebut"
+    ],
+    [
+      4,
+      "Bagaimana memilih perhiasan untuk iklan gaun ketika gaun merupakan objek utama?",
+      "Pilih perhiasan sesuai arahan kerja dan pastikan tidak menutupi detail",
+      "Pilih perhiasan terbesar tanpa memperhatikan tugas",
+      "Kenakan semua perhiasan yang tersedia"
+    ],
+    [
+      5,
+      "Bagaimana mempersiapkan kulit sebelum pemotretan penting?",
+      "Gunakan pembersih lembut yang sudah dikenal dan perawatan kulit yang sesuai",
+      "Uji beberapa produk aktif baru sekaligus",
+      "Selalu lakukan eksfoliasi intensif"
+    ],
+    [
+      5,
+      "Bagaimana penata rias dapat menggunakan maskara bersama dengan lebih aman?",
+      "Gunakan aplikator sekali pakai yang baru tanpa mencelupkan kembali aplikator bekas",
+      "Gunakan satu aplikator untuk seluruh tim",
+      "Masukkan kembali aplikator bekas setelah dilap dengan tisu"
+    ],
+    [
+      5,
+      "Warna alas bedak terlihat berbeda dari warna leher. Apa yang harus dilakukan?",
+      "Periksa rona dalam cahaya yang sesuai, lalu baurkan atau koreksi peralihan warnanya",
+      "Oleskan lapisan lebih tebal dengan rona yang sama",
+      "Abaikan leher jika hanya mengambil potret"
+    ],
+    [
+      5,
+      "Bagaimana menentukan intensitas riasan runway?",
+      "Pertimbangkan pencahayaan, konsep, dan foto uji",
+      "Selalu aplikasikan lapisan setebal mungkin",
+      "Gunakan susunan yang sama untuk setiap wajah dan peragaan"
+    ],
+    [
+      6,
+      "Sinar matahari terik diperkirakan selama pemotretan luar ruangan yang panjang. Bagaimana mempersiapkan diri?",
+      "Rencanakan tempat teduh, pakaian pelindung, tabir surya SPF 30+, dan pemakaian ulang sesuai petunjuk",
+      "Gunakan tabir surya sekali saja untuk sepanjang hari",
+      "Hindari istirahat di tempat teduh"
+    ],
+    [
+      6,
+      "Penata gaya mengusulkan pewarnaan rambut yang tidak tercantum dalam arahan kerja. Apa yang harus dilakukan?",
+      "Diskusikan prosedur terlebih dahulu dan putuskan secara bebas apakah akan menyetujuinya",
+      "Otomatis setuju karena pekerjaan sudah dimulai",
+      "Tunda pembahasan hingga pewarnaan selesai"
+    ],
+    [
+      6,
+      "Bagaimana mempersiapkan hari kerja yang panjang dengan banyak berdiri?",
+      "Rencanakan makan teratur, air minum, istirahat, dan sepatu nyaman",
+      "Batasi minum agar lebih jarang meninggalkan lokasi",
+      "Lewatkan makan demi penampilan"
+    ],
+    [
+      6,
+      "Di lokasi pemotretan, rekan kerja meminta menggunakan sisir pribadi Anda. Bagaimana menjaga kebersihan?",
+      "Jangan berbagi tanpa pembersihan yang tepat dan tawarkan alat bersih",
+      "Serahkan sisir tanpa membersihkannya",
+      "Bersihkan hanya setelah seluruh tim menggunakannya"
+    ],
+    [
+      7,
+      "Lembar jadwal kerja menyebutkan bahwa model harus datang sebelum pemotretan dimulai. Mengapa?",
+      "Untuk persiapan, pengepasan busana, atau tata rias yang dijadwalkan",
+      "Karena waktu kedatangan selalu berarti akhir giliran kerja",
+      "Karena model harus mulai berpose tanpa instruksi"
+    ],
+    [
+      7,
+      "Model mengambil produk dengan tangan berbeda dalam dua pengambilan video. Apa masalahnya?",
+      "Kesinambungan gambar dapat terganggu saat penyuntingan",
+      "Gambar otomatis menjadi buram",
+      "Pencahayaan otomatis berubah"
+    ],
+    [
+      7,
+      "Pasangan model tidak menyetujui sentuhan yang diusulkan dalam suatu adegan. Apa yang harus dilakukan?",
+      "Sepakati versi adegan tanpa kontak fisik",
+      "Lakukan tindakan karena sutradara telah menyetujuinya",
+      "Mulai pengambilan gambar dan bahas persetujuan sesudahnya"
+    ],
+    [
+      7,
+      "Peralatan berbahaya ditemukan di rute saat pemotretan di luar studio. Apa yang harus dilakukan?",
+      "Berhenti, beri tahu penanggung jawab, dan sepakati rute aman",
+      "Pindahkan sendiri peralatan yang tidak dikenal",
+      "Berjalan lebih cepat melewati bagian berbahaya"
+    ],
+    [
+      8,
+      "Foto seperti apa yang paling sesuai untuk digitals?",
+      "Foto alami terkini tanpa filter yang mengubah penampilan",
+      "Foto dengan retus berlebihan dan efek",
+      "Hanya foto editorial lama"
+    ],
+    [
+      8,
+      "Informasi apa yang sesuai untuk comp card yang dipublikasikan?",
+      "Nama profesional, materi terkini, dan kontak profesional yang diizinkan",
+      "Alamat rumah dan pindai paspor",
+      "Kata sandi untuk mengakses portofolio"
+    ],
+    [
+      8,
+      "Apa yang harus diperiksa sebelum mengirim self-tape?",
+      "Kesesuaian dengan instruksi, pembingkaian, audio, dan format berkas",
+      "Jumlah efek sebanyak mungkin",
+      "Ketersediaan publik setiap rekaman"
+    ],
+    [
+      8,
+      "Agen yang tidak dikenal menjanjikan kontrak terjamin setelah uang segera ditransfer. Apa yang harus dilakukan?",
+      "Jangan membayar di bawah tekanan dan verifikasi organisasi secara independen",
+      "Transfer uang selagi tawaran tersedia",
+      "Kirim kode perbankan untuk konfirmasi"
+    ],
+    [
+      9,
+      "Anda menyadari akan terlambat untuk pengepasan busana. Apa respons profesional?",
+      "Beri tahu penanggung jawab sebelumnya dan sampaikan perkiraan waktu kedatangan yang realistis",
+      "Laporkan hanya setelah pengepasan selesai",
+      "Kirim pesan tanpa menyebutkan kemungkinan keterlambatan"
+    ],
+    [
+      9,
+      "Fotografer dan perancang busana memberikan instruksi yang bertentangan. Apa tindakan terbaik?",
+      "Minta penanggung jawab mengoordinasikan satu solusi",
+      "Laksanakan kedua tugas yang tidak sesuai secara bersamaan",
+      "Hentikan komunikasi dengan seluruh tim atas inisiatif sendiri"
+    ],
+    [
+      9,
+      "Dalam sebuah presentasi internasional, Anda tidak mengetahui preferensi salam seseorang. Bagaimana memulainya?",
+      "Dengan salam yang netral dan sopan",
+      "Dengan kontak fisik wajib",
+      "Dengan lelucon tentang asal-usul orang tersebut"
+    ],
+    [
+      9,
+      "Bolehkah Anda langsung memublikasikan foto belakang panggung koleksi baru?",
+      "Hanya setelah memeriksa izin dan waktu publikasi",
+      "Ya, jika foto diambil dengan ponsel sendiri",
+      "Ya, jika Anda tidak menandai perancang busana"
+    ],
+    [
+      10,
+      "Honorarium 500, komisi 20% dari jumlah itu, dan pengeluaran yang tidak diganti 30. Berapa sisanya sebelum pajak?",
+      "370",
+      "400",
+      "470"
+    ],
+    [
+      10,
+      "Kontrak tidak menentukan jangka waktu penggunaan gambar iklan. Apa yang harus dilakukan?",
+      "Klarifikasi dan sepakati jangka waktu sebelum menandatangani",
+      "Anggap jangka waktunya otomatis satu bulan",
+      "Anggap klien sama sekali tidak boleh menggunakan gambar"
+    ],
+    [
+      10,
+      "Apakah izin untuk pemotretan biasa mencakup pembuatan replika digital?",
+      "Tidak otomatis: tujuan dan ketentuan penggunaan tersebut harus diklarifikasi secara terpisah",
+      "Selalu, jika fotonya digital",
+      "Selalu, jika klien sudah membayar pekerjaan"
+    ],
+    [
+      10,
+      "Apa yang harus dipertimbangkan ketika bekerja dengan model di bawah umur?",
+      "Persyaratan hukum setempat, keterlibatan wali sah, dan perlindungan tambahan",
+      "Hanya persetujuan fotografer",
+      "Hanya persetujuan agensi model"
+    ],
+    [
+      11,
+      "Saat pengepasan, kelim panjang tersangkut pada sepatu. Apa yang harus dilakukan?",
+      "Beri tahu petugas busana dan sepakati penyesuaian yang aman",
+      "Potong sendiri busana sampel",
+      "Periksa masalahnya hanya saat peragaan di depan publik"
+    ],
+    [
+      11,
+      "Bagaimana mengatur pergantian busana yang cepat tanpa risiko yang tidak perlu?",
+      "Tata busana sebelumnya dan periksa pengencang sebelum masuk ke runway",
+      "Ganti persiapan dengan kecepatan maksimum",
+      "Lewatkan pemeriksaan sepatu dan aksesori"
+    ],
+    [
+      11,
+      "Anda melewatkan isyarat masuk dari koordinator. Apa yang harus dilakukan?",
+      "Tetap di area aman dan klarifikasi langkah selanjutnya",
+      "Berlari keluar dan mengejar kelompok",
+      "Mulai berjalan kembali atas inisiatif sendiri"
+    ],
+    [
+      11,
+      "Bolehkah Anda meninggalkan tempat acara segera setelah penampilan terakhir?",
+      "Konfirmasikan dahulu bahwa pekerjaan selesai dan kembalikan barang yang disepakati",
+      "Ya, meskipun masih mengenakan busana klien",
+      "Ya, jika tidak menerima instruksi pengembalian"
+    ],
+    [
+      12,
+      "Bagaimana menilai latihan berjalan di runway secara lengkap?",
+      "Berdasarkan stabilitas, kemampuan mengulang rute, dan kesesuaian dengan arahan kerja",
+      "Berdasarkan berat badan peserta",
+      "Berdasarkan kecepatan tanpa memperhatikan teknik"
+    ],
+    [
+      12,
+      "Portofolio latihan belum memiliki foto praktik yang diperlukan. Bagaimana mencatat hasilnya?",
+      "Catat dengan jujur bahwa keterampilan belum dinilai dan rencanakan latihan",
+      "Tandai keterampilan sebagai telah terkonfirmasi sepenuhnya",
+      "Gunakan foto orang lain tanpa izin"
+    ],
+    [
+      12,
+      "Bagaimana memeriksa kualitas penataan gaya akhir?",
+      "Berdasarkan kesesuaian ukuran, keserasian detail, kenyamanan, dan kesesuaian dengan arahan kerja",
+      "Berdasarkan jumlah barang yang dibeli",
+      "Berdasarkan kemiripan dengan model lain"
+    ],
+    [
+      12,
+      "Apa yang dikonfirmasi oleh sertifikat akademi daring ini?",
+      "Penyelesaian kursus pendidikan dan penilaian pengetahuan yang ditentukan",
+      "Kualifikasi profesional yang diakui negara",
+      "Jaminan pekerjaan di agensi model"
+    ],
+    [
+      1,
+      "Setelah berhenti di runway, Anda perlu berpose. Bagaimana mempertahankan stabilitas?",
+      "Pindahkan berat badan secara mulus ke tumpuan yang stabil tanpa mengunci lutut",
+      "Berhenti mendadak dan tahan napas",
+      "Lengkungkan punggung hingga terasa sakit demi efek visual"
+    ],
+    [
+      10,
+      "Selama pemotretan, diusulkan tindakan di luar ketentuan yang telah disepakati. Apa yang harus dilakukan?",
+      "Berhenti, klarifikasi ketentuan baru, dan putuskan secara bebas apakah akan menyetujuinya",
+      "Lanjutkan dengan menganggap persetujuan sebelumnya berlaku untuk segala hal",
+      "Setuju untuk menghindari diskusi dengan tim"
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Kamera, sudut, dan jarak",
+      "Sudut kamera menentukan bagian wajah dan pakaian yang terlihat, sedangkan jarak memengaruhi perspektif. Saat memotret dari jarak sangat dekat, hidung dan bagian tubuh yang lebih dekat dapat tampak lebih besar. Untuk potret netral, mulailah dengan kamera kira-kira setinggi mata dan pada jarak yang memadai; sesuaikan pemotongan gambar setelah memilih jarak. Gunakan sudut tinggi dan rendah secara sengaja sesuai arahan kerja, bukan sebagai metode universal untuk mengubah penampilan.",
+      "Letakkan ponsel pada penyangga yang stabil. Ambil tiga potret dengan ekspresi yang sama: setinggi mata, sedikit lebih tinggi, dan sedikit lebih rendah. Bandingkan dua jarak kamera tanpa menilai penampilan sebagai baik atau buruk. Catat perubahan perspektif dan visibilitas pakaian.",
+      "Apa yang terutama mengubah perspektif wajah?",
+      [
+        "Jarak antara kamera dan model",
+        "Warna latar belakang",
+        "Nama berkas"
+      ],
+      0
+    ],
+    [
+      "Pose dasar seluruh tubuh",
+      "Mulailah dengan sikap berdiri stabil, lutut rileks, dan pernapasan bebas. Pindahkan sebagian berat badan ke satu kaki, biarkan kaki lainnya siap untuk langkah kecil atau putaran alami. Posisi badan bergantung pada busana: sikap menghadap ke depan menunjukkan simetri, sedangkan putaran tiga perempat memperlihatkan volume. Jangan mengambil posisi yang menyakitkan demi foto.",
+      "Ambil tiga foto seluruh tubuh: menghadap ke depan, dengan badan berputar tiga perempat, dan dengan satu langkah kecil ke depan. Bandingkan visibilitas siluet pakaian dan keseimbangan.",
+      "Bagaimana memilih pose untuk katalog pakaian?",
+      [
+        "Selalu lengkungkan punggung sejauh mungkin",
+        "Pertimbangkan visibilitas pakaian, arahan kerja, dan stabilitas",
+        "Selalu berdiri dengan satu kaki"
+      ],
+      1
+    ],
+    [
+      "Lengan, tangan, dan interaksi dengan busana",
+      "Tangan harus mendukung komposisi: sentuh dengan ringan saku, kelepak kerah, atau ikat pinggang, atau biarkan tangan berada secara alami di sisi tubuh. Hindari menekan kulit, ketegangan jari berlebihan, dan menutupi detail penting pakaian. Sepakati penempatan tangan dengan fotografer dan penata gaya; jangan menarik kain halus tanpa izin.",
+      "Dalam sikap berdiri yang sama, coba tiga posisi tangan: rileks ke bawah, menyentuh ringan kelepak kerah, dan satu tangan dekat saku. Bandingkan visibilitas aksesori, tangan, dan detail utama busana.",
+      "Apa yang harus diperiksa saat mengatur pose tangan?",
+      [
+        "Hanya jumlah jari dalam bingkai",
+        "Bahwa tangan selalu sepenuhnya tersembunyi",
+        "Bahwa tangan rileks dan tidak menutupi detail utama"
+      ],
+      2
+    ],
+    [
+      "Posisi kepala, leher, dan dagu",
+      "Pertahankan leher dalam posisi nyaman. Perubahan kecil sudut kepala memengaruhi garis rahang dan distribusi cahaya. Pertama hadaplah ke kamera, kemudian putar sedikit ke arah sumber cahaya. Jangan meregangkan leher secara berlebihan atau menengadahkan kepala terlalu lama. Pertimbangkan kerah, perhiasan, dan suasana foto.",
+      "Ambil lima potret: menghadap lurus, sedikit ke kanan, sedikit ke kiri, dagu sedikit lebih tinggi, dan dagu sedikit lebih rendah. Bandingkan cahaya dan visibilitas kerah; hindari posisi yang menimbulkan ketidaknyamanan.",
+      "Bagaimana mengubah posisi kepala dengan aman?",
+      [
+        "Dengan gerakan kecil yang nyaman tanpa ketegangan",
+        "Dengan menengadahkan kepala secara tajam",
+        "Dengan meregangkan leher sejauh mungkin"
+      ],
+      0
+    ],
+    [
+      "Arah pandangan dan mata",
+      "Pandangan dapat diarahkan langsung ke lensa, ke titik pilihan di luar bingkai, atau ke objek yang sedang Anda gunakan. Kontak mata langsung membangun hubungan dengan penonton, sedangkan melihat ke samping dapat membantu menyampaikan cerita. Sepakati titik pandang sebelum pemotretan; jangan menatap langsung sumber cahaya kuat dan beristirahatlah jika mata lelah.",
+      "Pilih tiga titik: lensa, objek di dekat lensa, dan titik di samping. Ambil tiga gambar dengan pose yang sama, hanya dengan mengubah arah pandangan. Jelaskan suasana setiap gambar.",
+      "Bagaimana memilih arah pandangan?",
+      [
+        "Selalu melihat ke lensa",
+        "Sesuai arahan foto dan petunjuk fotografer",
+        "Selalu menatap langsung ke lampu"
+      ],
+      1
+    ],
+    [
+      "Ekspresi wajah dan tampilan emosional",
+      "Ekspresi netral dimulai dengan merilekskan rahang dan dahi. Untuk tersenyum, gunakan pemicu emosi alami tanpa menahan senyum hingga lelah. Fotografi editorial dapat memerlukan ketenangan, keteguhan, kegembiraan, atau perenungan. Beralihlah secara bertahap dari satu ekspresi ke ekspresi lainnya dan hindari ekspresi berlebihan kecuali diperlukan oleh arahan artistik.",
+      "Ambil empat potret: netral, senyum tipis, percaya diri, dan penuh perenungan. Rilekskan wajah di antara pengambilan gambar. Pilih keterangan foto yang menyampaikan setiap suasana hati.",
+      "Bagaimana beralih di antara ekspresi?",
+      [
+        "Tegangkan otot wajah dengan kuat",
+        "Jangan pernah rileks di antara pengambilan gambar",
+        "Secara bertahap, dengan rileks di antara pengambilan gambar"
+      ],
+      2
+    ],
+    [
+      "Pose duduk dan benda penopang",
+      "Pastikan kursi, bangku, atau benda lain stabil dan memang dirancang untuk menahan berat badan. Duduklah dengan gerakan terkendali, topangkan kaki, dan pertahankan punggung dalam posisi nyaman. Variasikan putaran badan dan posisi lengan sambil memeriksa lipatan dan visibilitas busana. Jangan bersandar pada dekorasi yang rapuh atau naik ke atas perabot tanpa izin.",
+      "Di kursi yang stabil, coba tiga variasi: menghadap lurus, sedikit berputar, dan dengan lengan bawah bertumpu pada paha. Periksa bagaimana posisi kaki dan lengan memengaruhi visibilitas pakaian.",
+      "Apa yang harus dilakukan sebelum menggunakan properti?",
+      [
+        "Periksa stabilitas dan sepakati penggunaannya",
+        "Berdiri di atasnya untuk mendapatkan pose mencolok",
+        "Anggap semua benda aman"
+      ],
+      0
+    ],
+    [
+      "Pose dinamis",
+      "Gambar dinamis dapat dihasilkan dengan langkah kecil, putaran mulus, gerakan lengan, atau gerakan kain. Sepakati momen pengambilan gambar dan batas gerakan. Mulailah perlahan; jangan berlari di lantai licin atau melompat tanpa persiapan. Gerakan yang dapat diulang membantu fotografer menangkap momen yang tepat.",
+      "Di area kosong, ambil lima langkah perlahan dan berhenti pada titik yang sama. Rekam video pendek atau rangkaian gambar. Identifikasi tahap ketika busana paling terlihat sementara gerakan tetap terkendali.",
+      "Apa yang membantu menghasilkan gambar dinamis yang dapat diulang?",
+      [
+        "Gerakan mendadak yang tidak dapat diprediksi",
+        "Rute yang disepakati dan tempo terkendali",
+        "Bergerak tanpa memperhatikan ruang"
+      ],
+      1
+    ],
+    [
+      "Pencahayaan, bayangan, dan penyajian busana",
+      "Cahaya lembut yang tersebar mengurangi bayangan tajam, sedangkan cahaya terarah menegaskan bentuk dan tekstur. Memutar badan atau wajah terhadap cahaya dapat memperlihatkan atau menyembunyikan detail pakaian. Diskusikan efek yang diinginkan dengan fotografer; jangan menyesuaikan peralatan sendiri. Waspadai kabel, penyangga, dan peralatan panas.",
+      "Dalam cahaya siang yang tersebar di dekat jendela, ambil tiga foto: menghadap jendela, menyamping, dan membentuk sudut. Bandingkan bayangan dan visibilitas kain. Jangan menatap matahari secara langsung.",
+      "Apa yang menentukan posisi model terhadap cahaya?",
+      [
+        "Hanya warna sepatu",
+        "Aturan tetap untuk selalu membelakangi jendela",
+        "Arahan pemotretan, bayangan, dan visibilitas detail"
+      ],
+      2
+    ],
+    [
+      "Pemotretan uji dan umpan balik profesional",
+      "Sebelum pemotretan, sepakati tujuan gambar, pakaian, pose yang dapat diterima, publikasi, dan batas interaksi. Ubah satu detail pose setiap kali agar hasilnya dapat dibandingkan. Setelah itu nilai kriteria teknis: ketajaman, komposisi, kesesuaian dengan arahan kerja, visibilitas pakaian, dan gerakan alami. Tolak tugas yang melanggar batasan yang telah disepakati.",
+      "Siapkan rangkaian kecil enam gambar: potret, tiga perempat, seluruh tubuh, duduk, dinamis, dan detail pakaian. Pilih tiga gambar berdasarkan kriteria teknis dan catat dua tujuan khusus untuk latihan berikutnya. Jangan memublikasikan gambar orang lain tanpa persetujuan.",
+      "Apa yang termasuk umpan balik konstruktif?",
+      [
+        "Komentar spesifik tentang pose, pencahayaan, dan arahan kerja",
+        "Penilaian yang menghina tubuh",
+        "Tuntutan untuk melanggar batasan yang disepakati"
+      ],
+      0
+    ]
+  ],
+  "styleLessons": [
+    [
+      "Gaya pribadi dan tujuan padu padan busana",
+      "Gaya adalah sistem pilihan, bukan kewajiban mengikuti tren. Mulailah dari tujuan: pakaian sehari-hari, casting, pertemuan bisnis, peragaan busana, atau perayaan. Pertimbangkan aturan berpakaian, iklim, gerakan, preferensi pribadi, dan anggaran. Dalam modeling, konsep kreatif yang telah disepakati diutamakan, tetapi tidak mengesampingkan keselamatan atau batasan pribadi.",
+      "Pilih tiga situasi: casting, pertemuan dengan klien, dan acara malam. Untuk setiap situasi, tuliskan persyaratan pakaian, alas kaki, dan kenyamanan, serta dua padu padan yang sesuai dari barang yang sudah Anda miliki.",
+      "Dari mana pemilihan padu padan busana dimulai?",
+      [
+        "Menentukan tujuan dan kondisi",
+        "Membeli merek termahal",
+        "Meniru sembarang tampilan yang sedang tren"
+      ],
+      0
+    ],
+    [
+      "Kesesuaian busana dan pengukuran",
+      "Busana yang pas berarti potongannya sesuai dengan tubuh dan tujuan pemakaiannya. Ukur menggunakan pita ukur fleksibel tanpa menariknya terlalu kencang, lalu lihat tabel ukuran produsen terkait. Periksa jahitan bahu, kebebasan bergerak di sekitar dada dan pinggul, posisi ban pinggang, serta panjang lengan. Ukuran tidak selalu sama antarmerek; pilih busana berdasarkan kesesuaian, bukan angka pada label.",
+      "Ukur panjang lengan, lingkar dada, pinggang, dan pinggul di atas pakaian tipis, atau gunakan ukuran busana yang sudah pas. Bandingkan dengan tabel ukuran satu merek. Periksa apakah Anda dapat duduk, mengangkat lengan, dan berjalan dengan nyaman.",
+      "Apa yang paling penting saat memilih ukuran?",
+      [
+        "Selalu mengambil ukuran lebih kecil",
+        "Kesesuaian busana, kebebasan bergerak, dan tabel ukuran produsen",
+        "Menggunakan ukuran merek lain tanpa mencobanya"
+      ],
+      1
+    ],
+    [
+      "Siluet dan proporsi visual",
+      "Siluet adalah garis luar suatu padu padan busana. Potongan lurus, pas badan, bervolume, dan berbentuk A memberikan kesan yang berbeda. Panjang pakaian luar, garis pinggang, penempatan saku, serta batas warna yang kontras mengubah proporsi busana yang terlihat. Tidak ada bentuk tubuh ideal yang wajib dimiliki: pilih efek yang mendukung arahan kerja tanpa menilai harga diri seseorang dari bentuk tubuhnya.",
+      "Bandingkan dua padu padan dengan panjang lapisan luar dan posisi garis pinggang yang berbeda. Ambil foto dari jarak yang sama. Jelaskan perubahan garis luarnya tanpa menghakimi tubuh.",
+      "Apa yang dimaksud dengan siluet?",
+      [
+        "Nama ukuran pakaian",
+        "Harga kain",
+        "Garis luar suatu padu padan busana"
+      ],
+      2
+    ],
+    [
+      "Pakaian dasar dan lemari pakaian kapsul",
+      "Lemari pakaian kapsul adalah kumpulan pakaian yang dapat dipadukan dan memenuhi kebutuhan tertentu. Mulailah dengan warna netral atau warna favorit yang serasi, bawahan dan atasan yang sesuai, satu lapisan tambahan, serta sepatu nyaman. Jumlah barang bergantung pada gaya hidup, musim, dan akses ke fasilitas pencucian. Tidak perlu membeli semuanya dari awal: tinjau dahulu pakaian yang sudah Anda miliki.",
+      "Pilih dua bawahan, tiga atasan, dan satu lapisan tambahan dari pakaian Anda. Susun setidaknya lima kombinasi yang benar-benar dapat dikenakan dan catat barang yang memang belum tersedia.",
+      "Apa tujuan lemari pakaian kapsul?",
+      [
+        "Menciptakan padu padan yang serasi untuk situasi yang dibutuhkan",
+        "Membeli barang identik dari satu merek",
+        "Menghilangkan semua warna cerah"
+      ],
+      0
+    ],
+    [
+      "Kasual dan smart casual",
+      "Pakaian kasual bersifat santai, sedangkan smart casual menggabungkan kenyamanan dengan penampilan rapi yang dipertimbangkan dengan baik. Contohnya adalah celana bersih atau jeans yang sesuai, kemeja, pakaian rajut, blazer, serta alas kaki yang cocok untuk acara. Standar khusus bergantung pada penyelenggara dan budaya; jika ragu, klarifikasi harapan sebelumnya. Perhatikan kondisi kain, alas kaki, dan pengencang pakaian.",
+      "Susun padu padan kasual, lalu ubah menjadi smart casual dengan mengganti satu atau dua barang. Jelaskan bagaimana tingkat formalitas berubah dan alasannya.",
+      "Apa ciri khas smart casual?",
+      [
+        "Tuksedo yang wajib dikenakan",
+        "Perpaduan kenyamanan santai dan penampilan rapi yang sesuai",
+        "Tidak adanya aturan sama sekali"
+      ],
+      1
+    ],
+    [
+      "Aturan berpakaian bisnis dan formal",
+      "Business formal biasanya memerlukan padu padan yang lebih terstruktur dan serasi daripada business casual. Black tie dan white tie menunjukkan tingkat formalitas acara malam yang berbeda, bukan sekadar pakaian hitam atau putih. Selalu periksa undangan dan klarifikasi persyaratan tuan rumah. Pertimbangkan norma budaya dan pilihan yang setara tanpa memaksakan stereotip gender.",
+      "Pertimbangkan tiga undangan fiktif: business casual, business formal, dan black tie. Jelaskan busana dan alas kaki yang sesuai serta satu pertanyaan kepada penyelenggara yang dapat membantu menghindari kesalahan.",
+      "Di mana persyaratan berpakaian formal harus diperiksa?",
+      [
+        "Hanya di media sosial",
+        "Berdasarkan warna logo acara",
+        "Dalam undangan dan dengan penyelenggara"
+      ],
+      2
+    ],
+    [
+      "Busana berlapis dan pakaian musiman",
+      "Lapisan pakaian membantu menyesuaikan busana dengan suhu dan mengubah siluet. Lapisan dasar memberikan kenyamanan, lapisan tengah dapat mempertahankan kehangatan, dan lapisan luar melindungi dari angin serta hujan sesuai kebutuhan. Periksa apakah lapisan tidak membatasi gerakan atau menimbulkan lipatan yang tidak diinginkan. Dalam cuaca panas, pilih bahan ringan yang sesuai dan hindari kepanasan demi penampilan.",
+      "Susun padu padan untuk pagi yang sejuk dan siang yang lebih hangat. Sertakan lapisan yang dapat dilepas dan periksa kebebasan bergerak pada setiap variasi.",
+      "Apa tujuan utama pakaian berlapis sesuai musim?",
+      [
+        "Menyesuaikan diri dengan kondisi dan menjaga kenyamanan",
+        "Selalu mengenakan tiga lapisan tebal",
+        "Menyembunyikan setiap bentuk tubuh"
+      ],
+      0
+    ],
+    [
+      "Alas kaki dan keserasian busana",
+      "Alas kaki harus sesuai dengan aktivitas, permukaan, aturan berpakaian, dan bentuk kaki. Stabilitas serta kenyamanan penting saat berdiri atau berjalan dalam waktu lama; untuk pemotretan, sepakati efek visual dengan penata gaya. Periksa sol, pengencang, dan potensi gesekan. Jangan menahan rasa sakit demi busana, dan bawalah sepatu cadangan untuk peragaan yang panjang.",
+      "Pilih alas kaki untuk rute berjalan kaki, acara bisnis, dan pemotretan studio. Periksa stabilitas, keserasian dengan busana, dan kesesuaian setiap pilihan dengan kondisinya.",
+      "Bagaimana memilih alas kaki untuk acara yang berlangsung lama?",
+      [
+        "Hanya berdasarkan tinggi hak",
+        "Berdasarkan kenyamanan, stabilitas, dan persyaratan acara",
+        "Berdasarkan ukuran sepatu orang lain"
+      ],
+      1
+    ],
+    [
+      "Pengepasan, persiapan, dan perawatan busana",
+      "Cobalah seluruh padu padan dengan sepatu yang direncanakan dan lapisan dalam yang sesuai. Periksa kesesuaian saat bergerak, apakah kain menerawang dalam pencahayaan terkait, kondisi jahitan, noda, serta pengencang. Baca label perawatan sebelum menangani busana; jangan menggunakan satu suhu pencucian atau penyetrikaan untuk semua kain. Ubah pakaian milik orang lain atau sampel perancang hanya dengan izin penanggung jawab.",
+      "Siapkan satu padu padan untuk pemotretan: periksa jahitan, uji gerakan, bersihkan sepatu, baca label perawatan, dan buat daftar perlengkapan cadangan.",
+      "Apa yang harus dilakukan sebelum menyetrika kain yang tidak dikenal?",
+      [
+        "Selalu menggunakan suhu tertinggi",
+        "Mengabaikan simbol pada label",
+        "Memeriksa petunjuk perawatan dan pengaturan yang sesuai"
+      ],
+      2
+    ],
+    [
+      "Menyusun padu padan lengkap dan menilai hasilnya",
+      "Susun padu padan dari tujuan hingga detail: kegunaan, siluet, kesesuaian ukuran, warna, sepatu, aksesori, dan kepraktisan. Satu aksen yang menonjol sering membantu menjaga kejelasan visual, tetapi tidak wajib. Model harus menonjolkan pakaian klien, bukan mengalihkannya dengan detail yang tidak berkaitan. Berikan umpan balik berdasarkan kesesuaian busana dengan arahan kerja, bukan penampilan pribadi seseorang.",
+      "Buat dua padu padan: tampilan casting netral dan tampilan editorial ekspresif. Jelaskan lima pilihan untuk masing-masing dan periksa kesesuaian ukuran, kebebasan bergerak, dan kesesuaian dengan arahan kerja. Catat satu perbaikan.",
+      "Kriteria apa yang digunakan untuk menilai padu padan profesional yang sudah selesai?",
+      [
+        "Kesesuaian dengan arahan kerja, kesesuaian ukuran, dan keserasian detail",
+        "Hanya harga pakaian",
+        "Berat badan seseorang"
+      ],
+      0
+    ]
+  ],
+  "colorLessons": [
+    [
+      "Dasar warna: rona, tingkat kecerahan, dan saturasi",
+      "Warna dijelaskan melalui rona (misalnya biru), tingkat kecerahan (seberapa terang atau gelap), dan saturasi (intensitas warna). Karakteristik ini bekerja bersama dalam busana. Dua pakaian biru dapat berbeda tingkat kecerahan dan saturasinya sehingga menghasilkan kontras yang terlihat. Mulailah dari pakaian utama atau arahan pemotretan; warna lainnya harus mendukung efek yang diinginkan. Pencahayaan, tekstur, dan kamera mengubah persepsi warna.",
+      "Pilih tiga barang dengan rona sama tetapi tingkat kecerahan atau saturasi berbeda. Letakkan dalam cahaya siang yang tersebar dan jelaskan perbedaannya. Kemudian bandingkan di bawah pencahayaan buatan.",
+      "Apa yang dijelaskan oleh saturasi warna?",
+      [
+        "Intensitas suatu rona",
+        "Ukuran pakaian",
+        "Suhu pencucian"
+      ],
+      0
+    ],
+    [
+      "Roda warna dan kombinasi yang harmonis",
+      "Roda warna membantu merencanakan hubungan antarwarna. Dalam model pengajaran seni tradisional, warna yang bersebelahan disebut analog, warna yang berlawanan disebut komplementer, dan tiga warna dengan jarak kurang lebih sama disebut triadik. Contohnya biru dan hijau untuk palet analog, serta biru dan jingga untuk kontras. Posisi rona berbeda-beda pada setiap model warna, sehingga nilailah sampel nyata. Keserasian juga bergantung pada luas relatif setiap warna, tingkat kecerahan, saturasi, dan tujuan kreatif.",
+      "Buat tiga palet menggunakan pakaian atau kartu warna: analog, kontras, dan triadik. Pilih warna dominan dan aksen dalam setiap palet. Bandingkan palet yang sesuai untuk katalog bernuansa sederhana dan pemotretan ekspresif.",
+      "Apa sebutan warna yang bersebelahan pada roda warna?",
+      [
+        "Akromatik tanpa memandang rona",
+        "Analog",
+        "Pasti komplementer"
+      ],
+      1
+    ],
+    [
+      "Palet netral dan padu padan monokrom",
+      "Putih, abu-abu, dan hitam adalah warna akromatik; krem, biru navy, dan beberapa rona cokelat sering digunakan sebagai warna netral praktis. Padu padan monokrom dibangun berdasarkan satu rona dengan variasi tingkat kecerahan dan saturasi. Tekstur berbeda membantu membedakan lapisan. Bahan putih murni dan sangat gelap dapat kehilangan detail dalam foto jika pencahayaan atau eksposur tidak tepat, jadi periksa hasilnya bersama fotografer.",
+      "Susun satu padu padan netral dan satu padu padan monokrom dari barang yang tersedia. Foto keduanya dengan pencahayaan identik dan periksa apakah lapisan, jahitan, serta ciri utama dapat dibedakan.",
+      "Apa dasar padu padan monokrom?",
+      [
+        "Kombinasi wajib tiga warna kontras",
+        "Hanya pakaian putih",
+        "Satu rona dengan variasi yang diperbolehkan"
+      ],
+      2
+    ],
+    [
+      "Aksen warna dan palet pribadi",
+      "Aksen adalah detail menonjol yang mengarahkan perhatian: syal, tas, alas kaki, atau elemen pakaian. Rasio 60/30/10 dapat menjadi panduan untuk warna dominan, sekunder, dan aksen, tetapi bukan aturan ketat. Warna di dekat wajah memengaruhi kesan visual tergantung pencahayaan dan riasan. Membandingkan kain di dekat wajah lebih berguna daripada menyatakan secara mutlak bahwa suatu rona tidak boleh digunakan oleh seseorang. Pilih palet sesuai preferensi pribadi dan arahan kerja tanpa menganggap kulit atau penampilan sebagai kekurangan.",
+      "Dalam pencahayaan tersebar yang sama, coba dua rona berbeda di dekat wajah dan tambahkan satu aksen warna. Periksa pilihan yang paling efektif menyampaikan suasana yang diinginkan. Catat pengamatan tanpa menghakimi penampilan.",
+      "Mengapa menggunakan aksen warna?",
+      [
+        "Untuk mengarahkan perhatian dan mendukung konsep busana",
+        "Untuk menyembunyikan wajah dalam setiap situasi",
+        "Untuk membuat semua elemen sama cerahnya"
+      ],
+      0
+    ],
+    [
+      "Serat alami dan sifat kain",
+      "Katun umumnya menyerap kelembapan dengan baik dan cocok untuk berbagai pakaian sehari-hari; linen sering dipilih untuk cuaca hangat dengan mempertimbangkan kecenderungannya mudah kusut. Wol digunakan pada pakaian dengan tingkat isolasi panas yang berbeda, sedangkan sutra dapat menawarkan kilau khas dan jatuhan kain yang mengalir. Sifat kain tidak hanya bergantung pada serat, tetapi juga tenunan, kepadatan, penyelesaian, dan komposisi campuran. Jangan menentukan komposisi berdasarkan penampilan atau pengujian rumahan yang berbahaya: bacalah label.",
+      "Temukan tiga pakaian dengan komposisi serat berbeda yang tercantum pada label. Bandingkan kepadatan, kelenturan, tekstur, dan petunjuk perawatannya. Catat musim dan jenis pemotretan yang sesuai untuk setiap pakaian.",
+      "Apa yang harus diperiksa untuk menentukan komposisi kain?",
+      [
+        "Hanya warnanya",
+        "Label komposisi serat pakaian",
+        "Bau kain ketika dibakar"
+      ],
+      1
+    ],
+    [
+      "Serat regenerasi dan serat sintetis",
+      "Viskosa, modal, dan lyocell adalah serat yang berasal dari selulosa olahan; poliester, poliamida, dan elastana merupakan serat sintetis yang umum. Elastana sering ditambahkan untuk meningkatkan daya regang, sedangkan poliester dapat membantu mempertahankan bentuk dan mempercepat pengeringan, meskipun sifatnya bergantung pada konstruksi kain. Kain campuran menggabungkan sifat yang berbeda. Jangan menganggap bahan sintetis atau alami otomatis lebih baik: pertimbangkan kenyamanan, tujuan penggunaan, daya tahan, dan petunjuk perawatan.",
+      "Bandingkan label dua pakaian dari kain campuran. Periksa daya regang secara perlahan tanpa merusak kain dan pertimbangkan kesesuaiannya untuk gerakan di runway. Jangan meregangkan sampel perancang tanpa izin.",
+      "Mengapa elastana sering ditambahkan?",
+      [
+        "Untuk menjamin ketahanan terhadap air",
+        "Untuk selalu membuat kain lebih berat",
+        "Untuk meningkatkan daya regang pakaian"
+      ],
+      2
+    ],
+    [
+      "Tekstur, jatuhan kain, dan perilaku kain di depan kamera",
+      "Tekstur adalah karakter permukaan kain yang terlihat atau terasa, sedangkan jatuhan kain menggambarkan bagaimana kain membentuk lipatan karena beratnya sendiri. Permukaan matte dan mengilap memantulkan cahaya secara berbeda; kain padat dapat mempertahankan bentuk, sedangkan kain yang jatuh dengan luwes dapat menonjolkan gerakan. Pola kecil yang berulang terkadang menimbulkan efek moiré pada foto digital. Periksa kain saat bergerak dan dalam foto uji, terutama dalam pencahayaan kuat atau pada pola kontras. Jangan memaparkan bahan pada kelembapan atau panas berlebihan tanpa kesepakatan.",
+      "Pilih pakaian matte, mengilap, dan yang jatuh dengan lembut. Foto masing-masing dalam pencahayaan identik, dengan pose statis dan gerakan kecil. Bandingkan pantulan cahaya, lipatan, dan visibilitas detail.",
+      "Bagaimana mengidentifikasi silau atau efek moiré yang tidak diinginkan?",
+      [
+        "Ambil foto uji dalam kondisi pemotretan",
+        "Nilai hanya harga kain",
+        "Periksa hanya ukuran label"
+      ],
+      0
+    ],
+    [
+      "Perhiasan dan keserasian skala",
+      "Anting, cincin, jam tangan, gelang, dan kalung harus mendukung komposisi tanpa mengganggu gerakan atau penyajian busana. Pilih skala dan penempatan sesuai arahan kerja: perhiasan besar dapat menjadi objek utama, sedangkan perhiasan minimalis dapat melengkapi busana. Periksa pengencang, kontak dengan kulit, dan risiko tersangkut pada kain. Jika perhiasan milik klien, sepakati pengepasan, pengamanan, pencatatan barang, dan pengembalian. Lepaskan perhiasan jika menyebabkan iritasi kulit.",
+      "Buat dua versi padu padan yang sama: satu dengan perhiasan mencolok dan satu dengan beberapa perhiasan kecil. Periksa visibilitas kerah dan pengencang serta kebebasan bergerak; tentukan versi yang cocok untuk katalog pakaian dan iklan perhiasan.",
+      "Apa yang penting diperiksa sebelum mengenakan perhiasan di runway?",
+      [
+        "Hanya harganya",
+        "Pengencang, keselamatan, dan kesesuaian dengan arahan kerja",
+        "Bahwa semua perhiasan berukuran sama"
+      ],
+      1
+    ],
+    [
+      "Tas, ikat pinggang, syal, dan penutup kepala",
+      "Aksesori memiliki fungsi praktis atau komposisional. Ikat pinggang dapat menegaskan garis pinggang, syal dapat menambah warna dan tekstur, tas dapat mendukung tujuan busana, dan penutup kepala dapat melengkapi siluet. Selama peragaan, penempatan aksesori harus memungkinkan penonton melihat barang yang diiklankan tanpa membatasi gerakan. Jangan mengencangkan ikat pinggang atau syal hingga terasa tidak nyaman; periksa pengencang dan sepakati posisi aksesori dengan penata gaya.",
+      "Pilih dua set aksesori untuk satu padu padan: satu untuk pertemuan bisnis dan satu untuk pemotretan editorial. Lakukan uji berjalan dan ambil foto. Tentukan aksesori mana yang benar-benar mendukung tujuan.",
+      "Bagaimana menilai kesesuaian aksesori?",
+      [
+        "Berdasarkan jumlah logo",
+        "Dengan mewajibkan semua bahan sama",
+        "Berdasarkan fungsi, keselamatan, dan kesesuaian dengan busana"
+      ],
+      2
+    ],
+    [
+      "Penataan gaya akhir: palet, tekstur, dan aksesori",
+      "Bekerjalah secara berurutan: baca arahan kerja, pilih pakaian utama, tentukan palet, periksa bahan, tambahkan aksesori yang sesuai, dan ambil foto uji. Pertimbangkan kondisi acara, konteks budaya, tindakan yang diizinkan, dan anggaran. Sebelum peragaan, periksa kelengkapan busana dan pengencang; setelah pemotretan, kembalikan barang orang lain dalam kondisi yang disepakati. Jelaskan pilihan menggunakan kriteria profesional, bukan penilaian terhadap tubuh model.",
+      "Buat dua padu padan dari barang yang tersedia: satu untuk katalog bernuansa sederhana dan satu untuk foto mode ekspresif. Untuk masing-masing, buat palet, catat komposisi dua kain, pilih aksesori, dan jelaskan fungsinya. Periksa hasil saat bergerak dan dalam foto.",
+      "Apa saja yang termasuk pemeriksaan akhir busana?",
+      [
+        "Kesesuaian dengan arahan kerja, warna, tekstur, keselamatan, dan foto uji",
+        "Hanya jumlah aksesori",
+        "Hanya reputasi merek"
+      ],
+      0
+    ]
+  ],
+  "makeupLessons": [
+    [
+      "Mempersiapkan kulit sebelum merias",
+      "Sebelum memulai, sepakati tampilan, bahan produk, reaksi terhadap kosmetik yang sudah diketahui, dan batasan model. Cuci tangan, bersihkan kulit dengan lembut menggunakan produk yang sudah dikenal, aplikasikan pelembap yang sesuai, lalu biarkan meresap. Gunakan primer jika diperlukan: primer tidak menggantikan perawatan kulit dan tidak wajib untuk setiap tampilan. Jangan mencoba produk perawatan kulit baru yang keras tepat sebelum pemotretan. Jangan mengaplikasikan kosmetik dekoratif pada bagian kulit yang rusak atau mengalami iritasi tanpa saran profesional yang sesuai. Hentikan penggunaan produk jika menimbulkan sensasi terbakar.",
+      "Pada wajah sendiri atau bagan wajah untuk latihan, rencanakan persiapan pemotretan siang hari. Periksa label dan masa pakai produk; tentukan langkah yang diperlukan dan langkah yang dapat dilewati.",
+      "Bagaimana mempersiapkan kulit sebelum merias?",
+      [
+        "Pembersihan lembut, pelembapan yang sesuai, dan tangan bersih",
+        "Eksfoliasi intensif yang wajib sebelum peragaan",
+        "Mengaplikasikan semua produk baru sekaligus"
+      ],
+      0
+    ],
+    [
+      "Alat, ruang kerja, dan kebersihan",
+      "Bagi permukaan kerja menjadi area bersih dan area perlengkapan bekas pakai. Bersihkan kuas dan alat yang dapat digunakan kembali setiap kali berganti model sesuai petunjuk produsen dan praktik kebersihan profesional. Gunakan aplikator sekali pakai untuk maskara dan produk bibir tanpa mencelupkan kembali aplikator bekas ke dalam wadah bersama. Pindahkan produk berbentuk krim ke palet terpisah menggunakan spatula bersih. Jangan berbagi produk mata pribadi atau menggunakan kosmetik yang bau atau teksturnya telah berubah. Bekerjalah dengan persetujuan model.",
+      "Siapkan permukaan kerja bersih, tentukan tempat untuk alat bekas pakai, dan susun kuas berdasarkan fungsinya. Pada palet latihan, peragakan cara mengambil produk krim dengan aman tanpa menyentuhkan kembali alat bekas ke wadah aslinya.",
+      "Apa cara yang lebih aman untuk menggunakan maskara bersama pada beberapa model?",
+      [
+        "Satu kuas untuk semua orang",
+        "Aplikator sekali pakai yang baru tanpa pencelupan ulang",
+        "Mengelap aplikator bekas dengan tisu lalu memasukkannya kembali ke wadah"
+      ],
+      1
+    ],
+    [
+      "Alas bedak dan pencocokan rona",
+      "Alas bedak meratakan tampilan warna kulit secara visual, tetapi tidak harus menyembunyikan seluruh tekstur alami kulit. Pilih rona dengan mempertimbangkan wajah, leher, dan kulit yang terbuka, lalu periksa peralihan warna dalam pencahayaan netral. Undertone atau rona dasar kulit berbeda dari tingkat kecerahan. Aplikasikan sedikit produk dalam lapisan tipis dari tengah wajah ke arah luar, kemudian baurkan tepinya. Tingkat daya tutup bergantung pada arahan kerja dan preferensi model. Hindari garis yang terlihat jelas di sepanjang rahang.",
+      "Pada kulit sendiri jika produk sudah diketahui cocok, atau pada bagan wajah latihan, bandingkan dua rona yang serupa. Aplikasikan sampel tipis dan nilai dalam pencahayaan identik. Berlatihlah membaurkan tepinya pada bagan.",
+      "Di mana sebaiknya peralihan warna alas bedak diperiksa?",
+      [
+        "Hanya pada tutup botol",
+        "Hanya pada punggung tangan",
+        "Pada pertemuan wajah dan leher dalam pencahayaan yang sesuai"
+      ],
+      2
+    ],
+    [
+      "Concealer, koreksi warna, dan penguncian riasan",
+      "Gunakan concealer pada area tertentu jika arahan kerja memerlukan daya tutup tambahan. Aplikasikan korektor warna secukupnya dan hanya di tempat yang diperlukan, dengan memilih rona berdasarkan kedalaman warna kulit dan perbedaan warna yang ingin dikoreksi. Jangan menutupi seluruh wajah dengan lapisan tebal tanpa alasan. Aplikasikan bedak tipis pada area yang perlu dikurangi kilaunya atau pada produk krim yang perlu dikunci. Untuk pemotretan, periksa efeknya dengan foto uji: produk berlebihan dapat menonjolkan tekstur dan lipatan.",
+      "Aplikasikan sedikit concealer pada area terbatas di bagan latihan, baurkan tepinya, lalu bandingkan lapisan bedak tipis dengan lapisan tebal. Jelaskan perbedaannya dalam pencahayaan langsung dan dari samping.",
+      "Bagaimana sebaiknya concealer digunakan?",
+      [
+        "Pada area tertentu, dalam jumlah yang diperlukan, dengan tepi yang dibaurkan",
+        "Dalam lapisan tebal yang wajib di seluruh wajah",
+        "Hanya sebagai pengganti semua produk perawatan kulit"
+      ],
+      0
+    ],
+    [
+      "Perona pipi, kontur, dan highlighter",
+      "Kontur menggunakan perbedaan tingkat kecerahan untuk menciptakan kedalaman visual, highlighter menonjolkan area melalui pantulan cahaya, dan perona pipi menambahkan aksen warna. Penempatan bergantung pada bentuk wajah, pencahayaan, konsep kreatif, dan preferensi pribadi. Tidak ada satu susunan yang benar untuk semua orang. Ambil sedikit produk setiap kali, baurkan tepinya, dan periksa wajah dari depan serta samping. Produk berkilau dapat meningkatkan silau di runway atau di bawah lampu kilat, jadi ujilah terlebih dahulu.",
+      "Tandai tiga area pada bagan wajah di atas kertas: contoh bayangan, aksen warna, dan sorotan. Buat dua versi, tampilan siang yang lembut dan tampilan panggung yang lebih ekspresif. Jelaskan alasan perbedaan penempatannya.",
+      "Apa yang menentukan penempatan kontur?",
+      [
+        "Susunan identik yang wajib bagi setiap wajah",
+        "Tujuan artistik, karakteristik wajah, dan pencahayaan",
+        "Hanya harga produk"
+      ],
+      1
+    ],
+    [
+      "Riasan mata dan penataan alis",
+      "Mulailah dengan bentuk yang disepakati dan alat bersih. Untuk tampilan lembut, gunakan rona netral pada kelopak mata dan rona lebih gelap di bagian luar, lalu baurkan peralihannya secara halus. Tata alis sesuai arah pertumbuhan rambut alami dan arahan kerja. Gunakan hanya produk yang diperuntukkan bagi area mata. Jangan mengaplikasikan kosmetik pada mata yang mengalami iritasi atau menggunakan produk pribadi orang lain. Bulu mata palsu bersifat opsional: perekat dan cara pemasangan harus sesuai petunjuk, dan prosedur harus dihentikan jika terjadi reaksi yang tidak menyenangkan.",
+      "Pada bagan mata, gambarlah peralihan lembut antara dua rona dan bentuk alis yang mengikuti arah pertumbuhan rambut. Bandingkan versi netral dengan versi berkontras lebih tinggi; jelaskan mana yang lebih cocok untuk potret siang hari.",
+      "Produk apa yang boleh digunakan di sekitar mata?",
+      [
+        "Sembarang cat tubuh",
+        "Sembarang glitter untuk kerajinan",
+        "Produk yang diperuntukkan bagi area tersebut"
+      ],
+      2
+    ],
+    [
+      "Riasan bibir dan keseimbangan tampilan",
+      "Pertama, nilai keserasian warna bibir dengan palet lainnya. Jika perlu, aplikasikan pelembap bibir yang sudah dikenal, lalu serap kelebihannya dengan lembut. Gunakan pensil bibir untuk mempertegas garis luar dan membantu mempertahankan warna jika tampilan memerlukannya. Aplikasikan lipstik atau lip gloss dengan alat bersih, dan pindahkan produk ke palet terpisah saat bekerja dengan beberapa model. Rona cerah dapat menjadi aksen tersendiri, tetapi riasan mata dan bibir yang ekspresif juga dapat dipadukan jika arahan kreatif menghendakinya.",
+      "Buat tiga versi pada bagan bibir: netral, matte dengan warna pekat, dan cukup mengilap. Padukan masing-masing dengan contoh riasan mata dan tentukan skenario pemotretan yang sesuai.",
+      "Bagaimana memilih intensitas warna bibir?",
+      [
+        "Sesuai konsep keseluruhan, palet, dan preferensi model",
+        "Selalu berdasarkan warna tas",
+        "Selalu memilih produk yang sepenuhnya tidak berwarna"
+      ],
+      0
+    ],
+    [
+      "Riasan siang, bisnis, dan riasan alami untuk pria",
+      "Riasan siang dan bisnis sering mengandalkan sedikit produk, tekstur alami, dan pengendalian kilau yang tidak diinginkan. Untuk tampilan pria yang alami di depan kamera, koreksi warna pada area tertentu, bedak tipis, dan penataan alis yang rapi dapat digunakan dengan persetujuan model. Teknik ini sesuai untuk semua gender; arahan kerja, bukan gender, menentukan intensitasnya. Jika terdapat rambut wajah, hindari penumpukan alas bedak yang terlihat pada rambut dan periksa peralihan warna ke leher. Riasan bukan syarat untuk memiliki penampilan terawat.",
+      "Buat dua bagan tampilan: potret bisnis siang hari dan pemotretan katalog pria dengan tampilan alami. Pilih produk minimum yang diperlukan, area koreksi, dan kriteria hasil yang alami.",
+      "Apa yang paling penting dalam riasan alami untuk kamera?",
+      [
+        "Daya tutup penuh pada kulit yang wajib",
+        "Kesesuaian dengan arahan kerja dan peralihan warna yang halus",
+        "Aksen secerah mungkin untuk semua orang"
+      ],
+      1
+    ],
+    [
+      "Riasan malam, runway, dan kamera",
+      "Tampilan malam dapat mencakup kontras yang lebih kuat atau aksen ekspresif. Koordinasikan riasan runway dengan perancang busana, dengan mempertimbangkan jarak pandang, pencahayaan, dan konsep artistik. Pengambilan gambar jarak dekat memerlukan pembauran yang teliti; pencahayaan panggung dapat mengubah tampilan warna dan sorotan. Jangan otomatis mengaplikasikan riasan lebih tebal: periksa dahulu dalam foto uji pada kondisi sebenarnya. Siapkan produk koreksi riasan pribadi sebelum memasuki runway; jangan mengaplikasikan produk di dekat mata dengan tergesa-gesa atau sambil bergerak.",
+      "Buat tiga tampilan pada bagan wajah di atas kertas: malam, runway, dan pengambilan gambar jarak dekat. Untuk masing-masing, tentukan aksen utama, tingkat daya tutup, dan rencana pemeriksaan dalam pencahayaan yang sesuai.",
+      "Bagaimana menentukan intensitas riasan runway?",
+      [
+        "Selalu menggandakan jumlah kosmetik",
+        "Hanya mengandalkan cahaya siang",
+        "Mempertimbangkan konsep, pencahayaan, dan foto uji"
+      ],
+      2
+    ],
+    [
+      "Penyelesaian riasan, pembersihan, dan praktik akhir",
+      "Sebelum pemotretan, periksa tampilan dalam pencahayaan yang ditentukan, tepi alas bedak, kebersihan garis bulu mata, kondisi bibir, dan visibilitas detail. Tanyakan kenyamanan model. Selama peragaan, koreksi hanya area yang diperlukan menggunakan alat bersih. Setelah bekerja, bersihkan kosmetik menggunakan produk yang sesuai dengan petunjuknya tanpa menggosok area sensitif; bersihkan alat, buang perlengkapan sekali pakai, dan tinggalkan ruang kerja dalam keadaan bersih. Jika reaksi cukup berat atau berlanjut, hentikan penggunaan produk dan cari bantuan medis sesuai kebutuhan. Nilai teknik, kebersihan, dan kesesuaian dengan tampilan, bukan penampilan pribadi seseorang.",
+      "Siapkan rencana riasan lengkap untuk katalog atau peragaan runway: arahan kerja, alat bersih, lima tahap berurutan, pemeriksaan pencahayaan, koreksi riasan, pembersihan kosmetik, dan perapian ruang kerja. Laksanakan pada bagan wajah atau pada diri sendiri menggunakan produk yang sudah dikenal. Identifikasi dua perbaikan.",
+      "Apa yang termasuk penyelesaian pekerjaan secara profesional?",
+      [
+        "Memeriksa tampilan, kenyamanan model, pembersihan yang aman, dan kebersihan",
+        "Hanya memotret hasilnya",
+        "Meninggalkan alat bekas pakai untuk model berikutnya"
+      ],
+      0
+    ]
+  ],
+  "groomingLessons": [
+    [
+      "Kebersihan harian dan persiapan profesional",
+      "Kebersihan pribadi mendukung kenyamanan model dan tim ketika bekerja dalam kontak dekat. Mandilah secara teratur, ganti pakaian dalam dan pakaian setelah kotor atau melakukan aktivitas intensif, serta cuci tangan sebelum merawat wajah dan setelah menggunakan toilet. Pilih deodoran sesuai toleransi tubuh dan persyaratan lokasi; wewangian yang kuat dapat mengganggu rekan yang sensitif terhadap aroma. Jangan menyamarkan kotoran dengan parfum. Jika mengalami gejala penyakit menular, beri tahu penyelenggara dan sepakati penjadwalan ulang, alih-alih menyembunyikan risiko bagi tim.",
+      "Buat daftar periksa persiapan pemotretan pribadi: pakaian bersih, pakaian dalam cadangan, produk perawatan pribadi, tisu, dan sisir bersih. Tentukan hal yang harus dilakukan di rumah dan sesaat sebelum berangkat.",
+      "Apa yang paling penting ketika bersiap bekerja dengan tim?",
+      [
+        "Kebersihan, kenyamanan, dan rasa hormat kepada orang lain",
+        "Parfum sekuat mungkin",
+        "Berbagi perlengkapan perawatan pribadi"
+      ],
+      0
+    ],
+    [
+      "Perawatan dasar kulit wajah",
+      "Rutinitas dasar perawatan kulit mencakup pembersihan lembut, pelembapan sesuai kebutuhan, dan perlindungan dari matahari saat terpapar radiasi ultraviolet. Pilih produk berdasarkan toleransi kulit, bukan hanya klaim iklan. Jangan menggosok kulit hingga kemerahan atau mencoba beberapa produk aktif baru tepat sebelum pemotretan penting. Konsultasikan dengan dokter kulit jika iritasi, ruam, atau perubahan kulit yang menyakitkan berlangsung terus-menerus. Tekstur normal, pori-pori, dan ciri individual bukan kekurangan profesional seorang model.",
+      "Tuliskan rutinitas pagi dan malam yang biasa Anda lakukan. Periksa masa pakai produk dan catat produk yang menimbulkan ketidaknyamanan. Buat rencana sederhana untuk hari pemotretan tanpa memperkenalkan prosedur yang belum dikenal.",
+      "Apa yang harus dilakukan jika kosmetik menyebabkan iritasi yang menetap?",
+      [
+        "Mengaplikasikan produk lebih sering",
+        "Menghentikan penggunaan produk yang dicurigai dan berkonsultasi dengan dokter jika perlu",
+        "Menutupi iritasi dengan riasan tebal dan melanjutkan pekerjaan"
+      ],
+      1
+    ],
+    [
+      "Perlindungan matahari dan pekerjaan luar ruangan",
+      "Untuk pemotretan luar ruangan, pertimbangkan radiasi ultraviolet, panas, dingin, angin, dan durasi kerja. Manfaatkan tempat teduh, pakaian yang sesuai, dan tabir surya spektrum luas SPF 30 atau lebih tinggi pada kulit yang terbuka sesuai petunjuk. Selama paparan matahari berkepanjangan, pemakaian ulang umumnya diperlukan sekitar setiap dua jam dan setelah banyak berkeringat atau berenang, sesuai petunjuk label. Sepakati waktu istirahat dan pilihan perlindungan dengan penata gaya. Jangan sengaja membuat kulit terbakar matahari atau menjadi kecokelatan demi suatu tampilan.",
+      "Rencanakan pemotretan luar ruangan selama tiga jam: akses ke tempat teduh, air minum, pakaian untuk waktu istirahat, dan pemakaian ulang tabir surya. Siapkan alternatif untuk cuaca ekstrem.",
+      "Bagaimana mengatur perlindungan selama pemotretan panjang di bawah matahari?",
+      [
+        "Menggunakan tabir surya sekali untuk sepanjang hari",
+        "Menghindari tempat teduh agar kulit menjadi kecokelatan",
+        "Menggabungkan tabir surya, tempat teduh, pakaian, dan pemakaian ulang"
+      ],
+      2
+    ],
+    [
+      "Perawatan rambut dan kulit kepala",
+      "Frekuensi mencuci rambut bergantung pada kondisi kulit kepala, jenis rambut, aktivitas, dan produk yang digunakan. Aplikasikan sampo terutama pada kulit kepala dan gunakan kondisioner sesuai petunjuk serta kebutuhan rambut. Uraikan rambut kusut dengan lembut, mulai dari bagian yang meminimalkan tarikan sambil mempertimbangkan tekstur rambut. Rambut keriting mungkin memerlukan teknik berbeda dari rambut lurus. Jangan berbagi sisir tanpa pembersihan yang tepat. Konsultasikan dengan spesialis jika mengalami gatal, nyeri, atau kerusakan kulit kepala yang menetap.",
+      "Siapkan perlengkapan perawatan rambut pribadi. Bandingkan kebutuhan perawatan dua jenis rambut menggunakan petunjuk produk, lalu rencanakan cara mempertahankan tekstur alami selama pemotretan.",
+      "Apa yang menentukan seberapa sering rambut perlu dicuci?",
+      [
+        "Kebutuhan kulit kepala dan rambut serta gaya hidup seseorang",
+        "Satu aturan universal bagi semua model",
+        "Hanya panjang rambut"
+      ],
+      0
+    ],
+    [
+      "Penataan rambut, perlindungan panas, dan kerja sama dengan penata gaya",
+      "Sebelum menata rambut, sepakati hasil yang diinginkan, kondisi rambut, dan prosedur yang diizinkan. Saat menggunakan pengering rambut, pelurus, atau alat pengeriting, pilih suhu sedang yang sesuai dengan jenis rambut dan ikuti petunjuk alat serta produk pelindung panas. Jangan menyentuhkan alat panas ke kulit atau menggunakan pelurus biasa pada rambut basah. Hindari tatanan rambut yang terlalu kencang dan tarikan berkepanjangan yang menyakitkan. Pemotongan rambut, pewarnaan, dan perubahan besar lainnya memerlukan persetujuan sukarela model terlebih dahulu.",
+      "Susun dua rencana penataan rambut di atas kertas: tampilan casting netral dan tampilan runway ekspresif. Tentukan perlengkapan yang diperlukan, alternatif aman untuk alat panas, serta prosedur yang memerlukan kesepakatan.",
+      "Apa yang diperlukan sebelum mengubah tatanan rambut model secara signifikan?",
+      [
+        "Hanya instruksi lisan dari sembarang karyawan",
+        "Persetujuan sukarela model terlebih dahulu",
+        "Tidak perlu apa pun jika pemotretan sudah dimulai"
+      ],
+      1
+    ],
+    [
+      "Perawatan tangan, kuku, dan kaki",
+      "Tangan bersih dan kuku rapi sangat penting untuk pengambilan gambar iklan jarak dekat. Sepakati panjang dan penataan kuku sesuai arahan kerja; kuku alami tanpa cat juga dapat diterima. Jangan memotong kutikula terlalu dalam atau menggunakan alat yang tidak cukup higienis. Jangan menyembunyikan perubahan kuku yang menyakitkan atau mencurigakan dengan cat kuku sebagai pengganti konsultasi dengan spesialis. Untuk pekerjaan runway, periksa kemungkinan gesekan pada kaki dan kenyamanan alas kaki, serta siapkan kaus kaki bersih dan sepatu cadangan.",
+      "Periksa tangan, kuku, dan alas kaki Anda. Siapkan perlengkapan perawatan yang aman dan rancang dua tampilan kuku untuk tugas iklan yang berbeda. Jangan melakukan prosedur yang dapat menyebabkan cedera.",
+      "Apa yang harus dilakukan jika sepatu menggesek kaki sebelum peragaan?",
+      [
+        "Mengabaikan rasa sakit hingga acara berakhir",
+        "Memilih sepatu yang lebih sempit",
+        "Memberi tahu penanggung jawab dan mengganti atau menyesuaikan alas kaki dengan aman"
+      ],
+      2
+    ],
+    [
+      "Kebersihan mulut dan napas segar",
+      "Sikat gigi secara teratur dua kali sehari dengan pasta gigi berfluorida dan bersihkan sela-sela gigi menggunakan metode yang sesuai. Selama hari kerja yang panjang, bawalah air minum dan pertahankan rutinitas makan yang biasa. Penyegar napas tidak menggantikan kebersihan harian atau pengobatan masalah gigi. Jangan menggunakan campuran pemutih gigi buatan sendiri yang keras demi pemotretan mendesak. Konsultasikan dengan dokter gigi jika bau mulut, perdarahan, atau rasa sakit menetap. Kondisi gigi bukan alasan untuk mempermalukan siapa pun.",
+      "Susun perlengkapan pribadi yang ringkas untuk hari kerja panjang dan catat rutinitas kebersihan pagi serta malam. Pertimbangkan tempat untuk menggunakan perlengkapan pribadi tanpa mengganggu kebersihan ruang kerja.",
+      "Apa dasar kebersihan mulut yang berkelanjutan?",
+      [
+        "Menyikat gigi secara teratur, membersihkan sela gigi, dan memperoleh perawatan gigi yang diperlukan",
+        "Hanya mengunyah permen karet",
+        "Prosedur pemutihan keras setiap hari"
+      ],
+      0
+    ],
+    [
+      "Wewangian, perawatan tubuh, dan penghormatan terhadap batasan",
+      "Pilih produk perawatan tubuh berdasarkan toleransi dan kondisi kerja. Gunakan wewangian secukupnya, atau jangan gunakan sama sekali jika lokasi mensyaratkan lingkungan bebas wewangian. Menghilangkan rambut tubuh adalah pilihan pribadi; persyaratan khusus suatu tampilan harus dibahas sebelumnya tanpa paksaan. Jangan melakukan prosedur yang belum dikenal dan berpotensi menyebabkan cedera tepat sebelum pemotretan. Atur pergantian pakaian serta pemakaian produk tubuh dengan menjaga privasi dan memperoleh persetujuan model. Setiap sentuhan yang tidak diinginkan dapat dihentikan.",
+      "Pertimbangkan dua situasi: pemotretan di studio kecil bebas wewangian dan pengepasan busana yang membutuhkan ruang pribadi. Susun ungkapan sopan untuk membahas kondisi dan menolak prosedur yang tidak diinginkan.",
+      "Bagaimana menyepakati prosedur perawatan yang menyangkut batasan pribadi?",
+      [
+        "Menganggap persetujuan sudah diberikan secara otomatis",
+        "Membahas kondisi sebelumnya dan memperoleh persetujuan sukarela",
+        "Menuntut prosedur diselesaikan meskipun terasa tidak nyaman"
+      ],
+      1
+    ],
+    [
+      "Tidur, pemulihan, dan nutrisi selama hari kerja",
+      "Tidur yang cukup, makan seperti biasa secara teratur, air minum, dan waktu istirahat penting untuk pekerjaan berkualitas. Hari yang panjang dengan banyak berdiri memerlukan kesempatan beristirahat dan, dalam cuaca panas, akses ke tempat untuk menyejukkan diri dan air. Jangan sengaja membuat diri kelaparan, dehidrasi, menggunakan pencahar atau diuretik, maupun metode perubahan berat badan ekstrem untuk casting. Diskusikan pengaturan makan dan istirahat dengan penyelenggara; jika muncul kelemahan berat, pusing, atau gejala lain yang mengkhawatirkan, hentikan pekerjaan dan cari bantuan. Kesehatan tidak boleh dikorbankan demi penampilan.",
+      "Buat rencana hari pemotretan yang realistis dengan memasukkan waktu makan biasa, air, waktu istirahat, dan rute perjalanan. Tentukan siapa yang harus diberi tahu jika merasa tidak sehat. Jangan menetapkan target penurunan berat badan sebagai bagian latihan.",
+      "Bagaimana mempersiapkan diri untuk hari kerja yang panjang?",
+      [
+        "Sengaja membatasi minum",
+        "Melewatkan semua waktu makan",
+        "Memastikan tidur, makan, air minum, dan waktu istirahat yang cukup"
+      ],
+      2
+    ],
+    [
+      "Perlengkapan pribadi model dan persiapan akhir",
+      "Bagi persiapan menjadi tiga tahap: sehari sebelumnya, konfirmasikan arahan kerja, waktu, kondisi, dan barang yang diperlukan; pada pagi hari, ikuti rutinitas perawatan yang sudah dikenal dan periksa pakaian serta perlengkapan pribadi; di lokasi pemotretan, sepakati penataan rambut, riasan, ruang ganti, dan waktu istirahat. Perlengkapan pribadi dapat mencakup sisir bersih, produk kebersihan pribadi, air, pakaian dan alas kaki cadangan, tisu, serta perlengkapan individual. Jangan menggunakan obat atau produk milik orang lain tanpa kebutuhan dan petunjuk yang sesuai. Setelah bekerja, bersihkan riasan dan perlengkapan, isi kembali persediaan, dan beristirahatlah.",
+      "Buat daftar periksa untuk pemotretan katalog dan peragaan busana luar ruangan. Bagilah menjadi persiapan di rumah, barang dalam tas, tindakan di lokasi, dan perawatan setelah bekerja. Pastikan privasi, keselamatan, kebersihan, dan pemulihan tercakup.",
+      "Bagaimana kesiapan model secara keseluruhan seharusnya dinilai?",
+      [
+        "Berdasarkan pemenuhan arahan yang disepakati, kebersihan, kenyamanan, dan keselamatan",
+        "Hanya berdasarkan penampilan dan berat badan",
+        "Berdasarkan jumlah kosmetik mahal yang dimiliki"
+      ],
+      0
+    ]
+  ],
+  "productionLessons": [
+    [
+      "Jenis pemotretan dan peran model",
+      "Fotografi katalog menampilkan pakaian dan kesesuaiannya pada tubuh, iklan menyampaikan janji merek, fotografi editorial menceritakan kisah visual, sedangkan fotografi kecantikan berfokus pada wajah, riasan, atau produk. Video juga memerlukan gerakan yang dapat diulang dan ketepatan waktu. Tujuan-tujuan ini dapat saling tumpang tindih. Sebelum memulai, tentukan apa yang diiklankan, di mana materi akan digunakan, dan gambar apa yang diharapkan. Jangan menganggap satu pose mencolok cocok untuk setiap format.",
+      "Pilih satu pakaian dari lemari Anda. Jelaskan tiga gambar berbeda untuk katalog, kampanye iklan, dan kisah editorial. Tentukan tujuan, posisi model, dan visibilitas pakaian untuk masing-masing.",
+      "Apa pedoman utama ketika memilih pose?",
+      [
+        "Tujuan pemotretan dan arahan kerja yang disepakati",
+        "Jumlah pengikut model",
+        "Pose yang sama untuk setiap proyek"
+      ],
+      0
+    ],
+    [
+      "Arahan kerja, mood board, dan persiapan proyek",
+      "Arahan kerja menjelaskan tujuan, audiens, format, persyaratan, dan batasan proyek. Mood board menyampaikan arah visual melalui referensi palet, pencahayaan, suasana, dan komposisi. Referensi tidak berarti persetujuan otomatis terhadap sembarang pose, busana, atau kontak fisik. Konfirmasikan lokasi, waktu kedatangan, kontak penanggung jawab, busana, pengaturan pengepasan, penggunaan gambar, dan batasan pekerjaan. Jangan memublikasikan materi proyek yang bersifat rahasia tanpa izin.",
+      "Tuliskan arahan kerja untuk iklan mantel fiktif: audiens, tiga gambar yang diperlukan, gaya, lokasi, waktu, batasan, dan pertanyaan bagi klien. Buat mood board tertulis sederhana yang menjelaskan palet dan pencahayaan.",
+      "Apa yang harus dilakukan jika suatu persyaratan dalam arahan kerja tidak jelas?",
+      [
+        "Klarifikasi dengan penanggung jawab sebelum melanjutkan",
+        "Menjanjikan sembarang hasil secara mandiri",
+        "Menganggap referensi sebagai izin untuk segala tindakan"
+      ],
+      0
+    ],
+    [
+      "Tim produksi dan pembagian peran",
+      "Fotografer menangani keputusan visual dan pengambilan gambar, sutradara mengatur adegan video, penata gaya menangani pakaian dan aksesori, sedangkan penata rias dan rambut mempersiapkan tampilan yang disepakati. Produser atau koordinator mengatur proses, dan asisten membantu menangani peralatan. Dalam proyek kecil, satu orang dapat menjalankan beberapa peran. Model harus mengetahui siapa yang memberikan instruksi kreatif dan siapa yang bertanggung jawab atas keselamatan. Jika instruksi bertentangan, mintalah keputusan yang terkoordinasi dengan tenang, bukan menangani sendiri peralatan teknis.",
+      "Gambarlah bagan tim untuk pemotretan iklan dengan lima orang. Tentukan siapa yang harus dihubungi mengenai masalah busana, perubahan naskah, properti berbahaya, dan pertanyaan jadwal.",
+      "Siapa yang harus dihubungi ketika instruksi bertentangan?",
+      [
+        "Sembarang penonton",
+        "Penanggung jawab adegan atau koordinator untuk menyepakati solusi",
+        "Tidak seorang pun; ikuti semua instruksi secara bersamaan"
+      ],
+      1
+    ],
+    [
+      "Pengaturan waktu, call sheet, dan disiplin di lokasi",
+      "Call sheet adalah dokumen kerja yang memuat jadwal, alamat, kontak, waktu kedatangan peserta, dan informasi organisasi; isinya bergantung pada proyek. Waktu kedatangan model dapat mendahului awal pemotretan karena persiapan diperlukan. Sediakan waktu perjalanan tambahan, laporkan keterlambatan sedini mungkin, dan cari tahu tempat mengganti pakaian serta menyimpan barang. Jangan membagikan dokumen berisi kontak pribadi tanpa izin. Mematuhi jadwal tidak mengharuskan Anda mengorbankan waktu istirahat yang disepakati, air minum, atau kondisi aman.",
+      "Buat call sheet latihan tanpa data pribadi nyata: kedatangan, pengepasan, tata rias, tiga sesi pemotretan, makan siang, waktu istirahat, dan penyelesaian. Hitung waktu berangkat dengan memperhitungkan perjalanan.",
+      "Apa arti call time pada call sheet?",
+      [
+        "Selalu berarti waktu pemotretan selesai",
+        "Waktu model harus memublikasikan foto",
+        "Waktu kedatangan atau kesiapan peserta sebagaimana ditentukan proyek"
+      ],
+      2
+    ],
+    [
+      "Fotografi katalog dan penyajian busana",
+      "Fotografi katalog memerlukan penyajian pakaian yang akurat, komposisi konsisten, dan detail yang jelas. Sepakati posisi standar: tampak depan, belakang, samping, dan tiga perempat jika diminta klien. Jangan menutupi saku, pengencang, atau motif dengan tangan tanpa alasan dalam arahan kerja. Setelah berganti pakaian, tunggu pemeriksaan penata gaya. Pertahankan posisi yang sama pada tanda agar rangkaian gambar dapat dibandingkan. Jika pakaian kurang pas atau membatasi gerakan, beri tahu penata gaya daripada berusaha menyembunyikan masalah dengan segala cara.",
+      "Ambil empat foto satu jaket atau kemeja dengan jarak dan pencahayaan konsisten. Periksa visibilitas lengan, kerah, pengencang, dan siluet; ulangi foto yang memperlihatkan tangan menutupi detail.",
+      "Apa yang sangat penting untuk rangkaian katalog?",
+      [
+        "Penyajian pakaian yang jelas dan gambar yang dapat diulang",
+        "Pose serumit mungkin pada setiap gambar",
+        "Menyembunyikan setiap pengencang"
+      ],
+      0
+    ],
+    [
+      "Fotografi iklan dan editorial: cerita dan emosi",
+      "Tampilan iklan biasanya menyampaikan pesan merek, sedangkan tampilan editorial dapat bersifat eksperimental dan atmosferis. Pertama, tentukan emosi, tindakan, atau situasi yang harus disampaikan gambar. Buat perubahan kecil pada pandangan, gestur, dan posisi tubuh; jangan meniru referensi secara harfiah jika bertentangan dengan arahan kerja atau batasan Anda. Saat bekerja dengan produk, klarifikasi posisi dan orientasinya, terutama jika logo atau kemasan harus terlihat. Jangan mengaitkan produk dengan sifat yang tidak tercantum dalam naskah yang disetujui.",
+      "Potret dua versi iklan tas fiktif: tampilan bisnis yang tenang dan tampilan perkotaan yang dinamis. Ubah gestur, arah pandangan, dan posisi tas sambil menjaganya tetap terlihat. Jelaskan pesan setiap versi.",
+      "Bagaimana memilih tampilan emosional untuk iklan?",
+      [
+        "Sesuai pesan merek yang disetujui dan tujuan gambar",
+        "Selalu berdasarkan pose yang paling populer di internet",
+        "Hanya berdasarkan warna dinding studio"
+      ],
+      0
+    ],
+    [
+      "Produksi video, tanda posisi, dan kesinambungan",
+      "Video memerlukan perhatian terhadap awal dan akhir gerakan, posisi relatif terhadap kamera, tempo, dan kemampuan mengulang tindakan antarpengambilan. Tanda di lantai membantu Anda kembali ke posisi yang ditentukan, sedangkan kesinambungan memungkinkan gambar disunting bersama tanpa lompatan yang terlihat, misalnya dengan mengambil tas menggunakan tangan yang sama dan berputar ke arah yang sama. Dengarkan isyarat mulai dan berhenti. Klarifikasi apakah Anda harus melihat ke kamera. Jangan melintasi jalur pergerakan peralatan atau memindahkan kabel.",
+      "Rekam tiga pengambilan singkat: dekati tanda, ambil benda dengan tangan yang sama, berputar, dan berhenti. Bandingkan tempo serta urutan gerakan. Ulangi pengambilan jika tindakannya berbeda secara signifikan.",
+      "Mengapa kesinambungan diperlukan?",
+      [
+        "Agar model tidak pernah bergerak",
+        "Agar rekaman dari pengambilan berbeda dapat disunting bersama secara konsisten",
+        "Agar kamera merekam hanya sekali"
+      ],
+      1
+    ],
+    [
+      "Bekerja dengan pasangan, komposisi kelompok, dan persetujuan",
+      "Untuk pemotretan kelompok, sepakati jarak, arah pandangan, urutan tindakan, dan posisi setiap peserta. Jangan menutupi pasangan atau produk yang diiklankan tanpa persyaratan adegan. Sentuhan, penopangan fisik, pose berdekatan, dan penyesuaian pakaian harus dibahas bersama semua peserta sebelumnya; persetujuan dapat ditarik kembali. Jika seseorang menolak, tawarkan alternatif tanpa kontak fisik. Jangan mengimprovisasi pengangkatan orang, aksi akrobatik, atau tindakan yang berpotensi berbahaya.",
+      "Dengan pasangan yang menyetujui atau menggunakan diagram, rancang tiga komposisi kelompok yang aman: dua orang berdampingan, tiga orang dalam garis diagonal, dan interaksi dengan benda tanpa kontak fisik antarpeserta. Jelaskan jarak dan arah pandangan.",
+      "Apa yang harus dilakukan jika pasangan tidak menyetujui sentuhan?",
+      [
+        "Membujuknya setelah pengambilan dimulai",
+        "Menganggap persetujuan sutradara sebagai persetujuannya",
+        "Menghormati penolakan dan menyepakati pengaturan alternatif"
+      ],
+      2
+    ],
+    [
+      "Pemotretan di lokasi, peralatan, dan situasi tak terduga",
+      "Sebelum pemotretan di lokasi, tentukan kondisi yang diperkirakan, transportasi, ketersediaan toilet, air, tempat berlindung, dan penanggung jawab keselamatan. Jangan berdiri di jalur lalu lintas, di atas dekorasi yang tidak stabil, atap, atau permukaan licin demi gambar tanpa pengendalian risiko yang sesuai; adegan berbahaya memerlukan spesialis terlatih dan izin, dan model boleh menolak. Jauhi kabel tanpa pelindung dan peralatan panas. Jika cuaca atau kondisi Anda memburuk, atau muncul bahaya, hentikan pekerjaan dan beri tahu koordinator. Lokasi harus menyediakan privasi untuk berganti pakaian.",
+      "Pertimbangkan pemotretan luar ruangan fiktif dalam angin kencang. Daftar risiko, alternatif aman, area istirahat, dan kriteria penghentian. Jangan menciptakan ulang situasi berbahaya dalam praktik.",
+      "Apa yang harus dilakukan ketika menemukan bahaya di lokasi pemotretan?",
+      [
+        "Berhenti, beri tahu penanggung jawab, dan pilih alternatif aman",
+        "Melanjutkan demi jadwal",
+        "Memindahkan sendiri peralatan yang tidak dikenal"
+      ],
+      0
+    ],
+    [
+      "Penyelesaian proyek, pemilihan materi, dan umpan balik profesional",
+      "Setelah pemotretan, konfirmasikan bahwa semua gambar yang disepakati telah diperoleh, kembalikan pakaian dan properti kepada penanggung jawab, periksa barang pribadi, dan konfirmasikan pengaturan pembayaran. Sepakati kapan dan dalam bentuk apa Anda dapat menerima materi, apakah penggunaan untuk portofolio diizinkan, dan siapa yang harus dicantumkan sebagai kredit saat memublikasikannya. Jangan memublikasikan rekaman yang belum disunting atau bersifat rahasia tanpa izin. Umpan balik harus membahas pelaksanaan arahan kerja, kemampuan mengulang gerakan, komunikasi, dan keselamatan. Catat umpan balik dan satu keterampilan khusus untuk sesi latihan berikutnya.",
+      "Selenggarakan pemotretan mini untuk satu pakaian: arahan kerja, jadwal, empat foto, dan pengambilan video singkat. Setelah itu lengkapi daftar periksa pengembalian barang, hak publikasi, dan tiga kriteria penilaian diri profesional. Dapatkan persetujuan sebelumnya jika orang lain berpartisipasi.",
+      "Apa yang harus diklarifikasi sebelum memublikasikan gambar dalam portofolio?",
+      [
+        "Hanya jumlah tanda suka",
+        "Penggunaan materi yang diizinkan dan ketentuan publikasi yang disepakati",
+        "Hanya nama berkas"
+      ],
+      1
+    ]
+  ],
+  "portfolioLessons": [
+    [
+      "Portofolio profesional: tujuan dan struktur",
+      "Portofolio memperlihatkan tugas yang dapat dilakukan model, bukan sekadar kumpulan foto menarik. Pilih potret terkini, foto seluruh tubuh, beberapa ekspresi dan pose berbeda, foto busana, serta contoh jenis pekerjaan yang ingin Anda lakukan. Pemula hanya memerlukan sejumlah kecil foto berkualitas tinggi; jumlah pastinya bergantung pada persyaratan agensi dan klien. Singkirkan gambar yang sudah tidak aktual, berulang, atau diretus secara berlebihan. Gunakan hanya materi yang boleh Anda publikasikan.",
+      "Dengan menggunakan foto milik sendiri yang diizinkan atau daftar foto yang akan dibuat, rencanakan portofolio delapan gambar. Tuliskan keterampilan yang ditunjukkan setiap gambar. Tentukan dua format yang belum tersedia dan dapat dipotret tanpa peralatan mahal.",
+      "Kriteria apa yang harus menjadi pedoman dalam memilih isi portofolio?",
+      [
+        "Aktualitas, kualitas, dan keterampilan yang ditunjukkan",
+        "Hanya jumlah foto",
+        "Hanya biaya pemotretan"
+      ],
+      0
+    ],
+    [
+      "Digitals: foto alami model",
+      "Digitals, yang juga disebut polaroid dalam praktik modeling, menunjukkan penampilan terkini tanpa penyuntingan berat atau penataan adegan yang rumit. Potret tampak depan, samping, tiga perempat, dan seluruh tubuh dengan latar netral sering diminta. Lakukan pemotretan dalam pencahayaan merata, kenakan pakaian nyaman yang memenuhi persyaratan yang disepakati, dan jangan gunakan filter yang mengubah ciri wajah atau proporsi tubuh. Konfirmasikan format yang tepat kepada penerima. Jangan mengirim foto intim atau materi yang melanggar batasan pribadi Anda; peserta di bawah umur memerlukan perlindungan khusus dan keterlibatan wali sah.",
+      "Buat empat foto digitals yang aman dengan mengenakan pakaian biasa yang tidak menerawang di depan dinding polos. Gunakan penyangga kamera stabil dan pencahayaan konsisten. Periksa ketajaman, aktualitas, dan ketiadaan filter yang mengubah penampilan.",
+      "Apa tujuan utama digitals?",
+      [
+        "Menciptakan gambar yang banyak diubah melalui retus",
+        "Menunjukkan penampilan terkini dan sudut pandang dasar",
+        "Menunjukkan harga pakaian"
+      ],
+      1
+    ],
+    [
+      "Comp card dan profil profesional singkat",
+      "Comp card adalah kartu presentasi model yang ringkas, biasanya berisi nama, beberapa gambar, dan informasi yang diperlukan untuk pekerjaan. Bergantung pada bidangnya, kartu dapat mencakup tinggi badan, ukuran pakaian, ukuran sepatu, kota tempat bekerja, serta kontak profesional. Berikan informasi terkini tanpa sengaja mengubah fakta. Jangan memublikasikan alamat rumah, nomor dokumen, atau informasi pribadi yang tidak diperlukan. Untuk kartu yang dipublikasikan, gunakan kontak profesional atau kontak perwakilan yang telah diverifikasi. Persyaratan format dapat berbeda.",
+      "Buat sketsa kartu di atas kertas: nama atau nama profesional, ruang untuk empat gambar, ukuran tubuh fiktif, dan kontak profesional. Gunakan informasi kontak rekaan dalam latihan ini. Tentukan informasi yang dibutuhkan klien dan informasi yang harus tetap bersifat pribadi.",
+      "Apa yang tidak boleh dicantumkan pada comp card yang dipublikasikan?",
+      [
+        "Nama profesional",
+        "Kontak profesional yang diizinkan",
+        "Alamat rumah dan nomor dokumen identitas"
+      ],
+      2
+    ],
+    [
+      "Presentasi model dan self-tape",
+      "Self-tape adalah video yang Anda rekam sendiri sesuai instruksi casting. Bacalah terlebih dahulu persyaratan durasi, pembingkaian, sudut pengambilan, teks, dan metode pengiriman. Siapkan tempat tenang, kamera stabil, cahaya memadai, dan latar netral. Perkenalkan diri dengan jelas tanpa efek berlebihan atau informasi yang tidak diminta. Jika diperlukan gerakan berjalan atau tindakan tertentu, kosongkan area dan rekam beberapa pengambilan yang aman. Periksa audio, pembingkaian, dan nama berkas.",
+      "Rekam video latihan berdurasi 30–45 detik: perkenalan, uraian singkat keterampilan, dan putaran seluruh tubuh secara tenang jika pembingkaian memungkinkan. Tinjau rekaman untuk memeriksa kejelasan ucapan dan stabilitas kamera. Jangan memublikasikannya tanpa keperluan.",
+      "Apa yang harus diperiksa sebelum mengirim self-tape?",
+      [
+        "Kesesuaian dengan instruksi serta kualitas audio dan gambar",
+        "Jumlah efek visual",
+        "Adanya dokumen rahasia dalam bingkai"
+      ],
+      0
+    ],
+    [
+      "Mencari dan memverifikasi agensi model",
+      "Tentukan spesialisasi agensi: runway, iklan komersial, katalog, akting, atau proyek lainnya. Tinjau situs web resmi, kontak yang autentik, informasi perusahaan, model yang diwakili, serta proyek yang telah diselesaikan. Verifikasi pesan melalui saluran resmi, terutama undangan yang diterima melalui media sosial. Jangan hanya mengandalkan jumlah pengikut, janji ketenaran, atau foto karya orang lain. Ketentuan kerja sama dan komisi harus jelas sebelum penandatanganan; persyaratan dan peraturan berbeda antarnegara.",
+      "Buat tabel pemeriksaan untuk tiga agensi fiktif: spesialisasi, kontak resmi, proyek yang dapat diverifikasi, ketentuan kontrak, transparansi pembayaran, dan keselamatan casting. Tentukan informasi yang memerlukan konfirmasi independen.",
+      "Apa cara terbaik untuk memverifikasi undangan agensi?",
+      [
+        "Memercayai sembarang akun dengan logo menarik",
+        "Memverifikasi identitas dan ketentuan melalui kontak resmi yang diperoleh secara independen",
+        "Segera mengirim dokumen kepada orang yang tidak dikenal"
+      ],
+      1
+    ],
+    [
+      "Lamaran casting dan korespondensi profesional",
+      "Sebelum melamar, periksa deskripsi proyek, tanggal, lokasi, keterampilan yang dibutuhkan, ketentuan pembayaran, dan tujuan penggunaan gambar. Kirim hanya materi yang diminta melalui saluran resmi, lampirkan portofolio terkini, dan perkenalkan diri secara singkat. Jangan mengaku memiliki pengalaman yang sebenarnya tidak Anda miliki. Jika ketentuan tidak jelas, ajukan pertanyaan spesifik. Jangan memberikan data paspor, kode perbankan, atau informasi sensitif lain kepada penerima yang tidak dikenal; data yang benar-benar diperlukan untuk kontrak harus diberikan melalui saluran aman yang telah diverifikasi.",
+      "Tulis lamaran latihan untuk casting katalog pakaian: subjek, perkenalan, ketersediaan waktu, tautan portofolio yang diizinkan, dan dua pertanyaan mengenai ketentuan. Pastikan lamaran ringkas dan tidak memuat data pribadi yang tidak diperlukan.",
+      "Apa yang membuat lamaran bersifat profesional?",
+      [
+        "Daftar panjang pencapaian yang tidak terverifikasi",
+        "Segera mengirim semua dokumen pribadi",
+        "Memenuhi persyaratan, memberikan materi terkini, dan berkomunikasi dengan jelas"
+      ],
+      2
+    ],
+    [
+      "Persiapan casting tatap muka dan jarak jauh",
+      "Konfirmasikan waktu, alamat atau tautan pertemuan, nama penanggung jawab, dan persyaratan pakaian. Untuk casting tatap muka, pilih busana nyaman yang memungkinkan penilaian kesesuaian pakaian dan gerakan jika diperlukan; bawalah hanya barang yang telah disepakati. Untuk casting jarak jauh, periksa akses internet, suara, cahaya, dan metode kontak cadangan. Rencanakan rute yang aman dan beri tahu orang tepercaya mengenai lokasi yang belum dikenal. Peserta di bawah umur berpartisipasi sesuai peraturan yang berlaku dan dengan pendampingan wali sah. Menolak tugas yang tidak aman dapat diterima.",
+      "Buat dua daftar periksa: untuk casting tatap muka dan pertemuan video. Sertakan verifikasi penyelenggara, perjalanan atau persiapan teknis, pakaian, dokumen hanya jika terbukti diperlukan, informasi kontak, dan tindakan jika terlambat.",
+      "Apa yang harus dikonfirmasi sebelum casting tatap muka?",
+      [
+        "Penyelenggara, lokasi, waktu, dan ketentuan partisipasi",
+        "Hanya warna dinding",
+        "Hanya jumlah pelamar"
+      ],
+      0
+    ],
+    [
+      "Presentasi diri dan pelaksanaan tugas casting",
+      "Sapa tim, perkenalkan diri, dan dengarkan arahan kerja dengan saksama. Jawab pertanyaan tentang keterampilan, ketersediaan waktu, dan pengalaman secara spesifik; mintalah klarifikasi jika instruksi tidak jelas. Peragakan cara berjalan, pose, atau tindakan singkat dalam format yang disepakati tanpa aksi berbahaya atau menyembunyikan keterbatasan yang berkaitan dengan keselamatan. Terima koreksi dengan tenang. Casting menilai kesesuaian untuk proyek tertentu, sehingga penolakan bukan penilaian menyeluruh terhadap penampilan atau potensi profesional Anda.",
+      "Lakukan simulasi casting lima menit bersama pasangan latihan tepercaya atau di depan kamera: perkenalan, dua pose, berjalan, dan jawaban mengenai ketersediaan waktu. Mintalah atau catat umpan balik tentang kejelasan ucapan, pelaksanaan tugas, dan ketenangan.",
+      "Apa yang harus dilakukan jika instruksi casting tidak jelas?",
+      [
+        "Berpura-pura bahwa semuanya jelas",
+        "Meminta klarifikasi dengan sopan, lalu melaksanakan tugas yang disepakati",
+        "Menerima tindakan apa pun agar terpilih"
+      ],
+      1
+    ],
+    [
+      "Tawaran berisiko, pembayaran, dan keselamatan pribadi",
+      "Waspadai jaminan ketenaran atau pekerjaan dengan imbalan pembayaran segera, tekanan untuk menandatangani kontrak yang belum dibaca, tuntutan merahasiakan sesuatu dari orang terdekat, permintaan materi intim, atau undangan ke lokasi privat yang belum diverifikasi. Layanan terpisah seperti fotografi atau pelatihan dapat berbayar, tetapi biaya, sifat opsional, penyedia, dan ketentuannya harus transparan; adanya biaya saja tidak membuktikan keabsahan maupun penipuan. Periksa kontrak dan kontak independen, jangan membayar di bawah tekanan, dan jangan membagikan kode verifikasi. Jika diancam, tinggalkan lokasi dan cari bantuan. Perlindungan peserta di bawah umur harus sangat ketat.",
+      "Tinjau tiga pesan fiktif: janji kontrak setelah transfer mendesak, undangan dengan alamat publik yang dapat diverifikasi, dan permintaan pertemuan rahasia. Identifikasi tanda peringatan dan tulis balasan yang aman dengan meminta rincian yang dapat diverifikasi atau menolak tawaran.",
+      "Apa yang harus dilakukan jika diminta segera mentransfer uang sebagai imbalan pekerjaan yang dijamin?",
+      [
+        "Mentransfer uang agar tidak kehilangan kesempatan",
+        "Mengirim kata sandi aplikasi perbankan",
+        "Tidak membayar di bawah tekanan; memverifikasi organisasi dan ketentuannya"
+      ],
+      2
+    ],
+    [
+      "Strategi pengembangan, hasil casting, dan pembaruan portofolio",
+      "Buat catatan pekerjaan: tanggal lamaran, proyek, persyaratan, tanggapan, ketentuan yang disepakati, dan langkah berikutnya. Simpan informasi dengan aman dan hapus salinan materi sensitif yang tidak diperlukan. Setelah penolakan, Anda boleh meminta umpan balik spesifik dengan sopan apabila sesuai, tetapi jangan menuntut penjelasan atau balasan berulang. Perbarui digitals dan informasi kerja setelah perubahan signifikan; tambahkan foto baru jika memperluas keterampilan yang ditampilkan. Rencanakan pengembangan melalui latihan rutin, tugas yang beragam, dan kondisi aman, bukan perubahan tubuh ekstrem.",
+      "Buat rencana pengembangan empat minggu: memperbarui foto, berlatih self-tape, menyiapkan comp card, dan mengirim beberapa lamaran terarah kepada penerima yang telah diverifikasi. Tetapkan kriteria kualitas terukur yang tidak berkaitan dengan berat badan atau jaminan pekerjaan.",
+      "Bagaimana perkembangan model pemula seharusnya dinilai?",
+      [
+        "Berdasarkan kualitas keterampilan, materi terkini, dan pelaksanaan rencana realistis",
+        "Berdasarkan keberhasilan memperoleh setiap kontrak",
+        "Berdasarkan perubahan ukuran tubuh setiap hari"
+      ],
+      0
+    ]
+  ],
+  "etiquetteLessons": [
+    [
+      "Etiket profesional dan peran model",
+      "Etiket profesional berarti perilaku yang dapat diandalkan, penuh hormat, dan bertanggung jawab sehingga membantu tim melaksanakan pekerjaan yang disepakati. Model mewakili bukan hanya dirinya sendiri, melainkan juga konsep kreatif klien dalam lingkup kontrak. Sapa rekan kerja, tentukan siapa penanggung jawab, ikuti peraturan lokasi yang disepakati, dan hormati pekerjaan semua orang tanpa memandang jabatan. Kesopanan tidak berarti kepatuhan tanpa syarat: model boleh menolak tugas yang tidak aman, merendahkan, atau tidak disepakati. Lebih baik mengakui kesalahan dan mengusulkan perbaikan tertentu daripada menyembunyikannya.",
+      "Tuliskan lima aturan perilaku profesional pada hari kerja pertama. Lakukan simulasi bertemu koordinator, mengklarifikasi tugas, dan melaporkan kesalahan sendiri dengan tenang.",
+      "Apa dasar etiket profesional?",
+      [
+        "Tanggung jawab, rasa hormat, dan kepatuhan terhadap ketentuan yang disepakati",
+        "Kepatuhan tanpa syarat terhadap setiap tuntutan",
+        "Menunjukkan keunggulan atas rekan kerja"
+      ],
+      0
+    ],
+    [
+      "Komunikasi, salam, dan perkenalan",
+      "Gunakan ucapan yang jelas, nada yang sesuai dengan situasi, dan sapaan yang disukai orang tersebut. Ketika bertemu seseorang, perkenalkan diri dan peran Anda jika diperlukan. Jangan menyela atau mengejek aksen maupun kesalahan orang lain. Hindari sikap terlalu akrab dan komentar tentang penampilan yang tidak diminta. Jabat tangan, cium pipi, dan salam fisik lainnya bergantung pada budaya serta persetujuan pribadi; salam lisan yang netral sesuai jika preferensi belum diketahui. Jika berkomunikasi dalam bahasa yang kurang dikenal, mintalah pengulangan atau terjemahan.",
+      "Rekam tiga perkenalan: kepada klien, kepada tim produksi baru, dan dalam acara internasional. Periksa kejelasan, durasi, dan nada yang penuh hormat.",
+      "Bagaimana menyapa seseorang yang preferensinya belum diketahui?",
+      [
+        "Langsung memeluknya",
+        "Memulai dengan salam yang netral dan sopan",
+        "Menuntut agar mereka mengikuti kebiasaan Anda sendiri"
+      ],
+      1
+    ],
+    [
+      "Korespondensi bisnis dan konfirmasi kesepakatan",
+      "Tulislah pesan dengan subjek jelas, konteks singkat, dan permintaan spesifik. Konfirmasikan tanggal, zona waktu untuk pekerjaan jarak jauh, alamat, kontak koordinator, tugas yang disepakati, dan ketersediaan waktu. Dokumentasikan perubahan penting secara tertulis melalui saluran yang disepakati. Jangan mengirim pesan berulang setiap menit; untuk urusan mendesak gunakan metode kontak yang ditentukan. Jangan mengungkapkan kontak pribadi rekan kerja atau informasi proyek rahasia. Jika tidak dapat menerima undangan, tolak secara sopan tanpa mengarang alasan.",
+      "Tulis tiga pesan singkat: mengonfirmasi partisipasi, mengklarifikasi persyaratan yang tidak jelas, dan melaporkan keterlambatan. Sertakan rincian yang diperlukan tanpa mengungkap informasi pribadi.",
+      "Bagaimana perubahan penting terhadap ketentuan harus didokumentasikan?",
+      [
+        "Hanya melalui rumor dari rekan kerja",
+        "Tidak perlu didokumentasikan sama sekali",
+        "Secara tertulis melalui saluran kerja yang disepakati"
+      ],
+      2
+    ],
+    [
+      "Ketepatan waktu dan pengelolaan waktu kerja",
+      "Ketepatan waktu berarti siap pada waktu yang disepakati, bukan sekadar tiba di gedung. Konfirmasikan kapan harus hadir dan berapa lama waktu yang disediakan untuk pengepasan atau persiapan. Sediakan waktu perjalanan tambahan dan laporkan keterlambatan lebih awal. Jangan berkomitmen pada dua proyek yang jadwalnya tidak cocok; pertimbangkan perjalanan, pergantian busana, dan istirahat. Jika jadwal berubah, klarifikasi kondisi baru, durasi, dan ketersediaan waktu istirahat. Menghormati jadwal tim tidak menghilangkan kebutuhan untuk makan dan beristirahat dengan aman.",
+      "Buat jadwal dua proyek fiktif dalam satu hari dengan memperhitungkan perjalanan dan persiapan. Identifikasi benturan jadwal dan tulis pesan yang sesuai untuk mengatur jadwal baru.",
+      "Apa yang harus dilakukan jika memperkirakan akan terlambat?",
+      [
+        "Beri tahu penanggung jawab sedini mungkin dan berikan perkiraan waktu yang realistis",
+        "Jangan menanggapi sampai tiba",
+        "Menyalahkan rekan kerja tanpa menjelaskan keadaan"
+      ],
+      0
+    ],
+    [
+      "Berkomunikasi dengan klien, perancang busana, dan fotografer",
+      "Pertama, tentukan peran orang tersebut dan tujuan pekerjaan yang disepakati. Klien menentukan hasil yang diinginkan, perancang dan penata gaya menentukan cara menyajikan busana, sedangkan fotografer atau sutradara mengarahkan adegan dalam lingkup proyek. Jika instruksi bertentangan, mintalah penanggung jawab mengoordinasikan solusi. Berikan umpan balik faktual: misalnya, kelim membatasi panjang langkah atau sudut tertentu menutupi pakaian. Jangan menjanjikan hasil atas nama profesional lain. Berkomunikasilah dengan hormat sambil mempertahankan hak untuk mengklarifikasi batasan tugas dan menolak tindakan yang belum disepakati.",
+      "Simulasikan perancang yang meminta langkah panjang sementara fotografer meminta pose statis. Rumuskan pertanyaan klarifikasi kepada koordinator dan usulkan melaksanakan kedua tugas secara berurutan.",
+      "Bagaimana menangani instruksi yang bertentangan dari para profesional?",
+      [
+        "Mengikuti instruksi orang yang paling terkenal",
+        "Meminta mereka menyepakati solusi yang terkoordinasi",
+        "Mengabaikan kedua tugas"
+      ],
+      1
+    ],
+    [
+      "Umpan balik konstruktif dan penyelesaian konflik",
+      "Pisahkan tindakan yang dapat diamati dari penilaian terhadap pribadi seseorang. Pernyataan bahwa pengambilan berikutnya memerlukan gerakan berhenti yang lebih perlahan lebih membantu daripada hinaan. Dengarkan umpan balik, klarifikasi hasil yang diharapkan, dan ulangi tugas jika diperlukan. Jika terjadi perselisihan, jelaskan masalah spesifik, akibatnya, dan kemungkinan solusinya. Jangan menanggapi dengan ancaman atau mempermalukan orang di depan umum. Dalam kasus pelecehan, ancaman, atau diskriminasi, keselamatan lebih penting daripada rekonsiliasi: hentikan interaksi, hubungi penanggung jawab atau pihak pendukung di luar tim, dan simpan informasi terkait jika aman.",
+      "Ubah tiga pernyataan kasar menjadi umpan balik spesifik tentang pelaksanaan tugas. Siapkan tanggapan tenang terhadap kritik konstruktif dan ungkapan terpisah untuk menghentikan perilaku yang tidak dapat diterima.",
+      "Seperti apa umpan balik konstruktif?",
+      [
+        "Hinaan tentang penampilan seseorang",
+        "Ancaman kehilangan pekerjaan karena mengajukan pertanyaan",
+        "Pengamatan spesifik terhadap tindakan dan kriteria perbaikan yang jelas"
+      ],
+      2
+    ],
+    [
+      "Acara sosial, presentasi, dan jejaring profesional",
+      "Sebelum acara, periksa format, aturan berpakaian, aturan akses, dan kebijakan fotografi. Saat bertemu seseorang, perkenalkan diri dan tunjukkan minat pada pekerjaan profesionalnya tanpa mengubah setiap percakapan menjadi permintaan pekerjaan yang terus-menerus. Jangan memonopoli perhatian tamu; akhiri percakapan dengan sopan. Pertukaran kontak harus sukarela. Dalam presentasi, hormati program, pembicara, dan peraturan fotografi. Minum alkohol bukan kewajiban profesional; Anda boleh menolak tanpa penjelasan. Jangan menyebarkan gosip atau informasi pribadi.",
+      "Siapkan perkenalan singkat untuk presentasi mode, dua pertanyaan profesional yang netral, dan cara sopan mengakhiri percakapan. Berlatihlah bertukar kontak dengan persetujuan.",
+      "Bagaimana seharusnya kontak profesional dipertukarkan?",
+      [
+        "Tanyakan apakah bertukar kontak memungkinkan dan hormati penolakan",
+        "Memotret ponsel seseorang tanpa izin",
+        "Menuntut nomor pribadi setiap tamu"
+      ],
+      0
+    ],
+    [
+      "Komunikasi antarbudaya dan inklusi",
+      "Bentuk sapaan, jarak pribadi, gestur, pakaian, dan kebiasaan menjamu tamu dapat berbeda antarnegara, komunitas, dan individu. Jangan mengasumsikan preferensi seseorang berdasarkan asal, agama, atau penampilan. Pelajari aturan lokasi terkait, klarifikasi pelafalan nama, dan gunakan sapaan penuh hormat. Jika ada hambatan bahasa, berbicaralah dengan jelas, pastikan pemahaman, dan gunakan penerjemah jika diperlukan. Pertimbangkan aksesibilitas dan kebutuhan rekan yang disepakati tanpa membuat asumsi terbuka mengenai kesehatan mereka.",
+      "Pertimbangkan pemotretan internasional fiktif dengan peserta yang berbicara dalam bahasa berbeda dan menyukai bentuk salam berbeda. Usulkan pembukaan netral, metode penerjemahan instruksi, dan cara memastikan pemahaman.",
+      "Bagaimana mengetahui bentuk sapaan yang disukai seseorang?",
+      [
+        "Menebak berdasarkan kewarganegaraan",
+        "Menanyakannya langsung secara sopan",
+        "Menggunakan julukan yang merendahkan"
+      ],
+      1
+    ],
+    [
+      "Media sosial, kerahasiaan, dan reputasi",
+      "Pisahkan konten pribadi dan profesional sejauh praktis dan aman. Sebelum memublikasikan foto belakang panggung, materi koleksi, wajah rekan kerja, atau produk komersial, periksa izin dan kemungkinan batasan waktu. Cantumkan kredit sesuai ketentuan yang disepakati. Jangan memublikasikan dokumen kerja, kontak, atau lokasi tempat privat tanpa izin. Jangan membeli ulasan palsu atau mengaku melakukan kolaborasi yang tidak pernah terjadi. Perbaiki unggahan yang keliru dan beri tahu peserta terdampak bila diperlukan; menghapus unggahan tidak menjamin semua salinannya hilang.",
+      "Susun tiga unggahan latihan: pengumuman proyek yang diizinkan, ucapan terima kasih kepada tim, dan pembaruan portofolio. Untuk masing-masing, tentukan izin siapa yang diperlukan, informasi yang harus dikecualikan, dan kapan publikasi diperbolehkan.",
+      "Apa yang harus dilakukan sebelum memublikasikan gambar rahasia belakang panggung?",
+      [
+        "Memublikasikannya lebih dahulu daripada pesaing",
+        "Menyembunyikan nama fotografer lalu memublikasikannya",
+        "Memeriksa izin, waktu publikasi, dan batasan proyek"
+      ],
+      2
+    ],
+    [
+      "Praktik akhir: hari kerja profesional",
+      "Reputasi profesional dibangun melalui persiapan konsisten, komunikasi jelas, penyelesaian tugas yang disepakati, penghormatan terhadap batasan, perawatan materi, dan penutupan proyek yang tepat. Sebelum hari kerja, periksa arahan, jadwal, kontak, dan kelengkapan perlengkapan; di lokasi, klarifikasi perubahan dan ikuti aturan keselamatan; setelahnya, kembalikan properti, konfirmasikan pengaturan pembayaran, dan periksa izin publikasi. Jangan menjanjikan hasil yang dijamin dari casting atau kampanye iklan. Nilai pekerjaan berdasarkan keterampilan yang dapat diamati, bukan popularitas atau penampilan.",
+      "Simulasikan satu hari kerja lengkap: konfirmasi pemesanan, perkenalan, penerimaan tugas, persetujuan perubahan, penerimaan umpan balik, dan penyelesaian proyek. Buat daftar periksa sepuluh tindakan dan nilai kejelasan komunikasi, keandalan, serta penghormatan terhadap batasan.",
+      "Apa yang menunjukkan reputasi profesional yang berkelanjutan?",
+      [
+        "Memenuhi kesepakatan secara andal, menghormati orang lain, dan berkomunikasi secara bertanggung jawab",
+        "Jumlah pengikut tanpa memperhatikan perilaku",
+        "Kesediaan menyetujui setiap tuntutan"
+      ],
+      0
+    ]
+  ],
+  "safetyLessons": [
+    [
+      "Memverifikasi klien dan menjaga keselamatan sebelum bekerja",
+      "Sebelum menerima proyek, tentukan siapa klien, perantara, dan penanggung jawab di lokasi. Verifikasi kontak melalui saluran resmi yang independen dan konfirmasikan alamat, sifat pekerjaan, pembayaran, anggota tim, serta pengaturan pergantian pakaian. Jangan mengandalkan janji karier terjamin atau akun menarik. Untuk lokasi yang belum dikenal, rencanakan transportasi, kemampuan untuk pergi secara mandiri, dan komunikasi dengan orang tepercaya. Jangan mengirim kata sandi, kode perbankan, atau dokumen kepada penerima yang belum diverifikasi. Jika penyelenggara menolak menjelaskan kondisi penting, menolak tawaran adalah tindakan yang wajar.",
+      "Tinjau undangan pemotretan fiktif dari akun yang tidak dikenal. Tuliskan enam pemeriksaan, pertanyaan kepada penyelenggara, dan kondisi yang membuat Anda menolak pertemuan.",
+      "Apa yang harus dilakukan sebelum menerima tawaran dari klien yang tidak dikenal?",
+      [
+        "Memverifikasi organisasi, kontak, dan kondisi kerja secara independen",
+        "Mentransfer uang untuk menunjukkan komitmen",
+        "Mengirim semua dokumen sebelum mengetahui kondisi pekerjaan"
+      ],
+      0
+    ],
+    [
+      "Kontrak modeling: para pihak, lingkup, dan kewajiban",
+      "Kontrak harus menjelaskan siapa yang membuat kesepakatan, layanan dan hasil yang diharapkan, kapan dan di mana pekerjaan berlangsung, kewajiban para pihak, pembayaran, serta ketentuan pengakhiran. Bedakan perjanjian agensi dari kontrak untuk proyek tertentu; status hukum model dan persyaratan dokumentasi bergantung pada negara serta hubungan kerja sebenarnya. Bacalah semua lampiran, jangan menandatangani bagian kosong, dan jangan menerima ketentuan yang tidak jelas di bawah tekanan. Mintalah salinan naskah akhir dan waktu untuk meninjaunya. Untuk komitmen penting atau kontrak yang tidak jelas, konsultasikan dengan pengacara setempat yang independen. Pelajaran ini mengajarkan cara membaca kontrak, bukan pengganti nasihat hukum.",
+      "Dengan kontrak fiktif, temukan delapan unsur: para pihak, lingkup, lokasi, tanggal, pembayaran, hak penggunaan gambar, pembatalan, dan penyelesaian sengketa. Identifikasi informasi yang belum tersedia dan siapkan pertanyaan.",
+      "Apa yang harus dilakukan jika ketentuan kontrak tidak jelas?",
+      [
+        "Menandatangani tanpa membaca lampiran",
+        "Meminta klarifikasi dan waktu untuk meninjau sebelum menandatangani",
+        "Hanya mengandalkan janji lisan"
+      ],
+      1
+    ],
+    [
+      "Honorarium, komisi, dan pengeluaran kerja",
+      "Klarifikasi jumlah, mata uang, satuan pembayaran (jam, giliran kerja, atau proyek), tanggal dan metode pembayaran, pengaturan lembur, perjalanan, serta pengeluaran lain yang disepakati. Komisi agensi harus transparan: persentase, dasar perhitungan, dan pihak yang memotongnya. Tentukan pajak dan pembayaran wajib yang mungkin berlaku; aturan berbeda berdasarkan yurisdiksi dan status pekerja. Bedakan honorarium pemotretan dari biaya terpisah untuk penggunaan materi. Jangan menganggap jumlah yang dijanjikan sebagai pendapatan bersih sebelum mengetahui potongannya. Permintaan pembayaran uang muka segera untuk pekerjaan yang dijamin merupakan alasan serius untuk memverifikasi tawaran secara independen.",
+      "Hitung contoh latihan: honorarium 500 satuan, komisi 20% dari jumlah penuh, dan pengeluaran yang disepakati tetapi tidak diganti sebesar 30. Jumlah yang tersisa sebelum pajak dan potongan lainnya adalah 370. Tentukan ketentuan tambahan yang diperlukan untuk mengetahui jumlah akhir.",
+      "Informasi apa yang diperlukan untuk menilai kompensasi?",
+      [
+        "Hanya jumlah yang diiklankan",
+        "Jumlah pengikut agensi",
+        "Tarif, komisi, pengeluaran, tanggal pembayaran, dan potongan yang berlaku"
+      ],
+      2
+    ],
+    [
+      "Hak penggunaan foto, video, dan citra diri",
+      "Hak cipta foto dan izin menggunakan citra seorang model adalah hal terpisah. Kepemilikan gambar ditentukan oleh hukum yang berlaku dan perjanjian, sedangkan persetujuan model untuk menggunakan citranya dapat didokumentasikan secara terpisah. Jangan berasumsi bahwa mengikuti pemotretan otomatis mengizinkan Anda memublikasikan foto milik orang lain dalam portofolio atau memberikan klien hak penggunaan wajah Anda tanpa batas. Klarifikasi penggunaan yang diizinkan, media, wilayah, jangka waktu, tujuan komersial, modifikasi gambar, dan izin publikasi. Untuk ketentuan yang diperselisihkan atau tidak jelas, mintalah nasihat hukum independen.",
+      "Siapkan tabel latihan untuk foto iklan: situs web, media sosial, iklan cetak, iklan luar ruangan, dan penggunaan portofolio. Untuk masing-masing, tentukan izin serta batasan yang perlu diperiksa.",
+      "Apakah mengikuti pemotretan otomatis memberikan kepemilikan hak cipta foto?",
+      [
+        "Tidak; kepemilikan dan penggunaan yang diizinkan harus ditentukan secara terpisah",
+        "Ya, untuk setiap pemotretan",
+        "Ya, jika model berada di tengah bingkai"
+      ],
+      0
+    ],
+    [
+      "Lisensi, eksklusivitas, dan replika digital",
+      "Lisensi menentukan penggunaan materi yang diperbolehkan, sedangkan eksklusivitas dapat membatasi pekerjaan dengan pesaing. Periksa kategori produk, durasi, wilayah, pengecualian, dan kompensasi atas pembatasan. Bahas secara terpisah retus, replika digital, gambar sintetis, kloning suara, pelatihan sistem AI menggunakan materi, dan pengiriman berkas kepada pihak ketiga. Jangan menganggap izin fotografi iklan biasa otomatis setara dengan persetujuan atas penggunaan tersebut. Mintalah ketentuan yang jelas mengenai tujuan baru, penyimpanan, dan kemampuan mengakhiri penggunaan di masa depan; konsekuensi hukum bergantung pada perjanjian dan hukum yang berlaku.",
+      "Bandingkan dua tawaran fiktif: kampanye iklan terbatas selama tiga bulan dan izin menggunakan citra digital tanpa batas waktu. Catat perbedaan risiko dan pertanyaan tentang wilayah, tujuan, pengalihan, kompensasi, dan pengakhiran.",
+      "Apa yang harus diklarifikasi sebelum menyetujui pembuatan replika digital?",
+      [
+        "Hanya resolusi layar",
+        "Tujuan, durasi, penggunaan yang diizinkan, pengalihan, dan kompensasi",
+        "Hanya warna pakaian dalam foto asli"
+      ],
+      1
+    ],
+    [
+      "Pembatalan, penjadwalan ulang, dan dokumentasi pekerjaan selesai",
+      "Sepakati terlebih dahulu konsekuensi pembatalan dan penjadwalan ulang: periode pemberitahuan, kemungkinan kompensasi, penggantian biaya, tanggal yang dicadangkan, dan proses mengubah jadwal. Jangan berasumsi satu pengaturan kompensasi berlaku di setiap negara atau kontrak. Catat jam yang benar-benar dikerjakan, perubahan yang disepakati, dan pengeluaran, serta simpan bukti dengan aman. Jika pembayaran diperselisihkan, kirim pertanyaan tertulis yang tenang dengan merujuk pada ketentuan yang disepakati. Jangan menandatangani konfirmasi penerimaan uang yang belum Anda terima. Jika sengketa belum selesai, cari tahu upaya penyelesaian yang sah di wilayah setempat.",
+      "Pertimbangkan skenario klien menunda pemotretan setelah Anda membeli tiket. Daftar dokumen dan pertanyaan klarifikasi, lalu tulis pesan singkat netral mengenai penjadwalan ulang dan penggantian biaya.",
+      "Apa yang membantu membuktikan pekerjaan selesai dan perubahan yang disepakati?",
+      [
+        "Hanya rumor lisan",
+        "Menghapus seluruh korespondensi",
+        "Perjanjian, catatan waktu kerja, dan bukti proyek yang relevan"
+      ],
+      2
+    ],
+    [
+      "Persetujuan, batasan pribadi, dan perilaku yang tidak dapat diterima",
+      "Sebelum mulai bekerja, sepakati pakaian, pose, kontak fisik, pengaturan ruang ganti, dan isi gambar. Persetujuan untuk satu tindakan tidak berarti persetujuan untuk tindakan lain; bahas perubahan terlebih dahulu. Jika terjadi sentuhan yang tidak diinginkan, ancaman, paksaan, atau pelecehan, hentikan interaksi dan pindah ke tempat aman jika memungkinkan. Hubungi koordinator, orang tepercaya, atau layanan setempat yang berwenang; gunakan nomor darurat setempat jika ada bahaya langsung. Jangan mewajibkan orang yang terdampak menghadapi pelaku secara mandiri. Konsekuensi pengakhiran pekerjaan dan hak atas materi yang telah dibuat harus dipertimbangkan secara terpisah sesuai aturan yang berlaku.",
+      "Siapkan tiga ungkapan untuk situasi kerja: mengklarifikasi batasan, menolak pose yang belum disepakati, dan meminta penghentian sentuhan yang tidak diinginkan. Jelaskan rencana meninggalkan lokasi dengan aman tanpa mempraktikkan konfrontasi fisik.",
+      "Apa yang harus dilakukan jika seseorang mencoba memaksa model melakukan tindakan yang tidak disepakati?",
+      [
+        "Hentikan interaksi, pindah ke tempat aman, dan cari bantuan",
+        "Menahannya demi mempertahankan kontrak",
+        "Menganggap persetujuan diberikan secara otomatis"
+      ],
+      0
+    ],
+    [
+      "Perlindungan model di bawah umur",
+      "Partisipasi anak di bawah umur memerlukan perlindungan khusus. Batas usia, izin, jam kerja yang diperbolehkan, pendampingan, istirahat, dan kewajiban lain bergantung pada hukum negara terkait. Penyelenggara dan wali sah harus terlebih dahulu memverifikasi legalitas serta keselamatan proyek dan memastikan anak memahami kondisinya. Jangan mengirim materi intim, menyetujui pertemuan rahasia tanpa orang dewasa tepercaya, atau menyembunyikan persyaratan penyelenggara dari mereka. Peserta boleh melaporkan ketidaknyamanan dan mendapatkan bantuan; persetujuan orang dewasa tidak membuat tindakan berbahaya atau eksploitatif dapat diterima.",
+      "Buat daftar periksa latihan bagi wali sah: verifikasi klien, persyaratan hukum setempat, isi proyek, pendampingan, pengaturan ruang ganti privat, istirahat, komunikasi, dan izin publikasi.",
+      "Apa yang diperlukan ketika mengatur pekerjaan untuk model di bawah umur?",
+      [
+        "Pertemuan rahasia tanpa pendamping",
+        "Memeriksa persyaratan setempat dan memberikan perlindungan tambahan dengan keterlibatan wali sah",
+        "Mengorbankan waktu istirahat demi jadwal"
+      ],
+      1
+    ],
+    [
+      "Penipuan, data pribadi, dan keamanan digital",
+      "Tawaran palsu dapat menyamar sebagai agensi nyata, menjanjikan kontrak dengan imbalan pembayaran mendesak, meminta kode verifikasi, atau mengarahkan Anda ke halaman palsu. Verifikasi alamat situs dan pengirim secara independen dari tautan yang diberikan; aktifkan autentikasi multifaktor untuk akun kerja dan gunakan kata sandi unik. Berikan hanya informasi yang diperlukan melalui saluran terverifikasi dan jangan memasukkan dokumen ke portofolio publik. Jika mencurigai penipuan, hentikan transfer uang, hubungi bank atau platform melalui kontak resmi, dan laporkan kepada otoritas berwenang bila perlu. Simpan pesan terkait jika aman.",
+      "Analisis surel fiktif yang menjanjikan kontrak setelah pembayaran dan meminta kode SMS. Identifikasi tanda peringatan, tuliskan langkah verifikasi independen, dan jelaskan tindakan jika pembayaran sudah dikirim. Jangan membuka tautan mencurigakan.",
+      "Apa yang harus dilakukan jika perekrut tidak dikenal meminta kode dari SMS perbankan?",
+      [
+        "Memberikannya setelah menerima janji pekerjaan",
+        "Memublikasikannya dalam grup terbuka",
+        "Jangan memberikan kode; verifikasi tawaran melalui saluran resmi"
+      ],
+      2
+    ],
+    [
+      "Peninjauan akhir kontrak dan rencana perlindungan kepentingan profesional",
+      "Sebelum menerima proyek, verifikasi identitas para pihak, deskripsi pekerjaan, batasan, lokasi, jadwal, pembayaran, pengeluaran, hak atas materi, eksklusivitas, pembatalan, dan proses penyelesaian sengketa. Nilai secara terpisah risiko terhadap kesehatan, privasi, dan citra digital. Tentukan ketentuan yang diatur oleh hukum setempat dan yang disepakati para pihak; jangan menarik kesimpulan universal tanpa memeriksa. Jika ketentuan berubah secara signifikan, mintalah kesepakatan tertulis. Dalam bahaya langsung, keselamatan lebih penting daripada negosiasi. Simpan dokumen dan kontak bantuan, serta cari profesional berkualifikasi untuk persoalan hukum penting.",
+      "Tinjau kontrak latihan pemotretan iklan: satu hari kerja, honorarium tetap, jangka waktu penggunaan gambar tidak ditentukan, dan eksklusivitas tanpa definisi pesaing. Identifikasi kekurangan, siapkan enam pertanyaan, dan tentukan ketentuan yang harus diklarifikasi sebelum menandatangani.",
+      "Apa pendekatan paling profesional sebelum menandatangani kontrak?",
+      [
+        "Memeriksa ketentuan penting, risiko, dan aturan yang berlaku, serta mengklarifikasi kekurangan",
+        "Menyetujui semuanya demi memperoleh proyek pertama",
+        "Hanya mempertimbangkan jumlah yang dijanjikan"
+      ],
+      0
+    ]
+  ],
+  "showLessons": [
+    [
+      "Format peragaan busana dan tanggung jawab model",
+      "Koleksi dapat disajikan melalui peragaan runway tradisional, presentasi dengan model yang berdiri di tempat, peragaan dengan gerakan koreografi, atau siaran digital. Selama pekan mode, satu tim dapat bekerja dalam beberapa peragaan, tetapi setiap lokasi memiliki jadwal dan aturan tersendiri. Tugas model adalah menyajikan tampilan yang disepakati, mengikuti pengarahan adegan, menjaga busana, dan mempertahankan kondisi kerja yang aman. Konfirmasikan format, audiens, jumlah penampilan, durasi, dan penanggung jawab pengarahan adegan. Jangan otomatis menerapkan aturan peragaan sebelumnya pada peragaan baru.",
+      "Kembangkan tiga format presentasi untuk koleksi fiktif: runway tradisional, peragaan statis, dan presentasi video. Jelaskan peran model, batasan gerakan, dan latihan yang diperlukan untuk setiap format.",
+      "Apa yang menentukan tugas model dalam suatu peragaan?",
+      [
+        "Format, arahan kerja, dan pengarahan acara yang disepakati",
+        "Hanya ketenaran perancang",
+        "Satu naskah untuk semua pekan mode"
+      ],
+      0
+    ],
+    [
+      "Penyelenggaraan peragaan: jadwal dan penanggung jawab",
+      "Sebelum bekerja, konfirmasikan waktu kedatangan, akreditasi, pengepasan busana, tata rias, latihan, urutan penampilan, dan perkiraan waktu selesai. Sutradara peragaan menentukan pengarahan adegan, koordinator model mengatur urutan penampilan, penata gaya dan petugas busana menangani tampilan, sedangkan tim teknis menangani pencahayaan, suara, serta konstruksi lokasi. Nama jabatan dapat berbeda-beda. Tentukan siapa yang memberi izin masuk dan siapa yang harus diberi tahu mengenai bahaya, keterlambatan, atau masalah busana. Jangan meninggalkan area kerja tanpa kesepakatan, kecuali tindakan segera diperlukan demi keselamatan Anda.",
+      "Buat jadwal peragaan fiktif yang mencakup kedatangan, pengepasan, persiapan, latihan teknis, istirahat, peragaan, dan penyelesaian. Tentukan penanggung jawab setiap tahap dan sediakan waktu untuk perubahan.",
+      "Siapa yang harus mengonfirmasi kesiapan untuk penampilan berikutnya?",
+      [
+        "Sembarang tamu acara",
+        "Koordinator yang ditunjuk atau penanggung jawab lain untuk masuk ke runway",
+        "Model berdasarkan asumsinya sendiri mengenai musik"
+      ],
+      1
+    ],
+    [
+      "Pengepasan koleksi dan bekerja dengan perancang",
+      "Pengepasan memeriksa kesesuaian busana, panjang, pengencang, kecocokan alas kaki, dan perilaku busana saat bergerak. Kenakan busana sesuai petunjuk dan laporkan jika pernapasan, langkah, atau penglihatan terbatas, maupun jika terasa sakit. Sepakati lapisan dalam dan privasi saat berganti pakaian. Jangan mengubah sampel sendiri: penyesuaian, pemasangan peniti, dan perbaikan dilakukan oleh spesialis yang berwenang. Catat nomor tampilan dan cara mengenakan busana yang disepakati. Klarifikasi apakah foto pengepasan diizinkan, karena koleksi mungkin bersifat rahasia sebelum peragaan.",
+      "Dengan pakaian milik sendiri, periksa busana saat berdiri, mengambil langkah biasa, berhenti, dan berputar. Catat lima pengamatan mengenai kesesuaian dan gerakan. Siapkan pertanyaan kepada petugas busana tentang panjang kelim, pengencang, sepatu, dan aksesori.",
+      "Apa yang harus dilakukan jika busana membatasi gerakan yang aman?",
+      [
+        "Memotong sendiri kainnya",
+        "Menyembunyikan masalah hingga masuk ke runway",
+        "Memberi tahu petugas busana dan menyepakati solusi aman"
+      ],
+      2
+    ],
+    [
+      "Latihan teknis dan tata letak runway",
+      "Selama latihan teknis, pelajari rute, permukaan, tangga, kemiringan, belokan, area tunggu, dan jalan keluar menuju belakang panggung. Sepakati isyarat mulai, tanda posisi, durasi pose, dan aturan gerakan ketika model berjalan berlawanan arah. Periksa bagaimana perubahan pencahayaan memengaruhi visibilitas hambatan; jangan hanya mengandalkan ritme musik. Lakukan latihan pertama dengan alas kaki stabil, lalu gunakan sampel busana dan sepatu peragaan hanya setelah memeriksa kondisi. Jika permukaan licin atau konstruksi tampak meragukan, beri tahu penanggung jawab teknis.",
+      "Tandai rute latihan aman di lantai datar: titik mulai, dua titik pemeriksaan, belokan, dan titik keluar. Jalani perlahan, lalu gunakan isyarat yang disepakati. Tentukan area yang memerlukan penjagaan jarak.",
+      "Apa yang harus diperiksa sebelum berlatih menggunakan sepatu peragaan?",
+      [
+        "Permukaan, rute, stabilitas alas kaki, dan isyarat",
+        "Hanya volume musik",
+        "Hanya jumlah penonton"
+      ],
+      0
+    ],
+    [
+      "Urutan penampilan dan kerja sama dengan koordinator",
+      "Setiap tampilan dapat memiliki nomor, nama model, posisi dalam urutan penampilan, dan instruksi gerakan khusus. Urutan terkadang berubah tepat sebelum peragaan; ikuti daftar terkini dan petunjuk koordinator. Jangan masuk sebelum mendapatkan konfirmasi meskipun mendengar musik dari latihan sebelumnya. Jika melewatkan isyarat, jangan berlari mengejar kelompok: tetaplah di area aman dan klarifikasi langkah berikutnya. Jika kontak dengan koordinator terputus, gunakan prosedur cadangan yang telah disepakati. Jangan menyebabkan kepadatan di pintu masuk.",
+      "Buat bagan enam penampilan fiktif dengan nomor tampilan dan isyarat. Tukar dua nomor dan berlatih menerima instruksi yang diperbarui tanpa memasuki rute sebelum mendapat konfirmasi.",
+      "Apa yang harus dilakukan jika melewatkan isyarat masuk?",
+      [
+        "Segera berlari ke runway",
+        "Mengklarifikasi langkah berikutnya dengan koordinator tanpa menimbulkan bahaya",
+        "Menyalip model lain di bagian yang sempit"
+      ],
+      1
+    ],
+    [
+      "Belakang panggung: penyimpanan busana, privasi, dan disiplin",
+      "Ruang belakang panggung sering terbatas dan beberapa profesional bekerja di sana secara bersamaan. Simpan barang di tempat yang ditentukan, jangan menghalangi jalur, memindahkan busana orang lain, atau menyentuh peralatan. Gunakan ruang ganti privat yang telah ditentukan; akses dan bantuan dari petugas busana harus disepakati bersama model. Jangan memotret orang yang sedang berganti pakaian atau tampilan rahasia tanpa izin. Klarifikasi aturan akses tamu dan pers. Jaga kerapian area, tetapi jangan membersihkan sendiri benda teknis berbahaya: beri tahu penanggung jawab.",
+      "Gambar tata letak belakang panggung fiktif: rak pakaian, area bersih, ruang ganti privat, area tunggu, akses menuju runway, dan jalan keluar. Tandai area yang harus bebas hambatan dan tempat yang melarang fotografi.",
+      "Apa yang harus dihormati di ruang ganti?",
+      [
+        "Perekaman tanpa batas oleh sembarang tamu",
+        "Penyimpanan barang di sepanjang jalur evakuasi",
+        "Privasi, persetujuan, dan aturan akses"
+      ],
+      2
+    ],
+    [
+      "Pergantian busana cepat dan pemeriksaan kelengkapan",
+      "Pergantian cepat memerlukan persiapan, bukan ketergesa-gesaan yang membahayakan. Susun busana berikutnya sesuai urutan yang disepakati dan periksa nomor tampilan, sepatu, aksesori, serta pengencang. Klarifikasi bantuan yang akan diberikan petugas busana dan sepakati kontak fisik yang diizinkan sebelumnya. Lepaskan dan kenakan pakaian tanpa merusak kain, kehilangan keseimbangan, atau melukai diri dengan peniti maupun pengencang. Sebelum masuk, penanggung jawab memeriksa kelengkapan. Jika pergantian belum selesai atau busana tidak terpasang dengan aman, beri tahu koordinator daripada masuk dalam kondisi berbahaya.",
+      "Siapkan dua padu padan dengan pakaian biasa dan lakukan tiga pergantian dengan tenang. Gunakan daftar periksa enam butir tanpa mengejar rekor kecepatan. Kurangi langkah yang tidak diperlukan melalui pengaturan yang lebih baik, bukan gerakan mendadak.",
+      "Apa cara terbaik untuk mengurangi waktu pergantian busana?",
+      [
+        "Mengatur busana dan urutan tindakan sebelumnya",
+        "Berlari dengan sepatu yang belum dikencangkan",
+        "Melewatkan pemeriksaan pengencang"
+      ],
+      0
+    ],
+    [
+      "Penampilan kelompok, finale, dan interaksi di runway",
+      "Penampilan kelompok membutuhkan interval, posisi, dan tempo keseluruhan yang disepakati. Jangan mendekati model di depan sampai menginjak kelimnya atau membatasi putarannya. Pada rute yang berpotongan, ikuti arah yang ditentukan. Finale dapat mencakup berjalan bersama, formasi, penghormatan perancang, atau presentasi statis; pengarahan adegan menentukan formatnya. Jangan mengimprovisasi kontak fisik atau menutupi busana utama tanpa arahan. Jika peserta lain melambat, pertahankan jarak aman dan ikuti petunjuk tim.",
+      "Dengan pasangan latihan yang bersedia atau posisi yang ditandai di lantai, latih penampilan tiga peserta secara berurutan, jarak aman, dan formasi akhir. Pastikan rute tidak berpotongan secara tidak terduga.",
+      "Apa yang harus dilakukan jika model di depan melambat?",
+      [
+        "Menyalip tanpa memperhatikan rute",
+        "Menjaga jarak dan menyesuaikan tempo sesuai aturan yang disepakati",
+        "Mendorongnya agar berjalan lebih cepat"
+      ],
+      1
+    ],
+    [
+      "Situasi tak terduga selama peragaan",
+      "Masalah sepatu, pengencang, musik, pencahayaan, atau hambatan memerlukan penilaian keselamatan. Selama jeda teknis, ikuti isyarat yang telah disepakati; jika tidak aman untuk terus bergerak, berhentilah dan hubungi petugas. Jika jatuh, jangan otomatis berdiri: nilai kondisi Anda dan panggil bantuan; jangan melanjutkan penampilan jika ada tanda cedera serius. Jika ada ancaman kebakaran, runtuhnya konstruksi, atau bahaya langsung lainnya, ikuti petunjuk petugas keselamatan dan prosedur evakuasi yang berlaku. Jangan kembali ke area berbahaya untuk mengambil barang. Jangan menyimulasikan keadaan darurat di lokasi acara nyata.",
+      "Di atas kertas, pertimbangkan empat skenario: pengencang rusak, kegagalan pencahayaan, isyarat musik terlewat, dan model yang jatuh serta melaporkan nyeri hebat. Untuk setiap skenario, tentukan tindakan aman pertama, penanggung jawab, dan syarat melanjutkan pekerjaan.",
+      "Apa yang diutamakan ketika muncul bahaya tak terduga?",
+      [
+        "Melanjutkan peragaan dengan segala cara",
+        "Mempertahankan pose mencolok",
+        "Keselamatan manusia dan segera mencari bantuan"
+      ],
+      2
+    ],
+    [
+      "Penyelesaian peragaan dan latihan akhir",
+      "Setelah penampilan terakhir, konfirmasikan kepada koordinator apakah pekerjaan sudah selesai. Lepaskan dan kembalikan pakaian, sepatu, dan aksesori sesuai urutan yang disepakati; laporkan kerusakan yang ditemukan daripada menyembunyikannya. Periksa barang pribadi, dokumentasikan waktu kerja yang disepakati, dan klarifikasi pengaturan pembayaran serta izin publikasi gambar. Ucapkan terima kasih kepada tim dan catat pengamatan spesifik tentang waktu, rute, penyajian busana, dan pergantian pakaian. Hasil profesional ditentukan oleh pemenuhan arahan kerja dan keselamatan, bukan kemampuan menahan sakit atau popularitas peragaan.",
+      "Selenggarakan latihan dengan dua tampilan: pendaftaran, pengepasan, rute, isyarat yang disepakati, dua penampilan, pergantian busana, finale, dan pengembalian barang. Nilai setiap tahap dengan skala 1 sampai 5 menurut tiga kriteria: persiapan, ketepatan, dan keselamatan. Tentukan dua perbaikan spesifik.",
+      "Apa yang harus dilakukan setelah penampilan terakhir?",
+      [
+        "Mengonfirmasi penyelesaian pekerjaan, mengembalikan barang, dan mengklarifikasi pengaturan organisasi",
+        "Pergi membawa aksesori orang lain tanpa kesepakatan",
+        "Memublikasikan rekaman rahasia tanpa izin"
+      ],
+      0
+    ]
+  ],
+  "finalLessons": [
+    [
+      "Peta keterampilan profesional individu",
+      "Praktik akhir menggabungkan keterampilan yang dipelajari ke dalam urutan tugas kerja. Buat peta kompetensi yang mencakup cara berjalan di runway, pose, penataan gaya, persiapan tampilan, komunikasi, bekerja sesuai arahan, portofolio, dan keselamatan. Tentukan kriteria yang dapat diamati untuk setiap bidang, seperti berhenti stabil pada tanda, visibilitas busana, atau konfirmasi ketentuan secara akurat. Catat hasil sebagai selesai secara mandiri, memerlukan latihan tambahan, atau belum dinilai. Penilaian diri tidak menggantikan penilaian instruktur berkualifikasi dan tidak boleh bergantung pada perbandingan tinggi badan, berat badan, atau penampilan dengan orang lain.",
+      "Buat tabel delapan kompetensi. Untuk masing-masing, sertakan satu latihan, kriteria pelaksanaan, dan tingkat keyakinan saat ini. Pilih dua kompetensi untuk dilatih lebih lanjut sebelum ujian akhir.",
+      "Kriteria mana yang sesuai untuk menilai cara berjalan di runway?",
+      [
+        "Langkah stabil dan berhenti terkendali pada tanda",
+        "Kesesuaian tubuh dengan standar ideal yang ditentukan secara sewenang-wenang",
+        "Jumlah pengikut media sosial"
+      ],
+      0
+    ],
+    [
+      "Proyek praktik: penampilan runway lengkap",
+      "Siapkan permukaan datar dan tidak licin, alas kaki nyaman, rute bebas hambatan, serta tanda mulai, pose, dan keluar. Sepakati simulasi isyarat musik, tempo, dan durasi berhenti. Lakukan perjalanan lengkap dengan pernapasan alami, pijakan stabil, dan putaran terkendali. Kemudian tinjau rekaman jika memungkinkan dan bandingkan rute dengan rencana. Nilai kemampuan mengulang gerakan, penyajian busana, dan keselamatan. Jangan berlatih jatuh dengan sengaja atau menggunakan sepatu tidak stabil untuk menambah kesulitan. Berhenti jika merasa sakit atau pusing.",
+      "Lakukan tiga kali perjalanan di rute aman yang sama. Setelah masing-masing, catat apakah titik mulai, tempo, jarak, berhenti, putaran, dan keluar sudah tepat. Ubah hanya satu unsur teknis pada perjalanan berikutnya.",
+      "Apa yang menunjukkan kesiapan untuk penampilan runway lengkap?",
+      [
+        "Kecepatan maksimum tanpa memperhatikan kondisi",
+        "Kemampuan mengulang rute, pelaksanaan tugas, dan stabilitas",
+        "Kemampuan terus bergerak meskipun kesakitan"
+      ],
+      1
+    ],
+    [
+      "Proyek praktik: portofolio katalog",
+      "Pilih satu pakaian dan tulis arahan singkat yang menentukan detail yang perlu ditampilkan dan sudut pengambilan yang dibutuhkan. Pasang kamera pada penyangga stabil dan pertahankan konsistensi cahaya, jarak, dan latar belakang sepanjang rangkaian. Siapkan foto depan, tiga perempat, samping atau belakang sesuai tugas, serta foto detail pakaian. Jangan menutupi ciri penting dengan tangan. Saat memilih gambar, periksa ketajaman, visibilitas kain, ketepatan sudut, dan ketiadaan filter yang mendistorsi penampilan. Gunakan materi milik sendiri atau dapatkan izin sebelumnya.",
+      "Ambil empat foto katalog dan satu foto detail menggunakan pakaian yang tersedia. Buat tabel yang membandingkan hasil dengan arahan; tentukan dua foto yang berhasil dan satu foto yang perlu diulang. Jangan memublikasikan gambar orang lain tanpa izin.",
+      "Bagaimana memeriksa kualitas rangkaian katalog?",
+      [
+        "Berdasarkan harga pakaian",
+        "Berdasarkan jumlah efek penyuntingan",
+        "Berdasarkan visibilitas pakaian, ketajaman, dan kesesuaian dengan arahan"
+      ],
+      2
+    ],
+    [
+      "Proyek praktik: menata tiga tampilan",
+      "Buat tiga arahan berbeda: casting netral, presentasi bisnis, dan pemotretan editorial ekspresif. Pilih pakaian berdasarkan tujuan, kebebasan bergerak, kesesuaian ukuran, kondisi pencahayaan, dan suhu. Buat palet, periksa tekstur kain, dan tambahkan aksesori yang tidak mengganggu tugas. Tidak perlu membeli barang baru: gunakan pakaian yang tersedia atau sketsa. Periksa busana saat bergerak dan duduk; untuk tampilan yang tidak biasa, nilai pengencang dan alas kaki secara terpisah. Jelaskan pilihan menggunakan kriteria profesional.",
+      "Siapkan tiga padu padan atau tiga bagan tampilan terperinci. Untuk masing-masing, sebutkan tujuan, pakaian utama, palet, alas kaki, aksesori, dan pemeriksaan kenyamanan. Bandingkan sejauh mana setiap solusi memenuhi arahannya masing-masing.",
+      "Apa yang dinilai dalam penataan gaya akhir?",
+      [
+        "Kesesuaian dengan tugas, keserasian detail, kesesuaian ukuran, dan keselamatan",
+        "Hanya harga merek",
+        "Kepatuhan wajib terhadap satu tren mode"
+      ],
+      0
+    ],
+    [
+      "Proyek praktik: tata rias dan persiapan penampilan",
+      "Pilih potret siang hari atau tampilan panggung fiktif, lalu sepakati hasil yang diinginkan, pencahayaan, palet, dan daya tutup. Rencanakan urutan persiapan kulit, kebersihan alat, aplikasi dan penguncian produk, pemeriksaan tampilan, serta pembersihan kosmetik. Gunakan bagan wajah di atas kertas atau produk yang sudah dikenal dan ditoleransi dengan baik pada diri sendiri. Jangan menguji produk keras tepat sebelum pemotretan atau berbagi aplikator pribadi. Hentikan aplikasi jika terjadi ketidaknyamanan. Nilai teknik, kebersihan, dan kesesuaian dengan tugas, bukan daya tarik wajah.",
+      "Siapkan bagan dua tampilan, siang hari dan runway. Tentukan alat yang diperlukan, urutan kerja, aksen warna, dan metode pemeriksaan dalam pencahayaan. Catat aturan pembersihan dan penyimpanan perlengkapan.",
+      "Bagaimana hasil latihan tata rias seharusnya dinilai?",
+      [
+        "Berdasarkan jumlah produk yang diaplikasikan",
+        "Berdasarkan kebersihan, teknik, kenyamanan, dan kesesuaian dengan tampilan",
+        "Berdasarkan kemiripan dengan penampilan orang lain"
+      ],
+      1
+    ],
+    [
+      "Proyek praktik: pengambilan video dan bekerja sesuai arahan",
+      "Buat naskah iklan singkat untuk benda sehari-hari: posisi awal, tindakan, penyajian produk, dan berhenti. Klarifikasi pembingkaian, penempatan kamera, durasi, dan arah pandangan. Pada setiap pengambilan, pertahankan urutan tindakan, tangan yang digunakan, dan posisi benda sehingga gambar dapat disunting bersama secara konsisten. Jangan memasukkan gerakan berbahaya atau klaim produk yang tidak didukung. Jika pasangan ikut berpartisipasi, sepakati interaksi dan perekaman terlebih dahulu. Setelah merekam, nilai suara, ritme, dan kejelasan tindakan.",
+      "Rekam tiga pengambilan video yang aman berdurasi 10–20 detik dengan satu tindakan sederhana. Bandingkan awal, akhir, posisi benda, dan tempo. Pilih pengambilan yang paling sesuai dan jelaskan pilihan Anda.",
+      "Mengapa urutan tindakan harus dipertahankan antarpengambilan?",
+      [
+        "Untuk menghilangkan semua keputusan kreatif",
+        "Untuk meningkatkan jumlah berkas",
+        "Untuk memastikan kesinambungan saat penyuntingan"
+      ],
+      2
+    ],
+    [
+      "Proyek praktik: persiapan dan keikutsertaan dalam casting",
+      "Siapkan lamaran latihan yang berisi digitals terkini atau daftar foto yang direncanakan, perkenalan singkat, ketersediaan waktu, dan informasi profesional yang diperlukan tanpa data pribadi berlebihan. Pelajari arahan fiktif, verifikasi penyelenggara yang diasumsikan, dan siapkan pertanyaan tentang honorarium, lokasi, tanggal, serta hak penggunaan gambar. Latih perkenalan, cara berjalan dengan tenang, dan dua instruksi sederhana. Jika tugas melampaui batas yang disepakati, tawarkan alternatif dengan sopan atau tolak. Nilai kualitas persiapan, bukan keberhasilan memperoleh kontrak.",
+      "Buat contoh lamaran dengan informasi kontak fiktif dan rekam self-tape latihan singkat. Lakukan simulasi casting dengan peserta tepercaya atau sendiri di depan kamera. Nilai kejelasan perkenalan, kualitas rekaman, dan kesesuaian dengan arahan.",
+      "Apa hasil profesional dari simulasi casting?",
+      [
+        "Lamaran yang siap, komunikasi jelas, dan pelaksanaan tugas yang aman",
+        "Jaminan memperoleh kontrak nyata",
+        "Menyetujui setiap tuntutan penyelenggara"
+      ],
+      0
+    ],
+    [
+      "Latihan skenario: keselamatan, batasan, dan kontrak",
+      "Kesiapan profesional mencakup kemampuan mengambil keputusan ketika kondisi berubah. Untuk klien yang tidak dikenal, verifikasi dahulu identitas dan kontak; untuk kontrak yang tidak jelas, minta klarifikasi sebelum menandatangani; jika terjadi sentuhan yang tidak diinginkan, hentikan interaksi dan cari bantuan; jika terjadi cedera atau bahaya, utamakan keselamatan. Bedakan hak cipta materi dari izin penggunaan citra diri. Jangan menyetujui perluasan penggunaan foto atau replika digital tanpa memahami ketentuannya. Pertanyaan hukum spesifik memerlukan pemeriksaan hukum yang berlaku dan, jika diperlukan, konsultasi dengan spesialis.",
+      "Analisis empat skenario secara tertulis: uang muka mendesak untuk pekerjaan terjamin, kontrak tanpa jangka waktu penggunaan gambar, perubahan mendadak pada batasan pemotretan, dan jatuh disertai nyeri hebat. Untuk masing-masing, tentukan tindakan aman pertama, penanggung jawab, dan klarifikasi yang diperlukan. Jangan mempraktikkan ulang situasi berbahaya secara fisik.",
+      "Apa yang harus dilakukan jika kontrak tidak menentukan jangka waktu penggunaan citra diri?",
+      [
+        "Menandatangani dengan asumsi jangka waktu tidak terbatas secara otomatis",
+        "Mengklarifikasi dan menyepakati jangka waktu sebelum menandatangani, serta memperoleh nasihat hukum jika diperlukan",
+        "Menghapus salinan kontrak dan mengandalkan janji"
+      ],
+      1
+    ],
+    [
+      "Latihan menyeluruh hari kerja profesional",
+      "Gabungkan hal yang telah dipelajari ke dalam simulasi hari kerja: tinjau arahan dan jadwal, pilih pakaian, siapkan perlengkapan, sepakati batasan, latih penampilan, ambil foto katalog atau rekam video, dan selesaikan proyek dengan tepat. Sediakan waktu persiapan dan istirahat sebelumnya. Jika orang lain ikut serta, sepakati peran dan partisipasi sukarela. Periksa keselamatan lokasi, privasi, dan izin perekaman. Setelahnya, kembalikan properti, rapikan ruang kerja, dan siapkan umpan balik tertulis tentang tindakan yang dapat diamati.",
+      "Rencanakan sesi latihan berdurasi hingga 90 menit dengan waktu istirahat. Lakukan tahap aman yang tersedia atau analisis secara tertulis tahap yang tidak dapat dilakukan. Nilai persiapan, pelaksanaan arahan, komunikasi, dan keselamatan; catat apa yang benar-benar dilakukan dan apa yang hanya dipelajari.",
+      "Apa yang harus dilakukan jika peralatan praktik tidak tersedia?",
+      [
+        "Mengklaim penilaian praktik sudah selesai sepenuhnya",
+        "Mengimprovisasi dengan pengganti yang berbahaya",
+        "Meninjau alternatif aman dan mencatat secara jujur keterampilan yang belum dinilai"
+      ],
+      2
+    ],
+    [
+      "Penilaian diri akhir dan persiapan ujian",
+      "Tinjau kembali materi dari seluruh dua belas modul. Periksa apakah Anda dapat menjelaskan langkah stabil, prinsip pose, pemilihan pakaian dan warna, kebersihan kosmetik, bekerja sesuai arahan, pembuatan portofolio, etiket profesional, ketentuan kontrak, dan perilaku aman dalam peragaan busana. Pelajari kembali topik yang masih salah dan jelaskan pendekatan yang benar dengan kata-kata sendiri. Ujian teoretis akhir menguji pengetahuan, sedangkan penyelesaian tugas praktik dalam kursus daring ini dilaporkan sendiri. Sertifikat penyelesaian kursus bukan kualifikasi yang diakui negara, jaminan pekerjaan, atau bukti penilaian praktik tatap muka. Teruslah mengembangkan keterampilan dalam kondisi aman setelah menyelesaikan kursus.",
+      "Kembali ke peta keterampilan dari pelajaran pertama modul ini dan perbarui penilaian Anda. Tentukan tiga kekuatan, tiga topik yang perlu ditinjau ulang, dan rencana latihan bulan berikutnya. Pastikan semua pelajaran benar-benar telah dipelajari sebelum memulai ujian akhir.",
+      "Apa yang dikonfirmasi sertifikat akademi daring ini setelah persyaratan terpenuhi?",
+      [
+        "Penyelesaian program pendidikan dan penilaian pengetahuan yang ditetapkan",
+        "Kontrak profesional yang dijamin",
+        "Kualifikasi yang diakui negara dan penilaian independen atas setiap keterampilan praktik"
+      ],
+      0
+    ]
+  ]
+}
