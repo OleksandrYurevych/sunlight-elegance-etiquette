@@ -59,23 +59,74 @@ function normaliseCertificateName(value){return value.normalize('NFC').trim().re
 function newCertificateId(passedAt){const day=passedAt.slice(0,10).replace(/-/g,'');const bytes=new Uint8Array(6);crypto.getRandomValues(bytes);return 'SMA-'+day+'-'+Array.from(bytes,b=>b.toString(16).padStart(2,'0')).join('').toUpperCase()}
 function renderCertificate(record,score){
  const c=certCanvas.getContext('2d');if(!c)throw Error('Canvas unavailable');
- const W=certCanvas.width,H=certCanvas.height, gold='#a57926', dark='#251c17';
- const bg=c.createLinearGradient(0,0,W,H);bg.addColorStop(0,'#fffaf0');bg.addColorStop(.52,'#f6edda');bg.addColorStop(1,'#fffaf0');c.fillStyle=bg;c.fillRect(0,0,W,H);
- c.strokeStyle=gold;c.lineWidth=8;c.strokeRect(36,36,W-72,H-72);c.lineWidth=2;c.strokeRect(51,51,W-102,H-102);c.lineWidth=3;c.strokeRect(70,70,W-140,H-140);
- for(const [x,y,dx,dy] of [[86,86,1,1],[W-86,86,-1,1],[86,H-86,1,-1],[W-86,H-86,-1,-1]]){c.save();c.translate(x,y);c.scale(dx,dy);c.strokeStyle=gold;c.lineWidth=3;c.beginPath();c.moveTo(0,100);c.lineTo(0,0);c.lineTo(100,0);c.stroke();c.beginPath();c.moveTo(15,73);c.quadraticCurveTo(15,15,73,15);c.stroke();c.restore()}
- function text(str,x,y,size,font='Georgia',color=dark,align='center'){c.fillStyle=color;c.font=size+'px '+font;c.textAlign=align;c.textBaseline='middle';c.fillText(str,x,y)}
- function sun(x,y,r){c.strokeStyle=gold;c.fillStyle=gold;c.lineWidth=3;c.beginPath();c.arc(x,y,r*.48,0,Math.PI*2);c.fill();for(let i=0;i<24;i++){const a=i*Math.PI/12;c.beginPath();c.moveTo(x+Math.cos(a)*r*.64,y+Math.sin(a)*r*.64);c.lineTo(x+Math.cos(a)*r,y+Math.sin(a)*r);c.stroke()}}
- function line(x1,y1,x2,y2){c.strokeStyle=gold;c.lineWidth=2;c.beginPath();c.moveTo(x1,y1);c.lineTo(x2,y2);c.stroke()}
- sun(W/2,150,55);text('LIGHT OF THE SUN',W/2,235,24,'Arial',gold);text('SUNLIGHT MODELING ACADEMY',W/2,294,40,'Georgia',dark);
- line(340,332,W-340,332);text('CERTIFICATE OF COMPLETION',W/2,396,56,'Georgia',gold);text('This certifies that',W/2,484,28);
- const full=record.first+' '+record.last;let size=74;c.font='italic '+size+'px Georgia';while(c.measureText(full).width>W-300&&size>24){size-=2;c.font='italic '+size+'px Georgia'}c.fillStyle=dark;c.textAlign='center';c.textBaseline='middle';c.fillText(full,W/2,576,W-300);line(280,635,W-280,635);
- text('has successfully completed the educational programme',W/2,690,32);text('Professional Modeling',W/2,748,47,'Georgia',dark);text('12 modules  •  120 lessons  •  Final examination: '+score+'/50 ('+(score*2)+'%)',W/2,812,25,'Arial',dark);
+ const W=certCanvas.width,H=certCanvas.height, ivory='#fff5dd',soft='#e4cfac',gold='#d9ad59',bronze='#86602e';
+ const bg=c.createLinearGradient(0,0,W,H);bg.addColorStop(0,'#302023');bg.addColorStop(.42,'#130f18');bg.addColorStop(.72,'#1b111a');bg.addColorStop(1,'#35201d');c.fillStyle=bg;c.fillRect(0,0,W,H);
+ const halo=c.createRadialGradient(W/2,240,15,W/2,240,740);halo.addColorStop(0,'rgba(210,153,69,0.15)');halo.addColorStop(1,'rgba(210,153,69,0)');c.fillStyle=halo;c.fillRect(0,0,W,H);
+ const metal=c.createLinearGradient(0,0,W,H);metal.addColorStop(0,'#94652e');metal.addColorStop(.22,'#f6daa1');metal.addColorStop(.44,'#bf893d');metal.addColorStop(.65,'#ffe3ab');metal.addColorStop(1,'#9b6d34');
+ function path(d,fill,stroke,width=2){const p=new Path2D(d);if(fill){c.fillStyle=fill;c.fill(p)}if(stroke){c.strokeStyle=stroke;c.lineWidth=width;c.lineJoin='round';c.lineCap='round';c.stroke(p)}}
+ function line(x1,y1,x2,y2,color=gold,width=2){c.strokeStyle=color;c.lineWidth=width;c.beginPath();c.moveTo(x1,y1);c.lineTo(x2,y2);c.stroke()}
+ function circle(x,y,r,fill,stroke,width=2){c.beginPath();c.arc(x,y,r,0,Math.PI*2);if(fill){c.fillStyle=fill;c.fill()}if(stroke){c.strokeStyle=stroke;c.lineWidth=width;c.stroke()}}
+ function text(str,x,y,size,font='Georgia',color=ivory,align='center',maxWidth){c.fillStyle=color;c.font=size+'px '+font;c.textAlign=align;c.textBaseline='middle';if(maxWidth)c.fillText(str,x,y,maxWidth);else c.fillText(str,x,y)}
+ function tracked(str,x,y,size,spacing,color=gold){c.font=size+'px Arial';c.textBaseline='middle';c.textAlign='left';c.fillStyle=color;const chars=Array.from(str),width=chars.reduce((n,ch)=>n+c.measureText(ch).width,0)+spacing*(chars.length-1);let xx=x-width/2;chars.forEach(ch=>{c.fillText(ch,xx,y);xx+=c.measureText(ch).width+spacing})}
+ function sun(x,y,r){circle(x,y,r*.46,metal,null);for(let i=0;i<32;i++){const ang=i*Math.PI/16,inner=r*.62,outer=i%2===0?r:r*.83;line(x+Math.cos(ang)*inner,y+Math.sin(ang)*inner,x+Math.cos(ang)*outer,y+Math.sin(ang)*outer,metal,3)}}
+ function diamond(x,y,r,fill=gold){path('M '+x+' '+(y-r)+' L '+(x+r)+' '+y+' L '+x+' '+(y+r)+' L '+(x-r)+' '+y+' Z',fill)}
+ // Art Deco frame: cut corners, layered metallic rules and symmetrical fan motifs.
+ path('M 85 34 H 1715 L 1766 85 V 1188 L 1715 1239 H 85 L 34 1188 V 85 Z',null,metal,5);
+ path('M 101 52 H 1699 L 1748 101 V 1172 L 1699 1221 H 101 L 52 1172 V 101 Z',null,bronze,1.5);
+ path('M 115 70 H 1685 L 1730 115 V 1158 L 1685 1203 H 115 L 70 1158 V 115 Z',null,metal,2);
+ for(const [x,y,dx,dy] of [[88,88,1,1],[W-88,88,-1,1],[88,H-88,1,-1],[W-88,H-88,-1,-1]]){
+   c.save();c.translate(x,y);c.scale(dx,dy);
+   path('M 0 150 V 30 L 30 0 H 150 M 13 118 V 37 L 37 13 H 118 M 26 85 V 44 L 44 26 H 85',null,metal,2);
+   for(let j=0;j<5;j++){line(44,44,104+j*8,44-j*5,bronze,1.4);line(44,44,44-j*5,104+j*8,bronze,1.4)}
+   diamond(44,44,8,metal);c.restore();
+ }
+ // Faint geometric runway architecture, confined to side bands.
+ c.save();c.globalAlpha=.24;for(const side of [1,-1]){c.save();c.translate(side===1?0:W,0);c.scale(side,1);
+ path('M 92 344 L 220 224 L 348 344 V 866 L 220 948 L 92 866 Z',null,bronze,2);
+ path('M 113 362 L 220 254 L 327 362 V 846 L 220 917 L 113 846 Z',null,gold,1);
+ for(let i=0;i<5;i++)line(100+i*40,892,220,749,bronze,1.5);
+ for(let i=0;i<5;i++)line(100,892-i*47,340,892-i*47,bronze,1);
+ c.restore()}c.restore();
+ // Original, stylised fashion illustration: tailored suit and flowing eveningwear.
+ c.save();c.translate(220,407);c.globalAlpha=.82;
+ path('M -19 35 Q -29 9 -11 -8 Q 8 -24 26 -5 Q 38 8 29 34 L 19 53 L 17 75 L -14 75 L -17 53 Q -26 44 -19 35 Z','#31232a',metal,2.5);
+ path('M -20 15 Q -14 -10 15 -12 Q 31 -9 30 12 L 8 4 L -18 19 Z',metal);
+ path('M -14 72 L -62 91 L -85 214 L -69 230 L -50 174 L -43 263 L 42 263 L 49 164 L 64 229 L 80 217 L 60 92 L 17 72 Z','#271e25',metal,3);
+ path('M -15 76 L -31 109 L -14 133 L -24 143 L 0 228 L 25 143 L 14 133 L 32 108 L 18 76 L 0 112 Z',null,metal,2);
+ path('M -15 76 L 0 112 L 18 76 M 0 112 L -7 127 L 0 188 L 8 127 Z',null,gold,2);
+ path('M -44 263 L -37 418 L -12 418 L 0 284 L 15 418 L 41 418 L 43 263 Z','#211a22',metal,2.8);
+ path('M -37 418 L -42 431 Q -49 443 -29 445 H -8 L -12 418 M 15 418 L 13 445 H 47 Q 54 440 41 418',metal);
+ line(-29,202,-9,202,metal,2);line(26,166,42,166,metal,2);circle(1,236,3,gold);c.restore();
+ c.save();c.translate(W-220,407);c.globalAlpha=.82;
+ path('M -19 36 Q -30 12 -15 -9 Q 5 -25 24 -9 Q 43 10 29 39 L 16 54 L 15 72 L -13 72 L -14 53 Q -24 45 -19 36 Z','#30232a',metal,2.5);
+ path('M -23 24 Q -39 -7 -10 -24 Q 20 -34 33 -11 Q 43 11 25 35 Q 25 7 9 -4 Q -4 13 -23 24 Z',metal);
+ path('M -14 73 Q -33 83 -45 99 L -53 158 L -68 220 L -57 231 L -36 175 L -23 135 Q -19 160 -26 190 L -42 231 Q -67 316 -100 400 Q -60 430 0 426 Q 62 429 101 400 Q 58 316 35 233 L 19 190 Q 16 160 25 135 L 47 174 L 62 218 L 76 211 L 64 160 L 45 97 Q 27 83 15 73 Q 0 96 -14 73 Z','#35242b',metal,3);
+ path('M -35 102 Q 0 141 36 102 M -26 190 Q 0 199 19 190 M -16 203 Q -27 295 -69 402 M 0 202 Q -5 327 -8 421 M 13 203 Q 39 322 66 407',null,metal,2);
+ path('M -15 426 L -20 442 L -3 442 L 2 426 M 12 426 L 15 442 L 35 442 L 25 426',metal);c.restore();
+ // Central academy identity and the recipient's name.
+ sun(W/2,156,59);circle(W/2,156,74,null,bronze,1.4);
+ tracked('LIGHT OF THE SUN',W/2,250,24,7,soft);
+ tracked('SUNLIGHT MODELING ACADEMY',W/2,296,29,3.5,metal);
+ line(460,338,815,338,bronze);line(985,338,1340,338,bronze);diamond(900,338,9,metal);diamond(870,338,4,gold);diamond(930,338,4,gold);
+ text('CERTIFICATE',W/2,408,86,'Georgia',metal);
+ tracked('OF COMPLETION',W/2,468,25,9,soft);
+ text('Proudly presented to',W/2,536,27,'Georgia',soft);
+ const full=record.first+' '+record.last;let size=78;c.font='italic '+size+'px Georgia';while(c.measureText(full).width>1060&&size>26){size-=2;c.font='italic '+size+'px Georgia'}c.fillStyle=ivory;c.textAlign='center';c.textBaseline='middle';c.fillText(full,W/2,615,1060);
+ line(400,677,1400,677,metal,2);diamond(400,677,6,metal);diamond(1400,677,6,metal);
+ text('for successfully completing the educational programme',W/2,727,30,'Georgia',soft);
+ text('Professional Modeling',W/2,782,49,'Georgia',ivory);
+ tracked('12 MODULES  /  120 LESSONS  /  FINAL EXAM: '+score+'/50',W/2,839,22,1.7,metal);
+ line(390,879,1410,879,bronze,1.5);
+ // Date and certificate reference, founder's typographic signature, academy seal and QR.
  const date=new Intl.DateTimeFormat('en-GB',{day:'2-digit',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(record.passedAt));
- text('Completion date: '+date,290,928,24,'Arial',dark,'left');text('Certificate No. '+record.id,290,970,22,'Arial',dark,'left');
- text('Oleksandr Yurevych',515,1060,37,'italic Georgia',dark);line(285,1090,745,1090);text('Founder · Light of the Sun',515,1121,21,'Arial',gold);
- c.strokeStyle=gold;c.lineWidth=4;c.beginPath();c.arc(1020,1032,91,0,Math.PI*2);c.stroke();c.lineWidth=2;c.beginPath();c.arc(1020,1032,80,0,Math.PI*2);c.stroke();sun(1020,1020,45);text('SUNLIGHT',1020,1076,18,'Arial',gold);
- const step=4,quiet=4,qx=1400,qy=918;c.fillStyle='#fff';c.fillRect(qx,qy,(41+quiet*2)*step,(41+quiet*2)*step);c.fillStyle='#111';certQR.forEach((row,y)=>Array.from(row).forEach((v,x)=>{if(v==='1')c.fillRect(qx+(x+quiet)*step,qy+(y+quiet)*step,step,step)}));text('Scan to open the academy',qx+98,qy+216,16,'Arial',dark);
- text('Educational course completion • Not a state-recognised qualification or employment guarantee.',W/2,1182,17,'Arial','#584d3d');
+ text('COMPLETION DATE',325,925,17,'Arial',gold,'left');text(date,325,954,27,'Georgia',ivory,'left');
+ text('CERTIFICATE NUMBER',325,997,17,'Arial',gold,'left');text(record.id,325,1026,23,'Arial',soft,'left');
+ text('Oleksandr Yurevych',570,1091,37,'italic Georgia',ivory);line(352,1124,788,1124,metal,1.5);tracked('FOUNDER · LIGHT OF THE SUN',570,1151,17,1.1,soft);
+ const sx=1063,sy=1037;for(let j=0;j<40;j++){const angle=j*Math.PI/20;line(sx+Math.cos(angle)*89,sy+Math.sin(angle)*89,sx+Math.cos(angle)*99,sy+Math.sin(angle)*99,metal,2)}
+ circle(sx,sy,86,'#22171d',metal,3);circle(sx,sy,75,null,bronze,1.5);sun(sx,sy-8,42);text('SUNLIGHT',sx,sy+48,17,'Arial',gold);
+ const step=4,quiet=4,qx=1440,qy=949,qsize=(certQR.length+quiet*2)*step;
+ c.fillStyle='#fff';c.fillRect(qx,qy,qsize,qsize);c.fillStyle='#111';certQR.forEach((row,y)=>Array.from(row).forEach((v,x)=>{if(v==='1')c.fillRect(qx+(x+quiet)*step,qy+(y+quiet)*step,step,step)}));path('M 1432 941 H 1644 V 1153 H 1432 Z',null,metal,2);text('SCAN TO OPEN THE ACADEMY',qx+qsize/2,1170,12,'Arial',soft);
+ text('Educational course completion · Not a state-recognised qualification or employment guarantee.',W/2,1193,17,'Arial',soft);
 }
 certForm.addEventListener('submit',e=>{e.preventDefault();if(!certificateEligible())return;const first=normaliseCertificateName(certFirst.value),last=normaliseCertificateName(certLast.value);resetCertificatePreview();if(!first||!last||first.length>60||last.length>60){certFeedback.textContent='Please enter both names (up to 60 characters each).';return}try{const match=certRecord&&certRecord.first===first&&certRecord.last===last&&certRecord.passedAt===bestPass.passedAt;const record=match?certRecord:{version:1,first,last,passedAt:bestPass.passedAt,id:newCertificateId(bestPass.passedAt)};renderCertificate(record,bestPass.score);certRecord=record;try{localStorage.setItem(certKey,JSON.stringify(record))}catch(err){document.getElementById('storage-note').hidden=false}certReady=true;certCanvas.hidden=false;certDownloads.hidden=false;certFeedback.textContent='Your English certificate is ready to download.'}catch(err){certFeedback.textContent='Unable to create the certificate. Please try another browser.';console.error(err)}});
 [certFirst,certLast].forEach(input=>input.addEventListener('input',()=>{resetCertificatePreview();certFeedback.textContent=''}));
