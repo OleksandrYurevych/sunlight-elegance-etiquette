@@ -1,0 +1,1992 @@
+{
+  "version": 1,
+  "language": "vi",
+  "ui": {
+    "Школа подготовки моделей · Подиум · Стиль · Профессиональный этикет": "Trường đào tạo người mẫu · Sàn diễn · Phong cách · Nghi thức nghề nghiệp",
+    "Для мужчин и женщин. Первый выпуск: русский язык. Остальные переводы будут добавлены по мере наполнения.": "Dành cho nam và nữ. Các bản dịch đang được bổ sung theo từng giai đoạn.",
+    "Мой прогресс": "Tiến độ của tôi",
+    "Прогресс сохраняется только в этом браузере. Практические задания отмечаются самостоятельно; это не очная оценка навыков.": "Tiến độ chỉ được lưu trong trình duyệt này. Người học tự xác nhận việc hoàn thành bài thực hành; đây không phải là đánh giá kỹ năng trực tiếp.",
+    "Браузер не разрешает сохранение прогресса: результаты будут доступны до закрытия страницы.": "Trình duyệt không cho phép lưu tiến độ: kết quả chỉ có đến khi đóng trang.",
+    "Учебная программа": "Chương trình học",
+    "Модуль 1 · Подиум и дефиле": "Học phần 1 · Sàn diễn và catwalk",
+    "Цель: освоить устойчивую походку, безопасные повороты, позирование и действия при непредвиденных ситуациях.": "Mục tiêu: phát triển dáng đi vững vàng, kỹ thuật xoay người an toàn, tạo dáng và ứng phó với tình huống bất ngờ.",
+    "Старт": "Bắt đầu",
+    "Проход": "Di chuyển",
+    "Поза / поворот": "Tạo dáng / xoay người",
+    "Возвращение / выход": "Quay lại / rời sàn diễn",
+    "Модуль 2 · Фотопозирование и мимика": "Học phần 2 · Tạo dáng chụp ảnh và biểu cảm khuôn mặt",
+    "Цель: освоить работу с камерой, взглядом, выражением лица, светом и демонстрацией одежды.": "Mục tiêu: làm việc với máy ảnh, ánh mắt, biểu cảm khuôn mặt, ánh sáng và cách giới thiệu trang phục.",
+    "Анфас": "Chính diện",
+    "Три четверти": "Góc ba phần tư",
+    "Профиль": "Góc nghiêng",
+    "Положение модели": "Vị trí người mẫu",
+    "Модуль 3 · Стиль и гардероб": "Học phần 3 · Phong cách và tủ đồ",
+    "Цель: научиться подбирать одежду по назначению, посадке, дресс-коду и условиям съёмки, собирать совместимые комплекты без навязанных стандартов внешности.": "Mục tiêu: chọn trang phục theo mục đích, độ vừa vặn, quy định trang phục và điều kiện chụp ảnh; phối đồ hài hòa mà không áp đặt tiêu chuẩn ngoại hình.",
+    "Задача": "Mục đích",
+    "Посадка": "Độ vừa vặn",
+    "Комплект": "Bộ trang phục",
+    "Проверка": "Kiểm tra",
+    "Модуль 4 · Цвет, ткани и аксессуары": "Học phần 4 · Màu sắc, chất liệu vải và phụ kiện",
+    "Цель: создавать согласованные палитры, выбирать материалы по свойствам и назначению, безопасно работать с украшениями и аксессуарами.": "Mục tiêu: xây dựng bảng màu hài hòa, chọn chất liệu theo đặc tính và mục đích sử dụng, sử dụng trang sức và phụ kiện an toàn.",
+    "Близкие": "Màu tương đồng",
+    "Контраст": "Tương phản",
+    "Монохром": "Đơn sắc",
+    "Модуль 5 · Макияж": "Học phần 5 · Trang điểm",
+    "Цель: освоить подготовку кожи, чистые инструменты, нанесение косметики и адаптацию образа к камере, подиуму и дневному освещению.": "Mục tiêu: học cách chuẩn bị da, vệ sinh dụng cụ, sử dụng mỹ phẩm và điều chỉnh diện mạo phù hợp với máy ảnh, sàn diễn và ánh sáng ban ngày.",
+    "Световой акцент": "Điểm bắt sáng",
+    "Румяна / цвет": "Má hồng / màu sắc",
+    "Условная тень": "Vùng tạo bóng",
+    "Пример, не универсальное правило": "Ví dụ minh họa, không phải quy tắc chung",
+    "Модуль 6 · Уход и гигиена": "Học phần 6 · Chăm sóc cá nhân và vệ sinh",
+    "Цель: освоить безопасную ежедневную подготовку, уход за собой и восстановление в условиях профессиональной работы модели.": "Mục tiêu: học cách chuẩn bị hằng ngày an toàn, chăm sóc cá nhân và phục hồi khi làm việc với tư cách người mẫu chuyên nghiệp.",
+    "Дома": "Tại nhà",
+    "Гигиена": "Vệ sinh",
+    "Личный набор": "Bộ dụng cụ cá nhân",
+    "На площадке": "Tại trường quay",
+    "Согласование": "Thỏa thuận",
+    "Вода и отдых": "Nước uống và nghỉ ngơi",
+    "После работы": "Sau khi làm việc",
+    "Снятие макияжа": "Tẩy trang",
+    "Восстановление": "Phục hồi",
+    "Модуль 7 · Работа на съёмках": "Học phần 7 · Làm việc trong các buổi chụp và quay",
+    "Цель: понимать задачи фотосъёмок и видео, работать по брифу, взаимодействовать с командой и безопасно выполнять профессиональные задания.": "Mục tiêu: hiểu nhiệm vụ chụp ảnh và quay video, làm theo yêu cầu công việc, phối hợp với ê-kíp và thực hiện nhiệm vụ chuyên môn an toàn.",
+    "Бриф": "Yêu cầu công việc",
+    "Цель / границы": "Mục tiêu / giới hạn",
+    "Подготовка": "Chuẩn bị",
+    "Образ / время": "Diện mạo / thời gian",
+    "Съёмка": "Chụp / quay",
+    "Кадр / дубль": "Khung hình / lần quay",
+    "Завершение": "Kết thúc",
+    "Вещи / права": "Vật dụng / quyền sử dụng",
+    "Модуль 8 · Портфолио и кастинги": "Học phần 8 · Hồ sơ năng lực và tuyển chọn người mẫu",
+    "Цель: подготовить профессиональные материалы, пройти кастинг, проверить агентство и выстроить безопасную стратегию развития.": "Mục tiêu: chuẩn bị tài liệu chuyên nghiệp, tham gia casting, xác minh công ty quản lý người mẫu và xây dựng chiến lược phát triển an toàn.",
+    "Портфолио": "Hồ sơ năng lực",
+    "Агентство": "Công ty quản lý",
+    "Заявка": "Đơn ứng tuyển",
+    "Кастинг": "Casting",
+    "Обратная связь": "Phản hồi",
+    "Модуль 9 · Профессиональный этикет": "Học phần 9 · Nghi thức nghề nghiệp",
+    "Цель: освоить культуру речи, деловое общение, профессиональное поведение и уважительное взаимодействие с международной командой.": "Mục tiêu: phát triển kỹ năng giao tiếp, nghi thức kinh doanh, tác phong chuyên nghiệp và cách hợp tác tôn trọng với các ê-kíp quốc tế.",
+    "Выслушать": "Lắng nghe",
+    "Задание": "Nhiệm vụ",
+    "Уточнить": "Làm rõ",
+    "Условия": "Điều khoản",
+    "Согласовать": "Thống nhất",
+    "Границы": "Giới hạn",
+    "Выполнить": "Thực hiện",
+    "И подтвердить": "Và xác nhận",
+    "Модуль 10 · Безопасность и договоры": "Học phần 10 · An toàn và hợp đồng",
+    "Цель: понимать ключевые условия модельных контрактов, проверять заказчиков, защищать личные границы и осознанно согласовывать права на образ.": "Mục tiêu: hiểu các điều khoản chính trong hợp đồng người mẫu, xác minh khách hàng, bảo vệ giới hạn cá nhân và thỏa thuận có đầy đủ thông tin về quyền sử dụng hình ảnh.",
+    "Стороны": "Các bên",
+    "Работа": "Công việc",
+    "Границы / срок": "Phạm vi / thời hạn",
+    "Оплата": "Thanh toán",
+    "Расходы": "Chi phí",
+    "Права": "Quyền",
+    "Лицензия": "Giấy phép sử dụng",
+    "Дополнительные материалы": "Tài liệu đọc thêm",
+    "Общие принципы, не юридическая консультация. Источники о мошенничестве могут описывать правила отдельных стран.": "Các nguyên tắc chung, không phải tư vấn pháp lý. Tài liệu phòng chống lừa đảo có thể mô tả quy định của từng quốc gia cụ thể.",
+    "FTC (США): признаки мошенничества в модельной индустрии": "FTC (Hoa Kỳ): dấu hiệu lừa đảo trong ngành người mẫu",
+    "WIPO: общие сведения об авторском праве": "WIPO: tổng quan về quyền tác giả",
+    "Ontario (Канада): пример местного регулирования агентств": "Ontario (Canada): ví dụ về quy định địa phương đối với công ty quản lý",
+    "Модуль 11 · Работа на показах": "Học phần 11 · Làm việc tại các buổi trình diễn thời trang",
+    "Цель: освоить организацию модного показа, взаимодействие с командой, технические репетиции, смену образов и безопасные действия на подиуме и за кулисами.": "Mục tiêu: hiểu cách tổ chức trình diễn thời trang, làm việc nhóm, tổng duyệt kỹ thuật, thay trang phục và ứng xử an toàn trên sàn diễn cũng như ở hậu trường.",
+    "Примерка": "Thử trang phục",
+    "Репетиция": "Tập luyện",
+    "Маршрут": "Lộ trình",
+    "Выход": "Bước ra sàn diễn",
+    "Сигнал": "Tín hiệu",
+    "Финал": "Màn kết",
+    "Возврат вещей": "Trả lại vật dụng",
+    "Модуль 12 · Итоговая практика": "Học phần 12 · Thực hành tổng kết",
+    "Цель: объединить навыки всех модулей в безопасные практические проекты, выполнить самооценку и подготовиться к итоговому экзамену.": "Mục tiêu: kết hợp tất cả học phần trong các dự án thực hành an toàn, hoàn thành tự đánh giá và chuẩn bị cho kỳ thi cuối khóa.",
+    "План": "Kế hoạch",
+    "Критерии": "Tiêu chí",
+    "Практика": "Thực hành",
+    "Безопасность": "An toàn",
+    "Результат": "Kết quả",
+    "Повторение": "Ôn tập",
+    "Экзамен": "Kỳ thi",
+    "Итоговый экзамен и сертификат": "Kỳ thi cuối khóa và chứng nhận",
+    "50 вопросов по всем 12 модулям. Для допуска завершите 120 уроков. Проходной результат — 45 из 50 (90%). Время не ограничено. Порядок вопросов и вариантов перемешивается при каждой попытке. После неудачной попытки можно повторить экзамен.": "50 câu hỏi thuộc cả 12 học phần. Hoàn thành toàn bộ 120 bài học để đủ điều kiện dự thi. Điểm đạt là 45/50 câu (90%). Không giới hạn thời gian. Thứ tự câu hỏi và phương án trả lời được xáo trộn trong mỗi lần thi. Bạn có thể thi lại nếu chưa đạt.",
+    "Это проверка теоретических знаний в браузере, а не государственная квалификация или очная практическая аттестация. Результат сохраняется локально; он не является защищённой записью об аттестации.": "Đây là bài kiểm tra kiến thức lý thuyết trên trình duyệt, không phải văn bằng được nhà nước công nhận hay đánh giá kỹ năng trực tiếp. Kết quả được lưu cục bộ và không phải hồ sơ chứng nhận được bảo mật.",
+    "Начать экзамен": "Bắt đầu thi",
+    "🔒 Получить сертификат": "🔒 Nhận chứng nhận",
+    "Генератор именного сертификата будет добавлен следующим этапом.": "Công cụ tạo chứng nhận cá nhân hóa sẽ được bổ sung sau khi hoàn tất bản địa hóa.",
+    "← Назад": "← Quay lại",
+    "Далее →": "Tiếp theo →",
+    "Завершить экзамен": "Kết thúc bài thi",
+    "Отменить попытку": "Hủy lần thi",
+    "Схема выхода: старт, проход, остановка и поворот, выход": "Lộ trình sàn diễn: bắt đầu, di chuyển, dừng và xoay người, rời sàn diễn",
+    "Схема трёх направлений съёмки: прямо, три четверти и профиль": "Ba góc chụp: chính diện, ba phần tư và góc nghiêng",
+    "Схема подбора образа: задача, посадка, комплект, проверка": "Chọn trang phục: mục đích, độ vừa vặn, phối đồ và kiểm tra",
+    "Примеры близких, контрастных и монохромных палитр": "Ví dụ bảng màu tương đồng, tương phản và đơn sắc",
+    "Условная карта лица: световые, цветовые и теневые акценты; расположение адаптируется к образу": "Sơ đồ khuôn mặt minh họa: điểm bắt sáng, màu sắc và vùng bóng; vị trí tùy thuộc diện mạo",
+    "Три этапа подготовки модели: дома, на площадке, после работы": "Ba giai đoạn chuẩn bị: tại nhà, tại trường quay và sau khi làm việc",
+    "Рабочий процесс съёмки: бриф, подготовка, съёмка, завершение": "Quy trình chụp và quay: yêu cầu công việc, chuẩn bị, thực hiện và kết thúc",
+    "Путь к кастингу: портфолио, проверка агентства, заявка и кастинг": "Quy trình casting: hồ sơ năng lực, xác minh công ty quản lý, ứng tuyển và casting",
+    "Профессиональное общение: выслушать, уточнить, согласовать, выполнить": "Giao tiếp nghề nghiệp: lắng nghe, làm rõ, thống nhất và thực hiện",
+    "Проверка договора: стороны, работа, оплата, права": "Xem xét hợp đồng: các bên, công việc, thanh toán và quyền",
+    "Этапы показа: примерка, репетиция, выход и завершение": "Các giai đoạn trình diễn: thử trang phục, tập luyện, bước ra sàn diễn và kết thúc",
+    "Итоговая практика: план, выполнение, проверка, повторение": "Thực hành tổng kết: lập kế hoạch, thực hiện, xem lại và lặp lại",
+    " / 120 уроков курса · ": " / 120 bài học của khóa học · ",
+    " пройдено": " đã hoàn thành",
+    "В разработке · 10 уроков": "Đang phát triển · 10 bài học",
+    "Изучить модуль": "Học học phần",
+    " · ✓ Пройдено": " · ✓ Đã hoàn thành",
+    " Я выполнил(а) практическое задание или разобрал(а) безопасный сценарий.": " Tôi đã hoàn thành bài thực hành hoặc phân tích tình huống an toàn.",
+    "Урок пройден": "Đã hoàn thành bài học",
+    "Проверить и завершить урок": "Kiểm tra và hoàn thành bài học",
+    "Выберите ответ.": "Chọn một câu trả lời.",
+    "Ответ неверный. Перечитайте материал и попробуйте ещё раз.": "Chưa đúng. Hãy ôn lại nội dung và thử lại.",
+    "Подтвердите выполнение практического задания.": "Xác nhận đã hoàn thành bài thực hành.",
+    "Верно! Урок завершён.": "Chính xác! Đã hoàn thành bài học.",
+    "Повторить экзамен": "Thi lại",
+    "До допуска осталось ": "Số bài học còn lại để đủ điều kiện dự thi: ",
+    " уроков.": ".",
+    "Экзамен сдан: ": "Đã đạt kỳ thi: ",
+    "Допуск открыт. Можно начинать экзамен.": "Bạn đã đủ điều kiện. Bạn có thể bắt đầu thi.",
+    "Вопрос ": "Câu hỏi ",
+    " из 50 · отвечено ": " / 50 · đã trả lời: ",
+    "Выберите ответ, чтобы продолжить.": "Chọn một câu trả lời để tiếp tục.",
+    "Отменить текущую попытку? Ответы этой попытки не сохранятся.": "Hủy lần thi này? Các câu trả lời của lần thi này sẽ không được lưu.",
+    "Ответьте на все 50 вопросов.": "Trả lời đủ cả 50 câu hỏi.",
+    "Экзамен сдан!": "Đã vượt qua kỳ thi!",
+    "Экзамен не сдан": "Chưa đạt kỳ thi",
+    "Результат: ": "Kết quả: ",
+    "% · ошибок: ": "% · số câu sai: ",
+    "Успешный результат сохранён в текущем браузере, если доступно локальное хранилище. Сертификат станет доступен после добавления генератора.": "Kết quả đạt của bạn đã được lưu trong trình duyệt này nếu bộ nhớ cục bộ khả dụng. Chứng nhận sẽ có sau khi công cụ tạo chứng nhận được bổ sung.",
+    "Для сдачи необходимо не менее 45 верных ответов. Повторите указанные темы и попробуйте снова.": "Cần ít nhất 45 câu trả lời đúng. Hãy ôn lại các chủ đề được liệt kê và thử lại.",
+    "Темы для повторения": "Các chủ đề cần ôn tập"
+  },
+  "modules": [
+    "Sàn diễn và catwalk",
+    "Tạo dáng chụp ảnh và biểu cảm khuôn mặt",
+    "Phong cách và tủ đồ",
+    "Màu sắc, chất liệu vải và phụ kiện",
+    "Trang điểm",
+    "Chăm sóc cá nhân và vệ sinh",
+    "Làm việc trong các buổi chụp và quay",
+    "Hồ sơ năng lực và tuyển chọn người mẫu",
+    "Nghi thức nghề nghiệp",
+    "An toàn và hợp đồng",
+    "Làm việc tại các buổi trình diễn thời trang",
+    "Thực hành tổng kết"
+  ],
+  "lessons": [
+    [
+      "Tư thế cơ thể và dáng đứng trung tính",
+      "Đứng với điểm tựa vững vàng, hai bàn chân cách nhau khoảng bằng chiều rộng hông và không khóa cứng đầu gối. Nhẹ nhàng vươn đỉnh đầu lên, thả lỏng vai và giữ cằm song song với sàn. Không ưỡn thắt lưng hoặc hóp bụng đến mức khó chịu. Tư thế phải cho phép bạn hít thở và di chuyển tự do.",
+      "Đứng trước gương ở tư thế trung tính trong 20 giây, sau đó đi năm bước bình thường rồi trở về tư thế ban đầu. Lặp lại ba lần. Dừng nếu cảm thấy đau.",
+      "Nền tảng của dáng đứng vững vàng là gì?",
+      [
+        "Vai thả lỏng và điểm tựa ổn định",
+        "Ưỡn thắt lưng quá mức",
+        "Khóa cứng hoàn toàn đầu gối"
+      ],
+      0
+    ],
+    [
+      "Dáng đi cơ bản trên sàn diễn",
+      "Bắt đầu với giày thoải mái trên mặt sàn phẳng, không trơn trượt. Nhìn về phía trước, giữ độ dài bước chân tự nhiên và chuyển trọng lượng cơ thể nhịp nhàng. Hai chân có thể tiến gần đường giữa nhưng không nhất thiết phải bắt chéo: sự ổn định quan trọng hơn hiệu ứng thị giác. Chuyển động cánh tay phụ thuộc vào yêu cầu của đạo diễn.",
+      "Đánh dấu một đường thẳng trên sàn. Đi dọc đường đó 5–6 mét ba lần với tốc độ thoải mái; quay video từ phía trước và đánh giá độ ổn định.",
+      "Điều gì quan trọng nhất khi học dáng đi?",
+      [
+        "Bước chân dài nhất có thể",
+        "Sự ổn định và chuyển trọng lượng nhịp nhàng",
+        "Luôn bắt chéo chân"
+      ],
+      1
+    ],
+    [
+      "Nhịp điệu và tốc độ",
+      "Tốc độ trình diễn được xác định bởi âm nhạc, đạo diễn và khoảng cách giữa những người tham gia. Trước tiên tập không có nhạc, sau đó tập theo nhịp đều. Không tăng tốc để đuổi kịp người khác: giữ khoảng cách an toàn và điều chỉnh tốc độ từ từ.",
+      "Đi cùng một quãng đường với hai tốc độ thoải mái khác nhau. Ghi lại tốc độ giúp duy trì dáng đi đều đặn nhất.",
+      "Nên điều chỉnh tốc độ trong buổi trình diễn như thế nào?",
+      [
+        "Tăng tốc đột ngột",
+        "Chỉ nhìn xuống chân",
+        "Điều chỉnh từ từ đồng thời giữ khoảng cách an toàn"
+      ],
+      2
+    ],
+    [
+      "Cánh tay, vai và ánh mắt",
+      "Để cánh tay chuyển động tự nhiên hoặc giữ vị trí theo yêu cầu của diện mạo. Tránh căng cổ tay và nắm chặt bàn tay trừ khi đó là một phần của yêu cầu nghệ thuật. Hướng mắt về điểm đã chọn nhưng vẫn quan sát các vật cản bằng tầm nhìn ngoại vi.",
+      "Quay hai lượt đi: một lượt với chuyển động tay tự nhiên và một lượt với tay thả lỏng hai bên. So sánh mức độ căng của vai.",
+      "Nên hướng ánh mắt về đâu?",
+      [
+        "Về phía trước đồng thời chú ý môi trường xung quanh",
+        "Liên tục nhìn xuống sàn",
+        "Chỉ nhìn khán giả ở hai bên"
+      ],
+      0
+    ],
+    [
+      "Dừng bước và tạo dáng cuối",
+      "Rút ngắn bước chân từ từ trước khi đến điểm đánh dấu, chuyển trọng lượng lên điểm tựa vững vàng rồi thực hiện dáng đã được chỉ định. Không khóa cứng đầu gối hoặc nín thở. Dáng phải giới thiệu được trang phục mà không cần ưỡn lưng gây đau. Thống nhất thời gian giữ dáng với đạo diễn.",
+      "Đánh dấu điểm kết thúc. Đi đến điểm đó, dừng hai giây rồi thoát khỏi tư thế tạo dáng. Lặp lại năm lần với giày thoải mái.",
+      "Điều gì quyết định dáng cuối?",
+      [
+        "Bắt buộc ưỡn lưng sâu",
+        "Yêu cầu của buổi diễn, trang phục và độ ổn định",
+        "Dừng lâu nhất có thể"
+      ],
+      1
+    ],
+    [
+      "Xoay người và đổi hướng",
+      "Giảm tốc trước khi xoay, tạo điểm tựa chắc chắn rồi bước theo hướng mới. Không vặn đầu gối khi bàn chân vẫn cố định. Chỉ tập xoay người bằng giày cao gót sau khi đã thực hiện tự tin bằng giày đế bằng.",
+      "Thực hiện ba lượt xoay chậm 90 độ và 180 độ theo mỗi hướng, bảo đảm có đủ không gian trống.",
+      "Cách nào an toàn hơn khi học xoay người?",
+      [
+        "Ở tốc độ tối đa",
+        "Vặn đầu gối thật nhanh",
+        "Từ từ, bằng cách bước chân và kiểm soát điểm tựa"
+      ],
+      2
+    ],
+    [
+      "Giày và giày cao gót",
+      "Giày phải vừa chân, giữ bàn chân chắc chắn và có đế nguyên vẹn. Bắt đầu bằng giày đế bằng hoặc gót thấp, ổn định. Việc tăng chiều cao gót là tùy chọn. Kiểm tra mặt sàn và vật cản; nếu cảm thấy đau hoặc mất ổn định, hãy dừng và đổi giày.",
+      "Kiểm tra đế giày và các bộ phận cố định, sau đó đi vài bước gần một điểm tựa chắc chắn. Không chuyển sang loại giày khó sử dụng hơn nếu bị mất thăng bằng.",
+      "Khi nào có thể tăng độ khó của bài tập?",
+      [
+        "Khi dáng đi cơ bản đã ổn định và không gây đau",
+        "Ngay cả khi giày bị trượt",
+        "Ngay lập tức sử dụng giày có gót cao nhất"
+      ],
+      0
+    ],
+    [
+      "Bị ngã trên sàn diễn",
+      "Nếu bị ngã, an toàn được ưu tiên hơn việc tiếp tục trình diễn. Không lập tức bật dậy. Đánh giá tình trạng của mình; nếu đầu bị va đập, đau dữ dội, chóng mặt, nghi ngờ chấn thương cổ hoặc không thể chịu trọng lượng trên chân, không cố tiếp tục mà hãy gọi trợ giúp. Nếu không có dấu hiệu chấn thương và cảm thấy ổn định, hãy bình tĩnh đứng dậy, nhờ nhân viên hỗ trợ nếu cần và làm theo hướng dẫn của họ. Không tập ngã có chủ ý.",
+      "Không thực sự ngã, hãy luyện tập bằng lời tình huống sau: dừng lại, đánh giá tình trạng, yêu cầu trợ giúp và thông báo cho người phụ trách. Thảo luận về vị trí nhân viên tại địa điểm tổ chức.",
+      "Việc đầu tiên cần làm sau khi ngã là gì?",
+      [
+        "Bật dậy ngay lập tức",
+        "Đánh giá tình trạng và gọi trợ giúp nếu cần",
+        "Che giấu cơn đau và hoàn thành buổi diễn"
+      ],
+      1
+    ],
+    [
+      "Sự cố trang phục và đạo cụ",
+      "Trước khi bước ra sàn diễn, kiểm tra các bộ phận cài khóa, độ dài gấu áo hoặc váy và khả năng di chuyển tự do. Nếu trang phục bị mắc, không kéo mạnh: dừng lại và gỡ cẩn thận hoặc nhờ nhân viên hỗ trợ. Nếu có nguy cơ ngã hoặc bị lộ cơ thể ngoài ý muốn, hãy dừng bước và làm theo tín hiệu đã thống nhất.",
+      "Mặc trang phục thông thường, an toàn để tập dừng lại và ra tín hiệu yêu cầu trợ giúp. Cùng bạn tập thảo luận cách rời sàn diễn nếu giày bị hỏng.",
+      "Nên làm gì nếu gấu trang phục bị mắc?",
+      [
+        "Cố sức tiếp tục bước đi",
+        "Phớt lờ vật cản",
+        "Dừng lại, gỡ vật cản an toàn hoặc yêu cầu trợ giúp"
+      ],
+      2
+    ],
+    [
+      "Tổng duyệt toàn bộ phần trình diễn",
+      "Thống nhất lộ trình, điểm đánh dấu, khoảng cách, tốc độ, dáng và lối ra hậu trường. Trước tiên đi thử lộ trình khi không có khán giả. Sau khi quay video, đánh giá tư thế, nhịp điệu, độ ổn định, kỹ thuật xoay và cách giới thiệu trang phục. Không đánh giá cơ thể theo cân nặng hay chiều cao; hãy đánh giá kỹ năng đã học.",
+      "Hoàn thành toàn bộ lượt đi bằng giày thoải mái: bắt đầu, di chuyển, dừng, tạo dáng, xoay người và rời sàn diễn. Ghi lại kết quả và xác định hai kỹ năng cần cải thiện.",
+      "Điều gì được đánh giá trong buổi tổng duyệt cuối?",
+      [
+        "Khả năng kiểm soát chuyển động, an toàn và hoàn thành yêu cầu công việc",
+        "Cân nặng và chiều cao của người tham gia",
+        "Chỉ tốc độ bước đi"
+      ],
+      0
+    ]
+  ],
+  "exam": [
+    [
+      1,
+      "Trước khi bước ra sàn diễn, bạn nhận thấy đế giày bị trượt trên mặt sàn. Bạn nên làm gì?",
+      "Thông báo cho điều phối viên và tìm giải pháp an toàn trước khi bước ra",
+      "Tăng tốc độ để giảm thời gian tiếp xúc với mặt sàn",
+      "Tiếp tục nếu khán giả đang chờ"
+    ],
+    [
+      1,
+      "Làm thế nào để xoay người 180 độ một cách an toàn?",
+      "Giảm tốc và bước theo hướng mới đồng thời kiểm soát điểm tựa",
+      "Vặn mạnh thân người khi bàn chân vẫn cố định",
+      "Dồn toàn bộ trọng lượng lên mũi chân và vặn đầu gối"
+    ],
+    [
+      1,
+      "Trong buổi trình diễn, người mẫu phía trước đột ngột giảm tốc. Bạn nên làm gì?",
+      "Điều chỉnh tốc độ nhịp nhàng và giữ khoảng cách",
+      "Tăng tốc và vượt qua họ ở đoạn hẹp",
+      "Duy trì tốc độ trước đó bất kể khoảng cách"
+    ],
+    [
+      1,
+      "Sau khi ngã trên sàn diễn, bạn bị đau dữ dội và chóng mặt. Bạn nên làm gì?",
+      "Dừng trình diễn và gọi trợ giúp",
+      "Nhanh chóng đứng dậy và hoàn thành lượt diễn",
+      "Chờ nhạc kết thúc rồi mới báo về cơn đau"
+    ],
+    [
+      2,
+      "Trong ảnh chân dung chụp quá gần, các phần gần máy ảnh của khuôn mặt trông lớn hơn. Trước tiên nên thay đổi điều gì?",
+      "Tăng khoảng cách máy ảnh rồi điều chỉnh khung hình",
+      "Sử dụng nền tối hơn",
+      "Tăng độ tương phản khi chỉnh sửa ảnh"
+    ],
+    [
+      2,
+      "Nhiếp ảnh gia đang chụp áo khoác cho catalogue. Tay người mẫu che phần cài áo. Làm thế nào để sửa khung hình?",
+      "Thay đổi vị trí tay để phần cài áo vẫn nhìn thấy được",
+      "Ấn tay mạnh hơn lên phần cài áo",
+      "Chỉ thay đổi biểu cảm khuôn mặt"
+    ],
+    [
+      2,
+      "Một bộ ảnh cần truyền tải ba trạng thái cảm xúc khác nhau. Nên xử lý biểu cảm khuôn mặt như thế nào?",
+      "Chuyển đổi biểu cảm nhịp nhàng và thả lỏng giữa các lần chụp",
+      "Duy trì biểu cảm căng thẳng suốt buổi chụp",
+      "Luôn giữ nguyên hướng nhìn"
+    ],
+    [
+      2,
+      "Đạo diễn đề nghị ngồi lên một kết cấu trang trí chưa quen thuộc. Trước tiên bạn nên làm gì?",
+      "Kiểm tra xem có được phép sử dụng và kết cấu có ổn định không",
+      "Cẩn thận ngồi xuống mà không kiểm tra",
+      "Yêu cầu nhiếp ảnh gia chụp nhanh hơn"
+    ],
+    [
+      3,
+      "Nhãn áo khoác ghi kích cỡ bạn thường mặc nhưng áo hạn chế chuyển động của vai và tay. Nên lựa chọn dựa trên điều gì?",
+      "Độ vừa vặn, khả năng di chuyển tự do và bảng kích cỡ của thương hiệu",
+      "Giữ kích cỡ đó vì con số quan trọng hơn độ vừa vặn",
+      "Chọn kích cỡ nhỏ hơn nữa để tạo dáng áo rõ nét"
+    ],
+    [
+      3,
+      "Cách thiết thực để bắt đầu xây dựng tủ đồ tối giản có thể phối linh hoạt là gì?",
+      "Chọn các món đồ có thể phối với nhau cho tình huống thực tế và thử các cách kết hợp",
+      "Chỉ mua đồ thuộc bộ sưu tập mới nhất",
+      "Chọn nhiều món riêng lẻ không phối được với nhau"
+    ],
+    [
+      3,
+      "Thiệp mời ghi quy định black tie nhưng chưa rõ những lựa chọn trang phục được phép. Bạn nên làm gì?",
+      "Làm rõ yêu cầu với ban tổ chức",
+      "Cho rằng bất kỳ trang phục màu đen nào cũng đủ",
+      "Chọn trang phục theo quy định công sở thông thường"
+    ],
+    [
+      3,
+      "Trong buổi chụp catalogue, bộ đồ phải chủ yếu làm nổi bật trang phục của khách hàng. Nên lựa chọn như thế nào?",
+      "Cân nhắc yêu cầu công việc, độ vừa vặn và khả năng nhìn rõ trang phục chính",
+      "Thêm càng nhiều phụ kiện màu sáng càng tốt",
+      "Chỉ chọn những món đắt tiền nhất"
+    ],
+    [
+      4,
+      "Làm thế nào để tạo bộ trang phục đơn sắc nhưng vẫn đa dạng về thị giác?",
+      "Sử dụng một tông màu với các mức độ sáng và kết cấu khác nhau",
+      "Sử dụng ba tông màu cách đều nhau trên vòng tròn màu",
+      "Chỉ kết hợp các màu bổ túc"
+    ],
+    [
+      4,
+      "Đâu là nơi đáng tin cậy nhất để kiểm tra thành phần sợi của trang phục?",
+      "Nhãn ghi thành phần sợi của trang phục",
+      "Giá và tên cửa hàng",
+      "Độ bóng của vải"
+    ],
+    [
+      4,
+      "Họa tiết nhỏ lặp lại tạo hiệu ứng moiré trong ảnh chụp thử. Bạn nên làm gì?",
+      "Thống nhất điều kiện điều chỉnh với nhiếp ảnh gia và kiểm tra ảnh mới",
+      "Tiếp tục chụp mà không kiểm tra kết quả",
+      "Làm ướt vải để loại bỏ hiệu ứng"
+    ],
+    [
+      4,
+      "Nên chọn trang sức như thế nào cho quảng cáo váy khi chiếc váy là đối tượng chính?",
+      "Chọn trang sức theo yêu cầu công việc và bảo đảm không che các chi tiết",
+      "Chọn món lớn nhất bất kể nhiệm vụ",
+      "Đeo tất cả trang sức có sẵn"
+    ],
+    [
+      5,
+      "Nên chuẩn bị da như thế nào trước buổi chụp quan trọng?",
+      "Làm sạch nhẹ nhàng bằng sản phẩm quen thuộc và chăm sóc da phù hợp",
+      "Thử nhiều sản phẩm hoạt tính mới cùng lúc",
+      "Luôn tẩy da chết chuyên sâu"
+    ],
+    [
+      5,
+      "Chuyên viên trang điểm có thể sử dụng mascara chung an toàn hơn bằng cách nào?",
+      "Dùng đầu cọ dùng một lần mới, không nhúng lại đầu cọ đã sử dụng",
+      "Dùng một đầu cọ cho cả ê-kíp",
+      "Nhúng lại đầu cọ đã dùng sau khi lau bằng khăn giấy"
+    ],
+    [
+      5,
+      "Màu kem nền khác rõ rệt so với màu da cổ. Bạn nên làm gì?",
+      "Kiểm tra tông màu dưới ánh sáng phù hợp và tán đều hoặc điều chỉnh vùng chuyển tiếp",
+      "Thoa lớp kem nền cùng màu dày hơn",
+      "Bỏ qua vùng cổ nếu chỉ chụp chân dung"
+    ],
+    [
+      5,
+      "Nên xác định độ đậm của trang điểm sàn diễn như thế nào?",
+      "Cân nhắc ánh sáng, ý tưởng chủ đạo và ảnh chụp thử",
+      "Luôn thoa lớp mỹ phẩm dày nhất có thể",
+      "Áp dụng cùng một cách trang điểm cho mọi khuôn mặt và buổi diễn"
+    ],
+    [
+      6,
+      "Dự báo nắng gắt trong buổi chụp ngoài trời kéo dài. Bạn nên chuẩn bị như thế nào?",
+      "Lên kế hoạch sử dụng bóng râm, trang phục bảo vệ, kem chống nắng SPF 30+ và thoa lại theo hướng dẫn",
+      "Chỉ thoa kem chống nắng một lần cho cả ngày",
+      "Tránh nghỉ trong bóng râm"
+    ],
+    [
+      6,
+      "Stylist đề nghị nhuộm tóc ngoài yêu cầu công việc đã thống nhất. Bạn nên làm gì?",
+      "Thảo luận trước về quy trình và tự do quyết định có đồng ý hay không",
+      "Tự động đồng ý vì công việc đã bắt đầu",
+      "Hoãn thảo luận đến sau khi nhuộm"
+    ],
+    [
+      6,
+      "Nên chuẩn bị như thế nào cho một ngày làm việc dài phải đứng nhiều?",
+      "Lên kế hoạch ăn uống đều đặn, uống nước, nghỉ ngơi và sử dụng giày thoải mái",
+      "Hạn chế uống nước để ít phải rời trường quay",
+      "Bỏ bữa vì ngoại hình"
+    ],
+    [
+      6,
+      "Tại trường quay, đồng nghiệp hỏi mượn lược cá nhân của bạn. Làm thế nào để giữ vệ sinh?",
+      "Không dùng chung khi chưa vệ sinh đúng cách và đề nghị sử dụng dụng cụ sạch",
+      "Đưa lược mà không vệ sinh",
+      "Chỉ vệ sinh sau khi cả ê-kíp đã dùng"
+    ],
+    [
+      7,
+      "Lịch làm việc yêu cầu người mẫu đến trước giờ bắt đầu chụp. Vì sao?",
+      "Để chuẩn bị, thử trang phục hoặc trang điểm theo lịch",
+      "Vì giờ đến luôn có nghĩa là giờ kết thúc ca làm",
+      "Vì người mẫu phải bắt đầu chụp mà không có hướng dẫn"
+    ],
+    [
+      7,
+      "Người mẫu cầm sản phẩm bằng hai tay khác nhau trong hai lần quay. Vấn đề là gì?",
+      "Tính liên tục giữa các cảnh có thể bị gián đoạn khi dựng phim",
+      "Hình ảnh tự động bị mờ",
+      "Ánh sáng tự động thay đổi"
+    ],
+    [
+      7,
+      "Bạn diễn không đồng ý với việc chạm cơ thể được đề xuất trong một cảnh. Bạn nên làm gì?",
+      "Thống nhất phiên bản dàn dựng không tiếp xúc cơ thể",
+      "Thực hiện vì đạo diễn đã chấp thuận",
+      "Bắt đầu quay rồi thảo luận về sự đồng ý sau"
+    ],
+    [
+      7,
+      "Phát hiện thiết bị nguy hiểm trên lộ trình khi quay chụp ngoại cảnh. Bạn nên làm gì?",
+      "Dừng lại, báo cho người phụ trách và thống nhất lộ trình an toàn",
+      "Tự di chuyển thiết bị chưa quen thuộc",
+      "Đi nhanh hơn qua khu vực nguy hiểm"
+    ],
+    [
+      8,
+      "Loại ảnh nào phù hợp nhất cho digitals?",
+      "Ảnh tự nhiên, cập nhật, không dùng bộ lọc làm thay đổi ngoại hình",
+      "Ảnh chỉnh sửa quá nhiều và có hiệu ứng",
+      "Chỉ dùng ảnh thời trang cũ"
+    ],
+    [
+      8,
+      "Thông tin nào phù hợp trên thẻ giới thiệu người mẫu comp card công khai?",
+      "Tên nghề nghiệp, tài liệu cập nhật và thông tin liên hệ nghề nghiệp được phép công bố",
+      "Địa chỉ nhà và bản quét hộ chiếu",
+      "Mật khẩu truy cập hồ sơ năng lực"
+    ],
+    [
+      8,
+      "Cần kiểm tra gì trước khi gửi video tự quay self-tape?",
+      "Mức độ tuân thủ hướng dẫn, khung hình, âm thanh và định dạng tệp",
+      "Số lượng hiệu ứng nhiều nhất có thể",
+      "Mọi lần quay đều được công khai"
+    ],
+    [
+      8,
+      "Một người môi giới chưa được xác minh hứa bảo đảm có hợp đồng sau khi bạn chuyển tiền ngay. Bạn nên làm gì?",
+      "Không trả tiền khi bị gây áp lực và xác minh tổ chức một cách độc lập",
+      "Chuyển tiền khi lời đề nghị còn hiệu lực",
+      "Gửi mã ngân hàng để xác nhận"
+    ],
+    [
+      9,
+      "Bạn nhận ra mình sẽ đến muộn buổi thử trang phục. Cách ứng xử chuyên nghiệp là gì?",
+      "Báo trước cho người phụ trách và cung cấp giờ đến dự kiến thực tế",
+      "Chỉ thông báo sau khi buổi thử đồ kết thúc",
+      "Gửi tin nhắn mà không đề cập khả năng đến muộn"
+    ],
+    [
+      9,
+      "Nhiếp ảnh gia và nhà thiết kế đưa ra hướng dẫn mâu thuẫn. Cách xử lý tốt nhất là gì?",
+      "Yêu cầu người phụ trách điều phối một giải pháp thống nhất",
+      "Đồng thời thực hiện cả hai nhiệm vụ không tương thích",
+      "Tự ý ngừng giao tiếp với toàn bộ ê-kíp"
+    ],
+    [
+      9,
+      "Tại buổi giới thiệu quốc tế, bạn không biết người đối diện thích cách chào hỏi nào. Nên bắt đầu thế nào?",
+      "Bằng lời chào trung tính và lịch sự",
+      "Bằng tiếp xúc cơ thể bắt buộc",
+      "Bằng câu đùa về xuất thân của người đó"
+    ],
+    [
+      9,
+      "Bạn có thể đăng ngay ảnh hậu trường của bộ sưu tập mới không?",
+      "Chỉ sau khi kiểm tra quyền cho phép và thời điểm công bố",
+      "Có, nếu bạn tự chụp bằng điện thoại của mình",
+      "Có, nếu không gắn thẻ nhà thiết kế"
+    ],
+    [
+      10,
+      "Thù lao là 500, hoa hồng bằng 20% số tiền đó và chi phí không được hoàn lại là 30. Còn lại bao nhiêu trước thuế?",
+      "370",
+      "400",
+      "470"
+    ],
+    [
+      10,
+      "Hợp đồng không quy định thời hạn sử dụng hình ảnh quảng cáo. Bạn nên làm gì?",
+      "Làm rõ và thống nhất thời hạn trước khi ký",
+      "Cho rằng thời hạn tự động là một tháng",
+      "Cho rằng khách hàng hoàn toàn không được sử dụng ảnh"
+    ],
+    [
+      10,
+      "Sự cho phép chụp ảnh thông thường có bao gồm việc tạo bản sao kỹ thuật số của người mẫu không?",
+      "Không tự động: cần làm rõ riêng mục đích và điều khoản sử dụng đó",
+      "Luôn có, nếu ảnh ở dạng kỹ thuật số",
+      "Luôn có, nếu khách hàng đã trả tiền công"
+    ],
+    [
+      10,
+      "Cần cân nhắc điều gì khi làm việc với người mẫu chưa thành niên?",
+      "Yêu cầu pháp luật địa phương, sự tham gia của người giám hộ hợp pháp và biện pháp bảo vệ tăng cường",
+      "Chỉ sự đồng ý của nhiếp ảnh gia",
+      "Chỉ sự đồng ý của công ty quản lý người mẫu"
+    ],
+    [
+      11,
+      "Trong lúc thử đồ, gấu trang phục dài bị mắc vào giày. Bạn nên làm gì?",
+      "Báo cho nhân viên phụ trách trang phục và thống nhất cách điều chỉnh an toàn",
+      "Tự cắt mẫu trang phục",
+      "Chỉ kiểm tra vấn đề trong buổi diễn công khai"
+    ],
+    [
+      11,
+      "Làm thế nào để tổ chức thay trang phục nhanh mà không tạo rủi ro không cần thiết?",
+      "Sắp xếp trang phục trước và kiểm tra các bộ phận cài khóa trước khi bước ra",
+      "Thay việc chuẩn bị bằng tốc độ tối đa",
+      "Bỏ qua việc kiểm tra giày và phụ kiện"
+    ],
+    [
+      11,
+      "Bạn bỏ lỡ tín hiệu bước ra sàn diễn của điều phối viên. Bạn nên làm gì?",
+      "Ở lại khu vực an toàn và làm rõ bước tiếp theo",
+      "Chạy ra và đuổi kịp nhóm",
+      "Tự ý bắt đầu lượt đi mới"
+    ],
+    [
+      11,
+      "Bạn có thể rời địa điểm ngay sau lượt diễn cuối cùng không?",
+      "Trước tiên xác nhận công việc đã kết thúc và trả lại các vật dụng đã thống nhất",
+      "Có, ngay cả khi vẫn đang mặc đồ của khách hàng",
+      "Có, nếu chưa nhận được hướng dẫn trả đồ"
+    ],
+    [
+      12,
+      "Nên đánh giá buổi tập toàn bộ lượt đi trên sàn diễn như thế nào?",
+      "Dựa vào sự ổn định, khả năng lặp lại lộ trình và mức độ đáp ứng yêu cầu công việc",
+      "Dựa vào cân nặng của người tham gia",
+      "Dựa vào tốc độ bất kể kỹ thuật"
+    ],
+    [
+      12,
+      "Hồ sơ năng lực thực hành thiếu ảnh minh chứng. Nên ghi nhận kết quả như thế nào?",
+      "Ghi trung thực rằng kỹ năng chưa được đánh giá và lên kế hoạch luyện tập",
+      "Đánh dấu kỹ năng đã được xác nhận đầy đủ",
+      "Dùng ảnh của người khác mà không xin phép"
+    ],
+    [
+      12,
+      "Làm thế nào để kiểm tra chất lượng phối đồ cuối cùng?",
+      "Dựa vào độ vừa vặn, sự hài hòa của chi tiết, sự thoải mái và mức độ đáp ứng yêu cầu công việc",
+      "Dựa vào số lượng món đồ đã mua",
+      "Dựa vào mức độ giống người mẫu khác"
+    ],
+    [
+      12,
+      "Chứng nhận của học viện trực tuyến này xác nhận điều gì?",
+      "Hoàn thành khóa học và bài đánh giá kiến thức theo quy định",
+      "Trình độ nghề nghiệp được nhà nước công nhận",
+      "Được bảo đảm việc làm tại công ty quản lý người mẫu"
+    ],
+    [
+      1,
+      "Sau khi dừng trên sàn diễn, bạn cần tạo dáng. Làm thế nào để giữ ổn định?",
+      "Chuyển trọng lượng nhịp nhàng lên điểm tựa chắc chắn mà không khóa cứng đầu gối",
+      "Dừng đột ngột và nín thở",
+      "Ưỡn lưng đến mức đau vì hiệu ứng thị giác"
+    ],
+    [
+      10,
+      "Trong buổi quay chụp, có đề xuất thực hiện hành động ngoài các điều kiện đã thống nhất. Bạn nên làm gì?",
+      "Dừng lại, làm rõ điều kiện mới và tự do quyết định có đồng ý hay không",
+      "Tiếp tục vì cho rằng sự đồng ý trước đó áp dụng cho mọi việc",
+      "Đồng ý để tránh thảo luận với ê-kíp"
+    ]
+  ],
+  "photoLessons": [
+    [
+      "Máy ảnh, góc chụp và khoảng cách",
+      "Góc máy ảnh quyết định những phần nào của khuôn mặt và trang phục được nhìn thấy, còn khoảng cách ảnh hưởng đến phối cảnh. Khi chụp rất gần, mũi và các phần cơ thể gần máy ảnh hơn có thể trông lớn hơn. Để chụp chân dung trung tính, hãy bắt đầu với máy ảnh đặt khoảng ngang tầm mắt và ở khoảng cách đủ xa; cắt ảnh sau khi chọn khoảng cách. Chủ động sử dụng góc cao và thấp theo yêu cầu công việc, không coi đó là phương pháp chung để thay đổi ngoại hình.",
+      "Đặt điện thoại lên giá đỡ ổn định. Chụp ba ảnh chân dung có cùng biểu cảm: ngang tầm mắt, hơi cao hơn và hơi thấp hơn. So sánh hai khoảng cách máy ảnh mà không phán xét ngoại hình đẹp hay xấu. Ghi lại sự thay đổi của phối cảnh và khả năng nhìn rõ trang phục.",
+      "Yếu tố nào chủ yếu làm thay đổi phối cảnh khuôn mặt?",
+      [
+        "Khoảng cách giữa máy ảnh và người mẫu",
+        "Màu nền",
+        "Tên tệp"
+      ],
+      0
+    ],
+    [
+      "Các dáng chụp toàn thân cơ bản",
+      "Bắt đầu với dáng đứng vững, đầu gối thả lỏng và hít thở tự do. Chuyển một phần trọng lượng lên một chân, để chân còn lại có thể bước nhẹ hoặc xoay tự nhiên. Vị trí thân người phụ thuộc vào trang phục: tư thế chính diện thể hiện sự đối xứng, còn góc xoay ba phần tư cho thấy khối dáng. Không thực hiện tư thế gây đau chỉ để chụp ảnh.",
+      "Chụp ba ảnh toàn thân: chính diện, xoay thân người theo góc ba phần tư và bước nhẹ về phía trước. So sánh khả năng nhìn rõ đường nét trang phục và độ thăng bằng.",
+      "Nên chọn dáng chụp catalogue quần áo như thế nào?",
+      [
+        "Luôn ưỡn lưng hết mức có thể",
+        "Cân nhắc khả năng nhìn rõ trang phục, yêu cầu công việc và độ ổn định",
+        "Luôn đứng bằng một chân"
+      ],
+      1
+    ],
+    [
+      "Cánh tay, bàn tay và tương tác với trang phục",
+      "Bàn tay cần hỗ trợ bố cục: chạm nhẹ vào túi áo, ve áo hoặc thắt lưng, hay thả tự nhiên ở hai bên người. Tránh ép da, căng ngón tay quá mức và che các chi tiết quan trọng của trang phục. Thống nhất vị trí tay với nhiếp ảnh gia và stylist; không kéo vải mỏng manh khi chưa được phép.",
+      "Trong cùng một tư thế đứng, thử ba vị trí tay: thả lỏng xuống, chạm nhẹ vào ve áo và đặt một tay gần túi. So sánh khả năng nhìn rõ phụ kiện, bàn tay và các chi tiết chính của trang phục.",
+      "Nên kiểm tra điều gì khi tạo dáng bàn tay?",
+      [
+        "Chỉ số ngón tay trong khung hình",
+        "Bàn tay luôn được che hoàn toàn",
+        "Bàn tay thả lỏng và không che chi tiết chính"
+      ],
+      2
+    ],
+    [
+      "Vị trí đầu, cổ và cằm",
+      "Giữ cổ ở tư thế thoải mái. Một thay đổi nhỏ về góc đầu ảnh hưởng đến đường viền hàm và sự phân bố ánh sáng. Đầu tiên hướng mặt về phía máy ảnh rồi xoay nhẹ về phía nguồn sáng. Không vươn cổ quá mức hoặc ngửa đầu trong thời gian dài. Cân nhắc cổ áo, trang sức và sắc thái của khung hình.",
+      "Chụp năm ảnh chân dung: nhìn thẳng, hơi sang phải, hơi sang trái, nâng cằm một chút và hạ cằm một chút. So sánh ánh sáng và khả năng nhìn rõ cổ áo; loại bỏ những tư thế gây khó chịu.",
+      "Làm thế nào để thay đổi vị trí đầu an toàn?",
+      [
+        "Bằng các chuyển động nhỏ, thoải mái và không căng cơ",
+        "Bằng cách ngửa đầu thật mạnh về phía sau",
+        "Bằng cách vươn cổ hết mức có thể"
+      ],
+      0
+    ],
+    [
+      "Ánh mắt và hướng nhìn",
+      "Bạn có thể nhìn thẳng vào ống kính, hướng tới một điểm đã chọn ngoài khung hình hoặc nhìn vào vật đang tương tác. Giao tiếp bằng mắt trực tiếp tạo kết nối với người xem, còn nhìn sang bên có thể giúp kể một câu chuyện. Thống nhất điểm nhìn trước buổi chụp; không nhìn thẳng vào nguồn sáng mạnh và hãy nghỉ khi mắt mỏi.",
+      "Chọn ba điểm: ống kính, một vật gần ống kính và một điểm ở bên cạnh. Chụp ba ảnh cùng tư thế, chỉ thay đổi hướng nhìn. Mô tả sắc thái của từng ảnh.",
+      "Nên chọn hướng nhìn như thế nào?",
+      [
+        "Luôn nhìn vào ống kính",
+        "Theo yêu cầu của khung hình và hướng dẫn của nhiếp ảnh gia",
+        "Luôn nhìn thẳng vào đèn"
+      ],
+      1
+    ],
+    [
+      "Biểu cảm khuôn mặt và thể hiện cảm xúc",
+      "Biểu cảm trung tính bắt đầu bằng việc thả lỏng hàm và trán. Để mỉm cười, sử dụng một gợi ý cảm xúc tự nhiên mà không cố giữ nụ cười đến khi mỏi. Ảnh thời trang biên tập có thể đòi hỏi sự bình tĩnh, quyết tâm, niềm vui hoặc vẻ trầm tư. Chuyển đổi biểu cảm từ từ và tránh cường điệu trừ khi yêu cầu nghệ thuật cần điều đó.",
+      "Chụp bốn ảnh chân dung: trung tính, mỉm cười nhẹ, tự tin và trầm tư. Thả lỏng khuôn mặt giữa các lần chụp. Chọn chú thích truyền tải sắc thái của từng ảnh.",
+      "Nên chuyển đổi giữa các biểu cảm như thế nào?",
+      [
+        "Căng mạnh cơ mặt",
+        "Không bao giờ thả lỏng giữa các lần chụp",
+        "Từ từ, thả lỏng giữa các lần chụp"
+      ],
+      2
+    ],
+    [
+      "Dáng ngồi và vật dụng hỗ trợ",
+      "Bảo đảm ghế, băng ghế hoặc vật dụng khác ổn định và được thiết kế để chịu trọng lượng. Ngồi xuống có kiểm soát, đặt chân ở vị trí có điểm tựa và giữ lưng thoải mái. Thay đổi góc xoay thân người và vị trí cánh tay đồng thời kiểm tra các nếp gấp và khả năng nhìn rõ trang phục. Không dựa vào cảnh trí dễ vỡ hoặc trèo lên đồ nội thất khi chưa được phép.",
+      "Trên một chiếc ghế chắc chắn, thử ba biến thể: hướng thẳng về phía trước, hơi xoay người và đặt cẳng tay lên đùi. Kiểm tra vị trí chân và tay ảnh hưởng thế nào đến khả năng nhìn rõ trang phục.",
+      "Cần làm gì trước khi sử dụng đạo cụ?",
+      [
+        "Kiểm tra độ ổn định và thống nhất cách sử dụng",
+        "Đứng lên đạo cụ để tạo dáng ấn tượng",
+        "Cho rằng mọi vật dụng đều an toàn"
+      ],
+      0
+    ],
+    [
+      "Tạo dáng động",
+      "Có thể tạo hình ảnh giàu chuyển động bằng một bước nhỏ, lượt xoay nhịp nhàng, chuyển động tay hoặc chuyển động của vải. Thống nhất thời điểm ghi hình và giới hạn chuyển động. Bắt đầu từ từ; không chạy trên sàn trơn hoặc nhảy khi chưa chuẩn bị. Chuyển động có thể lặp lại giúp nhiếp ảnh gia bắt đúng khoảnh khắc.",
+      "Trong khu vực trống, đi năm bước chậm và dừng ở cùng một điểm. Quay video ngắn hoặc chụp một chuỗi ảnh. Xác định giai đoạn trang phục hiện rõ nhất mà chuyển động vẫn được kiểm soát.",
+      "Điều gì giúp tạo ra khung hình động có thể lặp lại?",
+      [
+        "Chuyển động đột ngột không thể đoán trước",
+        "Lộ trình đã thống nhất và tốc độ được kiểm soát",
+        "Di chuyển mà không quan tâm đến không gian"
+      ],
+      1
+    ],
+    [
+      "Ánh sáng, bóng đổ và cách giới thiệu trang phục",
+      "Ánh sáng mềm, khuếch tán làm giảm bóng đổ gắt, còn ánh sáng định hướng làm nổi bật hình khối và kết cấu. Xoay cơ thể hoặc khuôn mặt so với nguồn sáng có thể làm hiện rõ hoặc che khuất chi tiết trang phục. Thảo luận hiệu ứng mong muốn với nhiếp ảnh gia; không tự điều chỉnh thiết bị. Chú ý dây cáp, chân đỡ và thiết bị nóng.",
+      "Trong ánh sáng ban ngày khuếch tán gần cửa sổ, chụp ba ảnh: hướng mặt về cửa sổ, quay ngang và đứng chếch một góc. So sánh bóng đổ và khả năng nhìn rõ vải. Không nhìn thẳng vào mặt trời.",
+      "Điều gì quyết định vị trí người mẫu so với nguồn sáng?",
+      [
+        "Chỉ màu giày",
+        "Quy tắc cố định là luôn quay lưng về cửa sổ",
+        "Yêu cầu buổi chụp, bóng đổ và khả năng nhìn rõ chi tiết"
+      ],
+      2
+    ],
+    [
+      "Chụp thử và phản hồi chuyên nghiệp",
+      "Trước buổi chụp, thống nhất mục đích hình ảnh, trang phục, tư thế được chấp nhận, việc công bố ảnh và giới hạn tương tác. Mỗi lần chỉ thay đổi một chi tiết của dáng để có thể so sánh kết quả. Sau đó đánh giá các tiêu chí kỹ thuật: độ sắc nét, bố cục, mức độ đáp ứng yêu cầu công việc, khả năng nhìn rõ trang phục và chuyển động tự nhiên. Từ chối nhiệm vụ vi phạm giới hạn đã thống nhất.",
+      "Chuẩn bị bộ sáu ảnh nhỏ: chân dung, góc ba phần tư, toàn thân, dáng ngồi, dáng động và chi tiết trang phục. Chọn ba ảnh theo tiêu chí kỹ thuật và ghi hai mục tiêu cụ thể cho buổi tập tiếp theo. Không công bố ảnh người khác khi chưa được đồng ý.",
+      "Phản hồi mang tính xây dựng là gì?",
+      [
+        "Nhận xét cụ thể về dáng, ánh sáng và yêu cầu công việc",
+        "Nhận xét xúc phạm cơ thể",
+        "Yêu cầu vi phạm giới hạn đã thống nhất"
+      ],
+      0
+    ]
+  ],
+  "styleLessons": [
+    [
+      "Phong cách cá nhân và mục đích của bộ trang phục",
+      "Phong cách là một hệ thống lựa chọn, không phải nghĩa vụ chạy theo xu hướng. Hãy bắt đầu từ mục đích: mặc hằng ngày, tham gia casting, gặp gỡ đối tác, trình diễn thời trang hoặc dự tiệc. Cân nhắc quy định trang phục, khí hậu, khả năng vận động, sở thích cá nhân và ngân sách. Trong nghề người mẫu, ý tưởng sáng tạo đã thống nhất được ưu tiên nhưng không được lấn át sự an toàn hay giới hạn cá nhân.",
+      "Chọn ba tình huống: casting, gặp khách hàng và dự sự kiện buổi tối. Với mỗi tình huống, liệt kê các yêu cầu về quần áo, giày dép và sự thoải mái, cùng hai bộ trang phục phù hợp từ những món đồ bạn đã có.",
+      "Việc lựa chọn trang phục bắt đầu từ đâu?",
+      [
+        "Xác định mục đích và điều kiện",
+        "Mua đồ của thương hiệu đắt tiền nhất",
+        "Sao chép bất kỳ diện mạo thời thượng nào"
+      ],
+      0
+    ],
+    [
+      "Độ vừa vặn và số đo trang phục",
+      "Trang phục vừa vặn nghĩa là đường cắt phù hợp với cơ thể và mục đích sử dụng. Dùng thước dây mềm để đo mà không siết chặt và tham khảo bảng kích cỡ của nhà sản xuất cụ thể. Kiểm tra đường may vai, khả năng di chuyển ở vùng ngực và hông, vị trí cạp quần và chiều dài tay áo. Kích cỡ giữa các thương hiệu không tương đương nhau; hãy chọn theo độ vừa vặn thay vì con số trên nhãn.",
+      "Đo chiều dài tay áo, vòng ngực, eo và hông khi mặc quần áo mỏng hoặc sử dụng số đo của một món đồ vừa vặn. So sánh với bảng kích cỡ của một thương hiệu. Kiểm tra xem bạn có thể ngồi, giơ tay và đi lại thoải mái không.",
+      "Điều gì quan trọng nhất khi chọn kích cỡ?",
+      [
+        "Luôn chọn kích cỡ nhỏ hơn",
+        "Độ vừa vặn, khả năng vận động tự do và bảng kích cỡ của nhà sản xuất",
+        "Dùng kích cỡ của thương hiệu khác mà không thử"
+      ],
+      1
+    ],
+    [
+      "Dáng trang phục và tỷ lệ thị giác",
+      "Dáng trang phục hay silhouette là đường nét bao ngoài của bộ đồ. Kiểu dáng suông, ôm sát, bồng rộng và chữ A tạo những ấn tượng khác nhau. Chiều dài áo ngoài, đường eo, vị trí túi và các ranh giới tương phản làm thay đổi tỷ lệ cảm nhận của bộ đồ. Không có hình thể lý tưởng bắt buộc: hãy chọn hiệu ứng phục vụ yêu cầu công việc mà không đánh giá giá trị của một người qua vóc dáng.",
+      "So sánh hai bộ đồ có chiều dài lớp ngoài và vị trí đường eo khác nhau. Chụp ảnh từ cùng một khoảng cách. Mô tả sự thay đổi đường nét mà không phán xét cơ thể.",
+      "Silhouette là gì?",
+      [
+        "Tên một kích cỡ quần áo",
+        "Giá của chất liệu vải",
+        "Đường nét bao ngoài của bộ trang phục"
+      ],
+      2
+    ],
+    [
+      "Các món đồ thiết yếu và tủ đồ capsule",
+      "Tủ đồ capsule là tập hợp những món đồ có thể phối với nhau và đáp ứng nhu cầu cụ thể. Bắt đầu bằng màu trung tính hoặc các màu yêu thích hài hòa, áo và quần hoặc váy phù hợp, một lớp áo bổ sung và giày thoải mái. Số lượng món đồ tùy thuộc lối sống, mùa và điều kiện giặt giũ. Không cần mua mới mọi thứ: trước hết hãy xem lại tủ đồ hiện có.",
+      "Chọn hai món đồ mặc phía dưới, ba áo và một lớp áo bổ sung từ quần áo hiện có. Phối ít nhất năm bộ thực sự có thể mặc và ghi lại những món còn thiếu.",
+      "Mục đích của tủ đồ capsule là gì?",
+      [
+        "Tạo các bộ đồ dễ phối cho những tình huống cần thiết",
+        "Mua các món giống hệt nhau từ một thương hiệu",
+        "Loại bỏ tất cả màu sắc tươi sáng"
+      ],
+      0
+    ],
+    [
+      "Phong cách casual và smart casual",
+      "Casual là cách ăn mặc thoải mái, còn smart casual kết hợp sự thoải mái với diện mạo gọn gàng, có chủ đích. Ví dụ gồm quần sạch hoặc quần jeans phù hợp, áo sơ mi, đồ dệt kim, áo blazer và giày thích hợp với sự kiện. Tiêu chuẩn cụ thể tùy thuộc ban tổ chức và văn hóa; nếu chưa chắc chắn, hãy làm rõ yêu cầu trước. Chú ý tình trạng vải, giày dép và các bộ phận cài khóa.",
+      "Phối một bộ đồ casual rồi chuyển thành smart casual bằng cách thay một hoặc hai món. Giải thích mức độ trang trọng thay đổi như thế nào và vì sao.",
+      "Điểm khác biệt của smart casual là gì?",
+      [
+        "Bắt buộc mặc tuxedo",
+        "Kết hợp sự thoải mái với diện mạo gọn gàng, phù hợp",
+        "Hoàn toàn không có quy tắc"
+      ],
+      1
+    ],
+    [
+      "Quy định trang phục công sở và trang trọng",
+      "Business formal thường đòi hỏi bộ đồ có phom rõ ràng và phối hợp đồng bộ hơn business casual. Black tie và white tie biểu thị những mức độ trang trọng khác nhau của sự kiện buổi tối, không đơn thuần là quần áo màu đen hoặc trắng. Luôn kiểm tra thiệp mời và làm rõ yêu cầu của chủ sự kiện. Cân nhắc chuẩn mực văn hóa và các lựa chọn tương đương mà không áp đặt định kiến giới.",
+      "Xem xét ba thiệp mời giả định: business casual, business formal và black tie. Mô tả bộ đồ, giày dép phù hợp và một câu hỏi dành cho ban tổ chức giúp tránh sai sót.",
+      "Nên kiểm tra yêu cầu trang phục trang trọng ở đâu?",
+      [
+        "Chỉ trên mạng xã hội",
+        "Dựa vào màu biểu trưng của sự kiện",
+        "Trong thiệp mời và với ban tổ chức"
+      ],
+      2
+    ],
+    [
+      "Mặc nhiều lớp và trang phục theo mùa",
+      "Các lớp trang phục giúp thích ứng với nhiệt độ và thay đổi dáng bộ đồ. Lớp trong tạo sự thoải mái, lớp giữa có thể giữ ấm, còn lớp ngoài bảo vệ khỏi gió và mưa tuyết khi cần. Kiểm tra xem các lớp có hạn chế vận động hoặc tạo nếp gấp không mong muốn không. Khi trời nóng, chọn chất liệu nhẹ phù hợp và tránh để cơ thể quá nóng vì ngoại hình.",
+      "Phối bộ đồ cho buổi sáng mát mẻ và ban ngày ấm hơn. Bổ sung một lớp có thể cởi ra và kiểm tra khả năng vận động tự do ở từng cách mặc.",
+      "Mục đích chính của việc mặc nhiều lớp theo mùa là gì?",
+      [
+        "Thích ứng với điều kiện và duy trì sự thoải mái",
+        "Luôn mặc ba lớp dày",
+        "Che giấu mọi hình dáng cơ thể"
+      ],
+      0
+    ],
+    [
+      "Giày dép và phối hợp trang phục",
+      "Giày dép phải phù hợp với hoạt động, bề mặt di chuyển, quy định trang phục và hình dáng bàn chân. Sự ổn định và thoải mái rất quan trọng khi đứng hoặc đi lâu; với buổi chụp ảnh, hãy thống nhất hiệu ứng thị giác với stylist. Kiểm tra đế, bộ phận cố định và nguy cơ cọ xát. Không chịu đau vì một bộ đồ và mang giày dự phòng đến những buổi diễn kéo dài.",
+      "Chọn giày cho một lộ trình đi bộ, một sự kiện kinh doanh và một buổi chụp tại studio. Kiểm tra độ ổn định, sự hài hòa với bộ đồ và mức độ phù hợp với điều kiện của từng lựa chọn.",
+      "Nên chọn giày cho sự kiện kéo dài như thế nào?",
+      [
+        "Chỉ dựa vào chiều cao gót",
+        "Dựa vào sự thoải mái, độ ổn định và yêu cầu sự kiện",
+        "Dựa vào kích cỡ giày của người khác"
+      ],
+      1
+    ],
+    [
+      "Thử đồ, chuẩn bị và chăm sóc trang phục",
+      "Thử toàn bộ bộ đồ cùng giày dự định sử dụng và các lớp mặc trong phù hợp. Kiểm tra độ vừa vặn khi vận động, độ kín của vải dưới ánh sáng liên quan, tình trạng đường may, vết bẩn và bộ phận cài khóa. Đọc nhãn hướng dẫn bảo quản trước khi xử lý trang phục; không áp dụng cùng một nhiệt độ giặt hoặc là cho mọi loại vải. Chỉ sửa quần áo của người khác hoặc mẫu của nhà thiết kế khi được người phụ trách cho phép.",
+      "Chuẩn bị một bộ đồ cho buổi chụp: kiểm tra đường may, thử vận động, làm sạch giày, đọc nhãn bảo quản và lập danh sách vật dụng dự phòng.",
+      "Cần làm gì trước khi là một loại vải chưa quen thuộc?",
+      [
+        "Luôn dùng nhiệt độ cao nhất",
+        "Bỏ qua ký hiệu trên nhãn",
+        "Kiểm tra hướng dẫn bảo quản và chế độ phù hợp"
+      ],
+      2
+    ],
+    [
+      "Tạo bộ trang phục hoàn chỉnh và đánh giá kết quả",
+      "Xây dựng bộ đồ từ mục đích đến chi tiết: công dụng, dáng trang phục, độ vừa vặn, màu sắc, giày, phụ kiện và tính thực tế. Một điểm nhấn nổi bật thường giúp giữ bố cục thị giác rõ ràng nhưng không bắt buộc. Người mẫu phải làm nổi bật trang phục của khách hàng thay vì lấn át bằng chi tiết không liên quan. Đưa ra phản hồi dựa trên mức độ đáp ứng yêu cầu của bộ đồ, không dựa trên ngoại hình cá nhân.",
+      "Tạo hai bộ đồ: diện mạo trung tính cho casting và diện mạo biểu cảm cho ảnh thời trang biên tập. Giải thích năm lựa chọn cho mỗi bộ, kiểm tra độ vừa vặn, khả năng di chuyển và sự phù hợp với yêu cầu công việc. Ghi lại một điểm cần cải thiện.",
+      "Tiêu chí nào dùng để đánh giá bộ trang phục chuyên nghiệp đã hoàn thiện?",
+      [
+        "Sự phù hợp với yêu cầu, độ vừa vặn và sự hài hòa của chi tiết",
+        "Chỉ giá quần áo",
+        "Cân nặng của người mặc"
+      ],
+      0
+    ]
+  ],
+  "colorLessons": [
+    [
+      "Kiến thức cơ bản về màu sắc: sắc màu, độ sáng và độ bão hòa",
+      "Màu sắc được mô tả bằng sắc màu (chẳng hạn xanh lam), độ sáng (mức sáng hoặc tối) và độ bão hòa (cường độ màu). Các đặc tính này phối hợp với nhau trong trang phục. Hai món đồ xanh lam có thể khác độ sáng và độ bão hòa, tạo tương phản rõ rệt. Bắt đầu từ trang phục chính hoặc yêu cầu buổi chụp; các màu còn lại cần hỗ trợ hiệu ứng mong muốn. Ánh sáng, kết cấu và máy ảnh làm thay đổi cảm nhận màu sắc.",
+      "Chọn ba món đồ cùng sắc màu nhưng khác độ sáng hoặc độ bão hòa. Đặt chúng dưới ánh sáng ban ngày khuếch tán và mô tả sự khác biệt. Sau đó so sánh dưới ánh sáng nhân tạo.",
+      "Độ bão hòa màu mô tả điều gì?",
+      [
+        "Cường độ của một sắc màu",
+        "Kích cỡ trang phục",
+        "Nhiệt độ giặt"
+      ],
+      0
+    ],
+    [
+      "Vòng tròn màu và các cách phối hài hòa",
+      "Vòng tròn màu giúp lên kế hoạch về mối quan hệ giữa các sắc màu. Trong mô hình giảng dạy mỹ thuật truyền thống, các màu liền kề gọi là màu tương đồng, màu đối diện gọi là màu bổ túc, còn ba màu cách nhau gần bằng nhau tạo thành bộ ba màu. Ví dụ xanh lam và xanh lục cho bảng màu tương đồng, xanh lam và cam cho tương phản. Vị trí sắc màu thay đổi giữa các mô hình màu, vì vậy hãy đánh giá mẫu thực tế. Sự hài hòa cũng phụ thuộc vào diện tích tương đối của từng màu, độ sáng, độ bão hòa và mục đích sáng tạo.",
+      "Tạo ba bảng màu bằng quần áo hoặc thẻ màu: tương đồng, tương phản và bộ ba màu. Chọn màu chủ đạo và màu nhấn cho mỗi bảng. So sánh bảng phù hợp với yêu cầu catalogue tiết chế và bảng phù hợp với buổi chụp giàu biểu cảm.",
+      "Các màu nằm cạnh nhau trên vòng tròn màu được gọi là gì?",
+      [
+        "Màu vô sắc bất kể sắc màu",
+        "Màu tương đồng",
+        "Nhất thiết là màu bổ túc"
+      ],
+      1
+    ],
+    [
+      "Bảng màu trung tính và trang phục đơn sắc",
+      "Trắng, xám và đen là màu vô sắc; màu be, xanh navy và một số sắc nâu thường được dùng như màu trung tính thực dụng. Bộ đồ đơn sắc được xây dựng quanh một sắc màu với biến thể về độ sáng và độ bão hòa. Các kết cấu khác nhau giúp phân biệt các lớp. Chất liệu trắng tinh hoặc rất tối có thể mất chi tiết trong ảnh nếu độ phơi sáng không phù hợp, vì vậy hãy kiểm tra kết quả cùng nhiếp ảnh gia.",
+      "Phối một bộ đồ trung tính và một bộ đồ đơn sắc riêng từ các món có sẵn. Chụp dưới ánh sáng giống nhau và kiểm tra xem các lớp, đường may và đặc điểm chính có phân biệt được không.",
+      "Bộ trang phục đơn sắc dựa trên điều gì?",
+      [
+        "Bắt buộc kết hợp ba màu tương phản",
+        "Chỉ quần áo trắng",
+        "Một sắc màu có thể có các biến thể"
+      ],
+      2
+    ],
+    [
+      "Điểm nhấn màu sắc và bảng màu cá nhân",
+      "Điểm nhấn là chi tiết nổi bật thu hút sự chú ý: khăn, túi, giày hoặc một phần trang phục. Tỷ lệ 60/30/10 có thể dùng làm hướng dẫn cho màu chủ đạo, màu phụ và màu nhấn nhưng không phải quy tắc cứng nhắc. Màu gần khuôn mặt ảnh hưởng đến ấn tượng thị giác tùy ánh sáng và trang điểm. So sánh các loại vải gần mặt hữu ích hơn việc khẳng định một màu nào đó bị cấm đối với một người. Chọn bảng màu theo sở thích và yêu cầu công việc mà không coi làn da hay ngoại hình là khuyết điểm.",
+      "Dưới cùng ánh sáng khuếch tán, thử hai sắc màu khác nhau gần mặt và thêm một điểm nhấn màu. Kiểm tra lựa chọn nào truyền tải sắc thái mong muốn hiệu quả hơn. Ghi lại quan sát mà không phán xét ngoại hình.",
+      "Vì sao sử dụng điểm nhấn màu sắc?",
+      [
+        "Để hướng sự chú ý và hỗ trợ ý tưởng bộ đồ",
+        "Để che mặt trong mọi trường hợp",
+        "Để mọi chi tiết sáng như nhau"
+      ],
+      0
+    ],
+    [
+      "Sợi tự nhiên và đặc tính vải",
+      "Cotton thường hút ẩm tốt và phù hợp nhiều trang phục hằng ngày; vải lanh thường được chọn khi trời ấm, có tính đến xu hướng dễ nhăn. Len được sử dụng trong các loại trang phục có mức cách nhiệt khác nhau, còn lụa có thể mang lại độ bóng đặc trưng và độ rủ mềm mại. Đặc tính phụ thuộc không chỉ vào sợi mà còn vào cách dệt, mật độ, xử lý hoàn tất và thành phần pha trộn. Không xác định thành phần bằng vẻ ngoài hay thử nghiệm nguy hiểm tại nhà: hãy đọc nhãn.",
+      "Tìm ba món đồ có thành phần sợi ghi trên nhãn khác nhau. So sánh mật độ, độ mềm dẻo, kết cấu và hướng dẫn bảo quản. Ghi lại mùa và loại buổi chụp phù hợp với mỗi món.",
+      "Cần kiểm tra gì để xác định thành phần vải?",
+      [
+        "Chỉ màu vải",
+        "Nhãn thành phần sợi của trang phục",
+        "Mùi vải khi đốt"
+      ],
+      1
+    ],
+    [
+      "Sợi tái sinh và sợi tổng hợp",
+      "Viscose, modal và lyocell là sợi có nguồn gốc từ cellulose đã qua xử lý; polyester, polyamide và elastane là những sợi tổng hợp phổ biến. Elastane thường được thêm vào để tăng độ co giãn, còn polyester có thể giúp giữ phom và nhanh khô, mặc dù đặc tính phụ thuộc vào cấu trúc vải. Vải pha kết hợp các đặc tính khác nhau. Không mặc nhiên cho rằng chất liệu tổng hợp hoặc tự nhiên tốt hơn: cân nhắc sự thoải mái, mục đích sử dụng, độ bền và hướng dẫn bảo quản.",
+      "So sánh nhãn của hai món đồ bằng vải pha. Kiểm tra nhẹ độ co giãn mà không làm hỏng vải và cân nhắc mức độ phù hợp với chuyển động trên sàn diễn. Không kéo giãn mẫu của nhà thiết kế khi chưa được phép.",
+      "Vì sao elastane thường được bổ sung?",
+      [
+        "Để bảo đảm chống thấm nước",
+        "Để luôn làm vải nặng hơn",
+        "Để tăng độ co giãn của trang phục"
+      ],
+      2
+    ],
+    [
+      "Kết cấu, độ rủ và biểu hiện của vải trước máy ảnh",
+      "Kết cấu là đặc điểm bề mặt cảm nhận được của vải, còn độ rủ mô tả cách vải tạo nếp gấp dưới trọng lượng của chính nó. Bề mặt lì và bóng phản chiếu ánh sáng khác nhau; vải dày chắc có thể giữ phom, còn vải rủ mềm có thể nhấn mạnh chuyển động. Họa tiết nhỏ lặp lại đôi khi gây hiệu ứng moiré trong ảnh kỹ thuật số. Kiểm tra vải khi chuyển động và trong ảnh chụp thử, đặc biệt với ánh sáng mạnh hoặc họa tiết tương phản. Không để chất liệu tiếp xúc với độ ẩm hay nhiệt quá mức khi chưa thống nhất.",
+      "Chọn một món đồ bề mặt lì, một món bóng và một món có độ rủ mềm. Chụp từng món dưới cùng ánh sáng, ở dáng tĩnh và khi chuyển động nhẹ. So sánh vùng bắt sáng, nếp gấp và khả năng nhìn rõ chi tiết.",
+      "Làm thế nào phát hiện lóa hoặc moiré không mong muốn?",
+      [
+        "Chụp thử trong điều kiện của buổi chụp",
+        "Chỉ đánh giá giá vải",
+        "Chỉ kiểm tra kích thước nhãn"
+      ],
+      0
+    ],
+    [
+      "Trang sức và sự hài hòa về tỷ lệ",
+      "Khuyên tai, nhẫn, đồng hồ, vòng tay và dây chuyền cần hỗ trợ bố cục mà không cản trở chuyển động hoặc việc giới thiệu trang phục. Chọn kích thước và vị trí theo yêu cầu công việc: trang sức lớn có thể là đối tượng chính, còn món tối giản có thể bổ trợ bộ đồ. Kiểm tra khóa cài, tiếp xúc với da và nguy cơ mắc vào vải. Nếu trang sức thuộc khách hàng, thống nhất việc thử, cố định, kiểm kê và trả lại. Tháo món đồ nếu gây kích ứng da.",
+      "Tạo hai phiên bản của cùng một bộ đồ: một với món trang sức nổi bật, một với vài món nhỏ. Kiểm tra khả năng nhìn rõ cổ áo và khóa cài cũng như sự tự do vận động; xác định phiên bản phù hợp với catalogue quần áo và phiên bản phù hợp với quảng cáo trang sức.",
+      "Điều gì quan trọng cần kiểm tra trước khi đeo trang sức lên sàn diễn?",
+      [
+        "Chỉ giá của món đồ",
+        "Khóa cài, độ an toàn và sự phù hợp với yêu cầu công việc",
+        "Mọi món trang sức phải cùng kích thước"
+      ],
+      1
+    ],
+    [
+      "Túi, thắt lưng, khăn và đồ đội đầu",
+      "Phụ kiện có chức năng thực tế hoặc bố cục. Thắt lưng có thể làm rõ đường eo, khăn bổ sung màu và kết cấu, túi hỗ trợ mục đích của bộ đồ, còn đồ đội đầu có thể hoàn thiện dáng trang phục. Trong buổi diễn, vị trí phụ kiện cần cho phép khán giả nhìn thấy sản phẩm quảng cáo mà không hạn chế vận động. Không siết thắt lưng hay khăn đến mức khó chịu; kiểm tra khóa cài và thống nhất vị trí phụ kiện với stylist.",
+      "Chọn hai bộ phụ kiện cho cùng một bộ đồ: một cho cuộc gặp kinh doanh và một cho buổi chụp thời trang biên tập. Đi thử và chụp ảnh. Xác định phụ kiện nào thực sự hỗ trợ mục đích.",
+      "Nên đánh giá sự phù hợp của phụ kiện như thế nào?",
+      [
+        "Dựa vào số lượng biểu trưng",
+        "Yêu cầu tất cả chất liệu phải giống nhau",
+        "Dựa vào chức năng, an toàn và sự phù hợp với bộ đồ"
+      ],
+      2
+    ],
+    [
+      "Phối đồ cuối cùng: bảng màu, kết cấu và phụ kiện",
+      "Làm việc theo trình tự: đọc yêu cầu, chọn trang phục chính, xác định bảng màu, kiểm tra chất liệu, thêm phụ kiện phù hợp và chụp thử. Cân nhắc điều kiện sự kiện, bối cảnh văn hóa, các hành động được phép và ngân sách. Trước buổi diễn, kiểm tra bộ đồ đầy đủ và khóa cài; sau buổi chụp, trả lại vật dụng của người khác trong tình trạng đã thống nhất. Giải thích lựa chọn bằng tiêu chí nghề nghiệp thay vì phán xét cơ thể người mẫu.",
+      "Tạo hai bộ đồ từ các món có sẵn: một cho catalogue tiết chế, một cho hình ảnh thời trang biểu cảm. Với mỗi bộ, xây dựng bảng màu, ghi thành phần hai loại vải, chọn một phụ kiện và giải thích chức năng. Kiểm tra kết quả khi chuyển động và trong ảnh.",
+      "Kiểm tra cuối cùng bộ đồ bao gồm điều gì?",
+      [
+        "Sự phù hợp với yêu cầu, màu sắc, kết cấu, an toàn và ảnh chụp thử",
+        "Chỉ số lượng phụ kiện",
+        "Chỉ danh tiếng của các thương hiệu"
+      ],
+      0
+    ]
+  ],
+  "makeupLessons": [
+    [
+      "Chuẩn bị da trước khi trang điểm",
+      "Trước khi bắt đầu, thống nhất diện mạo, thành phần sản phẩm, các phản ứng với mỹ phẩm đã biết và những giới hạn của người mẫu. Rửa tay, nhẹ nhàng làm sạch da bằng sản phẩm quen thuộc, thoa kem dưỡng ẩm phù hợp và đợi thẩm thấu. Sử dụng kem lót nếu cần: kem lót không thay thế việc chăm sóc da và không thiết yếu đối với mọi kiểu trang điểm. Không thử sản phẩm chăm sóc da mới có tác động mạnh ngay trước buổi chụp. Không dùng mỹ phẩm trang điểm trên vùng da tổn thương hoặc kích ứng khi chưa có tư vấn chuyên môn phù hợp. Ngừng sử dụng sản phẩm nếu gây cảm giác nóng rát.",
+      "Trên khuôn mặt của mình hoặc sơ đồ khuôn mặt thực hành, lập kế hoạch chuẩn bị cho buổi chụp ban ngày. Kiểm tra nhãn và hạn sử dụng của các sản phẩm; xác định bước nào cần thiết và bước nào có thể bỏ qua.",
+      "Nên chuẩn bị da trước khi trang điểm như thế nào?",
+      [
+        "Làm sạch nhẹ nhàng, dưỡng ẩm phù hợp và giữ tay sạch",
+        "Bắt buộc tẩy da chết chuyên sâu trước buổi diễn",
+        "Thoa tất cả sản phẩm mới cùng lúc"
+      ],
+      0
+    ],
+    [
+      "Dụng cụ, không gian làm việc và vệ sinh",
+      "Chia bề mặt làm việc thành khu vực sạch và khu vực dành cho dụng cụ đã sử dụng. Vệ sinh cọ và dụng cụ tái sử dụng giữa các lượt trang điểm cho người mẫu theo hướng dẫn của nhà sản xuất và quy trình vệ sinh nghề nghiệp. Dùng đầu cọ dùng một lần cho mascara và sản phẩm môi, không nhúng lại đầu cọ đã dùng vào hộp chung. Lấy sản phẩm dạng kem ra bảng pha riêng bằng que lấy mỹ phẩm sạch. Không dùng chung sản phẩm mắt cá nhân hoặc sử dụng mỹ phẩm đã thay đổi mùi hay kết cấu. Làm việc với sự đồng ý của người mẫu.",
+      "Chuẩn bị bề mặt làm việc sạch, bố trí nơi đặt dụng cụ đã dùng và sắp xếp cọ theo chức năng. Trên bảng pha thực hành, minh họa cách lấy sản phẩm dạng kem an toàn mà không chạm lại dụng cụ đã dùng vào hộp ban đầu.",
+      "Cách nào an toàn hơn khi dùng mascara chung cho nhiều người mẫu?",
+      [
+        "Một đầu cọ cho tất cả mọi người",
+        "Đầu cọ dùng một lần mới, không nhúng lại",
+        "Lau đầu cọ đã dùng bằng khăn giấy rồi cho lại vào hộp"
+      ],
+      1
+    ],
+    [
+      "Kem nền và lựa chọn tông màu phù hợp",
+      "Kem nền giúp màu da trông đồng đều nhưng không nhất thiết phải che hoàn toàn kết cấu tự nhiên của da. Chọn tông màu có tính đến khuôn mặt, cổ và vùng da lộ ra, kiểm tra vùng chuyển tiếp dưới ánh sáng trung tính. Sắc độ nền của da và độ sáng là hai đặc tính khác nhau. Thoa một lượng nhỏ thành lớp mỏng từ giữa mặt ra ngoài, tán đều các ranh giới. Độ che phủ tùy thuộc yêu cầu công việc và sở thích của người mẫu. Tránh để lại đường ranh rõ rệt dọc xương hàm.",
+      "Trên da của mình nếu đã biết sản phẩm phù hợp, hoặc trên sơ đồ khuôn mặt thực hành, so sánh hai tông gần giống nhau. Thoa hai mẫu mỏng và đánh giá dưới cùng ánh sáng. Tập tán đều ranh giới trên sơ đồ.",
+      "Nên kiểm tra vùng chuyển tiếp của kem nền ở đâu?",
+      [
+        "Chỉ trên nắp chai",
+        "Chỉ trên mu bàn tay",
+        "Tại vùng tiếp giáp giữa mặt và cổ dưới ánh sáng phù hợp"
+      ],
+      2
+    ],
+    [
+      "Kem che khuyết điểm, hiệu chỉnh màu và cố định lớp trang điểm",
+      "Dùng kem che khuyết điểm tại từng vùng khi yêu cầu công việc cần tăng độ che phủ. Thoa sản phẩm hiệu chỉnh màu với lượng vừa phải, chỉ ở nơi cần thiết, chọn tông theo độ đậm nhạt của da và sự khác biệt màu cụ thể. Không phủ toàn bộ khuôn mặt bằng lớp dày khi không cần thiết. Phủ một lớp phấn mỏng ở vùng cần giảm độ bóng hoặc cố định sản phẩm dạng kem. Với buổi chụp, kiểm tra hiệu ứng bằng ảnh thử: lượng sản phẩm dư thừa có thể làm nổi rõ kết cấu và nếp gấp.",
+      "Thoa một lượng nhỏ kem che khuyết điểm vào một vùng giới hạn trên sơ đồ thực hành, tán đều ranh giới và so sánh lớp phấn mỏng với lớp dày. Mô tả sự khác biệt dưới ánh sáng trực diện và ánh sáng bên.",
+      "Nên dùng kem che khuyết điểm như thế nào?",
+      [
+        "Ở từng vùng cần thiết, với lượng phù hợp và ranh giới được tán đều",
+        "Bắt buộc phủ lớp dày trên toàn bộ khuôn mặt",
+        "Chỉ dùng để thay thế mọi sản phẩm chăm sóc da"
+      ],
+      0
+    ],
+    [
+      "Má hồng, tạo khối và bắt sáng",
+      "Tạo khối sử dụng sự khác biệt về độ sáng để tạo chiều sâu thị giác, sản phẩm bắt sáng làm nổi bật các vùng nhờ ánh sáng phản chiếu, còn má hồng bổ sung điểm nhấn màu sắc. Vị trí phụ thuộc vào hình dáng khuôn mặt, ánh sáng, ý tưởng sáng tạo và sở thích cá nhân. Không có một cách bố trí đúng duy nhất cho tất cả mọi người. Lấy từng lượng nhỏ sản phẩm, tán đều ranh giới và kiểm tra mặt từ phía trước và bên cạnh. Sản phẩm ánh nhũ có thể làm tăng độ lóa trên sàn diễn hoặc dưới đèn flash, vì vậy hãy thử trước.",
+      "Đánh dấu ba vùng trên sơ đồ khuôn mặt bằng giấy: vùng bóng minh họa, điểm nhấn màu và điểm bắt sáng. Tạo hai phiên bản, diện mạo ban ngày nhẹ nhàng và diện mạo sân khấu biểu cảm hơn. Giải thích vì sao vị trí khác nhau.",
+      "Điều gì quyết định vị trí tạo khối?",
+      [
+        "Bắt buộc bố trí giống hệt nhau trên mọi khuôn mặt",
+        "Mục đích nghệ thuật, đặc điểm khuôn mặt và ánh sáng",
+        "Chỉ giá sản phẩm"
+      ],
+      1
+    ],
+    [
+      "Trang điểm mắt và tạo dáng lông mày",
+      "Bắt đầu với hình dáng đã thống nhất và dụng cụ sạch. Để tạo diện mạo nhẹ nhàng, dùng tông trung tính trên mí mắt và tông đậm hơn ở vùng đuôi mắt, tán chuyển tiếp mượt mà. Tạo dáng lông mày theo hướng mọc tự nhiên của sợi lông và yêu cầu công việc. Chỉ sử dụng sản phẩm dành cho vùng mắt. Không thoa mỹ phẩm lên mắt bị kích ứng hoặc dùng sản phẩm cá nhân của người khác. Mi giả không bắt buộc: keo và cách gắn phải tuân thủ hướng dẫn, đồng thời dừng quy trình nếu xuất hiện phản ứng khó chịu.",
+      "Trên sơ đồ mắt, vẽ vùng chuyển tiếp nhẹ giữa hai tông và dáng lông mày theo hướng mọc tự nhiên. So sánh phiên bản trung tính với phiên bản tương phản cao hơn; giải thích phiên bản nào phù hợp hơn với chân dung ban ngày.",
+      "Sản phẩm nào có thể sử dụng gần mắt?",
+      [
+        "Bất kỳ loại sơn vẽ cơ thể nào",
+        "Bất kỳ loại kim tuyến thủ công nào",
+        "Sản phẩm dành riêng cho vùng đó"
+      ],
+      2
+    ],
+    [
+      "Trang điểm môi và cân bằng diện mạo",
+      "Trước hết đánh giá sự hài hòa giữa màu môi và các màu còn lại trong bảng màu. Nếu cần, thoa sản phẩm dưỡng môi quen thuộc rồi nhẹ nhàng thấm bớt phần dư. Dùng chì viền môi để xác định đường nét và giúp giữ màu nếu diện mạo yêu cầu. Thoa son hoặc son bóng bằng dụng cụ sạch, lấy sản phẩm ra bảng pha riêng khi làm việc với nhiều người mẫu. Màu sáng có thể là điểm nhấn độc lập, nhưng cũng có thể kết hợp mắt và môi nổi bật khi yêu cầu sáng tạo đòi hỏi điều đó.",
+      "Tạo ba phiên bản trên sơ đồ môi: trung tính, lì với màu bão hòa và bóng vừa phải. Kết hợp mỗi phiên bản với một kiểu trang điểm mắt minh họa và xác định tình huống chụp phù hợp.",
+      "Nên chọn độ đậm của màu môi như thế nào?",
+      [
+        "Theo ý tưởng tổng thể, bảng màu và sở thích của người mẫu",
+        "Luôn theo màu túi",
+        "Luôn chọn sản phẩm hoàn toàn không màu"
+      ],
+      0
+    ],
+    [
+      "Trang điểm ban ngày, công sở và trang điểm tự nhiên cho nam",
+      "Trang điểm ban ngày và công sở thường dựa trên số lượng sản phẩm ít, kết cấu tự nhiên và kiểm soát độ bóng không mong muốn. Để tạo diện mạo nam tính tự nhiên trước máy ảnh, có thể hiệu chỉnh tông da từng vùng, phủ phấn nhẹ và chỉnh lông mày gọn gàng với sự đồng ý của người mẫu. Các kỹ thuật này phù hợp với mọi giới; yêu cầu công việc chứ không phải giới tính quyết định độ đậm. Nếu có râu, tránh để kem nền đọng rõ trên sợi râu và kiểm tra vùng chuyển tiếp xuống cổ. Trang điểm không phải điều kiện bắt buộc để có vẻ ngoài chỉn chu.",
+      "Tạo hai sơ đồ diện mạo: chân dung công sở ban ngày và buổi chụp catalogue nam với vẻ tự nhiên. Chọn số sản phẩm tối thiểu cần thiết, các vùng cần hiệu chỉnh và tiêu chí đánh giá kết quả tự nhiên.",
+      "Điều gì quan trọng nhất trong trang điểm tự nhiên trước máy ảnh?",
+      [
+        "Bắt buộc che phủ toàn bộ da",
+        "Phù hợp yêu cầu công việc và các vùng chuyển tiếp liền mạch",
+        "Điểm nhấn sáng nhất có thể cho tất cả mọi người"
+      ],
+      1
+    ],
+    [
+      "Trang điểm buổi tối, sàn diễn và trước máy ảnh",
+      "Diện mạo buổi tối có thể có độ tương phản rõ hơn hoặc các điểm nhấn biểu cảm. Phối hợp trang điểm sàn diễn với nhà thiết kế, cân nhắc khoảng cách quan sát, ánh sáng và ý tưởng nghệ thuật. Cảnh cận đòi hỏi tán đều cẩn thận; ánh sáng sân khấu có thể thay đổi cách màu sắc và vùng bắt sáng xuất hiện. Không mặc nhiên trang điểm dày hơn: trước tiên kiểm tra bằng ảnh thử trong điều kiện thực tế. Chuẩn bị sản phẩm dặm lại riêng cho từng người trước khi bước ra; không thoa sản phẩm gần mắt khi vội vàng hoặc đang di chuyển.",
+      "Tạo ba diện mạo trên sơ đồ khuôn mặt bằng giấy: buổi tối, sàn diễn và cảnh cận. Với mỗi diện mạo, xác định điểm nhấn chính, mức che phủ và kế hoạch kiểm tra dưới ánh sáng thích hợp.",
+      "Nên xác định độ đậm của trang điểm sàn diễn như thế nào?",
+      [
+        "Luôn tăng gấp đôi lượng mỹ phẩm",
+        "Chỉ dựa vào ánh sáng ban ngày",
+        "Cân nhắc ý tưởng, ánh sáng và ảnh thử"
+      ],
+      2
+    ],
+    [
+      "Hoàn thiện trang điểm, tẩy trang và thực hành tổng kết",
+      "Trước buổi chụp, kiểm tra diện mạo dưới ánh sáng quy định, ranh giới kem nền, độ sạch của đường mi, tình trạng môi và khả năng nhìn rõ các chi tiết. Hỏi người mẫu về sự thoải mái. Trong buổi diễn, chỉ dặm những vùng cần thiết bằng dụng cụ sạch. Sau khi làm việc, tẩy trang bằng sản phẩm phù hợp theo hướng dẫn, không chà xát vùng nhạy cảm; vệ sinh dụng cụ, bỏ vật dụng dùng một lần và giữ không gian làm việc sạch sẽ. Nếu phản ứng rõ rệt hoặc kéo dài, ngừng dùng sản phẩm và tìm trợ giúp y tế khi cần. Đánh giá kỹ thuật, vệ sinh và sự phù hợp với diện mạo thay vì ngoại hình của một người.",
+      "Chuẩn bị kế hoạch trang điểm hoàn chỉnh cho catalogue hoặc trình diễn sàn diễn: yêu cầu công việc, dụng cụ sạch, năm giai đoạn theo trình tự, kiểm tra ánh sáng, dặm lại, tẩy trang và dọn dẹp. Thực hiện trên sơ đồ khuôn mặt hoặc trên chính mình bằng sản phẩm quen thuộc. Xác định hai điểm cần cải thiện.",
+      "Việc kết thúc công việc chuyên nghiệp bao gồm điều gì?",
+      [
+        "Kiểm tra diện mạo, sự thoải mái của người mẫu, tẩy trang an toàn và vệ sinh",
+        "Chỉ chụp ảnh kết quả",
+        "Để lại dụng cụ đã dùng cho người mẫu tiếp theo"
+      ],
+      0
+    ]
+  ],
+  "groomingLessons": [
+    [
+      "Vệ sinh hằng ngày và chuẩn bị chuyên nghiệp",
+      "Vệ sinh cá nhân giúp người mẫu và ê-kíp cảm thấy thoải mái khi làm việc trong khoảng cách gần. Tắm rửa thường xuyên, thay đồ lót và quần áo khi bị bẩn hoặc sau hoạt động cường độ cao, rửa tay trước khi chăm sóc da mặt và sau khi đi vệ sinh. Chọn sản phẩm khử mùi theo khả năng dung nạp và yêu cầu của địa điểm; hương thơm nồng có thể ảnh hưởng đến đồng nghiệp nhạy cảm với mùi. Không dùng nước hoa để che giấu tình trạng thiếu sạch sẽ. Nếu xuất hiện triệu chứng bệnh truyền nhiễm, hãy thông báo cho ban tổ chức và thống nhất lịch mới thay vì che giấu nguy cơ đối với ê-kíp.",
+      "Lập danh sách kiểm tra chuẩn bị cho buổi chụp: quần áo sạch, đồ lót dự phòng, sản phẩm chăm sóc cá nhân, khăn giấy và lược sạch. Xác định việc cần làm tại nhà và việc cần làm ngay trước khi ra ngoài.",
+      "Điều gì quan trọng nhất khi chuẩn bị làm việc với ê-kíp?",
+      [
+        "Sự sạch sẽ, thoải mái và tôn trọng người khác",
+        "Nước hoa có mùi mạnh nhất có thể",
+        "Dùng chung vật dụng chăm sóc cá nhân"
+      ],
+      0
+    ],
+    [
+      "Chăm sóc da mặt cơ bản",
+      "Quy trình chăm sóc da cơ bản gồm làm sạch nhẹ nhàng, dưỡng ẩm khi cần và bảo vệ da khỏi ánh nắng khi tiếp xúc với tia cực tím. Chọn sản phẩm theo khả năng dung nạp của da, không chỉ dựa vào lời quảng cáo. Không chà xát da đến mức đỏ hoặc bắt đầu dùng nhiều sản phẩm chứa hoạt chất mới ngay trước buổi chụp quan trọng. Tham khảo ý kiến bác sĩ da liễu khi bị kích ứng kéo dài, phát ban hoặc có thay đổi trên da gây đau. Kết cấu da bình thường, lỗ chân lông và đặc điểm riêng không phải là thiếu sót nghề nghiệp của người mẫu.",
+      "Ghi lại quy trình chăm sóc da buổi sáng và buổi tối thường ngày. Kiểm tra hạn sử dụng của sản phẩm và ghi chú những sản phẩm gây khó chịu. Lập kế hoạch đơn giản cho ngày chụp mà không bổ sung quy trình chưa quen thuộc.",
+      "Nên làm gì nếu mỹ phẩm gây kích ứng kéo dài?",
+      [
+        "Sử dụng sản phẩm thường xuyên hơn",
+        "Ngừng dùng sản phẩm nghi ngờ gây kích ứng và tham khảo bác sĩ nếu cần",
+        "Che vùng kích ứng bằng lớp trang điểm dày và tiếp tục"
+      ],
+      1
+    ],
+    [
+      "Chống nắng và làm việc ngoài trời",
+      "Khi chụp ngoài trời, cân nhắc tia cực tím, nóng, lạnh, gió và thời gian làm việc. Sử dụng bóng râm, trang phục phù hợp và kem chống nắng phổ rộng SPF 30 trở lên trên vùng da lộ ra theo hướng dẫn. Khi tiếp xúc với ánh nắng kéo dài, thường cần thoa lại khoảng hai giờ một lần và sau khi đổ nhiều mồ hôi hoặc bơi, theo hướng dẫn trên nhãn. Thống nhất thời gian nghỉ và biện pháp bảo vệ với stylist. Không cố tình để da cháy nắng hoặc rám nắng vì một diện mạo.",
+      "Lập kế hoạch buổi chụp ngoài trời kéo dài ba giờ: nơi có bóng râm, nước uống, trang phục khi nghỉ và việc thoa lại kem chống nắng. Xây dựng phương án thay thế cho thời tiết khắc nghiệt.",
+      "Nên tổ chức bảo vệ cơ thể như thế nào trong buổi chụp dài dưới nắng?",
+      [
+        "Chỉ thoa kem chống nắng một lần cho cả ngày",
+        "Tránh bóng râm để có làn da rám nắng",
+        "Kết hợp kem chống nắng, bóng râm, trang phục và thoa lại kem"
+      ],
+      2
+    ],
+    [
+      "Chăm sóc tóc và da đầu",
+      "Tần suất gội đầu phụ thuộc vào tình trạng da đầu, loại tóc, hoạt động và sản phẩm sử dụng. Thoa dầu gội chủ yếu lên da đầu và dùng dầu xả theo hướng dẫn cũng như nhu cầu của tóc. Gỡ rối nhẹ nhàng, bắt đầu ở vùng giúp giảm lực kéo, có tính đến kết cấu tóc. Tóc xoăn có thể cần kỹ thuật khác với tóc thẳng. Không dùng chung lược khi chưa vệ sinh đúng cách. Tham khảo chuyên gia nếu ngứa, đau hoặc tổn thương da đầu kéo dài.",
+      "Chuẩn bị bộ dụng cụ chăm sóc tóc cá nhân. So sánh nhu cầu chăm sóc của hai loại tóc khác nhau bằng hướng dẫn sản phẩm và lập kế hoạch giữ kết cấu tóc tự nhiên trong buổi chụp.",
+      "Điều gì quyết định tần suất gội đầu?",
+      [
+        "Nhu cầu của da đầu, tóc và lối sống cá nhân",
+        "Một quy tắc chung cho mọi người mẫu",
+        "Chỉ chiều dài tóc"
+      ],
+      0
+    ],
+    [
+      "Tạo kiểu tóc, bảo vệ khỏi nhiệt và làm việc với stylist",
+      "Trước khi tạo kiểu, thống nhất kết quả mong muốn, tình trạng tóc và các quy trình được phép. Khi dùng máy sấy, máy duỗi hoặc máy uốn tóc, chọn nhiệt độ vừa phải phù hợp với loại tóc và làm theo hướng dẫn của thiết bị cũng như sản phẩm bảo vệ tóc khỏi nhiệt. Không để dụng cụ nóng chạm vào da hoặc dùng máy duỗi thông thường trên tóc ướt. Tránh kiểu tóc quá chặt và lực kéo gây đau kéo dài. Cắt, nhuộm tóc và các thay đổi đáng kể khác cần sự đồng ý tự nguyện từ trước của người mẫu.",
+      "Xây dựng hai kế hoạch tạo kiểu trên giấy: diện mạo trung tính cho casting và diện mạo biểu cảm cho sàn diễn. Xác định dụng cụ cần thiết, phương án an toàn thay thế dụng cụ nóng và các quy trình cần thống nhất.",
+      "Cần điều gì trước khi thay đổi đáng kể kiểu tóc của người mẫu?",
+      [
+        "Chỉ cần chỉ dẫn bằng lời của bất kỳ nhân viên nào",
+        "Sự đồng ý tự nguyện từ trước của người mẫu",
+        "Không cần gì nếu buổi chụp đã bắt đầu"
+      ],
+      1
+    ],
+    [
+      "Chăm sóc bàn tay, móng và bàn chân",
+      "Tay sạch và móng gọn gàng đặc biệt quan trọng đối với ảnh quảng cáo cận cảnh. Thống nhất độ dài và kiểu móng theo yêu cầu công việc; móng tự nhiên không sơn cũng được chấp nhận. Không cắt sâu lớp biểu bì quanh móng hoặc sử dụng dụng cụ không bảo đảm vệ sinh. Không dùng sơn móng để che những thay đổi gây đau hoặc đáng ngờ thay cho việc tham khảo chuyên gia. Khi làm việc trên sàn diễn, kiểm tra các vùng bàn chân bị cọ xát và độ thoải mái của giày, chuẩn bị tất sạch và giày dự phòng.",
+      "Kiểm tra bàn tay, móng và giày dép. Chuẩn bị bộ dụng cụ chăm sóc an toàn và thiết kế hai kiểu móng cho các nhiệm vụ quảng cáo khác nhau. Không thực hiện quy trình có thể gây chấn thương.",
+      "Nên làm gì nếu giày cọ xát vào chân trước buổi diễn?",
+      [
+        "Bỏ qua cơn đau đến hết sự kiện",
+        "Chọn giày chật hơn nữa",
+        "Thông báo cho người phụ trách và thay hoặc điều chỉnh giày an toàn"
+      ],
+      2
+    ],
+    [
+      "Vệ sinh răng miệng và hơi thở thơm mát",
+      "Đánh răng đều đặn hai lần mỗi ngày bằng kem đánh răng chứa fluoride và làm sạch kẽ răng bằng phương pháp phù hợp. Trong ngày làm việc dài, mang theo nước uống và duy trì chế độ ăn thường ngày. Sản phẩm làm thơm hơi thở không thay thế vệ sinh hằng ngày hay điều trị vấn đề răng miệng. Không dùng hỗn hợp tẩy trắng tự chế có tác động mạnh để chuẩn bị gấp cho buổi chụp. Tham khảo nha sĩ nếu hôi miệng, chảy máu hoặc đau kéo dài. Tình trạng răng miệng không phải lý do để hạ nhục bất kỳ ai.",
+      "Chuẩn bị bộ vật dụng cá nhân nhỏ gọn cho một ngày làm việc dài và ghi lại quy trình vệ sinh buổi sáng, buổi tối. Cân nhắc nơi có thể sử dụng vật dụng cá nhân mà không ảnh hưởng đến sự sạch sẽ của không gian làm việc.",
+      "Nền tảng của việc vệ sinh răng miệng lâu dài là gì?",
+      [
+        "Đánh răng thường xuyên, làm sạch kẽ răng và chăm sóc nha khoa khi cần",
+        "Chỉ nhai kẹo cao su",
+        "Thực hiện quy trình tẩy trắng mạnh mỗi ngày"
+      ],
+      0
+    ],
+    [
+      "Hương thơm, chăm sóc cơ thể và tôn trọng giới hạn",
+      "Chọn sản phẩm chăm sóc cơ thể theo khả năng dung nạp và điều kiện làm việc. Sử dụng hương thơm vừa phải hoặc không dùng nếu địa điểm yêu cầu môi trường không mùi. Việc loại bỏ lông cơ thể là lựa chọn cá nhân; các yêu cầu cụ thể của diện mạo phải được thảo luận trước mà không ép buộc. Không thực hiện quy trình chưa quen thuộc, có khả năng gây tổn thương ngay trước buổi chụp. Sắp xếp việc thay đồ và sử dụng sản phẩm chăm sóc cơ thể với sự riêng tư và đồng ý của người mẫu. Mọi hành vi chạm không mong muốn đều có thể được yêu cầu dừng lại.",
+      "Xem xét hai tình huống: buổi chụp trong studio nhỏ không sử dụng hương thơm và buổi thử đồ cần không gian riêng tư. Soạn các câu nói tôn trọng để thảo luận điều kiện và từ chối quy trình không mong muốn.",
+      "Nên thống nhất quy trình chăm sóc ảnh hưởng đến giới hạn cá nhân như thế nào?",
+      [
+        "Mặc nhiên cho rằng đã có sự đồng ý",
+        "Thảo luận điều kiện trước và có được sự đồng ý tự nguyện",
+        "Yêu cầu hoàn thành bất kể sự khó chịu"
+      ],
+      1
+    ],
+    [
+      "Giấc ngủ, phục hồi và dinh dưỡng trong ngày làm việc",
+      "Ngủ đủ, ăn các bữa thông thường đều đặn, uống nước và nghỉ giải lao là những yếu tố quan trọng để làm việc có chất lượng. Ngày dài phải đứng nhiều cần có cơ hội nghỉ ngơi và, khi trời nóng, cần có nước và điều kiện làm mát. Không nhịn đói, gây mất nước, dùng thuốc nhuận tràng, thuốc lợi tiểu hoặc phương pháp thay đổi cân nặng cực đoan để tham gia casting. Thảo luận việc ăn uống và nghỉ ngơi với ban tổ chức; nếu xuất hiện tình trạng suy nhược rõ rệt, chóng mặt hoặc triệu chứng đáng lo ngại khác, hãy dừng làm việc và tìm trợ giúp. Không hy sinh sức khỏe vì ngoại hình.",
+      "Lập kế hoạch thực tế cho ngày chụp gồm các bữa ăn thường ngày, nước uống, thời gian nghỉ và lộ trình di chuyển. Xác định người cần thông báo nếu cảm thấy không khỏe. Không đặt mục tiêu giảm cân trong bài tập này.",
+      "Nên chuẩn bị cho ngày làm việc dài như thế nào?",
+      [
+        "Cố ý hạn chế uống nước",
+        "Bỏ tất cả các bữa ăn",
+        "Bảo đảm ngủ đủ, ăn uống, nước uống và thời gian nghỉ"
+      ],
+      2
+    ],
+    [
+      "Bộ dụng cụ cá nhân của người mẫu và chuẩn bị cuối cùng",
+      "Chia việc chuẩn bị thành ba giai đoạn: ngày hôm trước, xác nhận yêu cầu công việc, thời gian, điều kiện và vật dụng cần thiết; buổi sáng, thực hiện quy trình chăm sóc quen thuộc và kiểm tra quần áo, bộ dụng cụ cá nhân; tại trường quay, thống nhất việc làm tóc, trang điểm, không gian thay đồ và thời gian nghỉ. Bộ dụng cụ cá nhân có thể gồm lược sạch, sản phẩm vệ sinh cá nhân, nước, quần áo và giày dự phòng, khăn giấy và vật dụng riêng. Không dùng thuốc hoặc sản phẩm của người khác khi không cần thiết và không có hướng dẫn phù hợp. Sau khi làm việc, tẩy trang, vệ sinh dụng cụ, bổ sung vật dụng và nghỉ ngơi.",
+      "Lập danh sách kiểm tra cho buổi chụp catalogue và buổi trình diễn ngoài trời. Chia thành chuẩn bị tại nhà, vật dụng trong túi, việc cần làm tại trường quay và chăm sóc sau công việc. Kiểm tra xem đã bao gồm sự riêng tư, an toàn, vệ sinh và phục hồi chưa.",
+      "Nên đánh giá mức độ sẵn sàng tổng thể của người mẫu như thế nào?",
+      [
+        "Dựa vào việc đáp ứng yêu cầu đã thống nhất, vệ sinh, sự thoải mái và an toàn",
+        "Chỉ dựa vào ngoại hình và cân nặng",
+        "Dựa vào số lượng mỹ phẩm đắt tiền sở hữu"
+      ],
+      0
+    ]
+  ],
+  "productionLessons": [
+    [
+      "Các loại buổi chụp và vai trò của người mẫu",
+      "Ảnh catalogue giới thiệu trang phục và độ vừa vặn, quảng cáo truyền tải cam kết của thương hiệu, ảnh thời trang biên tập kể câu chuyện bằng hình ảnh, còn ảnh làm đẹp tập trung vào khuôn mặt, trang điểm hoặc sản phẩm. Video còn đòi hỏi chuyển động có thể lặp lại và sự chính xác về thời điểm. Các mục đích này có thể giao thoa. Trước khi bắt đầu, xác định sản phẩm được quảng cáo, nơi sử dụng tư liệu và những khung hình cần có. Không mặc nhiên cho rằng một dáng ấn tượng phù hợp mọi định dạng.",
+      "Chọn một món trang phục trong tủ đồ. Mô tả ba hình ảnh khác nhau cho catalogue, chiến dịch quảng cáo và câu chuyện thời trang biên tập. Xác định mục đích, vị trí người mẫu và khả năng nhìn rõ trang phục trong từng ảnh.",
+      "Căn cứ chính khi chọn dáng là gì?",
+      [
+        "Mục tiêu buổi chụp và yêu cầu công việc đã thống nhất",
+        "Số người theo dõi người mẫu",
+        "Cùng một dáng cho mọi dự án"
+      ],
+      0
+    ],
+    [
+      "Yêu cầu công việc, moodboard và chuẩn bị dự án",
+      "Bản yêu cầu công việc mô tả mục đích, đối tượng khán giả, định dạng, yêu cầu và giới hạn của dự án. Moodboard là bảng tham chiếu truyền tải định hướng thị giác qua bảng màu, ánh sáng, sắc thái và bố cục. Các hình tham chiếu không đồng nghĩa với sự đồng ý tự động đối với mọi tư thế, trang phục hoặc tiếp xúc cơ thể. Xác nhận địa điểm, giờ đến, đầu mối phụ trách, trang phục, việc thử đồ, cách sử dụng hình ảnh và giới hạn công việc. Không công bố tài liệu dự án bí mật khi chưa được phép.",
+      "Viết bản yêu cầu công việc cho quảng cáo áo khoác giả định: khán giả, ba khung hình cần có, phong cách, địa điểm, thời gian, giới hạn và câu hỏi dành cho khách hàng. Tạo moodboard nhỏ bằng văn bản mô tả bảng màu và ánh sáng.",
+      "Nên làm gì nếu một yêu cầu trong bản mô tả công việc chưa rõ?",
+      [
+        "Làm rõ với người phụ trách trước khi tiếp tục",
+        "Tự ý hứa hẹn bất kỳ kết quả nào",
+        "Coi hình tham chiếu là sự cho phép đối với mọi hành động"
+      ],
+      0
+    ],
+    [
+      "Ê-kíp sản xuất và phân chia vai trò",
+      "Nhiếp ảnh gia phụ trách quyết định thị giác và ghi hình, đạo diễn dàn dựng video, stylist phụ trách trang phục và phụ kiện, còn chuyên viên trang điểm và làm tóc chuẩn bị diện mạo đã thống nhất. Nhà sản xuất hoặc điều phối viên tổ chức quy trình, trợ lý hỗ trợ thiết bị. Trong dự án nhỏ, một người có thể đảm nhiệm nhiều vai trò. Người mẫu cần biết ai đưa ra chỉ dẫn sáng tạo và ai chịu trách nhiệm về an toàn. Nếu chỉ dẫn mâu thuẫn, hãy bình tĩnh yêu cầu một quyết định thống nhất thay vì tự can thiệp vào thiết bị kỹ thuật.",
+      "Vẽ sơ đồ ê-kíp cho buổi chụp quảng cáo có năm người. Xác định người cần liên hệ về vấn đề trang phục, thay đổi kịch bản, đạo cụ nguy hiểm và câu hỏi lịch trình.",
+      "Nên liên hệ với ai khi các chỉ dẫn mâu thuẫn?",
+      [
+        "Một khán giả bất kỳ",
+        "Người phụ trách dàn dựng hoặc điều phối viên để thống nhất giải pháp",
+        "Không ai cả; thực hiện đồng thời tất cả chỉ dẫn"
+      ],
+      1
+    ],
+    [
+      "Thời gian, lịch làm việc và kỷ luật tại trường quay",
+      "Call sheet là tài liệu làm việc gồm lịch trình, địa chỉ, thông tin liên hệ, giờ có mặt của người tham gia và thông tin tổ chức; nội dung phụ thuộc vào dự án. Giờ có mặt của người mẫu có thể sớm hơn giờ bắt đầu quay chụp vì cần chuẩn bị. Dự phòng thời gian di chuyển, báo chậm trễ sớm nhất có thể và tìm hiểu nơi thay đồ, cất vật dụng. Không chia sẻ tài liệu có thông tin liên hệ cá nhân khi chưa được phép. Tuân thủ lịch trình không đòi hỏi từ bỏ giờ nghỉ đã thống nhất, nước uống hoặc điều kiện an toàn.",
+      "Lập call sheet thực hành không sử dụng dữ liệu cá nhân thật: đến nơi, thử đồ, trang điểm, ba phiên quay chụp, ăn trưa, nghỉ giải lao và kết thúc. Tính giờ khởi hành có tính đến thời gian di chuyển.",
+      "Call time trên call sheet có nghĩa là gì?",
+      [
+        "Luôn là giờ kết thúc buổi chụp",
+        "Giờ người mẫu phải công bố ảnh",
+        "Giờ người tham gia phải có mặt hoặc sẵn sàng theo quy định của dự án"
+      ],
+      2
+    ],
+    [
+      "Chụp catalogue và giới thiệu trang phục",
+      "Ảnh catalogue đòi hỏi giới thiệu trang phục chính xác, bố cục nhất quán và chi tiết rõ ràng. Thống nhất các vị trí tiêu chuẩn: chính diện, phía sau, góc nghiêng và góc ba phần tư nếu khách hàng yêu cầu. Không dùng tay che túi, bộ phận cài khóa hoặc họa tiết in nếu không có lý do trong yêu cầu công việc. Sau khi thay đồ, đợi stylist kiểm tra. Giữ cùng một vị trí trên điểm đánh dấu để có thể so sánh các chuỗi ảnh. Nếu đồ không vừa hoặc hạn chế vận động, báo cho stylist thay vì cố che giấu bằng mọi giá.",
+      "Chụp bốn ảnh cùng một áo khoác hoặc áo sơ mi với khoảng cách và ánh sáng nhất quán. Kiểm tra khả năng nhìn rõ tay áo, cổ áo, phần cài khóa và đường dáng; chụp lại ảnh có tay che chi tiết.",
+      "Điều gì đặc biệt quan trọng đối với bộ ảnh catalogue?",
+      [
+        "Giới thiệu trang phục rõ ràng và các khung hình có thể lặp lại",
+        "Dáng phức tạp nhất có thể trong mỗi ảnh",
+        "Che mọi bộ phận cài khóa"
+      ],
+      0
+    ],
+    [
+      "Ảnh quảng cáo và ảnh thời trang biên tập: câu chuyện và cảm xúc",
+      "Diện mạo quảng cáo thường truyền tải thông điệp thương hiệu, còn diện mạo biên tập có thể mang tính thử nghiệm và giàu không khí nghệ thuật. Trước tiên xác định cảm xúc, hành động hoặc tình huống mà hình ảnh cần thể hiện. Thay đổi nhẹ ánh mắt, cử chỉ và vị trí cơ thể; không sao chép hình tham chiếu một cách máy móc nếu trái với yêu cầu công việc hoặc giới hạn của bạn. Khi làm việc với sản phẩm, làm rõ vị trí và hướng đặt, đặc biệt nếu cần nhìn rõ biểu trưng hoặc bao bì. Không gán cho sản phẩm các đặc tính không có trong kịch bản đã được phê duyệt.",
+      "Chụp hai phiên bản quảng cáo túi giả định: diện mạo công sở điềm tĩnh và diện mạo đô thị năng động. Thay đổi cử chỉ, ánh mắt và vị trí túi nhưng vẫn giữ túi hiện rõ. Giải thích thông điệp của mỗi phiên bản.",
+      "Nên chọn sắc thái cảm xúc cho quảng cáo như thế nào?",
+      [
+        "Theo thông điệp thương hiệu đã phê duyệt và mục đích của khung hình",
+        "Luôn theo dáng phổ biến nhất trên mạng",
+        "Chỉ theo màu tường studio"
+      ],
+      0
+    ],
+    [
+      "Quay video, điểm đánh dấu và tính liên tục",
+      "Video đòi hỏi chú ý đến điểm bắt đầu và kết thúc chuyển động, vị trí so với máy quay, tốc độ và khả năng lặp lại giữa các lần quay. Điểm đánh dấu trên sàn giúp bạn trở lại vị trí quy định, còn tính liên tục cho phép dựng các cảnh với nhau mà không tạo ra sự nhảy hình rõ rệt, chẳng hạn dùng cùng một tay để cầm túi và xoay cùng hướng. Lắng nghe tín hiệu bắt đầu và dừng. Làm rõ có cần nhìn vào máy quay không. Không đi cắt ngang lộ trình di chuyển thiết bị hoặc tự đổi vị trí dây cáp.",
+      "Quay ba lần ngắn: tiến đến điểm đánh dấu, cầm một vật bằng cùng một tay, xoay người và dừng. So sánh tốc độ và trình tự chuyển động. Quay lại nếu các hành động khác nhau đáng kể.",
+      "Vì sao cần duy trì tính liên tục?",
+      [
+        "Để người mẫu không bao giờ di chuyển",
+        "Để các đoạn phim từ những lần quay khác nhau có thể dựng liền mạch",
+        "Để máy quay chỉ ghi hình một lần"
+      ],
+      1
+    ],
+    [
+      "Làm việc với bạn diễn, bố cục nhóm và sự đồng ý",
+      "Với buổi chụp nhóm, thống nhất khoảng cách, hướng nhìn, trình tự hành động và vị trí mỗi người. Không che khuất bạn diễn hoặc sản phẩm quảng cáo nếu không có yêu cầu dàn dựng. Việc chạm, hỗ trợ cơ thể, tạo dáng gần nhau và chỉnh trang phục phải được thảo luận trước với tất cả người tham gia; sự đồng ý có thể được rút lại. Nếu ai đó từ chối, đề xuất phương án không tiếp xúc cơ thể. Không tự ứng biến việc nâng người, động tác mạo hiểm hoặc hành động có khả năng gây nguy hiểm.",
+      "Cùng bạn diễn đã đồng ý hoặc trên sơ đồ, thiết kế ba bố cục nhóm an toàn: hai người đứng cạnh nhau, ba người theo đường chéo và tương tác với một vật mà không tiếp xúc cơ thể giữa các thành viên. Mô tả khoảng cách và hướng nhìn.",
+      "Nên làm gì nếu bạn diễn không đồng ý với việc chạm cơ thể?",
+      [
+        "Thuyết phục họ sau khi bắt đầu quay",
+        "Coi sự chấp thuận của đạo diễn là sự đồng ý của họ",
+        "Tôn trọng lời từ chối và thống nhất cách bố trí thay thế"
+      ],
+      2
+    ],
+    [
+      "Quay chụp ngoại cảnh, thiết bị và tình huống bất ngờ",
+      "Trước buổi quay chụp ngoại cảnh, xác định điều kiện dự kiến, phương tiện di chuyển, sự sẵn có của nhà vệ sinh, nước, nơi trú và người phụ trách an toàn. Không đứng trên làn xe chạy, cảnh trí không ổn định, mái nhà hay bề mặt trơn để ghi hình khi chưa có biện pháp kiểm soát rủi ro thích hợp; dàn dựng nguy hiểm cần chuyên gia được đào tạo và sự cho phép, người mẫu có quyền từ chối. Tránh xa dây cáp không được bảo vệ và thiết bị nóng. Nếu thời tiết hoặc tình trạng cơ thể xấu đi, hoặc xuất hiện nguy hiểm, hãy dừng làm việc và báo cho điều phối viên. Địa điểm cần bảo đảm sự riêng tư khi thay đồ.",
+      "Xem xét buổi chụp ngoài trời giả định trong điều kiện gió mạnh. Liệt kê rủi ro, phương án an toàn, khu vực nghỉ và tiêu chí dừng. Không tái hiện tình huống nguy hiểm trong thực hành.",
+      "Nên làm gì khi phát hiện mối nguy tại trường quay?",
+      [
+        "Dừng lại, báo cho người phụ trách và chọn phương án an toàn",
+        "Tiếp tục vì lịch trình",
+        "Tự di chuyển thiết bị chưa quen thuộc"
+      ],
+      0
+    ],
+    [
+      "Kết thúc dự án, lựa chọn tư liệu và phản hồi chuyên nghiệp",
+      "Sau buổi quay chụp, xác nhận đã có đủ các khung hình thỏa thuận, trả lại trang phục và đạo cụ cho người phụ trách, kiểm tra vật dụng cá nhân và xác nhận việc thanh toán. Thống nhất khi nào và dưới định dạng nào bạn có thể nhận tư liệu, có được dùng cho hồ sơ năng lực không và cần ghi công ai khi công bố. Không công bố tư liệu chưa chỉnh sửa hoặc bí mật khi chưa được phép. Phản hồi nên tập trung vào việc thực hiện yêu cầu, khả năng lặp lại chuyển động, giao tiếp và an toàn. Ghi lại phản hồi và một kỹ năng cụ thể cho buổi tập tiếp theo.",
+      "Tổ chức buổi quay chụp nhỏ để thực hành với một món đồ: bản yêu cầu, lịch trình, bốn ảnh và một đoạn video ngắn. Sau đó hoàn thành danh sách kiểm tra việc trả vật dụng, quyền công bố và ba tiêu chí tự đánh giá nghề nghiệp. Có được sự đồng ý trước nếu người khác tham gia.",
+      "Cần làm rõ gì trước khi công bố hình ảnh trong hồ sơ năng lực?",
+      [
+        "Chỉ số lượt thích",
+        "Phạm vi sử dụng tư liệu được phép và điều kiện công bố đã thống nhất",
+        "Chỉ tên tệp"
+      ],
+      1
+    ]
+  ],
+  "portfolioLessons": [
+    [
+      "Hồ sơ năng lực chuyên nghiệp: mục đích và cấu trúc",
+      "Hồ sơ năng lực thể hiện những nhiệm vụ người mẫu có thể thực hiện, chứ không chỉ là bộ sưu tập ảnh đẹp. Chọn ảnh chân dung mới, ảnh toàn thân, một số biểu cảm và dáng khác nhau, ảnh giới thiệu trang phục và ví dụ về những loại công việc bạn muốn làm. Người mới chỉ cần một bộ ảnh nhỏ có chất lượng cao; số lượng cụ thể tùy yêu cầu của công ty quản lý và khách hàng. Loại bỏ ảnh lỗi thời, trùng lặp và chỉnh sửa quá mức. Chỉ dùng tư liệu bạn được phép công bố.",
+      "Sử dụng ảnh của mình được phép sử dụng hoặc danh sách ảnh dự định chụp, lập kế hoạch hồ sơ gồm tám ảnh. Ghi lại kỹ năng mà mỗi ảnh thể hiện. Xác định hai dạng ảnh còn thiếu có thể chụp mà không cần thiết bị đắt tiền.",
+      "Nên lựa chọn ảnh cho hồ sơ năng lực dựa trên tiêu chí nào?",
+      [
+        "Tính cập nhật, chất lượng và kỹ năng được thể hiện",
+        "Chỉ số lượng ảnh",
+        "Chỉ chi phí buổi chụp"
+      ],
+      0
+    ],
+    [
+      "Digitals: ảnh tự nhiên của người mẫu",
+      "Digitals, còn gọi là polaroid trong nghề người mẫu, thể hiện ngoại hình hiện tại mà không chỉnh sửa quá mức hoặc dàn dựng cầu kỳ. Người tuyển chọn thường yêu cầu ảnh chân dung chính diện, góc nghiêng, góc ba phần tư và ảnh toàn thân trên nền trung tính. Chụp dưới ánh sáng đồng đều, mặc trang phục thoải mái đáp ứng yêu cầu đã thống nhất, không dùng bộ lọc làm thay đổi đặc điểm khuôn mặt hoặc tỷ lệ cơ thể. Xác nhận định dạng cụ thể với người nhận. Không gửi ảnh riêng tư nhạy cảm hoặc tư liệu vi phạm giới hạn của bạn; người chưa thành niên cần biện pháp bảo vệ đặc biệt và sự tham gia của người giám hộ hợp pháp.",
+      "Tạo bộ bốn ảnh digitals an toàn, mặc quần áo thông thường không xuyên thấu trước tường trơn. Sử dụng giá đỡ máy ảnh chắc chắn và ánh sáng nhất quán. Kiểm tra độ sắc nét, tính cập nhật và việc không sử dụng bộ lọc làm thay đổi ngoại hình.",
+      "Mục đích chính của digitals là gì?",
+      [
+        "Tạo hình ảnh đã chỉnh sửa và thay đổi rất nhiều",
+        "Thể hiện ngoại hình hiện tại và các góc chụp cơ bản",
+        "Giới thiệu giá quần áo"
+      ],
+      1
+    ],
+    [
+      "Comp card và hồ sơ nghề nghiệp ngắn",
+      "Comp card là thẻ giới thiệu người mẫu nhỏ gọn, thường gồm tên, một số ảnh và thông tin cần thiết cho công việc. Tùy lĩnh vực, thẻ có thể bao gồm chiều cao, số đo trang phục, cỡ giày, thành phố làm việc và thông tin liên hệ nghề nghiệp. Cung cấp thông tin hiện tại, không cố tình làm sai lệch. Không công bố địa chỉ nhà, số giấy tờ tùy thân hoặc thông tin cá nhân không cần thiết. Với thẻ công khai, sử dụng thông tin liên hệ nghề nghiệp hoặc thông tin của người đại diện đã được xác minh. Yêu cầu định dạng có thể khác nhau.",
+      "Phác thảo thẻ trên giấy: tên hoặc nghệ danh, chỗ dành cho bốn ảnh, số đo giả định và thông tin liên hệ nghề nghiệp. Dùng thông tin liên hệ hư cấu cho bài tập. Xác định thông tin khách hàng cần và thông tin cần giữ riêng tư.",
+      "Điều gì không nên có trên comp card công khai?",
+      [
+        "Tên nghề nghiệp",
+        "Thông tin liên hệ nghề nghiệp được phép công bố",
+        "Địa chỉ nhà và số giấy tờ tùy thân"
+      ],
+      2
+    ],
+    [
+      "Giới thiệu người mẫu và video tự quay self-tape",
+      "Self-tape là video bạn tự quay theo hướng dẫn casting. Trước tiên đọc yêu cầu về thời lượng, khung hình, góc quay, lời thoại và phương thức gửi. Chuẩn bị không gian yên tĩnh, máy quay ổn định, đủ ánh sáng và nền trung tính. Giới thiệu bản thân rõ ràng, không dùng hiệu ứng quá mức hoặc cung cấp thông tin không được yêu cầu. Nếu cần đi bộ hoặc thực hiện động tác, dọn trống không gian và quay vài lượt an toàn. Kiểm tra âm thanh, khung hình và tên tệp.",
+      "Quay video luyện tập dài 30–45 giây: giới thiệu bản thân, mô tả ngắn kỹ năng và xoay người toàn thân một cách bình tĩnh nếu khung hình cho phép. Xem lại bản quay để kiểm tra lời nói rõ ràng và độ ổn định của máy. Không công bố khi không cần thiết.",
+      "Cần kiểm tra gì trước khi gửi self-tape?",
+      [
+        "Mức độ tuân thủ hướng dẫn và chất lượng âm thanh, hình ảnh",
+        "Số lượng hiệu ứng thị giác",
+        "Sự xuất hiện của giấy tờ bí mật trong khung hình"
+      ],
+      0
+    ],
+    [
+      "Tìm kiếm và xác minh công ty quản lý người mẫu",
+      "Xác định lĩnh vực chuyên môn của công ty: sàn diễn, quảng cáo thương mại, catalogue, diễn xuất hoặc các dự án khác. Xem trang web chính thức, thông tin liên hệ xác thực, thông tin doanh nghiệp, người mẫu mà công ty đại diện và dự án đã hoàn thành. Xác minh tin nhắn qua kênh chính thức, đặc biệt với lời mời nhận được trên mạng xã hội. Không chỉ dựa vào số người theo dõi, lời hứa nổi tiếng hoặc ảnh công việc của người khác. Điều khoản hợp tác và hoa hồng cần rõ ràng trước khi ký; yêu cầu và quy định khác nhau giữa các quốc gia.",
+      "Lập bảng xác minh ba công ty giả định: lĩnh vực chuyên môn, thông tin liên hệ chính thức, dự án có thể kiểm chứng, điều khoản hợp đồng, tính minh bạch của thanh toán và an toàn casting. Xác định thông tin cần được xác nhận độc lập.",
+      "Cách tốt nhất để xác minh lời mời của công ty quản lý là gì?",
+      [
+        "Tin bất kỳ tài khoản nào có biểu trưng đẹp",
+        "Xác minh danh tính và điều khoản qua thông tin liên hệ chính thức tìm được độc lập",
+        "Gửi ngay giấy tờ cho người không quen biết"
+      ],
+      1
+    ],
+    [
+      "Đơn ứng tuyển casting và trao đổi nghề nghiệp",
+      "Trước khi ứng tuyển, kiểm tra mô tả dự án, ngày, địa điểm, kỹ năng cần thiết, điều khoản thanh toán và mục đích sử dụng hình ảnh. Chỉ gửi tư liệu được yêu cầu qua kênh chính thức, đính kèm hồ sơ năng lực cập nhật và giới thiệu ngắn gọn. Không tự nhận kinh nghiệm mà bạn không có. Nếu điều khoản chưa rõ, đặt câu hỏi cụ thể. Không cung cấp thông tin hộ chiếu, mã ngân hàng hoặc dữ liệu nhạy cảm khác cho người nhận chưa biết; dữ liệu thực sự cần thiết cho hợp đồng phải được cung cấp qua kênh an toàn đã xác minh.",
+      "Viết đơn ứng tuyển thực hành cho buổi casting catalogue quần áo: tiêu đề, lời giới thiệu, thời gian có thể tham gia, liên kết đến hồ sơ năng lực được phép sử dụng và hai câu hỏi về điều khoản. Kiểm tra tính ngắn gọn và bảo đảm không có dữ liệu cá nhân không cần thiết.",
+      "Điều gì làm cho đơn ứng tuyển trở nên chuyên nghiệp?",
+      [
+        "Danh sách dài các thành tích chưa được xác minh",
+        "Gửi ngay tất cả giấy tờ cá nhân",
+        "Đáp ứng yêu cầu, cung cấp tư liệu cập nhật và giao tiếp rõ ràng"
+      ],
+      2
+    ],
+    [
+      "Chuẩn bị cho casting trực tiếp và từ xa",
+      "Xác nhận thời gian, địa chỉ hoặc liên kết cuộc họp, tên người phụ trách và yêu cầu trang phục. Với casting trực tiếp, chọn bộ đồ thoải mái giúp đánh giá độ vừa vặn và khả năng vận động nếu được yêu cầu; chỉ mang những vật dụng đã thống nhất. Với casting từ xa, kiểm tra kết nối mạng, âm thanh, ánh sáng và phương thức liên hệ dự phòng. Lập lộ trình an toàn và thông báo cho người đáng tin cậy về địa điểm chưa quen thuộc. Người chưa thành niên tham gia theo quy định hiện hành và có người giám hộ hợp pháp đi cùng. Có thể từ chối nhiệm vụ không an toàn.",
+      "Lập hai danh sách kiểm tra: casting trực tiếp và cuộc họp video. Bao gồm xác minh ban tổ chức, chuẩn bị di chuyển hoặc kỹ thuật, trang phục, giấy tờ chỉ khi chứng minh được sự cần thiết, thông tin liên hệ và cách xử lý khi đến muộn.",
+      "Điều gì phải được xác nhận trước casting trực tiếp?",
+      [
+        "Ban tổ chức, địa điểm, thời gian và điều kiện tham gia",
+        "Chỉ màu tường",
+        "Chỉ số lượng ứng viên"
+      ],
+      0
+    ],
+    [
+      "Tự giới thiệu và thực hiện nhiệm vụ casting",
+      "Chào ê-kíp, giới thiệu bản thân và lắng nghe kỹ yêu cầu công việc. Trả lời cụ thể câu hỏi về kỹ năng, thời gian có thể tham gia và kinh nghiệm; yêu cầu làm rõ nếu chỉ dẫn chưa rõ. Thể hiện dáng đi, tư thế hoặc động tác ngắn theo định dạng đã thống nhất, không thực hiện động tác mạo hiểm hoặc che giấu giới hạn liên quan đến an toàn. Bình tĩnh tiếp nhận góp ý. Casting đánh giá sự phù hợp với một dự án cụ thể, vì vậy việc bị từ chối không phải là đánh giá chung về ngoại hình hay tiềm năng nghề nghiệp của bạn.",
+      "Thực hiện buổi casting thử kéo dài năm phút cùng người đáng tin cậy hoặc trước máy quay: giới thiệu, hai dáng, một lượt đi và câu trả lời về thời gian có thể tham gia. Yêu cầu hoặc ghi lại phản hồi về độ rõ ràng khi nói, khả năng thực hiện nhiệm vụ và sự bình tĩnh.",
+      "Nên làm gì nếu chỉ dẫn casting chưa rõ?",
+      [
+        "Giả vờ rằng mọi thứ đều rõ ràng",
+        "Lịch sự yêu cầu làm rõ, sau đó thực hiện nhiệm vụ đã thống nhất",
+        "Chấp nhận mọi hành động để được chọn"
+      ],
+      1
+    ],
+    [
+      "Lời mời rủi ro, thanh toán và an toàn cá nhân",
+      "Thận trọng với lời bảo đảm nổi tiếng hoặc có việc làm để đổi lấy khoản thanh toán ngay, áp lực ký hợp đồng chưa đọc, yêu cầu giấu người thân, yêu cầu tư liệu riêng tư nhạy cảm hoặc lời mời đến địa điểm riêng chưa được xác minh. Các dịch vụ riêng như chụp ảnh hoặc đào tạo có thể tính phí, nhưng chi phí, tính tự nguyện, đơn vị cung cấp và điều khoản phải minh bạch; chỉ riêng khoản phí không chứng minh tính hợp pháp hay hành vi lừa đảo. Kiểm tra hợp đồng và thông tin liên hệ độc lập, không thanh toán khi bị gây áp lực và không chia sẻ mã xác minh. Nếu bị đe dọa, rời đi và tìm trợ giúp. Biện pháp bảo vệ người chưa thành niên đặc biệt nghiêm ngặt.",
+      "Xem xét ba tin nhắn giả định: lời hứa có hợp đồng sau khi chuyển tiền gấp, lời mời có địa chỉ công khai có thể xác minh và yêu cầu gặp bí mật. Xác định dấu hiệu cảnh báo rồi viết câu trả lời an toàn yêu cầu thông tin có thể kiểm chứng hoặc từ chối.",
+      "Nên làm gì nếu được yêu cầu chuyển tiền ngay để đổi lấy việc làm được bảo đảm?",
+      [
+        "Chuyển tiền để không bỏ lỡ cơ hội",
+        "Gửi mật khẩu ứng dụng ngân hàng",
+        "Không trả tiền khi bị gây áp lực; xác minh tổ chức và điều khoản"
+      ],
+      2
+    ],
+    [
+      "Chiến lược phát triển, kết quả casting và cập nhật hồ sơ năng lực",
+      "Duy trì nhật ký công việc: ngày ứng tuyển, dự án, yêu cầu, phản hồi, điều khoản đã thống nhất và bước tiếp theo. Lưu thông tin an toàn và xóa các bản sao không cần thiết của tư liệu nhạy cảm. Sau khi bị từ chối, có thể lịch sự xin phản hồi cụ thể khi phù hợp, nhưng không đòi hỏi giải thích hoặc liên tục yêu cầu trả lời. Cập nhật digitals và thông tin nghề nghiệp sau những thay đổi đáng kể; thêm ảnh mới nếu chúng mở rộng phạm vi kỹ năng được thể hiện. Lập kế hoạch phát triển thông qua luyện tập đều đặn, nhiệm vụ đa dạng và điều kiện an toàn, không dựa vào thay đổi cơ thể cực đoan.",
+      "Lập kế hoạch phát triển bốn tuần: cập nhật ảnh, luyện self-tape, chuẩn bị comp card và gửi một số đơn ứng tuyển có mục tiêu đến những người nhận đã được xác minh. Đặt tiêu chí chất lượng đo lường được, không liên quan đến cân nặng hoặc việc làm được bảo đảm.",
+      "Nên đánh giá sự phát triển của người mẫu mới như thế nào?",
+      [
+        "Dựa vào chất lượng kỹ năng, tư liệu cập nhật và việc hoàn thành kế hoạch thực tế",
+        "Dựa vào việc nhận được mọi hợp đồng",
+        "Dựa vào thay đổi số đo cơ thể hằng ngày"
+      ],
+      0
+    ]
+  ],
+  "etiquetteLessons": [
+    [
+      "Nghi thức nghề nghiệp và vai trò của người mẫu",
+      "Nghi thức nghề nghiệp là cách ứng xử nhất quán, tôn trọng và có trách nhiệm, giúp ê-kíp thực hiện công việc đã thống nhất. Người mẫu không chỉ đại diện cho bản thân mà còn thể hiện ý tưởng sáng tạo của khách hàng trong phạm vi hợp đồng. Chào hỏi đồng nghiệp, xác định người phụ trách, tuân thủ quy định địa điểm đã thống nhất và tôn trọng công việc của mọi người bất kể vị trí. Lịch sự không đồng nghĩa với phục tùng vô điều kiện: người mẫu có thể từ chối nhiệm vụ không an toàn, mang tính hạ nhục hoặc chưa được thống nhất. Thừa nhận sai sót và đề xuất cách sửa cụ thể tốt hơn che giấu sai sót.",
+      "Viết năm quy tắc ứng xử chuyên nghiệp trong ngày làm việc đầu tiên. Nhập vai gặp điều phối viên, làm rõ nhiệm vụ và bình tĩnh báo cáo sai sót của mình.",
+      "Nền tảng của nghi thức nghề nghiệp là gì?",
+      [
+        "Trách nhiệm, sự tôn trọng và tuân thủ các điều khoản đã thống nhất",
+        "Phục tùng vô điều kiện mọi yêu cầu",
+        "Thể hiện sự vượt trội so với đồng nghiệp"
+      ],
+      0
+    ],
+    [
+      "Giao tiếp, chào hỏi và giới thiệu",
+      "Nói rõ ràng, sử dụng giọng điệu phù hợp với tình huống và cách xưng hô mà người đối diện mong muốn. Khi gặp ai đó, giới thiệu bản thân và vai trò của mình nếu cần. Không ngắt lời hoặc chế giễu giọng nói hay sai sót của người khác. Tránh suồng sã quá mức và nhận xét ngoại hình khi không được hỏi. Bắt tay, hôn má và các hình thức chào hỏi có tiếp xúc cơ thể phụ thuộc vào văn hóa và sự đồng ý cá nhân; lời chào trung tính phù hợp khi chưa biết sở thích của họ. Khi giao tiếp bằng ngôn ngữ chưa quen, hãy yêu cầu nhắc lại hoặc phiên dịch.",
+      "Ghi hình ba lời giới thiệu: với khách hàng, với ê-kíp sản xuất mới và tại sự kiện quốc tế. Kiểm tra độ rõ ràng, thời lượng và giọng điệu tôn trọng.",
+      "Nên chào hỏi người chưa biết sở thích của họ như thế nào?",
+      [
+        "Ôm họ ngay lập tức",
+        "Bắt đầu bằng lời chào trung tính và lịch sự",
+        "Yêu cầu họ tuân theo phong tục của mình"
+      ],
+      1
+    ],
+    [
+      "Trao đổi công việc và xác nhận thỏa thuận",
+      "Viết tin nhắn có tiêu đề rõ ràng, bối cảnh ngắn gọn và yêu cầu cụ thể. Xác nhận ngày, múi giờ đối với công việc từ xa, địa chỉ, thông tin liên hệ điều phối viên, nhiệm vụ đã thống nhất và thời gian có thể tham gia. Ghi nhận các thay đổi quan trọng bằng văn bản qua kênh đã thống nhất. Không gửi tin nhắn lặp lại mỗi phút; đối với việc khẩn cấp, sử dụng phương thức liên hệ được chỉ định. Không tiết lộ thông tin liên hệ cá nhân của đồng nghiệp hoặc thông tin bí mật của dự án. Nếu không thể nhận lời mời, hãy lịch sự từ chối mà không bịa lý do.",
+      "Viết ba tin nhắn ngắn: xác nhận tham gia, làm rõ yêu cầu chưa rõ và thông báo đến muộn. Cung cấp chi tiết cần thiết mà không tiết lộ thông tin riêng tư.",
+      "Nên ghi nhận những thay đổi quan trọng về điều khoản như thế nào?",
+      [
+        "Chỉ qua lời đồn của đồng nghiệp",
+        "Không cần ghi nhận",
+        "Bằng văn bản qua kênh làm việc đã thống nhất"
+      ],
+      2
+    ],
+    [
+      "Đúng giờ và quản lý thời gian làm việc",
+      "Đúng giờ nghĩa là sẵn sàng vào thời điểm đã thống nhất, không chỉ là đến tòa nhà. Xác nhận giờ phải có mặt và thời gian dành cho thử trang phục hoặc chuẩn bị. Dự phòng thời gian di chuyển và báo chậm trễ sớm. Không cam kết hai dự án có lịch xung đột; cân nhắc thời gian di chuyển, thay trang phục và nghỉ ngơi. Nếu lịch thay đổi, làm rõ điều kiện mới, thời lượng và khả năng nghỉ giải lao. Tôn trọng lịch của ê-kíp không loại bỏ nhu cầu nghỉ ngơi và ăn uống an toàn.",
+      "Lập lịch hai dự án giả định trong cùng một ngày, tính cả di chuyển và chuẩn bị. Xác định xung đột lịch và viết tin nhắn phù hợp để thống nhất lịch mới.",
+      "Nên làm gì nếu dự kiến đến muộn?",
+      [
+        "Thông báo cho người phụ trách sớm nhất có thể và đưa ra giờ đến dự kiến thực tế",
+        "Không trả lời cho đến khi đến nơi",
+        "Đổ lỗi cho đồng nghiệp mà không giải thích tình huống"
+      ],
+      0
+    ],
+    [
+      "Giao tiếp với khách hàng, nhà thiết kế và nhiếp ảnh gia",
+      "Trước tiên xác định vai trò của người đối diện và mục đích công việc đã thống nhất. Khách hàng xác định kết quả mong muốn, nhà thiết kế và stylist quyết định cách giới thiệu trang phục, còn nhiếp ảnh gia hoặc đạo diễn hướng dẫn dàn dựng trong phạm vi dự án. Nếu chỉ dẫn mâu thuẫn, yêu cầu người phụ trách điều phối giải pháp. Phản hồi dựa trên sự thật: chẳng hạn gấu trang phục hạn chế bước đi hoặc một góc chụp che khuất trang phục. Không hứa hẹn kết quả thay cho chuyên gia khác. Giao tiếp tôn trọng đồng thời giữ quyền làm rõ giới hạn nhiệm vụ và từ chối hành động chưa thống nhất.",
+      "Nhập vai tình huống nhà thiết kế yêu cầu bước dài còn nhiếp ảnh gia yêu cầu dáng tĩnh. Đặt câu hỏi làm rõ cho điều phối viên và đề xuất thực hiện lần lượt hai nhiệm vụ.",
+      "Nên xử lý các chỉ dẫn mâu thuẫn từ chuyên gia như thế nào?",
+      [
+        "Làm theo chỉ dẫn của người nổi tiếng nhất",
+        "Yêu cầu họ thống nhất một giải pháp phối hợp",
+        "Bỏ qua cả hai nhiệm vụ"
+      ],
+      1
+    ],
+    [
+      "Phản hồi mang tính xây dựng và giải quyết xung đột",
+      "Phân biệt hành động quan sát được với phán xét về con người. Nhận xét lần quay tới cần dừng chậm hơn hữu ích hơn lời xúc phạm. Lắng nghe phản hồi, làm rõ kết quả mong đợi và thực hiện lại nhiệm vụ nếu cần. Khi có tranh chấp, mô tả vấn đề cụ thể, hậu quả và giải pháp khả thi. Không đáp lại bằng đe dọa hoặc làm nhục công khai. Trong trường hợp quấy rối, đe dọa hay phân biệt đối xử, an toàn được ưu tiên hơn hòa giải: dừng tương tác, liên hệ người phụ trách hoặc nguồn hỗ trợ bên ngoài và lưu thông tin liên quan nếu an toàn.",
+      "Diễn đạt lại ba lời nhận xét gay gắt thành phản hồi cụ thể về việc thực hiện nhiệm vụ. Chuẩn bị câu trả lời bình tĩnh trước góp ý xây dựng và một câu riêng để yêu cầu dừng hành vi không thể chấp nhận.",
+      "Phản hồi mang tính xây dựng có đặc điểm gì?",
+      [
+        "Lời xúc phạm ngoại hình của người khác",
+        "Đe dọa mất việc vì đặt câu hỏi",
+        "Quan sát cụ thể về hành động và tiêu chí cải thiện rõ ràng"
+      ],
+      2
+    ],
+    [
+      "Sự kiện xã hội, buổi giới thiệu và xây dựng quan hệ nghề nghiệp",
+      "Trước sự kiện, kiểm tra hình thức, quy định trang phục, quy tắc ra vào và chính sách chụp ảnh. Khi gặp ai đó, giới thiệu bản thân và thể hiện sự quan tâm đến công việc của họ mà không biến mọi cuộc trò chuyện thành lời xin việc dai dẳng. Không chiếm hết sự chú ý của khách mời; kết thúc trò chuyện lịch sự. Việc trao đổi thông tin liên hệ phải tự nguyện. Tại buổi giới thiệu, tôn trọng chương trình, diễn giả và quy định chụp ảnh. Uống rượu không phải nghĩa vụ nghề nghiệp; có thể từ chối mà không giải thích. Không lan truyền tin đồn hoặc thông tin riêng tư.",
+      "Chuẩn bị lời giới thiệu ngắn cho buổi giới thiệu thời trang, hai câu hỏi nghề nghiệp trung tính và cách kết thúc trò chuyện lịch sự. Luyện tập trao đổi thông tin liên hệ khi có sự đồng ý.",
+      "Nên trao đổi thông tin liên hệ nghề nghiệp như thế nào?",
+      [
+        "Hỏi xem việc trao đổi có thuận tiện không và tôn trọng lời từ chối",
+        "Chụp điện thoại của người khác khi chưa được phép",
+        "Yêu cầu số cá nhân của mọi khách mời"
+      ],
+      0
+    ],
+    [
+      "Giao tiếp liên văn hóa và hòa nhập",
+      "Cách xưng hô, khoảng cách cá nhân, cử chỉ, trang phục và tập quán tiếp khách có thể khác nhau giữa các quốc gia, cộng đồng và cá nhân. Không suy đoán sở thích của một người dựa trên xuất thân, tôn giáo hoặc ngoại hình. Tìm hiểu quy định của địa điểm cụ thể, làm rõ cách phát âm tên và sử dụng cách xưng hô tôn trọng. Khi có rào cản ngôn ngữ, nói rõ ràng, kiểm tra mức độ hiểu và sử dụng phiên dịch nếu cần. Cân nhắc khả năng tiếp cận và nhu cầu đã thống nhất của đồng nghiệp mà không công khai suy đoán về sức khỏe của họ.",
+      "Xem xét buổi chụp quốc tế giả định có những người nói các ngôn ngữ khác nhau và thích cách chào hỏi khác nhau. Đề xuất cách mở đầu trung tính, phương pháp dịch chỉ dẫn và cách xác nhận mọi người đã hiểu.",
+      "Làm thế nào xác định cách xưng hô mà một người mong muốn?",
+      [
+        "Đoán theo quốc tịch của họ",
+        "Lịch sự hỏi chính người đó",
+        "Sử dụng biệt danh hạ nhục"
+      ],
+      1
+    ],
+    [
+      "Mạng xã hội, bảo mật và danh tiếng",
+      "Tách nội dung cá nhân và nghề nghiệp trong phạm vi thực tế và an toàn. Trước khi công bố ảnh hậu trường, tư liệu bộ sưu tập, khuôn mặt đồng nghiệp hoặc sản phẩm thương mại, kiểm tra quyền cho phép và giới hạn thời điểm nếu có. Ghi công theo điều khoản đã thống nhất. Không công bố tài liệu công việc, thông tin liên hệ hoặc vị trí địa điểm riêng tư khi chưa được phép. Không mua đánh giá giả hoặc tuyên bố về hợp tác chưa từng diễn ra. Sửa bài đăng sai và thông báo cho người bị ảnh hưởng khi cần; xóa bài đăng không bảo đảm mọi bản sao biến mất.",
+      "Soạn ba bài đăng thực hành: thông báo dự án được phép, lời cảm ơn ê-kíp và cập nhật hồ sơ năng lực. Với mỗi bài, xác định cần xin phép ai, thông tin nào phải loại bỏ và khi nào được công bố.",
+      "Cần làm gì trước khi công bố hình ảnh hậu trường bí mật?",
+      [
+        "Công bố trước đối thủ",
+        "Ẩn tên nhiếp ảnh gia rồi công bố",
+        "Kiểm tra quyền cho phép, thời điểm và giới hạn dự án"
+      ],
+      2
+    ],
+    [
+      "Thực hành tổng kết: một ngày làm việc chuyên nghiệp",
+      "Danh tiếng nghề nghiệp được xây dựng qua sự chuẩn bị nhất quán, giao tiếp rõ ràng, hoàn thành nhiệm vụ đã thống nhất, tôn trọng giới hạn, giữ gìn tư liệu và kết thúc dự án đúng cách. Trước ngày làm việc, kiểm tra yêu cầu, lịch trình, thông tin liên hệ và sự đầy đủ của bộ dụng cụ; tại trường quay, làm rõ thay đổi và tuân thủ quy định an toàn; sau đó, trả đạo cụ, xác nhận việc thanh toán và kiểm tra quyền công bố. Không hứa hẹn kết quả được bảo đảm từ casting hoặc chiến dịch quảng cáo. Đánh giá công việc qua kỹ năng quan sát được thay vì độ nổi tiếng hay ngoại hình.",
+      "Mô phỏng một ngày làm việc đầy đủ: xác nhận lịch đặt, giới thiệu bản thân, nhận nhiệm vụ, thống nhất thay đổi, nhận phản hồi và kết thúc dự án. Lập danh sách mười hành động và đánh giá sự rõ ràng trong giao tiếp, độ tin cậy và sự tôn trọng giới hạn.",
+      "Điều gì thể hiện danh tiếng nghề nghiệp bền vững?",
+      [
+        "Thực hiện thỏa thuận đáng tin cậy, tôn trọng và giao tiếp có trách nhiệm",
+        "Số người theo dõi bất kể cách ứng xử",
+        "Sẵn sàng đồng ý với mọi yêu cầu"
+      ],
+      0
+    ]
+  ],
+  "safetyLessons": [
+    [
+      "Xác minh khách hàng và giữ an toàn trước khi làm việc",
+      "Trước khi nhận dự án, xác định khách hàng, bên trung gian và người phụ trách tại địa điểm. Xác minh thông tin liên hệ qua kênh chính thức độc lập và xác nhận địa chỉ, tính chất công việc, thanh toán, thành viên ê-kíp và điều kiện thay đồ. Không dựa vào lời hứa bảo đảm sự nghiệp hay tài khoản hấp dẫn. Với địa điểm chưa quen thuộc, lên kế hoạch di chuyển, khả năng tự rời đi và liên lạc với người đáng tin cậy. Không gửi mật khẩu, mã ngân hàng hoặc giấy tờ cho người nhận chưa được xác minh. Nếu ban tổ chức từ chối giải thích điều kiện thiết yếu, việc từ chối lời mời là hợp lý.",
+      "Xem xét lời mời chụp giả định từ tài khoản lạ. Liệt kê sáu nội dung kiểm tra, câu hỏi dành cho ban tổ chức và điều kiện khiến bạn từ chối cuộc gặp.",
+      "Cần làm gì trước khi nhận lời mời từ khách hàng chưa biết?",
+      [
+        "Xác minh độc lập tổ chức, thông tin liên hệ và điều kiện làm việc",
+        "Chuyển tiền để chứng minh cam kết",
+        "Gửi tất cả giấy tờ trước khi xác định điều kiện"
+      ],
+      0
+    ],
+    [
+      "Hợp đồng người mẫu: các bên, phạm vi và nghĩa vụ",
+      "Hợp đồng cần nêu rõ ai tham gia thỏa thuận, dịch vụ và kết quả mong đợi, thời gian và địa điểm làm việc, nghĩa vụ các bên, thanh toán và điều khoản chấm dứt. Phân biệt thỏa thuận với công ty quản lý và hợp đồng cho dự án cụ thể; địa vị pháp lý của người mẫu và yêu cầu giấy tờ phụ thuộc vào quốc gia và quan hệ thực tế. Đọc mọi phụ lục, không ký khi còn mục trống và không chấp nhận điều khoản chưa rõ dưới áp lực. Yêu cầu bản sao văn bản cuối cùng và thời gian xem xét. Với cam kết quan trọng hoặc hợp đồng chưa rõ, tham khảo luật sư địa phương độc lập. Bài học này hướng dẫn cách đọc hợp đồng, không thay thế tư vấn pháp lý.",
+      "Dùng hợp đồng giả định để tìm tám yếu tố: các bên, phạm vi, địa điểm, ngày, thanh toán, quyền sử dụng hình ảnh, hủy bỏ và giải quyết tranh chấp. Xác định thông tin còn thiếu và chuẩn bị câu hỏi.",
+      "Nên làm gì nếu điều khoản hợp đồng chưa rõ?",
+      [
+        "Ký mà không đọc phụ lục",
+        "Yêu cầu giải thích và thời gian xem xét trước khi ký",
+        "Chỉ dựa vào lời hứa bằng miệng"
+      ],
+      1
+    ],
+    [
+      "Thù lao, hoa hồng và chi phí làm việc",
+      "Làm rõ số tiền, đơn vị tiền tệ, đơn vị tính công (giờ, ca hoặc dự án), ngày và phương thức thanh toán, cách tính làm thêm giờ, chi phí di chuyển và các chi phí khác đã thống nhất. Hoa hồng công ty quản lý phải minh bạch: tỷ lệ phần trăm, cơ sở tính và bên khấu trừ. Xác định các loại thuế và khoản bắt buộc có thể áp dụng; quy định thay đổi theo khu vực pháp lý và địa vị người lao động. Phân biệt thù lao buổi chụp và khoản phí riêng cho việc sử dụng tư liệu. Không coi số tiền được hứa là thu nhập ròng khi chưa xác định các khoản khấu trừ. Yêu cầu trả trước ngay để có việc làm được bảo đảm là lý do nghiêm túc để xác minh lời mời độc lập.",
+      "Tính ví dụ thực hành: thù lao 500 đơn vị, hoa hồng 20% toàn bộ số tiền và chi phí đã thống nhất không được hoàn lại là 30. Số tiền còn lại trước thuế và các khoản khấu trừ khác là 370. Xác định điều khoản bổ sung cần biết để tính số tiền cuối cùng.",
+      "Cần thông tin nào để đánh giá thù lao?",
+      [
+        "Chỉ số tiền quảng cáo",
+        "Số người theo dõi công ty quản lý",
+        "Mức thù lao, hoa hồng, chi phí, ngày thanh toán và các khoản khấu trừ áp dụng"
+      ],
+      2
+    ],
+    [
+      "Quyền sử dụng ảnh, video và hình ảnh cá nhân",
+      "Quyền tác giả đối với ảnh và sự cho phép sử dụng hình ảnh cá nhân của người mẫu là hai vấn đề riêng biệt. Quyền sở hữu hình ảnh được xác định theo pháp luật áp dụng và thỏa thuận, còn sự đồng ý của người mẫu cho việc sử dụng hình ảnh cá nhân có thể được ghi nhận riêng. Không mặc nhiên cho rằng tham gia buổi chụp cho phép bạn công bố ảnh của người khác trong hồ sơ năng lực hoặc cho phép khách hàng sử dụng khuôn mặt bạn không giới hạn. Làm rõ phạm vi sử dụng được phép, phương tiện truyền thông, lãnh thổ, thời hạn, mục đích thương mại, việc chỉnh sửa hình ảnh và quyền công bố. Với điều khoản tranh chấp hoặc chưa rõ, tìm tư vấn pháp lý độc lập.",
+      "Lập bảng thực hành cho ảnh quảng cáo: trang web, mạng xã hội, quảng cáo in, quảng cáo ngoài trời và sử dụng trong hồ sơ năng lực. Với mỗi mục, xác định quyền cho phép và giới hạn cần kiểm tra.",
+      "Tham gia buổi chụp có tự động mang lại quyền sở hữu quyền tác giả đối với ảnh không?",
+      [
+        "Không; quyền sở hữu và phạm vi sử dụng được phép phải được xác định riêng",
+        "Có, đối với mọi buổi chụp",
+        "Có, nếu người mẫu ở giữa khung hình"
+      ],
+      0
+    ],
+    [
+      "Cấp phép, độc quyền và bản sao kỹ thuật số",
+      "Giấy phép xác định các cách sử dụng tư liệu được phép, còn độc quyền có thể hạn chế việc làm với đối thủ cạnh tranh. Kiểm tra nhóm sản phẩm, thời hạn, lãnh thổ, ngoại lệ và khoản bù đắp cho hạn chế. Thảo luận riêng việc chỉnh sửa ảnh, tạo bản sao kỹ thuật số, hình ảnh tổng hợp, sao chép giọng nói, huấn luyện hệ thống AI bằng tư liệu và chuyển tệp cho bên thứ ba. Không coi sự cho phép chụp quảng cáo thông thường tự động tương đương với đồng ý cho các mục đích đó. Yêu cầu điều khoản rõ về mục đích mới, lưu giữ và khả năng chấm dứt việc sử dụng trong tương lai; hậu quả pháp lý phụ thuộc vào thỏa thuận và luật áp dụng.",
+      "So sánh hai lời mời giả định: chiến dịch quảng cáo giới hạn ba tháng và quyền sử dụng vô thời hạn hình ảnh cá nhân kỹ thuật số. Ghi lại sự khác biệt về rủi ro và câu hỏi về lãnh thổ, mục đích, chuyển giao, bù đắp và chấm dứt.",
+      "Cần làm rõ điều gì trước khi đồng ý tạo bản sao kỹ thuật số?",
+      [
+        "Chỉ độ phân giải màn hình",
+        "Mục đích, thời hạn, phạm vi sử dụng được phép, chuyển giao và bù đắp",
+        "Chỉ màu trang phục trong ảnh gốc"
+      ],
+      1
+    ],
+    [
+      "Hủy bỏ, đổi lịch và ghi nhận công việc đã hoàn thành",
+      "Thống nhất trước hậu quả của việc hủy hoặc đổi lịch: thời hạn thông báo, khoản bù đắp có thể có, hoàn chi phí, ngày đã giữ lịch và quy trình thay đổi lịch. Không mặc nhiên cho rằng một cơ chế bù đắp áp dụng cho mọi quốc gia hoặc hợp đồng. Ghi lại số giờ thực tế đã làm, thay đổi đã thống nhất và chi phí, lưu chứng cứ an toàn. Nếu có tranh chấp thanh toán, gửi yêu cầu bằng văn bản với giọng điệu bình tĩnh, dẫn chiếu điều khoản đã thống nhất. Không ký xác nhận đã nhận khoản tiền chưa thực sự nhận. Nếu tranh chấp chưa giải quyết, tìm hiểu biện pháp hợp pháp tại địa phương.",
+      "Xem xét tình huống khách hàng hoãn buổi chụp sau khi bạn mua vé. Liệt kê giấy tờ và câu hỏi cần làm rõ, sau đó viết tin nhắn trung tính ngắn về đổi lịch và hoàn chi phí.",
+      "Điều gì giúp xác định công việc đã hoàn thành và thay đổi đã thống nhất?",
+      [
+        "Chỉ lời đồn bằng miệng",
+        "Xóa mọi trao đổi",
+        "Thỏa thuận, hồ sơ thời gian làm việc và chứng cứ dự án liên quan"
+      ],
+      2
+    ],
+    [
+      "Sự đồng ý, giới hạn cá nhân và hành vi không thể chấp nhận",
+      "Trước khi làm việc, thống nhất trang phục, tư thế, tiếp xúc cơ thể, điều kiện thay đồ và nội dung hình ảnh. Đồng ý với một hành động không đồng nghĩa đồng ý với hành động khác; thảo luận thay đổi trước. Khi bị chạm ngoài ý muốn, đe dọa, ép buộc hoặc quấy rối, dừng tương tác và di chuyển đến nơi an toàn nếu có thể. Liên hệ điều phối viên, người đáng tin cậy hoặc cơ quan địa phương có thẩm quyền; gọi số khẩn cấp tại địa phương khi có nguy hiểm tức thời. Không yêu cầu người bị ảnh hưởng tự đối mặt với người vi phạm. Hậu quả của việc chấm dứt công việc và quyền đối với tư liệu đã tạo phải được xem xét riêng theo quy định áp dụng.",
+      "Chuẩn bị ba câu nói cho tình huống công việc: làm rõ giới hạn, từ chối tư thế chưa thống nhất và yêu cầu dừng việc chạm ngoài ý muốn. Mô tả kế hoạch rời địa điểm an toàn mà không diễn tập đối đầu thể chất.",
+      "Nên làm gì nếu ai đó cố ép người mẫu thực hiện hành động chưa thống nhất?",
+      [
+        "Dừng tương tác, đến nơi an toàn và tìm trợ giúp",
+        "Chịu đựng để giữ hợp đồng",
+        "Cho rằng sự đồng ý đã tự động được đưa ra"
+      ],
+      0
+    ],
+    [
+      "Bảo vệ người mẫu chưa thành niên",
+      "Sự tham gia của người chưa thành niên cần biện pháp bảo vệ đặc biệt. Giới hạn tuổi, giấy phép, giờ làm được phép, người đi cùng, giờ nghỉ và các nghĩa vụ khác phụ thuộc vào pháp luật từng quốc gia. Ban tổ chức và người giám hộ hợp pháp cần xác minh trước tính hợp pháp và an toàn của dự án, bảo đảm trẻ hiểu các điều kiện. Không gửi tư liệu riêng tư nhạy cảm, đồng ý gặp bí mật mà không có người lớn đáng tin cậy hoặc che giấu yêu cầu của ban tổ chức với họ. Người tham gia có thể báo cáo sự khó chịu và nhận trợ giúp; sự đồng ý của người lớn không làm cho hành động nguy hiểm hoặc bóc lột trở nên chấp nhận được.",
+      "Lập danh sách kiểm tra thực hành cho người giám hộ hợp pháp: xác minh khách hàng, yêu cầu pháp luật địa phương, nội dung dự án, người đi cùng, điều kiện thay đồ riêng tư, nghỉ ngơi, giao tiếp và quyền công bố.",
+      "Cần điều gì khi tổ chức công việc cho người mẫu chưa thành niên?",
+      [
+        "Cuộc gặp bí mật không có người đi cùng",
+        "Kiểm tra yêu cầu địa phương và tăng cường bảo vệ với sự tham gia của người giám hộ hợp pháp",
+        "Bỏ giờ nghỉ vì lịch trình"
+      ],
+      1
+    ],
+    [
+      "Lừa đảo, dữ liệu cá nhân và an ninh kỹ thuật số",
+      "Lời mời lừa đảo có thể mạo danh công ty quản lý thật, hứa hợp đồng để đổi lấy khoản thanh toán gấp, yêu cầu mã xác minh hoặc dẫn đến trang giả. Xác minh địa chỉ trang web và người gửi độc lập với các liên kết được cung cấp; bật xác thực đa yếu tố cho tài khoản công việc và sử dụng mật khẩu riêng biệt. Chỉ cung cấp thông tin cần thiết qua kênh đã xác minh và không đưa giấy tờ vào hồ sơ năng lực công khai. Nếu nghi ngờ lừa đảo, dừng chuyển tiền, liên hệ ngân hàng hoặc nền tảng qua kênh chính thức và báo cơ quan có thẩm quyền nếu cần. Lưu tin nhắn liên quan nếu an toàn.",
+      "Phân tích email giả định hứa hợp đồng sau khi thanh toán và yêu cầu mã SMS. Xác định dấu hiệu cảnh báo, ghi các bước xác minh độc lập và giải thích việc cần làm nếu đã gửi tiền. Không mở liên kết đáng ngờ.",
+      "Nên làm gì nếu người tuyển dụng chưa biết yêu cầu mã từ SMS ngân hàng?",
+      [
+        "Cung cấp mã sau khi nhận lời hứa việc làm",
+        "Công bố mã trong nhóm công khai",
+        "Không cung cấp mã; xác minh lời mời qua kênh chính thức"
+      ],
+      2
+    ],
+    [
+      "Kiểm tra hợp đồng cuối cùng và kế hoạch bảo vệ quyền lợi nghề nghiệp",
+      "Trước khi nhận dự án, xác minh danh tính các bên, mô tả công việc, giới hạn, địa điểm, lịch trình, thanh toán, chi phí, quyền đối với tư liệu, độc quyền, hủy bỏ và quy trình giải quyết tranh chấp. Đánh giá riêng rủi ro đối với sức khỏe, sự riêng tư và hình ảnh cá nhân kỹ thuật số. Xác định điều khoản nào do luật địa phương điều chỉnh và điều khoản nào do các bên thỏa thuận; không đưa ra kết luận chung khi chưa kiểm tra. Nếu điều khoản thay đổi đáng kể, yêu cầu thỏa thuận bằng văn bản. Khi có nguy hiểm tức thời, an toàn quan trọng hơn đàm phán. Lưu giấy tờ và thông tin liên hệ hỗ trợ, tìm chuyên gia đủ năng lực cho vấn đề pháp lý quan trọng.",
+      "Xem xét hợp đồng thực hành cho buổi chụp quảng cáo: một ngày làm việc, thù lao cố định, không quy định thời hạn sử dụng hình ảnh và độc quyền nhưng không xác định đối thủ. Tìm thiếu sót, chuẩn bị sáu câu hỏi và xác định điều khoản cần làm rõ trước khi ký.",
+      "Cách tiếp cận chuyên nghiệp nhất trước khi ký hợp đồng là gì?",
+      [
+        "Kiểm tra điều khoản thiết yếu, rủi ro, quy định áp dụng và làm rõ thiếu sót",
+        "Đồng ý mọi điều để có dự án đầu tiên",
+        "Chỉ xem xét số tiền được hứa"
+      ],
+      0
+    ]
+  ],
+  "showLessons": [
+    [
+      "Các hình thức trình diễn thời trang và trách nhiệm của người mẫu",
+      "Bộ sưu tập có thể được giới thiệu qua buổi trình diễn sàn diễn truyền thống, buổi trưng bày với người mẫu đứng tại chỗ, trình diễn với chuyển động được biên đạo hoặc phát sóng kỹ thuật số. Trong tuần lễ thời trang, một ê-kíp có thể làm việc tại nhiều buổi diễn, nhưng mỗi địa điểm có lịch trình và quy định riêng. Nhiệm vụ của người mẫu là giới thiệu diện mạo đã thống nhất, tuân theo dàn dựng, giữ gìn trang phục và duy trì điều kiện làm việc an toàn. Xác nhận hình thức, khán giả, số lượt ra sân khấu, thời lượng và người phụ trách dàn dựng. Không tự động áp dụng quy định của buổi diễn trước vào buổi diễn mới.",
+      "Xây dựng ba hình thức giới thiệu một bộ sưu tập giả định: sàn diễn truyền thống, trưng bày tĩnh và trình chiếu video. Mô tả vai trò của người mẫu, giới hạn chuyển động và các buổi tập cần thiết cho mỗi hình thức.",
+      "Điều gì xác định nhiệm vụ của người mẫu tại một buổi diễn cụ thể?",
+      [
+        "Hình thức, yêu cầu công việc và dàn dựng đã thống nhất của sự kiện",
+        "Chỉ mức độ nổi tiếng của nhà thiết kế",
+        "Một kịch bản duy nhất cho mọi tuần lễ thời trang"
+      ],
+      0
+    ],
+    [
+      "Tổ chức buổi diễn: lịch trình và người phụ trách",
+      "Trước khi làm việc, xác nhận giờ đến, việc cấp thẻ ra vào, thử trang phục, trang điểm, tập luyện, thứ tự trình diễn và giờ kết thúc dự kiến. Đạo diễn buổi diễn quyết định dàn dựng, điều phối viên người mẫu quản lý thứ tự trình diễn, stylist và nhân viên phục trang phụ trách diện mạo, còn ê-kíp kỹ thuật phụ trách ánh sáng, âm thanh và kết cấu địa điểm. Tên chức danh có thể khác nhau. Xác định ai cho phép ra sàn diễn và cần thông báo cho ai về nguy hiểm, chậm trễ hoặc vấn đề trang phục. Không rời khu vực làm việc khi chưa thống nhất, trừ khi cần hành động ngay để bảo đảm an toàn.",
+      "Lập lịch cho buổi diễn giả định gồm đến nơi, thử đồ, chuẩn bị, tổng duyệt kỹ thuật, nghỉ giải lao, trình diễn và kết thúc. Xác định người phụ trách từng giai đoạn và dự phòng thời gian cho thay đổi.",
+      "Ai cần xác nhận đã sẵn sàng cho lượt ra sàn diễn tiếp theo?",
+      [
+        "Bất kỳ khách mời nào",
+        "Điều phối viên được chỉ định hoặc người khác phụ trách các lượt ra sàn diễn",
+        "Người mẫu dựa trên suy đoán của mình về âm nhạc"
+      ],
+      1
+    ],
+    [
+      "Thử trang phục bộ sưu tập và làm việc với nhà thiết kế",
+      "Buổi thử đồ kiểm tra độ vừa vặn, chiều dài, bộ phận cài khóa, sự phù hợp với giày và biểu hiện của trang phục khi vận động. Mặc đồ theo hướng dẫn và báo cáo nếu bị hạn chế hô hấp, bước đi, tầm nhìn hoặc cảm thấy đau. Thống nhất các lớp mặc trong và sự riêng tư khi thay đồ. Không tự sửa mẫu trang phục: việc điều chỉnh, ghim và sửa chữa do chuyên gia được phép thực hiện. Ghi lại số hiệu bộ đồ và cách mặc đã thống nhất. Làm rõ có được chụp ảnh buổi thử đồ không vì bộ sưu tập có thể được giữ bí mật trước buổi diễn.",
+      "Dùng quần áo của mình để kiểm tra bộ đồ khi đứng, bước bình thường, dừng và xoay người. Ghi năm quan sát về độ vừa vặn và chuyển động. Chuẩn bị câu hỏi cho nhân viên phục trang về chiều dài gấu, bộ phận cài khóa, giày và phụ kiện.",
+      "Nên làm gì nếu trang phục hạn chế chuyển động an toàn?",
+      [
+        "Tự cắt vải",
+        "Che giấu vấn đề đến lúc ra sàn diễn",
+        "Báo cho nhân viên phục trang và thống nhất giải pháp an toàn"
+      ],
+      2
+    ],
+    [
+      "Tổng duyệt kỹ thuật và bố trí sàn diễn",
+      "Trong buổi tổng duyệt kỹ thuật, tìm hiểu lộ trình, bề mặt, bậc thang, dốc, chỗ xoay, khu vực chờ và lối ra hậu trường. Thống nhất tín hiệu bắt đầu, điểm đánh dấu, thời gian giữ dáng và quy tắc di chuyển khi người mẫu đi ngược chiều nhau. Kiểm tra ảnh hưởng của thay đổi ánh sáng đến khả năng nhìn thấy vật cản; không chỉ dựa vào nhịp nhạc. Thực hiện buổi tập đầu tiên với giày ổn định, chỉ dùng mẫu trang phục và giày trình diễn sau khi kiểm tra điều kiện. Nếu bề mặt trơn hoặc kết cấu có vẻ không bảo đảm, thông báo cho người phụ trách kỹ thuật.",
+      "Đánh dấu lộ trình tập an toàn trên sàn phẳng: điểm bắt đầu, hai điểm kiểm tra, điểm xoay và lối ra. Đi chậm theo lộ trình, sau đó đi theo tín hiệu đã thống nhất. Xác định khu vực phải giữ khoảng cách.",
+      "Cần kiểm tra gì trước khi tập với giày trình diễn?",
+      [
+        "Bề mặt, lộ trình, độ ổn định của giày và các tín hiệu",
+        "Chỉ âm lượng nhạc",
+        "Chỉ số lượng khán giả"
+      ],
+      0
+    ],
+    [
+      "Thứ tự trình diễn và phối hợp với điều phối viên",
+      "Mỗi diện mạo có thể có số hiệu, tên người mẫu, vị trí trong thứ tự trình diễn và hướng dẫn chuyển động riêng. Thứ tự đôi khi thay đổi ngay trước buổi diễn; làm theo danh sách hiện tại và chỉ dẫn của điều phối viên. Không bước ra khi chưa được xác nhận dù nghe thấy nhạc từ buổi tập trước. Nếu bỏ lỡ tín hiệu, không chạy đuổi theo nhóm: ở lại khu vực an toàn và làm rõ bước tiếp theo. Nếu mất liên lạc với điều phối viên, sử dụng quy trình dự phòng đã thống nhất. Không gây ùn tắc ở lối vào sàn diễn.",
+      "Lập bảng sáu lượt diễn giả định với số hiệu bộ đồ và tín hiệu. Đổi chỗ hai số và luyện tiếp nhận chỉ dẫn đã sửa mà không bước vào lộ trình trước khi được xác nhận.",
+      "Nên làm gì nếu bỏ lỡ tín hiệu ra sàn diễn?",
+      [
+        "Chạy ngay lên sàn diễn",
+        "Làm rõ bước tiếp theo với điều phối viên mà không gây nguy hiểm",
+        "Vượt người mẫu khác ở đoạn hẹp"
+      ],
+      1
+    ],
+    [
+      "Hậu trường: bảo quản trang phục, riêng tư và kỷ luật",
+      "Không gian hậu trường thường hạn chế và nhiều chuyên gia làm việc đồng thời. Để vật dụng đúng nơi quy định, không chắn lối đi, di chuyển đồ của người khác hoặc chạm vào thiết bị. Sử dụng khu thay đồ riêng được chỉ định; việc ra vào và hỗ trợ của nhân viên phục trang phải được thống nhất với người mẫu. Không chụp ảnh người đang thay đồ hoặc diện mạo bí mật khi chưa được phép. Làm rõ quy định ra vào của khách và báo chí. Giữ khu vực gọn gàng nhưng không tự xử lý kỹ thuật các vật dụng nguy hiểm: báo cho người phụ trách.",
+      "Vẽ sơ đồ hậu trường giả định: giá treo quần áo, khu sạch, khu thay đồ riêng, khu chờ, lối vào sàn diễn và lối ra. Đánh dấu các khu vực phải để thông thoáng và nơi cấm chụp ảnh.",
+      "Cần tôn trọng điều gì tại khu thay đồ?",
+      [
+        "Việc quay phim không hạn chế của mọi khách mời",
+        "Cất đồ dọc lối thoát hiểm",
+        "Sự riêng tư, sự đồng ý và quy định ra vào"
+      ],
+      2
+    ],
+    [
+      "Thay trang phục nhanh và kiểm tra sự đầy đủ",
+      "Thay đồ nhanh đòi hỏi chuẩn bị thay vì vội vàng thiếu an toàn. Sắp xếp bộ đồ tiếp theo theo thứ tự đã thống nhất và kiểm tra số hiệu, giày, phụ kiện và bộ phận cài khóa. Làm rõ nhân viên phục trang sẽ hỗ trợ gì và thống nhất trước về tiếp xúc cơ thể được phép. Cởi và mặc đồ mà không làm hỏng vải, mất thăng bằng hoặc bị thương do ghim hay khóa cài. Trước khi ra sàn diễn, người phụ trách kiểm tra sự đầy đủ của bộ đồ. Nếu chưa thay xong hoặc đồ chưa được cố định chắc chắn, báo điều phối viên thay vì ra diễn trong tình trạng không an toàn.",
+      "Chuẩn bị hai bộ đồ thông thường và thực hiện ba lần thay đồ bình tĩnh. Sử dụng danh sách kiểm tra sáu mục mà không đặt mục tiêu lập kỷ lục tốc độ. Giảm các bước thừa bằng cách tổ chức tốt hơn thay vì chuyển động đột ngột.",
+      "Cách tốt nhất để giảm thời gian thay đồ là gì?",
+      [
+        "Sắp xếp trang phục và trình tự thao tác từ trước",
+        "Chạy với giày chưa cài chắc",
+        "Bỏ qua kiểm tra bộ phận cài khóa"
+      ],
+      0
+    ],
+    [
+      "Lượt diễn nhóm, màn kết và tương tác trên sàn diễn",
+      "Các lượt diễn nhóm cần khoảng cách, vị trí và tốc độ chung đã thống nhất. Không tiến quá gần người mẫu phía trước đến mức giẫm lên gấu đồ hoặc cản trở lượt xoay của họ. Trên các lộ trình giao nhau, tuân theo hướng quy định. Màn kết có thể gồm đi theo nhóm, xếp đội hình, nhà thiết kế cúi chào hoặc trưng bày tĩnh; dàn dựng quyết định hình thức. Không tự ứng biến tiếp xúc cơ thể hoặc che khuất trang phục chính khi không có yêu cầu. Nếu người khác giảm tốc, giữ khoảng cách an toàn và làm theo hướng dẫn của ê-kíp.",
+      "Cùng bạn tập tự nguyện hoặc dùng vị trí đánh dấu trên sàn, luyện ba người lần lượt ra diễn, giữ khoảng cách an toàn và xếp đội hình cuối. Kiểm tra các lộ trình không giao nhau bất ngờ.",
+      "Nên làm gì nếu người mẫu phía trước giảm tốc?",
+      [
+        "Vượt qua mà không quan tâm lộ trình",
+        "Giữ khoảng cách và điều chỉnh tốc độ theo quy tắc đã thống nhất",
+        "Đẩy họ để họ đi nhanh hơn"
+      ],
+      1
+    ],
+    [
+      "Tình huống bất ngờ trong buổi diễn",
+      "Vấn đề liên quan đến giày, khóa cài, âm nhạc, ánh sáng hoặc vật cản cần được đánh giá về an toàn. Trong thời gian tạm dừng kỹ thuật, làm theo tín hiệu đã thống nhất; nếu không an toàn để tiếp tục di chuyển, dừng lại và liên hệ nhân viên. Nếu bị ngã, không tự động đứng dậy: đánh giá tình trạng và gọi trợ giúp; không tiếp tục lượt diễn nếu có dấu hiệu chấn thương nghiêm trọng. Nếu có nguy cơ cháy, sập kết cấu hoặc nguy hiểm tức thời khác, làm theo chỉ dẫn của nhân viên an toàn và quy trình sơ tán đã thiết lập. Không quay lại khu vực nguy hiểm để lấy đồ. Không mô phỏng tình huống khẩn cấp tại địa điểm thực tế.",
+      "Trên giấy, xem xét bốn tình huống: khóa cài hỏng, sự cố ánh sáng, bỏ lỡ tín hiệu nhạc và người mẫu bị ngã báo đau dữ dội. Với mỗi tình huống, xác định hành động an toàn đầu tiên, người phụ trách và điều kiện để tiếp tục làm việc.",
+      "Điều gì được ưu tiên khi có nguy hiểm bất ngờ?",
+      [
+        "Tiếp tục trình diễn bằng mọi giá",
+        "Giữ một tư thế ấn tượng",
+        "An toàn của mọi người và kịp thời tìm trợ giúp"
+      ],
+      2
+    ],
+    [
+      "Kết thúc buổi diễn và tổng duyệt cuối",
+      "Sau lượt diễn cuối, xác nhận với điều phối viên xem công việc đã hoàn thành chưa. Cởi và trả lại trang phục, giày và phụ kiện theo thứ tự đã thống nhất; báo cáo hư hỏng nhận thấy thay vì che giấu. Kiểm tra vật dụng cá nhân, ghi nhận thời gian làm việc đã thống nhất và làm rõ việc thanh toán cũng như quyền công bố hình ảnh. Cảm ơn ê-kíp và ghi lại quan sát cụ thể về thời gian, lộ trình, cách giới thiệu trang phục và thay đồ. Kết quả nghề nghiệp được xác định bằng mức độ đáp ứng yêu cầu và an toàn, không phải khả năng chịu đau hoặc độ nổi tiếng của buổi diễn.",
+      "Tổ chức buổi tập với hai diện mạo: đăng ký, thử đồ, lộ trình, tín hiệu đã thống nhất, hai lượt diễn, thay trang phục, màn kết và trả vật dụng. Đánh giá mỗi giai đoạn theo thang từ 1 đến 5 dựa trên ba tiêu chí: chuẩn bị, độ chính xác và an toàn. Xác định hai điểm cải thiện cụ thể.",
+      "Cần làm gì sau lượt diễn cuối cùng?",
+      [
+        "Xác nhận hoàn thành công việc, trả vật dụng và làm rõ các vấn đề tổ chức",
+        "Rời đi cùng phụ kiện của người khác khi chưa thống nhất",
+        "Công bố tư liệu bí mật khi chưa được phép"
+      ],
+      0
+    ]
+  ],
+  "finalLessons": [
+    [
+      "Bản đồ kỹ năng nghề nghiệp cá nhân",
+      "Thực hành tổng kết kết hợp các kỹ năng đã học thành một chuỗi nhiệm vụ công việc. Lập bản đồ năng lực bao gồm dáng đi sàn diễn, tạo dáng, phối đồ, chuẩn bị diện mạo, giao tiếp, làm việc theo yêu cầu, hồ sơ năng lực và an toàn. Xác định tiêu chí quan sát được cho từng lĩnh vực, chẳng hạn dừng vững tại điểm đánh dấu, khả năng nhìn rõ trang phục hoặc xác nhận chính xác điều khoản. Ghi kết quả là đã hoàn thành độc lập, cần luyện thêm hoặc chưa được đánh giá. Tự đánh giá không thay thế đánh giá của giảng viên đủ năng lực và không nên phụ thuộc vào so sánh chiều cao, cân nặng hay ngoại hình với người khác.",
+      "Lập bảng tám năng lực. Với mỗi năng lực, ghi một bài tập, tiêu chí thực hiện và mức độ tự tin hiện tại. Chọn hai năng lực để luyện thêm trước kỳ thi cuối khóa.",
+      "Tiêu chí nào phù hợp để đánh giá dáng đi trên sàn diễn?",
+      [
+        "Dáng đi ổn định và dừng có kiểm soát tại điểm đánh dấu",
+        "Cơ thể phù hợp với một chuẩn lý tưởng tùy tiện",
+        "Số người theo dõi trên mạng xã hội"
+      ],
+      0
+    ],
+    [
+      "Dự án thực hành: một lượt trình diễn hoàn chỉnh",
+      "Chuẩn bị bề mặt phẳng không trơn, giày thoải mái, lộ trình thông thoáng và điểm đánh dấu bắt đầu, tạo dáng, rời sàn diễn. Thống nhất tín hiệu nhạc mô phỏng, tốc độ và thời gian dừng. Thực hiện toàn bộ lượt đi với nhịp thở tự nhiên, điểm tựa chắc chắn và lượt xoay có kiểm soát. Sau đó xem lại bản ghi nếu thuận tiện và so sánh lộ trình với kế hoạch. Đánh giá khả năng lặp lại, cách giới thiệu trang phục và an toàn. Không tập ngã có chủ ý hoặc dùng giày không ổn định để tăng độ khó. Dừng nếu đau hoặc chóng mặt.",
+      "Đi ba lượt trên cùng lộ trình an toàn. Sau mỗi lượt, ghi lại điểm bắt đầu, tốc độ, khoảng cách, dừng, xoay và rời sàn diễn có chính xác không. Chỉ thay đổi một yếu tố kỹ thuật ở lượt tiếp theo.",
+      "Điều gì thể hiện sự sẵn sàng cho một lượt trình diễn hoàn chỉnh?",
+      [
+        "Tốc độ tối đa bất kể điều kiện",
+        "Khả năng lặp lại lộ trình, thực hiện nhiệm vụ và độ ổn định",
+        "Khả năng tiếp tục di chuyển dù đau"
+      ],
+      1
+    ],
+    [
+      "Dự án thực hành: hồ sơ ảnh catalogue",
+      "Chọn một món trang phục và viết bản yêu cầu ngắn nêu chi tiết cần thể hiện và góc chụp cần có. Đặt máy ảnh trên giá đỡ ổn định và giữ ánh sáng, khoảng cách, nền nhất quán trong cả bộ ảnh. Chuẩn bị ảnh chính diện, góc ba phần tư, góc nghiêng hoặc phía sau theo nhiệm vụ, cùng ảnh chi tiết trang phục. Không dùng tay che các đặc điểm quan trọng. Khi chọn ảnh, kiểm tra độ sắc nét, khả năng nhìn rõ vải, góc chụp chính xác và việc không dùng bộ lọc gây biến dạng. Dùng tư liệu của mình hoặc xin phép trước.",
+      "Chụp bốn ảnh catalogue và một ảnh chi tiết bằng trang phục có sẵn. Lập bảng so sánh kết quả với yêu cầu công việc; xác định hai ảnh đạt yêu cầu và một ảnh cần chụp lại. Không công bố ảnh người khác khi chưa được phép.",
+      "Làm thế nào kiểm tra chất lượng bộ ảnh catalogue?",
+      [
+        "Dựa vào giá trang phục",
+        "Dựa vào số lượng hiệu ứng chỉnh sửa",
+        "Dựa vào khả năng nhìn rõ trang phục, độ sắc nét và mức độ đáp ứng yêu cầu"
+      ],
+      2
+    ],
+    [
+      "Dự án thực hành: phối đồ cho ba diện mạo",
+      "Tạo ba bản yêu cầu khác nhau: casting trung tính, buổi giới thiệu công sở và buổi chụp thời trang biên tập biểu cảm. Chọn quần áo theo mục đích, khả năng vận động tự do, độ vừa vặn, điều kiện ánh sáng và nhiệt độ. Tạo bảng màu, kiểm tra kết cấu vải và bổ sung phụ kiện không cản trở nhiệm vụ. Không cần mua đồ mới: dùng quần áo có sẵn hoặc bản phác thảo. Kiểm tra bộ đồ khi vận động và ngồi; đối với diện mạo khác thường, đánh giá riêng khóa cài và giày. Giải thích lựa chọn bằng tiêu chí nghề nghiệp.",
+      "Chuẩn bị ba bộ đồ hoặc ba sơ đồ diện mạo chi tiết. Với mỗi bộ, nêu mục đích, trang phục chính, bảng màu, giày, phụ kiện và cách kiểm tra sự thoải mái. So sánh mức độ đáp ứng yêu cầu tương ứng của từng giải pháp.",
+      "Điều gì được đánh giá trong bước phối đồ cuối cùng?",
+      [
+        "Sự phù hợp với nhiệm vụ, hài hòa chi tiết, độ vừa vặn và an toàn",
+        "Chỉ giá của thương hiệu",
+        "Bắt buộc tuân theo một xu hướng thời trang"
+      ],
+      0
+    ],
+    [
+      "Dự án thực hành: trang điểm và chuẩn bị ngoại hình",
+      "Chọn ảnh chân dung ban ngày hoặc diện mạo sân khấu giả định rồi thống nhất kết quả mong muốn, ánh sáng, bảng màu và độ che phủ. Lập trình tự chuẩn bị da, vệ sinh dụng cụ, thoa và cố định sản phẩm, kiểm tra diện mạo và tẩy trang. Dùng sơ đồ khuôn mặt bằng giấy hoặc sản phẩm quen thuộc, được dung nạp tốt trên chính mình. Không thử sản phẩm tác động mạnh ngay trước buổi chụp hoặc dùng chung dụng cụ thoa cá nhân. Ngừng thoa nếu thấy khó chịu. Đánh giá kỹ thuật, sự sạch sẽ và phù hợp nhiệm vụ thay vì vẻ hấp dẫn của khuôn mặt.",
+      "Chuẩn bị sơ đồ hai diện mạo, ban ngày và sàn diễn. Xác định dụng cụ cần thiết, trình tự làm việc, điểm nhấn màu và cách kiểm tra dưới ánh sáng. Ghi lại quy tắc vệ sinh và bảo quản vật dụng.",
+      "Nên đánh giá kết quả trang điểm thực hành như thế nào?",
+      [
+        "Dựa vào số lượng sản phẩm đã thoa",
+        "Dựa vào vệ sinh, kỹ thuật, sự thoải mái và phù hợp với diện mạo",
+        "Dựa vào mức độ giống ngoại hình người khác"
+      ],
+      1
+    ],
+    [
+      "Dự án thực hành: quay video và làm việc theo yêu cầu",
+      "Tạo kịch bản quảng cáo ngắn cho một vật dụng hằng ngày: vị trí bắt đầu, hành động, giới thiệu sản phẩm và dừng. Làm rõ khung hình, vị trí máy quay, thời lượng và hướng nhìn. Trong mỗi lần quay, giữ nguyên trình tự hành động, bàn tay sử dụng và vị trí vật để có thể dựng các cảnh nhất quán. Không đưa vào chuyển động nguy hiểm hoặc tuyên bố thiếu căn cứ về sản phẩm. Nếu có bạn diễn, thống nhất tương tác và việc quay từ trước. Sau khi quay, đánh giá âm thanh, nhịp điệu và độ rõ ràng của hành động.",
+      "Quay ba lần an toàn dài 10–20 giây với một hành động đơn giản. So sánh điểm bắt đầu, kết thúc, vị trí vật và tốc độ. Chọn lần quay phù hợp nhất và giải thích lựa chọn.",
+      "Vì sao cần giữ trình tự hành động giữa các lần quay?",
+      [
+        "Để loại bỏ mọi quyết định sáng tạo",
+        "Để tăng số lượng tệp",
+        "Để bảo đảm tính liên tục khi dựng phim"
+      ],
+      2
+    ],
+    [
+      "Dự án thực hành: chuẩn bị và tham gia casting",
+      "Chuẩn bị đơn ứng tuyển thực hành có digitals cập nhật hoặc danh sách ảnh dự kiến, lời giới thiệu ngắn, thời gian có thể tham gia và thông tin nghề nghiệp cần thiết mà không có dữ liệu cá nhân dư thừa. Nghiên cứu yêu cầu giả định, xác minh ban tổ chức giả định và chuẩn bị câu hỏi về thù lao, địa điểm, ngày và quyền sử dụng hình ảnh. Luyện giới thiệu bản thân, đi bình tĩnh và thực hiện hai chỉ dẫn đơn giản. Nếu nhiệm vụ vượt giới hạn đã thống nhất, lịch sự đề xuất phương án thay thế hoặc từ chối. Đánh giá chất lượng chuẩn bị thay vì việc có nhận được hợp đồng hay không.",
+      "Tạo mẫu đơn ứng tuyển với thông tin liên hệ hư cấu và quay self-tape thực hành ngắn. Thực hiện casting thử cùng người đáng tin cậy hoặc một mình trước máy quay. Đánh giá độ rõ ràng của lời giới thiệu, chất lượng ghi hình và mức độ đáp ứng yêu cầu.",
+      "Kết quả nghề nghiệp của buổi casting thực hành là gì?",
+      [
+        "Đơn ứng tuyển được chuẩn bị, giao tiếp rõ ràng và thực hiện nhiệm vụ an toàn",
+        "Được bảo đảm nhận hợp đồng thật",
+        "Đồng ý với mọi yêu cầu của ban tổ chức"
+      ],
+      0
+    ],
+    [
+      "Bài tập tình huống: an toàn, giới hạn và hợp đồng",
+      "Sự sẵn sàng nghề nghiệp bao gồm khả năng quyết định khi điều kiện thay đổi. Với khách hàng chưa biết, xác minh danh tính và thông tin liên hệ trước; với hợp đồng chưa rõ, yêu cầu giải thích trước khi ký; khi bị chạm ngoài ý muốn, dừng tương tác và tìm trợ giúp; khi bị thương hoặc gặp nguy hiểm, ưu tiên an toàn. Phân biệt quyền tác giả đối với tư liệu với quyền sử dụng hình ảnh cá nhân. Không đồng ý mở rộng việc sử dụng ảnh hoặc tạo bản sao kỹ thuật số khi chưa hiểu điều khoản. Câu hỏi pháp lý cụ thể cần kiểm tra luật áp dụng và tham khảo chuyên gia nếu cần.",
+      "Phân tích bằng văn bản bốn tình huống: yêu cầu trả trước gấp để có việc được bảo đảm, hợp đồng không có thời hạn sử dụng hình ảnh, thay đổi đột ngột giới hạn buổi chụp và ngã gây đau dữ dội. Với mỗi tình huống, xác định hành động an toàn đầu tiên, người phụ trách và điều cần làm rõ. Không tái hiện bằng hành động thực tế các tình huống nguy hiểm.",
+      "Nên làm gì nếu hợp đồng không xác định thời hạn sử dụng hình ảnh cá nhân?",
+      [
+        "Ký vì cho rằng mặc định không giới hạn thời hạn",
+        "Làm rõ và thống nhất thời hạn trước khi ký, tìm tư vấn pháp lý nếu cần",
+        "Xóa bản hợp đồng của mình và dựa vào lời hứa"
+      ],
+      1
+    ],
+    [
+      "Diễn tập toàn diện một ngày làm việc chuyên nghiệp",
+      "Kết hợp những gì đã học thành một ngày làm việc thực hành: xem yêu cầu và lịch trình, chọn trang phục, chuẩn bị dụng cụ, thống nhất giới hạn, tập lượt diễn, chụp ảnh catalogue hoặc quay video và kết thúc dự án đúng cách. Dự phòng thời gian chuẩn bị và nghỉ ngơi. Nếu có người khác tham gia, thống nhất vai trò và sự tham gia tự nguyện. Kiểm tra an toàn địa điểm, sự riêng tư và quyền cho phép ghi hình. Sau đó trả đạo cụ, dọn không gian làm việc và chuẩn bị phản hồi bằng văn bản về các hành động quan sát được.",
+      "Lập kế hoạch buổi thực hành dài tối đa 90 phút có nghỉ giải lao. Thực hiện các giai đoạn an toàn có thể thực hiện hoặc phân tích bằng văn bản những giai đoạn không có điều kiện thực hiện. Đánh giá sự chuẩn bị, thực hiện yêu cầu, giao tiếp và an toàn; ghi lại việc đã thực sự làm và việc chỉ nghiên cứu.",
+      "Nên làm gì nếu không có thiết bị thực hành?",
+      [
+        "Tuyên bố đã hoàn thành toàn bộ đánh giá thực hành",
+        "Tự ứng biến bằng vật thay thế nguy hiểm",
+        "Xem xét phương án an toàn và ghi trung thực các kỹ năng chưa được đánh giá"
+      ],
+      2
+    ],
+    [
+      "Tự đánh giá cuối khóa và chuẩn bị kỳ thi",
+      "Ôn lại nội dung của cả mười hai học phần. Kiểm tra xem bạn có thể giải thích dáng đi vững vàng, nguyên tắc tạo dáng, lựa chọn trang phục và màu sắc, vệ sinh mỹ phẩm, làm việc theo yêu cầu, tạo hồ sơ năng lực, nghi thức nghề nghiệp, điều khoản hợp đồng và ứng xử an toàn tại buổi trình diễn hay không. Ôn lại chủ đề từng mắc lỗi và giải thích cách tiếp cận đúng bằng lời của mình. Kỳ thi lý thuyết cuối khóa kiểm tra kiến thức, còn các bài thực hành trong khóa học trực tuyến này do người học tự xác nhận. Chứng nhận hoàn thành khóa học không phải văn bằng được nhà nước công nhận, bảo đảm việc làm hay bằng chứng đánh giá thực hành trực tiếp. Tiếp tục phát triển kỹ năng trong điều kiện an toàn sau khi hoàn thành khóa học.",
+      "Quay lại bản đồ kỹ năng từ bài đầu của học phần và cập nhật đánh giá. Xác định ba điểm mạnh, ba chủ đề cần ôn và kế hoạch luyện tập cho tháng tiếp theo. Kiểm tra xem đã thực sự học toàn bộ bài học trước khi bắt đầu kỳ thi cuối khóa chưa.",
+      "Chứng nhận của học viện trực tuyến này xác nhận điều gì sau khi đáp ứng các yêu cầu?",
+      [
+        "Hoàn thành chương trình giáo dục và bài đánh giá kiến thức theo quy định",
+        "Hợp đồng nghề nghiệp được bảo đảm",
+        "Văn bằng được nhà nước công nhận và đánh giá độc lập mọi kỹ năng thực hành"
+      ],
+      0
+    ]
+  ]
+}
