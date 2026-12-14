@@ -502,5 +502,249 @@
       ],
       0
     ]
+  ],
+  "makeupLessons": [
+    [
+      "Příprava pleti před líčením",
+      "Před zahájením se dohodněte na vzhledu, složení přípravků, známých reakcích na kosmetiku a omezeních modelu. Umyjte si ruce, jemně očistěte pleť známým přípravkem, naneste vhodný hydratační krém a nechte jej vstřebat. Podkladovou bázi používejte podle potřeby: nenahrazuje péči o pleť a není nezbytná pro každý vzhled. Neexperimentujte s novými agresivními přípravky těsně před fotografováním. Bez odpovídající odborné rady nenanášejte dekorativní kosmetiku na poškozená či podrážděná místa. Pokud přípravek vyvolává pálení, přestaňte jej používat.",
+      "Na vlastním obličeji nebo cvičné šabloně naplánujte přípravu na denní fotografování. Zkontrolujte označení přípravků a dobu jejich použitelnosti; určete nezbytné kroky a ty, které lze vynechat.",
+      "Jak připravit pleť před líčením?",
+      [
+        "Jemné čištění, vhodná hydratace a čisté ruce",
+        "Povinný intenzivní peeling před přehlídkou",
+        "Nanesení všech nových přípravků najednou"
+      ],
+      0
+    ],
+    [
+      "Pomůcky, pracoviště a hygiena",
+      "Rozdělte pracovní plochu na čistou část a prostor pro použité pomůcky. Mezi jednotlivými modely čistěte štětce a opakovaně použitelné nástroje podle pokynů výrobce a profesionálních hygienických postupů. Pro řasenku a přípravky na rty používejte jednorázové aplikátory a použitý aplikátor znovu neponořujte do společného balení. Krémové přípravky přenášejte čistou špachtlí na samostatnou paletu. Nesdílejte osobní oční kosmetiku ani nepoužívejte přípravky se změněnou vůní či konzistencí. Pracujte se souhlasem modelu.",
+      "Připravte čistou pracovní plochu, vyhraďte místo pro použité nástroje a uspořádejte štětce podle funkce. Na cvičné paletě předveďte bezpečné dávkování krémového přípravku, aniž se použitý nástroj znovu dotkne původního balení.",
+      "Jak bezpečněji používat společnou řasenku pro více modelů?",
+      [
+        "Jeden kartáček pro všechny",
+        "Nový jednorázový aplikátor bez opakovaného namáčení",
+        "Otřít použitý aplikátor ubrouskem a vrátit jej do balení"
+      ],
+      1
+    ],
+    [
+      "Make-up a výběr odstínu",
+      "Make-up vizuálně sjednocuje barvu pleti, nemusí však zcela zakrývat její přirozenou strukturu. Odstín vybírejte s ohledem na obličej, krk a odhalenou pokožku a kontrolujte přechod v neutrálním osvětlení. Podtón a světlost jsou rozdílné vlastnosti. Nanášejte malé množství v tenkých vrstvách od středu obličeje ven a rozetřete okraje. Krytí závisí na zadání a preferencích modelu. Vyhněte se viditelné linii podél čelisti.",
+      "Na vlastní pokožce, pokud přípravek již dobře snášíte, nebo na cvičné šabloně porovnejte dva podobné odstíny. Naneste tenké vzorky a posuďte je při stejném osvětlení. Nacvičte roztírání okraje na šabloně.",
+      "Kde je vhodné kontrolovat přechod make-upu?",
+      [
+        "Pouze na víčku lahvičky",
+        "Pouze na hřbetu ruky",
+        "Na přechodu obličeje a krku při vhodném osvětlení"
+      ],
+      2
+    ],
+    [
+      "Korektor, barevná korekce a fixace",
+      "Korektor používejte lokálně, pokud zadání vyžaduje větší krytí. Barevný korektor nanášejte střídmě a pouze tam, kde je potřeba; odstín vybírejte podle hloubky tónu pleti a konkrétní barevné odchylky. Nezakrývejte zbytečně celý obličej silnou vrstvou. Tenkou vrstvu pudru nanášejte tam, kde je nutné omezit lesk nebo zafixovat krémové přípravky. Při fotografování ověřte účinek zkušebním snímkem: nadbytek přípravku může zdůraznit texturu a záhyby.",
+      "Naneste malé množství korektoru na omezenou část cvičné šablony, rozetřete okraje a porovnejte tenkou vrstvu pudru se silnou. Popište rozdíly v přímém a bočním světle.",
+      "Jak používat korektor?",
+      [
+        "Lokálně, v potřebném množství a s rozetřenými okraji",
+        "Povinně v silné vrstvě na celý obličej",
+        "Pouze jako náhradu všech přípravků péče o pleť"
+      ],
+      0
+    ],
+    [
+      "Tvářenka, konturování a rozjasňovač",
+      "Konturování využívá rozdíly ve světlosti k vytvoření vizuální hloubky, rozjasňovač zdůrazňuje místa odraženým světlem a tvářenka přidává barevný akcent. Umístění závisí na tvaru obličeje, osvětlení, kreativním konceptu a osobních preferencích. Neexistuje jedno správné rozložení pro všechny. Nabírejte přípravek po malých dávkách, rozetřete okraje a zkontrolujte obličej zepředu i ze strany. Třpytivé přípravky mohou na mole nebo při použití blesku zesilovat odlesky, proto je předem vyzkoušejte.",
+      "Na papírové šabloně obličeje vyznačte tři oblasti: názorný stín, barevný akcent a rozjasnění. Vytvořte dvě verze, jemné denní a výraznější scénické líčení. Vysvětlete, proč se umístění liší.",
+      "Co určuje umístění kontur?",
+      [
+        "Povinné stejné rozložení na každém obličeji",
+        "Umělecký záměr, rysy obličeje a osvětlení",
+        "Pouze cena přípravku"
+      ],
+      1
+    ],
+    [
+      "Líčení očí a úprava obočí",
+      "Začněte dohodnutým tvarem a čistými pomůckami. Pro jemný vzhled použijte neutrální odstín na víčko a hlubší odstín směrem k vnějšímu koutku, přechod plynule rozetřete. Obočí upravujte podle přirozeného směru růstu chloupků a zadání. Používejte pouze přípravky určené pro oční okolí. Nenášejte kosmetiku na podrážděné oči ani nepoužívejte cizí osobní přípravky. Umělé řasy jsou volitelné: při použití lepidla a aplikaci dodržujte pokyny a při nepříjemné reakci postup ukončete.",
+      "Na šablonu oka nakreslete jemný přechod mezi dvěma odstíny a tvar obočí respektující směr růstu chloupků. Porovnejte neutrální a kontrastnější verzi; vysvětlete, která lépe odpovídá dennímu portrétu.",
+      "Které přípravky lze použít v blízkosti očí?",
+      [
+        "Jakoukoli barvu na tělo",
+        "Jakékoli dekorační třpytky",
+        "Přípravky určené pro tuto oblast"
+      ],
+      2
+    ],
+    [
+      "Líčení rtů a vyváženost vzhledu",
+      "Nejprve posuďte soulad barvy rtů se zbytkem palety. Podle potřeby naneste známý hydratační přípravek na rty a jemně odsajte přebytek. Pokud to vzhled vyžaduje, použijte konturovací tužku k vymezení obrysu a lepší výdrži barvy. Rtěnku či lesk nanášejte čistým nástrojem; při práci s více modely dávkujte přípravek na samostatnou paletu. Výrazný odstín může působit jako samostatný akcent, ale výrazné oči a rty lze také kombinovat, pokud to kreativní zadání vyžaduje.",
+      "Na šabloně rtů vytvořte tři verze: neutrální, sytou matnou a mírně lesklou. Každou spojte s názorným líčením očí a určete vhodný scénář fotografování.",
+      "Jak volit intenzitu barvy rtů?",
+      [
+        "Podle celkového konceptu, palety a preferencí modelu",
+        "Vždy podle barvy kabelky",
+        "Vždy volit zcela bezbarvý přípravek"
+      ],
+      0
+    ],
+    [
+      "Denní, obchodní a přirozené pánské líčení",
+      "Denní a obchodní líčení často využívá malé množství přípravků, přirozenou texturu a kontrolu nežádoucího lesku. Pro přirozený pánský vzhled před kamerou lze se souhlasem modelu použít lokální korekci tónu, lehký pudr a upravené obočí. Tyto techniky vyhovují lidem jakéhokoli pohlaví; intenzitu určuje zadání, nikoli pohlaví. U vousů zabraňte viditelnému hromadění make-upu na chloupcích a zkontrolujte přechod ke krku. Líčení není podmínkou upraveného vzhledu.",
+      "Vytvořte dvě šablony vzhledu: denní obchodní portrét a přirozené pánské katalogové fotografování. Vyberte minimum potřebných přípravků, místa korekce a kritéria přirozeného výsledku.",
+      "Co je nejdůležitější u přirozeného líčení před kamerou?",
+      [
+        "Povinné úplné zakrytí pokožky",
+        "Vhodnost pro zadání a plynulé přechody",
+        "Co nejvýraznější akcenty pro všechny"
+      ],
+      1
+    ],
+    [
+      "Večerní, přehlídkové a kamerové líčení",
+      "Večerní vzhled může obsahovat výraznější kontrasty nebo nápadné akcenty. Přehlídkové líčení slaďte s návrhářem, vzdáleností diváků, osvětlením a uměleckým konceptem. Detailní záběry vyžadují pečlivé roztírání; scénické osvětlení může měnit působení barev a rozjasněných míst. Nenanášejte automaticky silnější líčení: nejprve jej ověřte zkušebním snímkem ve skutečných podmínkách. Před nástupem připravte individuální pomůcky k úpravám; přípravky v blízkosti očí nenanášejte ve spěchu ani za pohybu.",
+      "Na papírové šabloně vytvořte tři vzhledy: večerní, přehlídkový a pro detailní záběr. U každého určete hlavní akcent, míru krytí a plán kontroly při příslušném osvětlení.",
+      "Jak určit intenzitu přehlídkového líčení?",
+      [
+        "Vždy zdvojnásobit množství kosmetiky",
+        "Spoléhat výhradně na denní světlo",
+        "Zohlednit koncept, osvětlení a zkušební snímky"
+      ],
+      2
+    ],
+    [
+      "Dokončení líčení, odlíčení a závěrečné cvičení",
+      "Před fotografováním zkontrolujte vzhled v určeném osvětlení, okraje make-upu, čistotu linie řas, stav rtů a viditelnost detailů. Zeptejte se modelu na pohodlí. Během přehlídky upravujte čistými nástroji jen potřebná místa. Po práci odstraňte kosmetiku vhodným přípravkem podle návodu bez tření citlivých oblastí; očistěte nástroje, vyhoďte jednorázové pomůcky a zanechte čisté pracoviště. Při výrazné nebo přetrvávající reakci přípravek přestaňte používat a podle potřeby vyhledejte lékařskou pomoc. Hodnoťte techniku, hygienu a vhodnost pro vzhled, nikoli vzhled osoby.",
+      "Připravte kompletní plán líčení pro katalog nebo přehlídku: zadání, čisté nástroje, pět navazujících etap, kontrolu osvětlení, úpravy, odlíčení a úklid. Proveďte jej na šabloně nebo na sobě se známými přípravky. Určete dvě zlepšení.",
+      "Co patří k profesionálnímu dokončení práce?",
+      [
+        "Kontrola vzhledu a pohodlí modelu, bezpečné odlíčení a hygiena",
+        "Pouze vyfotografování výsledku",
+        "Ponechání použitých nástrojů dalšímu modelu"
+      ],
+      0
+    ]
+  ],
+  "groomingLessons": [
+    [
+      "Každodenní hygiena a profesionální příprava",
+      "Osobní hygiena podporuje pohodlí modelu i týmu při práci v těsném kontaktu. Pravidelně se sprchujte, měňte spodní prádlo a oděv po znečištění nebo intenzivní aktivitě a myjte si ruce před péčí o obličej a po použití toalety. Deodorant vybírejte podle snášenlivosti a požadavků pracoviště; silné vůně mohou vadit kolegům citlivým na vůně. Nezakrývejte nečistoty parfémem. Při příznacích nakažlivé nemoci informujte pořadatele a dohodněte nový termín namísto skrývání rizika pro tým.",
+      "Sestavte osobní kontrolní seznam přípravy na fotografování: čistý oděv, náhradní spodní prádlo, přípravky osobní péče, kapesníky a čistý hřeben. Rozhodněte, co udělat doma a co těsně před odchodem.",
+      "Co je nejdůležitější při přípravě na práci v týmu?",
+      [
+        "Čistota, pohodlí a ohleduplnost k ostatním",
+        "Co nejsilnější parfém",
+        "Sdílení osobních hygienických pomůcek"
+      ],
+      0
+    ],
+    [
+      "Základní péče o pleť",
+      "Základní péče o pleť zahrnuje jemné čištění, hydrataci podle potřeby a ochranu před sluncem při vystavení ultrafialovému záření. Přípravky vybírejte podle snášenlivosti, nikoli pouze reklamních tvrzení. Nedrhněte pokožku do zarudnutí ani nezavádějte několik nových účinných přípravků bezprostředně před důležitým fotografováním. Při přetrvávajícím podráždění, vyrážce nebo bolestivých kožních změnách se poraďte s dermatologem. Přirozená textura, póry a individuální rysy nejsou profesními nedostatky modelu.",
+      "Zapište běžnou ranní a večerní péči. Zkontrolujte dobu použitelnosti přípravků a zaznamenejte ty, které způsobují nepohodlí. Připravte jednoduchý plán na den fotografování bez neznámých procedur.",
+      "Co dělat, pokud kosmetika způsobuje přetrvávající podráždění?",
+      [
+        "Nanášet přípravek častěji",
+        "Přestat používat podezřelý přípravek a podle potřeby se poradit s lékařem",
+        "Zakrytí podráždění silným líčením a pokračování v práci"
+      ],
+      1
+    ],
+    [
+      "Ochrana před sluncem a práce venku",
+      "Při venkovním fotografování zohledněte UV záření, horko, chlad, vítr a délku práce. Využívejte stín, vhodné oblečení a na odhalenou pokožku nanášejte širokospektrální opalovací přípravek s SPF alespoň 30 podle návodu. Při dlouhém pobytu na slunci je obvykle nutné obnovovat aplikaci přibližně každé dvě hodiny a po silném pocení nebo plavání podle pokynů na obalu. Dohodněte se se stylistou na přestávkách a možnostech ochrany. Neusilujte o spálení či opálení kvůli vzhledu.",
+      "Naplánujte tříhodinové venkovní fotografování: přístup do stínu, pitnou vodu, oblečení na přestávky a opakovanou aplikaci opalovacího přípravku. Připravte alternativu pro extrémní počasí.",
+      "Jak zajistit ochranu při dlouhém fotografování na slunci?",
+      [
+        "Nanést opalovací přípravek jednou na celý den",
+        "Vyhýbat se stínu kvůli opálení",
+        "Kombinovat opalovací přípravek, stín, oděv a opakovanou aplikaci"
+      ],
+      2
+    ],
+    [
+      "Péče o vlasy a pokožku hlavy",
+      "Četnost mytí vlasů závisí na stavu pokožky hlavy, typu vlasů, aktivitě a používaných přípravcích. Šampon nanášejte především na pokožku hlavy a kondicionér podle návodu a potřeb vlasů. Rozčesávejte jemně od míst, kde je tah nejmenší, s ohledem na strukturu vlasů. Kudrnatým vlasům mohou vyhovovat jiné techniky než rovným. Nesdílejte hřebeny bez řádného čištění. Při přetrvávajícím svědění, bolestivosti nebo poškození pokožky hlavy se poraďte s odborníkem.",
+      "Připravte osobní sadu pro péči o vlasy. Pomocí návodů k přípravkům porovnejte potřeby dvou typů vlasů a naplánujte, jak při fotografování zachovat přirozenou strukturu.",
+      "Co určuje četnost mytí vlasů?",
+      [
+        "Potřeby vlasů a pokožky hlavy a životní styl osoby",
+        "Jedno univerzální pravidlo pro všechny modely",
+        "Pouze délka vlasů"
+      ],
+      0
+    ],
+    [
+      "Úprava vlasů, tepelná ochrana a spolupráce se stylistou",
+      "Před úpravou dohodněte požadovaný výsledek, stav vlasů a přípustné postupy. Při používání fénu, žehličky nebo kulmy zvolte mírnou teplotu odpovídající typu vlasů a dodržujte pokyny k zařízení i přípravku tepelné ochrany. Nedotýkejte se pokožky horkými nástroji a nepoužívejte běžnou žehličku na mokré vlasy. Vyhněte se příliš utaženým účesům a dlouhodobému bolestivému tahu. Stříhání, barvení a jiné zásadní změny vyžadují předchozí dobrovolný souhlas modelu.",
+      "Na papíře vytvořte dva plány účesu: neutrální castingový a výrazný přehlídkový. Určete potřebné pomůcky, bezpečné alternativy horkých nástrojů a postupy vyžadující dohodu.",
+      "Co je nutné před zásadní změnou účesu modelu?",
+      [
+        "Pouze ústní pokyn libovolného pracovníka",
+        "Předchozí dobrovolný souhlas modelu",
+        "Nic, pokud již fotografování začalo"
+      ],
+      1
+    ],
+    [
+      "Péče o ruce, nehty a chodidla",
+      "Čisté ruce a upravené nehty jsou zvlášť důležité pro detailní reklamní záběry. Délku a úpravu nehtů dohodněte podle zadání; přirozené nelakované nehty jsou také přijatelné. Nestříhejte nehtovou kůžičku příliš hluboko ani nepoužívejte nedostatečně hygienické nástroje. Bolestivé či podezřelé změny nehtů nezakrývejte lakem namísto návštěvy odborníka. Před prací na mole zkontrolujte případné odírání chodidel a pohodlí obuvi a připravte čisté ponožky a náhradní boty.",
+      "Prohlédněte ruce, nehty a obuv. Připravte bezpečnou sadu péče a navrhněte dvě úpravy nehtů pro různá reklamní zadání. Neprovádějte postupy, které mohou způsobit zranění.",
+      "Co dělat, když obuv před přehlídkou odírá chodidla?",
+      [
+        "Ignorovat bolest až do konce akce",
+        "Zvolit ještě těsnější obuv",
+        "Informovat odpovědnou osobu a obuv vyměnit nebo bezpečně upravit"
+      ],
+      2
+    ],
+    [
+      "Ústní hygiena a svěží dech",
+      "Čistěte si zuby pravidelně dvakrát denně fluoridovou zubní pastou a vhodným způsobem čistěte mezizubní prostory. Na dlouhé pracovní dny si berte pitnou vodu a dodržujte běžný stravovací režim. Osvěžovače dechu nenahrazují každodenní hygienu ani léčbu zubních potíží. Kvůli naléhavému fotografování nepoužívejte agresivní domácí bělicí směsi. Při přetrvávajícím zápachu z úst, krvácení nebo bolesti se poraďte se zubním lékařem. Stav chrupu není důvodem k ponižování kohokoli.",
+      "Sestavte kompaktní osobní sadu na dlouhý pracovní den a zaznamenejte ranní a večerní hygienické návyky. Zvažte, kde můžete používat vlastní pomůcky bez narušení čistoty pracoviště.",
+      "Co je základem dlouhodobé ústní hygieny?",
+      [
+        "Pravidelné čištění zubů, mezizubních prostor a potřebná stomatologická péče",
+        "Pouze žvýkačka",
+        "Každodenní agresivní bělení"
+      ],
+      0
+    ],
+    [
+      "Vůně, péče o tělo a respektování hranic",
+      "Přípravky péče o tělo vybírejte podle snášenlivosti a pracovních podmínek. Vůně má být mírná nebo zcela chybět, pokud pracoviště vyžaduje prostředí bez parfemace. Odstraňování tělesného ochlupení je osobní volbou; zvláštní požadavky na vzhled musí být projednány předem bez nátlaku. Nepodstupujte neznámé potenciálně škodlivé procedury těsně před fotografováním. Převlékání a nanášení tělových přípravků organizujte s ohledem na soukromí a souhlas modelu. Jakýkoli nechtěný dotyk lze zastavit.",
+      "Zvažte dvě situace: fotografování v malém studiu bez parfemace a zkoušení oděvu vyžadující soukromý prostor. Připravte respektující formulace pro jednání o podmínkách a odmítnutí nežádoucích procedur.",
+      "Jak dohodnout proceduru zasahující do osobních hranic?",
+      [
+        "Automaticky předpokládat souhlas",
+        "Předem projednat podmínky a získat dobrovolný souhlas",
+        "Vyžadovat dokončení bez ohledu na nepohodlí"
+      ],
+      1
+    ],
+    [
+      "Spánek, regenerace a výživa během pracovního dne",
+      "Dostatek spánku, pravidelná běžná jídla, pitná voda a přestávky jsou důležité pro kvalitní práci. Dlouhý den na nohou vyžaduje možnosti odpočinku a v horku přístup k ochlazení a vodě. Kvůli castingu nepoužívejte hladovění, dehydrataci, projímadla, diuretika ani extrémní metody změny hmotnosti. S pořadatelem proberte možnosti jídla a odpočinku; při výrazné slabosti, závrati nebo jiných znepokojivých příznacích přerušte práci a vyhledejte pomoc. Zdraví se nemá obětovat kvůli vzhledu.",
+      "Vytvořte realistický plán dne fotografování včetně běžných jídel, vody, přestávek a trasy cesty. Určete, koho informovat, pokud se necítíte dobře. V rámci cvičení si nestanovujte cíle hubnutí.",
+      "Jak se připravit na dlouhý pracovní den?",
+      [
+        "Úmyslně omezit pití",
+        "Vynechat všechna jídla",
+        "Zajistit dostatek spánku, jídla, vody a přestávek"
+      ],
+      2
+    ],
+    [
+      "Osobní výbava modelu a závěrečná příprava",
+      "Rozdělte přípravu do tří etap: den předem potvrďte zadání, čas, podmínky a potřebné věci; ráno dodržte známou rutinu péče a zkontrolujte oděv i výbavu; na pracovišti dohodněte účes, líčení, prostor k převlékání a přestávky. Osobní výbava může zahrnovat čistý hřeben, hygienické přípravky, vodu, náhradní oblečení a obuv, kapesníky a individuální pomůcky. Nepoužívejte léky ani cizí přípravky bez potřeby a odpovídajících pokynů. Po práci se odličte, očistěte pomůcky, doplňte výbavu a odpočívejte.",
+      "Vytvořte kontrolní seznam pro katalogové fotografování a venkovní módní přehlídku. Rozdělte jej na domácí přípravu, obsah tašky, činnosti na pracovišti a péči po práci. Ověřte zahrnutí soukromí, bezpečnosti, hygieny a regenerace.",
+      "Jak hodnotit celkovou připravenost modelu?",
+      [
+        "Podle splnění dohodnutého zadání, hygieny, pohodlí a bezpečnosti",
+        "Pouze podle vzhledu a hmotnosti",
+        "Podle počtu vlastněných drahých kosmetických přípravků"
+      ],
+      0
+    ]
   ]
 }
