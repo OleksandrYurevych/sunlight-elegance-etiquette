@@ -37,8 +37,7 @@ function renderCertificate(record,score){
  c.fillStyle='#fff';c.fillRect(qx,qy,qs,qs);c.fillStyle='#111';
  certQR.forEach((row,y)=>Array.from(row).forEach((v,x)=>{if(v==='1')c.fillRect(qx+(x+quiet)*step,qy+(y+quiet)*step,step+.03,step+.03)}));
  panel(738,1262,135,20);label('Project homepage',805,1272,12,135,'center');
- // The approved sample includes a stylised signature; retain the founder name, not a fabricated signature.
- panel(115,1125,250,86);label('Oleksandr Yurevych',240,1172,26,244,'center',true);
+ // Preserve the approved artwork's original handwritten-style founder signature and printed name.
  panel(165,1390,694,22);label('Educational course completion only · Not a state-recognised qualification',512,1401,13,680,'center');
  c.restore();
 }
